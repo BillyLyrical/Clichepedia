@@ -1,4 +1,4 @@
-[Tier III] Adventurer | Heart: 3
+[III] Adventurer | Heart: 3
 Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Light) Armour(None) Mobility(Foot) Kit(Subterfuge)
 
 The adventurer is a mercenary monster hunter, dungeon delver, and relic thief who dances on the edge of blades. They trade in bold gambles, theatrical bravado, and dirty tricks - always chasing glory while barely escaping death. Their grand airs constantly collide with petty reality: shortchanged bounties, broken weapons, and enemies who laugh before killing them.

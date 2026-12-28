@@ -1,4 +1,4 @@
-[Tier II] Cynical Adventurer | Heart: 3
+[II] Cynical Adventurer | Heart: 3
 Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Light) Armour(None) Mobility(Transport) Kit(Subterfuge)
 
 A mercenary pirate who trades loyalty for coin and calls it wisdom. They betray allies without remorse, manipulate crews with empty promises, and sign deals they know are cursed. Every advantage is purchased; every gain creates a debt that will eventually be collected by someone worse than the original problem.

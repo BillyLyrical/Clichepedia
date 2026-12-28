@@ -1,4 +1,4 @@
-[Tier I] Homer Simpson | Heart: 2
+[I] Homer Simpson | Heart: 2
 Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Survival)
 
 The Milieu is a bumbling, well-meaning everyman whose grand intentions consistently collide with his own laziness, impulse, and dimness. He loves deeply but expresses it through disastrous gestures; he wants respect but earns only bemused tolerance. Yet somehow he survives everything - nuclear meltdowns, cartoon violence, social humiliation - through sheer dumb luck, indulgence, and the inexplicable loyalty of those around him. His tragedy is that he recognises his own failures too late; his comedy is that they never actually kill him.

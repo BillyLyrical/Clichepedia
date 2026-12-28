@@ -1,4 +1,4 @@
-[Tier II] Ars Voodoo | Heart: 2
+[II] Ars Voodoo | Heart: 2
 Caster: Level II (Eldritch: Necromancy, Curse)
 Signature: Looks(Unassuming) Background(Outsider) Drive(Devotion) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Esoteric)
 

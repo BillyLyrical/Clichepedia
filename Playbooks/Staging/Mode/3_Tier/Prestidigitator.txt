@@ -1,4 +1,4 @@
-[Tier II] Prestidigitator | Heart: 2
+[II] Prestidigitator | Heart: 2
 Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Subterfuge)
 
 A cheap and cheesy stage magician who believes their three-card monte is high art. They charm, con, and dazzle with sleight of hand, always performing even when no one watches. Their grand illusions are built from petty materials, and they will never admit the difference between a trick and the truth - because to them, it does not exist.

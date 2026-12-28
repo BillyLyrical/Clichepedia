@@ -1,4 +1,4 @@
-[Tier II] Hierophant of Tentacles | Heart: 2
+[II] Hierophant of Tentacles | Heart: 2
 Caster: Level II: Eldritch (Void, Curse)
 Signature: Looks(Eccentric) Background(Clerical) Drive(Curiosity) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
 

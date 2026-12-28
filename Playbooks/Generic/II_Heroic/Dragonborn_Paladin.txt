@@ -1,4 +1,4 @@
-[Tier II] Dragonborn Paladin | Heart: 4
+[II] Dragonborn Paladin | Heart: 4
 Caster: Level I: Divine (Holy, Restoration)
 Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour(Superior) Mobility(Foot) Kit(Combat)
 

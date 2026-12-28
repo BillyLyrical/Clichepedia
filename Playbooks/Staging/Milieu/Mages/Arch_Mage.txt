@@ -1,4 +1,4 @@
-[Tier III] Arch Mage | Heart: 2
+[III] Arch Mage | Heart: 2
 Caster: Level III: Arcane (Abjuration, Evocation)
 Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Scholarly)
 

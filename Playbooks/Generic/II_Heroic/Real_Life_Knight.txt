@@ -1,4 +1,4 @@
-[Tier II] Real Life Knight | Heart: 3
+[II] Real Life Knight | Heart: 3
 Signature: Looks(Ragged) Background(Military) Drive(Duty) Weapon(Martial) Armour(Heavy) Mobility(Ridden) Kit(Combat)
 
 A warrior trapped between feudal duty and survival, clinging to fading ideals in a world of rust, blood, and hypocrisy. No divine blessings or chivalric romance here - just the slow death of honour as you invoke your lord's name, maintain crumbling gear, extort from peasants, and fight for coin while confronting the futility it all represents.

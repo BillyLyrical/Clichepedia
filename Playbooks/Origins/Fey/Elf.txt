@@ -1,4 +1,4 @@
-[Tier II] Elf | Heart: 2
+[II] Elf | Heart: 2
 Caster: Level II: Primal (Flora), Arcane (Abjuration)
 Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Light) Armour(None) Mobility(Foot) Kit(Esoteric, Survival)
 

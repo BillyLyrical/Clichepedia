@@ -1,4 +1,4 @@
-[Tier II] Iron Legionnaire | Heart: 4
+[II] Iron Legionnaire | Heart: 4
 Signature: Looks(Imposing) Background(Military) Drive(Duty, Ambition) Weapon(Martial) Armour(Heavy) Mobility(Foot) Kit(Combat)
 
 You are a paragon of martial discipline forged in hardship and battle. Your body is a weapon, your mind unbreakable, your spirit tempered by relentless pursuit of honor and glory through combat. You endure pain without complaint, stand firm with allies against any tide, and push through fear to achieve what matters. Yet beneath the stoic exterior lies a desperate need to be remembered - each victory costs something, each act of courage draws greater attention or demands more sacrifice. Your grand pursuit of eternal glory often ends in petty wounds, exhaustion, or being mocked by bards who misunderstand your deeds entirely.

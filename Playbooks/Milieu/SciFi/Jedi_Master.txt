@@ -1,4 +1,4 @@
-[Tier II] Jedi Master | Heart: 3
+[II] Jedi Master | Heart: 3
 Caster: Level I: Divine (Blessing), Arcane (Abjuration)
 Signature: Looks(Unassuming) Background(Clerical) Drive(Duty,Protection) Weapon(Exotic) Armour(Light) Mobility(Foot) Kit(Esoteric,Combat)
 

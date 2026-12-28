@@ -1,4 +1,4 @@
-[Tier II] Taoist | Heart: 3
+[II] Taoist | Heart: 3
 Caster: Level I: Primal (Flora, Fauna)
 Signature: Looks(Unassuming) Background(Clerical) Drive(Duty) Weapon(Improvised) Armour(Light) Mobility(Foot) Kit(Esoteric)
 

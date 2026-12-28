@@ -1,4 +1,4 @@
-[Tier I] Drunken Master | Heart: 2
+[I] Drunken Master | Heart: 2
 Signature: Looks(Eccentric) Background(Outsider) Drive(Survival) Weapon(Improvised) Armour(None) Mobility(Foot) Kit(Combat)
 
 The Drunken Master fights like a man who has fallen down stairs - all elbows, knees, and desperate flailing. But the fall is calculated; each stumble conceals a strike, each sway misdirects the eye. They drink not to forget but to remember the Tao in motion: water flows downhill, wine flows uphill into the belly of the wise. Their philosophy is simple - if you cannot predict your own next move, neither can your enemy.
