@@ -171,7 +171,7 @@ The Witcher by Andrzej Sapkowski
 6. The Eternal Candle – Never burns out, but casts shadows of the dead
 
 ### 3. Alchemical Wonders
-1. Phoenix Elixir – Resurrects the drinker—once
+1. Phoenix Elixir – Resurrects the drinker, once
 2. Doppler’s Draught – Changes appearance, but each use steals a memory
 3. Basilisk Venom Vial – Kills instantly, but can be used to cure certain curses
 4. Mandrake Cordial – Restores youth, but the user dreams of their death
@@ -199,7 +199,7 @@ The Witcher by Andrzej Sapkowski
 2. The Last Wish Scroll – Holds a Djinn’s unfulfilled promise
 3. The Black Sun Codex – Details a forbidden ritual to control kings
 4. The Witcher Mutagen Recipe – Lost formula to create new Witchers
-5. The Crown of Cintra – Whoever wears it is fated to rule—and die violently
+5. The Crown of Cintra – Whoever wears it is fated to rule, and die violently
 6. The Unseen Elder’s Ring – Grants command over higher vampires
 
 ===== Places =====
@@ -367,7 +367,7 @@ The Witcher by Andrzej Sapkowski
 2. Sorcerous Backfire – A spell goes catastrophically wrong
 3. The Bridge is Out – Flood/fire/sabotage blocks escape
 4. Plague Quarantine – Doors barred, guards shoot escapees
-5. Assassin’s Mistake – They kill the wrong target—now it’s your problem
+5. Assassin’s Mistake – They kill the wrong target, now it’s your problem
 6. The Beer is Poisoned – And half the tavern just collapsed
 
 ### 3. Shifting Alliances
@@ -390,7 +390,7 @@ The Witcher by Andrzej Sapkowski
 1. Innocent Shield – Enemy hides behind noncombatants
 2. Kill Me, You’ll Doom Them – Victim’s death triggers a curse
 3. The Greater Evil – Stopping one horror unleashes another
-4. Child Witness – They saw everything—what now?
+4. Child Witness – They saw everything, what now?
 5. Last Dose Dilemma – Only enough medicine for one person
 6. The Bread or the Blade – Feed starving villagers or arm rebels?
 

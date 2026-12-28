@@ -90,8 +90,8 @@ Generic Glorious Eastern European, Russian, Polish, dark & grim Slavic Mythology
 1. Lover Stolen by the Fae – You bargained to get them back
 2. Wed to a Rusalka – She drowns your enemies… and maybe you
 3. Raised by a Vedmak – They taught you monster-hunting, but at what cost?
-4. Bound to a Koldun’s Service – Their magic keeps you alive—for a price
-5. Twin Cursed at Birth – One blessed, one damned—which are you?
+4. Bound to a Koldun’s Service – Their magic keeps you alive, for a price
+5. Twin Cursed at Birth – One blessed, one damned, which are you?
 6. The Village’s Sacrificial Pair – You were meant to die together
 
 ### 6. Fate & Ominous Destiny
@@ -110,12 +110,12 @@ Generic Glorious Eastern European, Russian, Polish, dark & grim Slavic Mythology
 3. Die Properly – Your soul is trapped; you seek the right death ritual
 4. Feed the Hunger – A vampiric, lycanthropic, or demonic need gnaws at you
 5. Silence the Whispering Dead – Ancestors demand vengeance or rest
-6. Escape the Fate You Saw – A prophecy foretells your doom—can you cheat it?
+6. Escape the Fate You Saw – A prophecy foretells your doom, can you cheat it?
 
 ### 2. Vengeance & Retribution
 1. Kill the One Who Made You a Monster – The one who cursed you still lives
 2. Burn the Witch-Hunter’s Guild – They took everything; now you return the favor
-3. Drown the Village That Betrayed You – They called you unclean—now they’ll learn fear
+3. Drown the Village That Betrayed You – They called you unclean, now they’ll learn fear
 4. Slay the Zmey That Ate Your Kin – Its scales are your armor now
 5. Hunt the Bogatyr Who Failed You – A hero’s cowardice cost lives
 6. Break Koschei’s Immortality – You know where his soul is hidden
@@ -198,7 +198,7 @@ Generic Glorious Eastern European, Russian, Polish, dark & grim Slavic Mythology
 1. The Gamayun’s Egg – Hatches into the viewer’s worst fear
 2. The One-Eyed Crow – A bird that watches, remembers, and judges
 3. The Weeping Icon – Its tears are poison or miracle cures
-4. The Knotted Thread of Mokosh – Each knot is a year of life—cut one, and someone dies
+4. The Knotted Thread of Mokosh – Each knot is a year of life, cut one, and someone dies
 5. The Hollow Bell – When rung, someone nearby stops breathing
 6. The Bone Dice of Chernobog – Always roll curses instead of numbers
 
@@ -281,7 +281,7 @@ Generic Glorious Eastern European, Russian, Polish, dark & grim Slavic Mythology
 ### 4. The Undead & Restless
 1. Nav (Barrow Wight) – A skeletal warlord clad in rusted grave-armor
 2. Topielec (Drowned One) – Bloated, algae-covered ghouls that vomit river water
-3. Strzyga (Twinned Corpse) – A woman born with two souls—one rots while the other hunts
+3. Strzyga (Twinned Corpse) – A woman born with two souls, one rots while the other hunts
 4. Mora (Nightmare Hag) – An emaciated crone who rides sleepers’ chests, leaving bloody handprints
 5. Vieszcy (The Butcher’s Apprentice) – A ghost with meat-hook hands, eternally dissecting the dead
 6. Upier (Flying Terror) – A bat-winged vampire with a proboscis tongue
@@ -360,7 +360,7 @@ Generic Glorious Eastern European, Russian, Polish, dark & grim Slavic Mythology
 3. The Wedding Gift Was Poison – A celebration turns to horror when the mead is spiked with wolfsbane
 4. Your Blade Turns on You – A weapon (or spell) curses its wielder, forcing them to attack a friend
 5. The Hanging Tree Knows Your Name – A noose appears with a character’s name carved into it
-6. The Fire Reveals the Truth – Arson exposes a hidden sin—yours or someone else’s
+6. The Fire Reveals the Truth – Arson exposes a hidden sin, yours or someone else’s
 
 ### 2. The Land Remembers
 1. The River Runs Backwards – Water flows uphill, and the dead wash ashore
@@ -373,23 +373,23 @@ Generic Glorious Eastern European, Russian, Polish, dark & grim Slavic Mythology
 ### 3. The Unseen World Intrudes
 1. Your Shadow Stays Behind – It peels away, grinning, and starts mimicking your movements
 2. The House Was Never Empty – A domovoi has been watching, and it’s furious
-3. The Mirror Shows Your Death – A reflection displays a gruesome fate—unless you change it
+3. The Mirror Shows Your Death – A reflection displays a gruesome fate, unless you change it
 4. The Saint Was Never Holy – A revered icon weeps blood, and its miracles were lies
 5. The Night Lasts Too Long – The sun doesn’t rise. Something is keeping it away
 6. The Child Was Never Born – A beloved figure is revealed to be a phantom or changeling
 
 ### 4. Power’s Price
 1. The Crown Fits Too Well – A ruler realizes their regalia is fused to their flesh
-2. The Spell Requires a Name – Magic demands a true name—and the only one you know is a friend’s
+2. The Spell Requires a Name – Magic demands a true name, and the only one you know is a friend’s
 3. The Throne is Made of Bones – A leader discovers their seat is built from their ancestors
-4. The Bargain Wasn’t Yours – A deal made in your name comes due—and you never agreed to it
+4. The Bargain Wasn’t Yours – A deal made in your name comes due, and you never agreed to it
 5. The Victory is a Curse – Winning the battle means inheriting a worse fate
 6. The Treasure is Alive – Gold has teeth, and it’s hungry
 
 ### 5. The Inevitable Reveal
 1. The Killer is in This Room – A murder is uncovered, and the culprit is among you
 2. The Bloodline is Tainted – A character learns their lineage is cursed/monstrous/divine
-3. The War Was a Lie – The enemy you’ve been fighting doesn’t exist—so who’s really attacking?
+3. The War Was a Lie – The enemy you’ve been fighting doesn’t exist, so who’s really attacking?
 4. The God is Dead – A divine force dies, and its power bleeds into the world
 5. The Prophecy Was Misread – The foretold hero was never the one you thought
 6. The Door Was Meant to Stay Closed – Something ancient has been let loose, and it’s your fault
@@ -398,7 +398,7 @@ Generic Glorious Eastern European, Russian, Polish, dark & grim Slavic Mythology
 1. You Remember Dying – A character recalls their own death… but they’re still here
 2. The Words Won’t Come Out Right – Language twists; lies become true when spoken
 3. The Sky is a Ceiling – The stars are painted on, and something watches from above
-4. The Years Slip Away – Time accelerates—characters age decades in moments
+4. The Years Slip Away – Time accelerates, characters age decades in moments
 5. You Meet Yourself – A doppelgänger appears, claiming they are the original
 6. The World Forgets You – People no longer recognize you. Soon, you might vanish entirely
 
@@ -441,7 +441,7 @@ Generic Glorious Eastern European, Russian, Polish, dark & grim Slavic Mythology
 2. The Unfinished Bridge – A spectral span that appears only to those fleeing something terrible
 3. The Root-Tunnels – A network of living, burrowing roots that serve as subterranean passages
 4. The Shadow Steed – A mount woven from darkness, which dissolves in direct sunlight
-5. The Gamayun’s Wings – A cloak of feathers that allows flight—but only toward doom
+5. The Gamayun’s Wings – A cloak of feathers that allows flight, but only toward doom
 6. The House That Walks – Baba Yaga’s hut, stalking the land on chicken legs
 
 ### 6. Omens & Living Vehicles
@@ -449,7 +449,7 @@ Generic Glorious Eastern European, Russian, Polish, dark & grim Slavic Mythology
 2. The Wailing Wagon – Its wheels scream with the voices of those it has crushed
 3. The Bone Whale – A colossal, skeletal fish that swallows boats whole
 4. The Storm-Herald’s Chariot – A lightning-wreathed wagon that brings tempests in its wake
-5. The Coffin-Boat – A personal vessel that only ferries the dead—or those soon to be
+5. The Coffin-Boat – A personal vessel that only ferries the dead, or those soon to be
 6. The Road-That-Rides-You – A path that moves beneath travelers’ feet, leading them astray
 
 ===== Folk =====
@@ -507,7 +507,7 @@ Generic Glorious Eastern European, Russian, Polish, dark & grim Slavic Mythology
 ### 1. Blood & Bone Sorcery
 1. Breath of the Upyr – Steal a year of life with a kiss, but your lips blacken with each use
 2. Bone-Whisper – Speak to the dead through their remains; they always lie unless bribed with blood
-3. Koschei’s Stitch – Sew a wound shut with hair from a hanged man—it heals, but the pain remains
+3. Koschei’s Stitch – Sew a wound shut with hair from a hanged man, it heals, but the pain remains
 4. Plague-Dance – Spread disease by breathing on a handful of grave dirt
 5. Wolf-Rib Curse – Break a rib to become a beast; it never regrows properly
 6. Morana’s Embrace – Freeze a foe’s heart, but your own pulse slows each time
@@ -518,7 +518,7 @@ Generic Glorious Eastern European, Russian, Polish, dark & grim Slavic Mythology
 3. Veles’ Hollowing – Open a pit to the underworld; something always crawls out
 4. Rusalka’s Lament – Summon a flood of tears, but you drown a little too
 5. Field of Screams – Crops grow overnight… watered with blood
-6. Baba Yaga’s Oven – Cook a spell into food—whoever eats it is bound to your will – until they vomit bones
+6. Baba Yaga’s Oven – Cook a spell into food, whoever eats it is bound to your will – until they vomit bones
 
 ### 3. Curses & Hexes
 1. The Hanged Man’s Gaze – Target’s reflection shows them dangling from a noose. Death follows in weeks
@@ -607,47 +607,47 @@ Generic Glorious Eastern European, Russian, Polish, dark & grim Slavic Mythology
 ### 1. The Ominous Beginning
 1. [VILLAGE ELDER] warns of [LAST HARVEST] before [WINTER DEMON] arrives
 2. [BABA YAGA’S HUT] appears at [CROSSROADS], offering [DEAL] for [FIRSTBORN CHILD]
-3. [WOLF HOWLING] at midnight—[OMEN] of [BLOODSHED] in [3 DAYS]
+3. [WOLF HOWLING] at midnight, [OMEN] of [BLOODSHED] in [3 DAYS]
 4. [DROWNED MAIDEN (Rusalka)] rises from [LAKE], seeking [VENGEANCE/LOST LOVE]
-5. [CURSED ICON] bleeds when [HERO] touches it—[FAMINE/PLAGUE] follows
-6. [BLACK STORK] nests on [ROOF]—[SIGN] of [IMPENDING DOOM]
+5. [CURSED ICON] bleeds when [HERO] touches it, [FAMINE/PLAGUE] follows
+6. [BLACK STORK] nests on [ROOF], [SIGN] of [IMPENDING DOOM]
 
 ### 2. The Dark Call
 1. [WITCH (Ved’ma)] demands [HERO] retrieve [STOLEN SHADOW] from [FOREST KING]
 2. [DEAD SOLDIER (Nav)] returns, whispering of [BATTLE] that never ended
-3. [VILLAGE] draws [LOTS]—[CHOSEN ONE] must be [SACRIFICED TO LESHY]
+3. [VILLAGE] draws [LOTS], [CHOSEN ONE] must be [SACRIFICED TO LESHY]
 4. [TZAR’S DECREE] orders [HERO] to [FIND FIREBIRD] or [FACE EXECUTION]
-5. [FROST (Morozko)] tests [HERO]—[FREEZE TO DEATH] or [PROVE WORTH]
+5. [FROST (Morozko)] tests [HERO], [FREEZE TO DEATH] or [PROVE WORTH]
 6. [BLOOD MOON] reveals [GATE TO NAV (Underworld)] in [ABANDONED CHURCH]
 
 ### 3. The Forest of Trials
-1. [LESHY] leads [HERO] astray—[LOST FOR 7 DAYS], aging [7 YEARS]
+1. [LESHY] leads [HERO] astray, [LOST FOR 7 DAYS], aging [7 YEARS]
 2. [DOMOVOY (House Spirit)] begs [HERO] to [SAVE HOME] from [DEMONIC INVADER]
-3. [WEDDING PARTY] dances endlessly—[GHOST BRIDE] chooses [HERO] as [GROOM]
+3. [WEDDING PARTY] dances endlessly, [GHOST BRIDE] chooses [HERO] as [GROOM]
 4. [KOSCHEI’S SERVANT] offers [IMMORTALITY] in exchange for [TRUE NAME]
-5. [HERO] must [BARGAIN WITH CHORT (Devil)]—lose [VOICE/SHADOW/CHILD]
-6. [VIY’S GAZE]—[HERO] must avoid [EYE CONTACT] or [TURN TO STONE]
+5. [HERO] must [BARGAIN WITH CHORT (Devil)], lose [VOICE/SHADOW/CHILD]
+6. [VIY’S GAZE], [HERO] must avoid [EYE CONTACT] or [TURN TO STONE]
 
 ### 4. The Descent into Nav
-1. [HERO] drinks from [BLACK SPRING]—[SEES THEIR OWN CORPSE]
+1. [HERO] drinks from [BLACK SPRING], [SEES THEIR OWN CORPSE]
 2. [ZLATOROG (Golden Horned Stag)] leads [HERO] to [LAND OF THE DEAD]
 3. [SMERT (Death)] plays [CHESS] for [HERO’S SOUL]
 4. [DROWNED ONES] rise from [RIVER], dragging [HERO] into [DEPTHS]
 5. [BANNIK (Bathhouse Spirit)] demands [HERO] [SCRUB BLOODSTAINS] forever
-6. [CURSE OF PERUN]—[HERO] struck by [LIGHTNING], branded with [RUNES]
+6. [CURSE OF PERUN], [HERO] struck by [LIGHTNING], branded with [RUNES]
 
 ### 5. The Turning of Fate
 1. [HERO] weaves [RED THREAD] with [MAKOSH (Fate Goddess)] to [ALTER FATE]
 2. [FIREBIRD’S FEATHER] burns away [KOSCHEI’S CURSE]
-3. [HERO] must [FORGE SWORD] in [LIVING FLAME]—[TEMPTED BY POWER]
-4. [VILLAGE IDOL] awakens—demands [BLOOD SACRIFICE] or [DESTROYS ALL]
-5. [HERO] finds [KOLO (Solar Wheel)]—[ONE CHANCE] to [RESTORE LIGHT]
+3. [HERO] must [FORGE SWORD] in [LIVING FLAME], [TEMPTED BY POWER]
+4. [VILLAGE IDOL] awakens, demands [BLOOD SACRIFICE] or [DESTROYS ALL]
+5. [HERO] finds [KOLO (Solar Wheel)], [ONE CHANCE] to [RESTORE LIGHT]
 6. [WHITE WOLF (Vukodlak)] guides [HERO] but only if [PROMISE TO KILL IT LATER]
 
 ### 6. The Bitter Dawn
 1. [HERO] becomes [NEW LESHY], doomed to [GUARD FOREST]
-2. [VILLAGE] burns [HERO] as [WITCH]—their [ASHES BRING RAIN]
-3. [WEDDING] held—but [GROOM] is [DEAD], [BRIDE] leaps into [GRAVE]
+2. [VILLAGE] burns [HERO] as [WITCH], their [ASHES BRING RAIN]
+3. [WEDDING] held, but [GROOM] is [DEAD], [BRIDE] leaps into [GRAVE]
 4. [TZAR] rewards [HERO] with [GOLD]… that turns to [ASH]
-5. [HERO] plants [LAST SEED]—[TREE GROWS] with [HANGING BODIES]
+5. [HERO] plants [LAST SEED], [TREE GROWS] with [HANGING BODIES]
 6. [HERO] vanishes into [FOG], becoming [NEW LEGEND]

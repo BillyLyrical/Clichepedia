@@ -1,5 +1,9 @@
 ====== Tragic Flaws ======
 
+Fatal flaws and weaknesses that undo characters.
+
+===== TABLE =====
+
 ### 1. Pride & Hubris
 1. Arrogance
 2. Vanity

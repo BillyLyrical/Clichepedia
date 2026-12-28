@@ -63,7 +63,7 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 6. The disgraced uncle plotting rebellion from the shadows
 
 ### 2. War & Brotherhood
-1. Soldiers bound by an old wartime oath—now on opposite sides
+1. Soldiers bound by an old wartime oath, now on opposite sides
 2. The idealistic young officer and their cynical, war-weary mentor
 3. A spy who must choose between loyalty to country or to a friend
 4. Two rivals forced into an uneasy alliance against a greater threat
@@ -75,8 +75,8 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 2. A marriage of convenience that becomes a battlefield
 3. Lovers separated by the Iron Curtain, exchanging coded letters
 4. A widow seducing a powerful man to secure her family’s survival
-5. A poet whose verses inspire a movement—and destroy their beloved
-6. The politician’s spouse who knows all their secrets—and their crimes
+5. A poet whose verses inspire a movement, and destroy their beloved
+6. The politician’s spouse who knows all their secrets, and their crimes
 
 ### 4. Power & Servitude
 1. The bodyguard who must choose: duty or morality?
@@ -87,11 +87,11 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 6. The prisoner who becomes the interrogator’s obsession
 
 ### 5. Faith & Heresy
-1. The priest who shelters fugitives—at the cost of their soul
+1. The priest who shelters fugitives, at the cost of their soul
 2. A scientist weaponizing knowledge for the state
 3. The dissident playwright whose words spark rebellion
 4. A true believer realizing their leader is a fraud
-5. The traitor who defects—but is never trusted by either side
+5. The traitor who defects, but is never trusted by either side
 6. The schoolteacher indoctrinating the next generation
 
 ### 6. Shadows & Legacy
@@ -126,7 +126,7 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 3. To convert the masses to a radical new political doctrine
 4. To dismantle the system from within using subterfuge
 5. To die a martyr for the revolution, ensuring its triumph
-6. To betray the cause for personal gain—or disillusionment
+6. To betray the cause for personal gain, or disillusionment
 
 ### 4. Love & Legacy
 1. To reunite with a lover trapped behind enemy lines
@@ -134,7 +134,7 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 3. To protect a family member from the consequences of your crimes
 4. To write the definitive history before the truth is erased
 5. To create a masterpiece that outlives the regime’s censorship
-6. To be remembered as a hero, not a villain—by any means
+6. To be remembered as a hero, not a villain, by any means
 
 ### 5. Truth & Deception
 1. To uncover a state secret that could topple the government
@@ -195,12 +195,12 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 6. A gravedigger’s shovel, still caked with frozen earth
 
 ### 6. MacGuffins of Fate
-1. The List of 100—names of those to be purged at dawn
+1. The List of 100, names of those to be purged at dawn
 2. A general’s last orders, lost behind enemy lines
 3. The key to a bunker where the old regime’s gold is hidden
 4. A tape recording of a leader’s private confession
 5. A signed pardon, worthless if the government falls
-6. A dead man’s boots, said to grant luck—or a curse
+6. A dead man’s boots, said to grant luck, or a curse
 
 ===== Places =====
 
@@ -332,7 +332,7 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 1. The Neutral Observers – Spies in aid-worker uniforms
 2. The Colonial Rescuers – Old masters returning to save their former subjects
 3. The Arms-Dealer Syndicate – Fueling all sides, betraying all sides
-4. The Volunteer Brigades – Idealistic foreigners here to fight—and die—for a cause
+4. The Volunteer Brigades – Idealistic foreigners here to fight, and die, for a cause
 5. The Economic Mission – Bankers deciding who gets to eat next winter
 6. The Exile Armies – Foreign-based rebels, waiting for their moment to invade
 
@@ -342,7 +342,7 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 3. The Hospital Protectorate – Doctors with guns, guarding their last supplies
 4. The Neutral Zone Delegates – Diplomats without a state, still holding meetings
 5. The Church Militant – A clergy that trades salvation for loyalty
-6. The Postal Guard – The only ones still delivering letters—and executions
+6. The Postal Guard – The only ones still delivering letters, and executions
 
 ### 6. The Shadow Factions
 1. The Secret Police Reserve – Officially disbanded, still pulling strings
@@ -356,51 +356,51 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 
 ### 1. Betrayals & Shifting Alliances
 1. A secret dossier reveals a trusted ally’s double dealings
-2. A public denouncement forces characters to pick sides—now
+2. A public denouncement forces characters to pick sides, now
 3. A spy in the ranks leaks plans to the opposition
 4. A marriage proposal is actually a trap for an enemy house
 5. A defection leaves a faction vulnerable at the worst moment
-6. A blood oath is broken—and the avenger is already moving
+6. A blood oath is broken, and the avenger is already moving
 
 ### 2. Power Plays & Coups
 1. A midnight vote overturns the established order
-2. A general stages a coup—but who’s really pulling the strings?
+2. A general stages a coup, but who’s really pulling the strings?
 3. A scandal erupts, and the mob demands a leader’s head
-4. A rival is framed for treason—but the evidence is shaky
-5. A neutral third party suddenly backs one side—for a price
+4. A rival is framed for treason, but the evidence is shaky
+5. A neutral third party suddenly backs one side, for a price
 6. A propaganda machine turns public opinion overnight
 
 ### 3. Personal Tragedies & Downfalls
-1. A heir apparent dies mysteriously—suicide or murder?
+1. A heir apparent dies mysteriously, suicide or murder?
 2. A lover’s betrayal is revealed at the worst possible moment
 3. A war hero is disgraced for a past war crime
-4. A leader’s illness is exposed—weakness invites challengers
+4. A leader’s illness is exposed, weakness invites challengers
 5. A child is caught in the crossfire of rival factions
 6. A last desperate act of vengeance destroys the perpetrator
 
 ### 4. War & Brutal Resolutions
-1. A ceasefire is violated—but who struck first?
+1. A ceasefire is violated, but who struck first?
 2. A massacre is blamed on the wrong side, inflaming tensions
-3. A soldier refuses an order—sparking mutiny or execution
+3. A soldier refuses an order, sparking mutiny or execution
 4. A city burns, and both sides claim the other did it
 5. A prisoner exchange goes horribly wrong
-6. A doomsday weapon is unveiled—but can it be controlled?
+6. A doomsday weapon is unveiled, but can it be controlled?
 
 ### 5. Secrets & Revelations
 1. A lost letter proves a king’s illegitimacy
-2. A scientist reveals a terrible truth—but is silenced
+2. A scientist reveals a terrible truth, but is silenced
 3. A diary surfaces, exposing forbidden love and blackmail
-4. A photograph proves a war crime—who will publish it?
-5. A defector knows everything—but can they be trusted?
+4. A photograph proves a war crime, who will publish it?
+5. A defector knows everything, but can they be trusted?
 6. A child’s true parentage threatens a dynasty
 
 ### 6. The Wheel of Fortune Turns
-1. A despised underdog rises—through sheer ruthless cunning
-2. A victor becomes a tyrant—and the people revolt
-3. A traitor is pardoned—but their enemies won’t forget
-4. A prophecy (or poll) predicts doom—and it’s self-fulfilling
+1. A despised underdog rises, through sheer ruthless cunning
+2. A victor becomes a tyrant, and the people revolt
+3. A traitor is pardoned, but their enemies won’t forget
+4. A prophecy (or poll) predicts doom, and it’s self-fulfilling
 5. A once-great house collapses under its own decadence
-6. A new world order emerges—but the cost was too high
+6. A new world order emerges, but the cost was too high
 
 ===== Rides =====
 
@@ -425,7 +425,7 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 2. The Mercy’s End – A hospital ship turned prison barge, its hull full of whispers
 3. The Smuggler’s Daughter – A fishing trawler that carries more than fish
 4. The Icebreaker’s Oath – A Soviet icebreaker stranded in enemy waters
-5. The Trader’s Coffin – A merchant vessel smuggling contraband—or corpses
+5. The Trader’s Coffin – A merchant vessel smuggling contraband, or corpses
 6. The Admiral’s Folly – A doomed flagship, leading its fleet into a trap
 
 ### 4. Fugitive Transports & Last Escapes
@@ -433,7 +433,7 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 2. The Gravedigger’s Cart – A funeral wagon used to smuggle living cargo
 3. The Partisan’s Sewer Boat – A tiny craft navigating flooded tunnels beneath the city
 4. The Defector’s Glider – A stolen reconnaissance plane with one desperate passenger
-5. The Priest’s Hearse – A black car with diplomatic plates—and a hidden compartment
+5. The Priest’s Hearse – A black car with diplomatic plates, and a hidden compartment
 6. The Child’s Raft – A makeshift escape vessel, adrift in a river of corpses
 
 ### 5. Symbols of Power & Oppression
@@ -449,7 +449,7 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 2. The Highwayman’s Phantom Truck – A rig that appears only during blackouts
 3. The Ace’s Cursed Fighter – A plane that always returns, even when its pilot doesn’t
 4. The Mass Grave’s Bulldozer – A vehicle that moves on its own at night
-5. The Deserted Tram – An empty streetcar that follows no schedule—only bad omens
+5. The Deserted Tram – An empty streetcar that follows no schedule, only bad omens
 6. The Last Cavalry’s Horses – Spectral steeds seen before a massacre
 
 ===== Politics =====
@@ -573,7 +573,7 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 ### 3. Disasters & Catastrophes
 1. The New Year’s Flood – A sabotaged dam drowns a valley of undesirables
 2. The Smolensk Firestorm – An incendiary raid burns a city to ash in one night
-3. The Bread Riots – Famine sparks cannibalism in the streets—denied by state press
+3. The Bread Riots – Famine sparks cannibalism in the streets, denied by state press
 4. The Poisoned Reservoir – A chemical leak blamed on foreign saboteurs
 5. The Collapse of the People’s Tower – A skyscraper of propaganda falls on its builders
 6. The Plague of Ravens – Birds swarm the capital before an assassination
@@ -584,7 +584,7 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 3. The Judge’s Secret Ledger – Every verdict was for sale
 4. The Photograph at Checkpoint Charlie – A leader shaking hands with the devil
 5. The Children’s Hospital Bombing – Accidental, but everyone knows
-6. The Defector’s Press Conference – Live on air—before the signal cuts
+6. The Defector’s Press Conference – Live on air, before the signal cuts
 
 ### 5. Propaganda & Spectacles
 1. The Eternal Leader’s Funeral – A corpse displayed for decades as merely sleeping
@@ -600,7 +600,7 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 3. The Clocktower Stopped at Midnight – On the eve of invasion
 4. The Wolves in Parliament – Strays howling in the chambers after a purge
 5. The Doppelgänger General – A commander seen in two places at once
-6. The Eclipse Armistice – A ceasefire called during totality—broken at first light
+6. The Eclipse Armistice – A ceasefire called during totality, broken at first light
 
 ===== Plot =====
 
@@ -626,7 +626,7 @@ Gritty Shakespearean History Plays set in the Mid twentieth century. 20th centur
 3. [NEWSPAPER HEADLINE] exposes [SCANDAL], turning [PUBLIC OPINION] to [ASHES]
 4. [OLD FRIEND] offers [EXILE] or [SUICIDE PILL] in [SMOKE-FILLED BACKROOM]
 5. [PROTAGONIST] confronts [TRAITOR] at [EMPTY THEATRE], monologuing about [FATE’S CRUELTY]
-6. [BODYGUARD] executes [PROTAGONIST]’s [LAST ORDER]—[SILENCING A WITNESS]
+6. [BODYGUARD] executes [PROTAGONIST]’s [LAST ORDER], [SILENCING A WITNESS]
 
 ### 4. THE BLOODIED CROWN
 1. [VICTORIOUS FACTIONS] divide [COUNTRY] over [SMUGGLED MAP] in [BUNKER]

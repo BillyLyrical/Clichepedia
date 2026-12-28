@@ -66,22 +66,22 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 1. Mafia Godparent – A mob boss sponsored your first kill. Now they treat you like their worst heir
 2. The Runaway Sibling – Your brother/sister vanished into a cult, a film reel, or the desert. You still look for them
 3. The Judas Gambit – You were set up by someone you loved. Now you’re both still playing the long game
-4. Dead Lover’s Ghost – They haunt you, but not out of love—they want revenge for how they died
+4. Dead Lover’s Ghost – They haunt you, but not out of love, they want revenge for how they died
 5. The Mentor’s Secret – The person who taught you everything is hiding the truth about what you really serve
 6. The Frame-Up – You took the fall for a crime you didn’t commit. The real culprit still visits in your dreams
 
 ### 3. Obsessions & Curses
-1. The One That Got Away – A lover, a fortune, a perfect score—you’ll burn the city down to reclaim it
+1. The One That Got Away – A lover, a fortune, a perfect score, you’ll burn the city down to reclaim it
 2. The Cursed Film Reel – Watching it once showed you your fate. Now you hunt for the missing frames
 3. The Slot Machine’s Whisper – One specific machine calls to you. It always pays out, but the cost is never money
-4. The Neon Fixation – You see messages in the Strip’s lights. They might be divine—or just your brain frying
+4. The Neon Fixation – You see messages in the Strip’s lights. They might be divine, or just your brain frying
 5. The Vanishing Act – A magician disappeared onstage years ago. You’re the only one who remembers them
 6. The Addict’s Promise – You swore you’d quit after one last hit. That was a lie, and now something’s listening
 
 ### 4. Shadows & Secrets
 1. The Blackmail Ledger – You know where it is. Half the city wants you dead for it
 2. The Dead Hooker’s Confession – Her ghost told you who really killed her. The killer knows you know
-3. The UFO Blueprint – You stole a schematic from Area 51. It’s not a ship—it’s a summoning circle
+3. The UFO Blueprint – You stole a schematic from Area 51. It’s not a ship, it’s a summoning circle
 4. The Rat Pack’s Last Tape – A recording of their final performance, where something went wrong off-mic
 5. The Showgirl’s Diary – Every page predicts a death. The next entry has your name
 6. The Water Baron’s List – The names of those who’ll die when the last reservoir runs dry
@@ -90,7 +90,7 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 1. The Debt Enforcer – You collect souls for the House. One day, they’ll come for yours
 2. The Hotel’s Living Ghost – You died in a casino fire, but the building won’t let you leave
 3. The Sandstorm’s Child – The desert speaks through you. It’s hungry for the city’s bones
-4. The Last Bartender – Your drinks don’t just cure hangovers—they erase memories. Some pay extra for that
+4. The Last Bartender – Your drinks don’t just cure hangovers, they erase memories. Some pay extra for that
 5. The Elvis Impersonator’s Curse – You’re the latest in a line of performers bound to the King’s unquiet spirit
 6. The Neon Familiar – A Vegas sign’s spirit lives in your shadow. It whispers ads… and other things
 
@@ -134,7 +134,7 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 3. Find the Lost Film – The one that shows how the world ends
 4. Steal the Mob’s Ledger – Names, dates, and who really owns the city
 5. Speak to the Dead (And Get Answers) – The dead lie too, but less often
-6. Unlock Area 51’s Vault – Not the alien tech—the other thing they keep down there
+6. Unlock Area 51’s Vault – Not the alien tech, the other thing they keep down there
 
 ### 5. Revenge & Justice
 1. Kill the Man Who Cheated You – Even if it was technically fair
@@ -165,7 +165,7 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 ### 2. Tools of the Trade
 1. The Croupier’s Gloves – Lets you shuffle souls like cards
 2. The Neon Lighter – Flame burns in impossible colors. Lights more than cigarettes
-3. The Sandman’s Hourglass – Counts down to something—no one knows what
+3. The Sandman’s Hourglass – Counts down to something, no one knows what
 4. The Ghost Mic – Records voices from the other side. Batteries drain near liars
 5. The Fixer’s Briefcase – Contains exactly what’s needed to make problems disappear
 6. The Blackjack AI – A handheld device that predicts odds… by communing with something
@@ -173,7 +173,7 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 ### 3. Occult Objects
 1. The King’s Microphone – Sing into it, and the dead sing backup
 2. The Slot Machine Token – Insert into any machine to play a game with higher stakes
-3. The Blood Contract Pen – Writes in ink that can’t be erased—or disobeyed
+3. The Blood Contract Pen – Writes in ink that can’t be erased, or disobeyed
 4. The Sand-Scryer’s Bowl – Shows visions in swirling dust… if you feed it memories
 5. The Neon Talisman – A shattered casino sign shard that hums with lost electricity
 6. The Last Call Bell – Ring it, and everyone in earshot must answer one question truthfully
@@ -181,7 +181,7 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 ### 4. MacGuffins & Plot Devices
 1. The Rat Pack’s Lost Tape – A recording that can summon or banish the dead
 2. The Mirage Blueprint – Architectural plans revealing the casino’s true foundation
-3. The Black Book – Not just a ban list—names written in it start dying
+3. The Black Book – Not just a ban list, names written in it start dying
 4. The Desert’s Heart – A pulsating stone that controls the Mojave’s storms
 5. The Hollywood Reel – A film that alters reality frame by frame
 6. The Water Baron’s Ledger – Whoever holds it controls Nevada’s last drops
@@ -190,7 +190,7 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 1. The Neon Ghost – A ’59 Cadillac that drives itself… sometimes to places that don’t exist
 2. The Sandcrawler – A modified dune buggy with a machine gun turret and occult shielding
 3. The High Roller Limo – Bulletproof, soundproof, and possibly dimension-proof
-4. The Blackjack Helicopter – A chopper with cards instead of rotor blades. Never crashes—just folds
+4. The Blackjack Helicopter – A chopper with cards instead of rotor blades. Never crashes, just folds
 5. The Mojave Skiff – A hovercraft that glides over dunes… and the things buried beneath
 6. The Phantom Train – A locomotive that only stops at abandoned stations. Rumor says it goes to Hell
 
@@ -314,18 +314,18 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 
 ### 2. The Occult Orders
 1. The Church of the Neon God – Worshippers of the Strip’s electric glow as a divine entity
-2. The Mirage Heretics – A cult that believes reality is a collective hallucination—and seeks to break it
+2. The Mirage Heretics – A cult that believes reality is a collective hallucination, and seeks to break it
 3. The Sand Scryers – Desert mystics who read the future in dust storms and bone patterns
 4. The Blackjack Apostles – Gamblers who treat card games as sacred rites to commune with Luck itself
 5. The Hellfire Club – Elite thrill-seekers who summon demons for sport and profit
 6. The Silver Screen Lodge – Hollywood insiders who sacrifice starlets to extend their youth and fame
 
 ### 3. The Law & The Corrupt
-1. The Vegas Metro Black Squad – Cops who specialize in anomalous crimes—and cover them up
+1. The Vegas Metro Black Squad – Cops who specialize in anomalous crimes, and cover them up
 2. The FBI’s Occult Division – A shadowy task force hunting supernatural threats… or weaponizing them
 3. The Casino Regulatory Bureau – A puppet agency ensuring the House always wins, by any means
-4. The Mojave Marshals – Bounty hunters licensed to track fugitives into the desert—and silence them
-5. The Sin City Cleaners – A privatized black-ops team that makes problems disappear—permanently
+4. The Mojave Marshals – Bounty hunters licensed to track fugitives into the desert, and silence them
+5. The Sin City Cleaners – A privatized black-ops team that makes problems disappear, permanently
 6. The Water Cops – Armed enforcers protecting corporate hydro-interests with extreme prejudice
 
 ### 4. The Outsiders & Rebels
@@ -356,49 +356,49 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 
 ### 1. Betrayals & Backstabs
 1. The Double-Cross Deal – The person who brokered your alliance was working for the enemy the whole time
-2. The Loaded Dice – That sure thing was rigged from the start—but not by who you think
+2. The Loaded Dice – That sure thing was rigged from the start, but not by who you think
 3. The Judas Kiss – Your lover slips you poison… then resuscitates you for round two
 4. The Fake Out – The heist was a setup, the bounty was a lie, the prize doesn’t exist
-5. The Ghost Bet – You wagered something you didn’t know you had—and now they’ve come to collect
+5. The Ghost Bet – You wagered something you didn’t know you had, and now they’ve come to collect
 6. The Last Laugh – The dead man you betrayed left a posthumous surprise
 
 ### 2. Supernatural Surprises
 1. The Wrong Reflection – Mirrors show you doing things you haven’t… yet
 2. The Blood Moon Rises – A celestial event triggers latent curses, demonic pacts, or worse
-3. The Talking Corpse – That body won’t stay quiet—and it’s spilling everyone’s secrets
+3. The Talking Corpse – That body won’t stay quiet, and it’s spilling everyone’s secrets
 4. The Possession Gambit – The spirit you summoned jumps into the wrong host
 5. The Cursed Win – You hit the jackpot… but the payout is in years off your life
-6. The Neon Haunting – The Strip’s lights start spelling out names—of the next to die
+6. The Neon Haunting – The Strip’s lights start spelling out names, of the next to die
 
 ### 3. Power Shifts
 1. The New Boss – The syndicate just got a hostile takeover… by something inhuman
-2. The Water Runs Red – The last aquifer is contaminated—with something alive
+2. The Water Runs Red – The last aquifer is contaminated, with something alive
 3. The Black Book Opens – The casino’s ban list gets leaked, and half the names are already dead
 4. The Desert Claims Its Due – The Mojave starts swallowing buildings, one block at a time
-5. The High Roller’s Fall – Vegas’ richest player gets wiped out in a night—and takes the economy with them
+5. The High Roller’s Fall – Vegas’ richest player gets wiped out in a night, and takes the economy with them
 6. The Phantom Vote – A mysterious candidate wins the mayoral race… but no one remembers voting
 
 ### 4. Personal Downfalls
 1. The Addiction Twist – Your vice becomes your master at the worst possible moment
 2. The Old Wound – That injury you thought healed? It was never yours to begin with
-3. The Unpaid Debt – You forgot a favor, and now the collector is here—with interest
-4. The Face in the Crowd – Someone recognizes you from before—and they’ve got a grudge
+3. The Unpaid Debt – You forgot a favor, and now the collector is here, with interest
+4. The Face in the Crowd – Someone recognizes you from before, and they’ve got a grudge
 5. The Prophecy Fulfilled – You’ve been avoiding your fate so hard you ran straight into it
-6. The Doppelgänger – There’s another you—and they’re better at being you than you are
+6. The Doppelgänger – There’s another you, and they’re better at being you than you are
 
 ### 5. Chaos Erupts
 1. The Stampede – A casino’s high-rollers panic, and the riot spills into the streets
-2. The Blackout – The Strip goes dark—and things move in the shadows
+2. The Blackout – The Strip goes dark, and things move in the shadows
 3. The Sandstorm Siege – A supernatural storm traps everyone indoors… with their enemies
-4. The Mass Hysteria – A rumor spreads that the apocalypse is here—and belief makes it real
+4. The Mass Hysteria – A rumor spreads that the apocalypse is here, and belief makes it real
 5. The Celebrity Meltdown – A star’s very public breakdown reveals too much occult truth
 6. The Game Show Nightmare – A live broadcast turns into a deadly competition no one signed up for
 
 ### 6. The Cosmic Joke
 1. The Monkey’s Paw Win – You get exactly what you wanted… in the worst way possible
-2. The Wrong Time – Your perfect plan unfolds—just as the world shifts around it
+2. The Wrong Time – Your perfect plan unfolds, just as the world shifts around it
 3. The Prop Bet Gone Wrong – That harmless wager spirals into a life-or-death ultimatum
-4. The Mirage Reality – You realize too late that none of this is real—or worse, all of it is
+4. The Mirage Reality – You realize too late that none of this is real, or worse, all of it is
 5. The Divine Prank – A trickster god rewrites the rules mid-game, just to laugh
 6. The Final Reveal – The mastermind behind everything? It was you, from another timeline
 
@@ -406,14 +406,14 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 
 ### 1. Neon Road Beasts
 1. The Hellfire Coupe – A ‘67 Chevy Impala with exhaust that burns ghostly blue and a trunk full of unmarked graves
-2. The High Roller’s Phantom – A white stretch limo with blackout windows—passengers don’t always exit the same
+2. The High Roller’s Phantom – A white stretch limo with blackout windows, passengers don’t always exit the same
 3. The Sand Shark – A rusted-out El Camino with a desert-camouflage paint job and a mounted harpoon gun
 4. The Rat Rod Revenant – A chopped ‘32 Ford that shouldn’t run… but does, even without a driver
 5. The Painted Lady – A pink Cadillac convertible that plays dead lovers’ voices through the radio static
 6. The Mojave Drifter – A souped-up dune buggy with a machine gun turret and a cooler full of blood-ice
 
 ### 2. Two-Wheeled Damnation
-1. The Devil’s Dice Bike – A Harley with playing cards in the spokes—roll them for luck mid-chase
+1. The Devil’s Dice Bike – A Harley with playing cards in the spokes, roll them for luck mid-chase
 2. The Bone Runner – A motorcycle built from salvaged desert wreckage and something’s fossilized ribs
 3. The Neon Ghost – A silent electric bike that leaves afterimages of itself in the dark
 4. The Sand Serpent – A trike with a sidecar full of rattlesnakes and a nitrous boost for outrunning storms
@@ -422,32 +422,32 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 
 ### 3. Sin City Specials
 1. The Slot Machine Tank – An armored personnel carrier covered in casino signage, dispensing coins like shrapnel
-2. The Elvis Hearse – A gold-plated funeral wagon that plays Viva Las Vegas on loop—whether you want it to or not
+2. The Elvis Hearse – A gold-plated funeral wagon that plays Viva Las Vegas on loop, whether you want it to or not
 3. The Water Baron’s Ark – A luxury RV with its own desalination rig and a shotgun that fires glass bullets
 4. The Mirage Mirage – A car that looks like whatever you desire… until the illusion fades mid-getaway
-5. The Black Book Sedan – A nondescript Town Car with a trunk full of banned gamblers’ IDs—and their teeth
+5. The Black Book Sedan – A nondescript Town Car with a trunk full of banned gamblers’ IDs, and their teeth
 6. The High-Stakes Hovercraft – A prototype that glides over sand and slot machine floors alike
 
 ### 4. Desert Kings
 1. The Dust Devil – A sand-rail dune buggy with a cloaking system that mimics heat haze
 2. The Scorpion Crawler – A six-wheeled armored truck with a tail-mounted flamethrower
 3. The Tumbleweed Tank – A rolling fortress made from salvaged oil drums and railroad ties
-4. The Rattler – A motorcycle with a sidewinder’s skeleton welded to the frame—it hisses when throttled
-5. The Gila Monster – A solar-powered ATV with a bite—its cargo hold is a venom incubator
+4. The Rattler – A motorcycle with a sidewinder’s skeleton welded to the frame, it hisses when throttled
+5. The Gila Monster – A solar-powered ATV with a bite, its cargo hold is a venom incubator
 6. The Sand Nomad’s Wagon – A covered wagon pulled by a cybernetic mule, stocked with black-market water
 
 ### 5. Skybound Sinners
 1. The Blackjack Chopper – A helicopter with rotor blades shaped like playing cards. Crashes are always a bad beat
 2. The Angel’s Fall – A stolen UFO-hunter’s drone rigged to drop EMP pulses and hallucinogens
-3. The High Roller Blimp – A floating casino that never lands—just drifts between desert storms
+3. The High Roller Blimp – A floating casino that never lands, just drifts between desert storms
 4. The Neon Buzzard – A crop duster repurposed to spray chem-trails that make the dead speak
 5. The Rat Pack’s Last Flight – A private jet that vanished in ‘68… but sometimes shows up on radar
-6. The Mojave Storm Rider – A gyrocopter that only flies during sandstorms—piloted by something not human
+6. The Mojave Storm Rider – A gyrocopter that only flies during sandstorms, piloted by something not human
 
 ### 6. Mythic Mounts
 1. The Hellhound Chariot – A motorcycle sidecar rig pulled by two spectral dogs with glowing eyes
 2. The Sand Stallion – A horse made of swirling dust and bad memories. Rides faster at night
-3. The Neon Nightmare – A skeletal mustang with casino signs for eyes—rides the electric currents of the Strip
+3. The Neon Nightmare – A skeletal mustang with casino signs for eyes, rides the electric currents of the Strip
 4. The Groom Lake Mule – A mutated donkey with too many teeth and a taste for uranium
 5. The Elvis Pegasus – A white leather-winged horse that only lands at Graceland Too in Vegas
 6. The Last Coyote – A shapeshifting engine of chaos that lets you ride if you promise it a joke
@@ -458,12 +458,12 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 1. The Water Cartel – A cabal of hydromancers and real estate tycoons who control Nevada’s last drops, bleeding the poor dry
 2. The Neon Party – A populist movement that worships the Strip’s glow as divine, demanding all laws bow to the House’s will
 3. The Mojave Free State – Separatists who believe Vegas should secede, ruled by desert spirits and outlaw logic
-4. The Black Book Revival – Hardliners pushing to expand the casino ban list into a full purge of undesirables—including the supernatural
+4. The Black Book Revival – Hardliners pushing to expand the casino ban list into a full purge of undesirables, including the supernatural
 5. The Hollywood Illuminati – Studio execs who trade starlets’ souls for box office success, rewriting history through film
 6. The Rat Pack Remnant – Old-school mob loyalists clinging to the myth of classy crime, waging war against new-money syndicates
 
 ### 2. Philosophies & Beliefs
-1. The 21st Doctrine – A cult that believes blackjack is the sacred geometry of reality—hit or stand, life or oblivion
+1. The 21st Doctrine – A cult that believes blackjack is the sacred geometry of reality, hit or stand, life or oblivion
 2. The Mirage Heresy – Followers insist the entire city is an illusion, and only by sinning hard enough can you wake up
 3. Elvisianity – The King’s resurrection is coming; his impersonators are his prophets
 4. The Lucky Sinner’s Creed – If God didn’t want us to gamble, why give us dice in our bones?
@@ -492,7 +492,7 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 3. The Lottery of the Damned – A rigged drawing where winners get their deepest desire… minus one critical detail
 4. The Silent Film Conspiracy – A lost reel from the 1920s contains a spell to rewrite reality. Everyone wants it
 5. The Rat Pack’s Last Gig – Their final, never-released album is rumored to wake the dead. The bidding war is lethal
-6. The Desert’s Bride – Every decade, the Mojave demands a sacrifice. This year, it’s a runaway bride—or the city burns
+6. The Desert’s Bride – Every decade, the Mojave demands a sacrifice. This year, it’s a runaway bride, or the city burns
 
 ### 6. Media & Propaganda
 1. The Mirage Gazette – A newspaper that prints tomorrow’s headlines today. Sometimes accurately
@@ -539,14 +539,14 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 ### 5. Cinematic Surrealism
 1. Film Reel Eyes – Projector light flickering in a starlet’s gaze
 2. Script Pages as Currency – Unproduced screenplays traded like stock, their dialogue leaking into reality
-3. Stuntman Scars – Too precise, too symmetrical—like they were drawn on
+3. Stuntman Scars – Too precise, too symmetrical, like they were drawn on
 4. The Missing Frame – Every security tape has one second cut. That’s when it happens
 5. Backlot Ghost Towns – Fake façades left standing, now housing something real
 6. The Director’s Cut – A version of events no one else remembers
 
 ### 6. Apocalyptic Opulence
 1. Champagne in the Ruins – A single untouched bottle in a drained pool
-2. Roulette Wheels in the Sand – Left by gamblers who played against the desert—and lost
+2. Roulette Wheels in the Sand – Left by gamblers who played against the desert, and lost
 3. Diamond-Encrusted Gas Masks – The rich prepared differently for the fallout
 4. Burned Money – Stacks of cash, half-charred, still smoldering at the edges
 5. The Last Broadcast – A radio loop of Sinatra singing My Way as the signal decays
@@ -558,7 +558,7 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 1. The Blackjack Massacre – A high-stakes game ended with seven players dead, their cards all showing 21
 2. The Mirage Collapse – A luxury hotel sank into a sinkhole overnight, revealing ancient tunnels beneath
 3. The Neon Blackout – The Strip went dark for 13 minutes. Those who remember swear they saw something else in the void
-4. The Slot Machine Plague – Hundreds of players won jackpots simultaneously—then dropped dead at the machines
+4. The Slot Machine Plague – Hundreds of players won jackpots simultaneously, then dropped dead at the machines
 5. The High-Roller Purge – A secret cabal of billionaires was wiped out in a single night. The killers left casino chips as calling cards
 6. The Elvis Riot – Every impersonator in Vegas went berserk simultaneously, chanting in a dead language
 
@@ -579,7 +579,7 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 6. The Neon Cartel – A new drug, Glow, hit the streets. Users see visions of a city that shouldn’t exist
 
 ### 4. Political & Corporate Scandals
-1. The Mayor’s Deal – Footage leaked of the mayor signing a contract in something that wasn’t ink. He resigned—then vanished
+1. The Mayor’s Deal – Footage leaked of the mayor signing a contract in something that wasn’t ink. He resigned, then vanished
 2. The Studio Sacrifice – A Hollywood exec was caught performing a ritual in the Hollywood Hills. The starlet who escaped talked. Then she didn’t
 3. The FBI’s Occult Division – A classified task force hunting anomalous threats was exposed. Their files read like horror scripts
 4. The Casino Bailout Conspiracy – The government rescued a failing casino chain. Rumor says it was to cover up what was in the vaults
@@ -600,7 +600,7 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 3. The Sand Gospel – A preacher in the Mojave claimed the desert spoke to him. Then the dunes formed words
 4. The Final Jackpot – A slot machine paid out a prize no one could identify. The winner’s skin turned to gold
 5. The Vegas Exodus – Thousands fled the city overnight, babbling about the wrong sky
-6. The Black Pyramid – A new casino opened. Its spire doesn’t cast a shadow—it eats them
+6. The Black Pyramid – A new casino opened. Its spire doesn’t cast a shadow, it eats them
 
 ===== Plot =====
 
@@ -626,21 +626,21 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 3. [MYTHIC TRICKSTER] swaps [HERO’S FATE] with [DOOMED HIGH-ROLLER]
 4. [FAITH HEALER] betrays [HERO] by handing [SACRED RELIC] to [CRIME LORD]
 5. [HERO] finds [DEAD HOOKER’S NOTEBOOK] implicating [POWERFUL DIRECTOR]
-6. [MOB BOSS] offers [HERO] a way out—but only if they [KILL AN INNOCENT]
+6. [MOB BOSS] offers [HERO] a way out, but only if they [KILL AN INNOCENT]
 
 ### 4. THE BLOOD PRICE
 1. [HERO] must retrieve [LOST TRIBAL ARTIFACT] from [ABANDONED STRIP HOTEL]
 2. [CULT] performs [MOONLIGHT SACRIFICE] at [THE NEON BONEYARD]
 3. [GHOST OF A STARLET] demands [VENGEANCE] before [SUNRISE OVER VEGAS]
 4. [HERO] drinks [POISONED ABSINTHE] to gain [TRUE SIGHT]
-5. [ANCIENT SPIRIT] offers [POWER] in exchange for [A LIFE—HERO’S OR ANOTHER’S]
+5. [ANCIENT SPIRIT] offers [POWER] in exchange for [A LIFE, HERO’S OR ANOTHER’S]
 6. [HERO] burns down [MOBSTER’S NIGHTCLUB], unleashing [BURIED DEMON]
 
 ### 5. MYTHIC RECKONING
 1. [HERO] duels [THE TRICKSTER] in [A HIGH-STAKES POKER GAME FOR THEIR SOUL]
 2. [CURSED CASINO] collapses during [SOLSTICE BLACKOUT], trapping [INNOCENTS]
 3. [NATIVE SHAMAN] performs [RITUAL OF THE THUNDERBIRD] to banish [OLD GODS]
-4. [HERO] confronts [REAL KILLER]—a [FALLEN MOVIE STAR] wearing [STOLEN FACE]
+4. [HERO] confronts [REAL KILLER], a [FALLEN MOVIE STAR] wearing [STOLEN FACE]
 5. [LAS VEGAS UNDERGROUND] floods with [BLOODIED WATER], revealing [SACRIFICE CHAMBERS]
 6. [HERO] must choose between [SAVING ONE PERSON] or [STOPPING THE RITUAL]
 
@@ -648,6 +648,6 @@ Sin City, West Coast Pagan America, Tim Powers Last Call, Expiration Date, and E
 1. [SUNRISE OVER THE DESERT] as [HERO] walks away from [SMOLDERING RUINS]
 2. [SOUND OF SLOT MACHINES] fades into [DISTANT COYOTE HOWLS]
 3. [MYSTICAL ITEM] resurfaces in [PAWN SHOP WINDOW], waiting for [NEXT FOOL]
-4. [NEWSPAPER HEADLINE] hints at [UNSOLVED MASSACRE]—but [NO ONE REMEMBERS]
+4. [NEWSPAPER HEADLINE] hints at [UNSOLVED MASSACRE], but [NO ONE REMEMBERS]
 5. [HERO’S REFLECTION] no longer matches [THEIR FACE] in [MIRROR]
 6. [A PHANTOM PIANO] plays [HEARTBREAK SONG] as [RAIN FINALLY FALLS ON VEGAS]

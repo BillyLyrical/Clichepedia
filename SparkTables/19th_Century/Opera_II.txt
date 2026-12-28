@@ -74,7 +74,7 @@ The items should be Smart, Evocative and Useful for Role Playing Games and Story
 ### 3. Service & Duty  
 1. Knight & Liege – Sworn to protect, but at what moral cost?  
 2. Spy & Handler – Loyalty wavers as secrets grow heavier.  
-3. Maid & Mistress – Knows all her lady’s sins—and exploits them.  
+3. Maid & Mistress – Knows all her lady’s sins, and exploits them.  
 4. Physician & Patient – Healing hides a darker experiment.  
 5. Tutor & Prodigy – Shapes a genius… or a monster.  
 6. Executioner & Condemned – One must kill, the other prays for mercy.  
@@ -89,7 +89,7 @@ The items should be Smart, Evocative and Useful for Role Playing Games and Story
 
 ### 5. Supernatural Bonds  
 1. Vampire & Thrall – A servant who longs for freedom… or the bite.  
-2. Ghost & Haunted – Only one can see them—are they real or madness?  
+2. Ghost & Haunted – Only one can see them, are they real or madness?  
 3. Deal with a Devil – The contract is signed, but the price is unclear.  
 4. Cursed Lovers – If they touch, death follows.  
 5. Revenant & Killer – The murdered returns to confront their assassin.  
@@ -124,7 +124,7 @@ The items should be Smart, Evocative and Useful for Role Playing Games and Story
 ### 3. Revenge & Vendetta  
 1. Kill the Betrayer – A once-trusted ally must pay in blood.  
 2. Destroy a Bloodline – Their family wronged yours; now none shall remain.  
-3. Humiliate a Rival – Not just defeat—crush their spirit utterly.  
+3. Humiliate a Rival – Not just defeat, crush their spirit utterly.  
 4. Expose a Great Lie – The world believes a fraud; the truth must scorch the earth.  
 5. Burn Down the Opera House – The stage that mocked them shall be ashes.  
 6. Hunt the Supernatural – The creature that slaughtered their kin still walks among men.  
@@ -149,7 +149,7 @@ The items should be Smart, Evocative and Useful for Role Playing Games and Story
 1. Escape a Fate Worse Than Death – Enslavement, madness, or eternal undeath.  
 2. Break a Supernatural Pact – The devil comes to collect, but they’ll fight back.  
 3. Flee the Revolution – The mob cries for noble blood; they must vanish.  
-4. Outrun a Hereditary Curse – Every generation dies young—will they be different?  
+4. Outrun a Hereditary Curse – Every generation dies young, will they be different?  
 5. Find a Safe Haven – Persecuted for what they are, not who they are.  
 6. Live Without Chains – Whether prison, servitude, or society’s expectations.  
 
@@ -161,7 +161,7 @@ The items should be Smart, Evocative and Useful for Role Playing Games and Story
 3. The Last Confession Scroll – Names a sinner whose crimes could topple the Church.  
 4. The Bleeding Portrait – Ages while its subject stays young; drips blood at midnight.  
 5. The Devil’s Contract – Signed in blood, but the terms are fading…  
-6. The Unfinished Requiem – Completing it summons the dead—or silences the living.  
+6. The Unfinished Requiem – Completing it summons the dead, or silences the living.  
 
 ### 2. Weapons of Legend  
 1. The Duelist’s Rapier – Never loses a fair fight… but its owners die in "accidents."  
@@ -176,7 +176,7 @@ The items should be Smart, Evocative and Useful for Role Playing Games and Story
 2. The Sapphire Mask – Grants the wearer a flawless voice… but steals their face.  
 3. The Marionette of Doom – Moves on its own; predicts deaths in grotesque tableaus.  
 4. The Forbidden Libretto – Its words rewrite memories when sung aloud.  
-5. The Painter’s Final Brush – Whatever it paints becomes real—for a day.  
+5. The Painter’s Final Brush – Whatever it paints becomes real, for a day.  
 6. The Glass Heart – Shatters when its owner’s true love dies.  
 
 ### 4. Tools of Intrigue  
@@ -208,7 +208,7 @@ The items should be Smart, Evocative and Useful for Role Playing Games and Story
 ### 1. Noble Estates & Decadent Dwellings  
 1. The Crimson Palazzo – A noble family’s home, its walls whisper of old murders.  
 2. The Falling Château – Half-sunk into the swamp, a relic of faded glory.  
-3. The Mirror Ballroom – Every reflection shows a different era—or a hidden guest.  
+3. The Mirror Ballroom – Every reflection shows a different era, or a hidden guest.  
 4. The Baron’s Abandoned Theatre – Staging grounds for illegal duels and darker arts.  
 5. The Gilded Cage – A lavish prison for a disgraced aristocrat.  
 6. The Moonlit Conservatory – Rare, poisonous flowers bloom for a reclusive heiress.  
@@ -235,13 +235,13 @@ The items should be Smart, Evocative and Useful for Role Playing Games and Story
 3. The Burnt Theatre – Only the ghost lights still shine during phantom rehearsals.  
 4. The Sculptor’s Marble Quarry – Statues unfinished, their faces half-screaming.  
 5. The Poet’s Drowning Garden – Flooded canals where verses float like corpses.  
-6. The Architect’s Impossible Staircase – A spiral that leads to nowhere—or elsewhere.  
+6. The Architect’s Impossible Staircase – A spiral that leads to nowhere, or elsewhere.  
 
 ### 5. Supernatural Sites  
 1. The Vampire’s Floating Salon – A gilded barge that only appears in fog.  
 2. The Witches’ Harmonicum – A hollow tree where singing summons storms.  
 3. The Ghostly Dressing Room – Mirrors show performers their deaths instead of faces.  
-4. The Lycanthrope’s Hunting Lodge – Silver bars on every window—from the inside.  
+4. The Lycanthrope’s Hunting Lodge – Silver bars on every window, from the inside.  
 5. The Alchemist’s Broken Tower – Leans unnaturally; its shadow moves on its own.  
 6. The Cursed Lagoon – Its waters turn voices to gold… then lungs to stone.  
 
@@ -265,7 +265,7 @@ The items should be Smart, Evocative and Useful for Role Playing Games and Story
 
 ### 2. Church & Inquisition  
 1. Fanatic Inquisitor – Burns sinners "for their own good."  
-2. Penitent Flagellant – Whips himself—and anyone who stands too close.  
+2. Penitent Flagellant – Whips himself, and anyone who stands too close.  
 3. Heresy-Hunting Priest – Sees the devil in every shadow.  
 4. Greedy Bishop’s Enforcer – Breaks knees for unpaid tithes.  
 5. Zealous Nun-Assassin – Kills with a poisoned rosary.  
@@ -291,7 +291,7 @@ The items should be Smart, Evocative and Useful for Role Playing Games and Story
 1. Jealous Prima Donna – Sabotages rivals with "accidents."  
 2. Obsessed Composer – Sends thugs to silence critics.  
 3. Carnival Knife-Thrower – Never misses… unless paid to.  
-4. Forger-Painter – Creates flawless fakes—and eliminates witnesses.  
+4. Forger-Painter – Creates flawless fakes, and eliminates witnesses.  
 5. Bitter Theater Director – Ruins careers for slights real or imagined.  
 6. Dancing Acrobat-Spy – Flips through windows to steal secrets.  
 
@@ -342,7 +342,7 @@ The items should be Smart, Evocative and Useful for Role Playing Games and Story
 2. The Velvet Censors – A secret cabal editing history by burning books.  
 3. The Glass Mask Collective – Actors who impersonate the dead for blackmail.  
 4. The Alchemist’s Folly – Researchers pushing science into blasphemy.  
-5. The Poet’s Dagger – Writers who craft propaganda—and eliminate critics.  
+5. The Poet’s Dagger – Writers who craft propaganda, and eliminate critics.  
 6. The Midnight Opera – A troupe that stages illegal, seditious performances.  
 
 ### 6. Revolutionary & Underground Movements  
@@ -500,7 +500,7 @@ The items should be Smart, Evocative and Useful for Role Playing Games and Story
 2. The Inheritance Opera – A noble stages their death to test heirs’ loyalty.  
 3. The False Miracle – A bishop fakes a saintly vision to control the mob.  
 4. The Prisoner’s Symphony – A composer writes a masterpiece in jail; its notes map an escape.  
-5. The Duelist’s Lottery – Names drawn from a hat decide who fights—and who must throw the match.  
+5. The Duelist’s Lottery – Names drawn from a hat decide who fights, and who must throw the match.  
 6. The Ghost Census – A ruler taxes the dead to bankrupt superstitious families.  
 
 ===== Vibes =====

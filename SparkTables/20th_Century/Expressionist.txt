@@ -42,7 +42,7 @@ Vivid and Smart German expressionism, Dazzle painting applied to Literature, the
 3. The Asylum Director – Turns sanity into a commodity
 4. The Carnival Barker – Sells tickets to damnation as entertainment
 5. The Surreal Surgeon – Cuts away unnecessary parts of the soul
-6. The Blacklight Painter – Art comes alive—and hungers
+6. The Blacklight Painter – Art comes alive, and hungers
 
 ### 6. The Cosmic Outsiders
 1. The Doppelgänger – A stranger wearing your face, stealing your life
@@ -75,7 +75,7 @@ Vivid and Smart German expressionism, Dazzle painting applied to Literature, the
 2. The Puppetmaster – Pulls your strings and laughs at your struggles
 3. The Judas Figure – A trusted ally who sold you out
 4. The Rival Artist – Your genius is locked in eternal competition
-5. The Fallen Mentor – Once wise, now broken—do you save or abandon them?
+5. The Fallen Mentor – Once wise, now broken, do you save or abandon them?
 6. The Unwilling Heir – You inherited their power, and now you’re damned
 
 ### 4. War and Trauma
@@ -92,14 +92,14 @@ Vivid and Smart German expressionism, Dazzle painting applied to Literature, the
 3. The Doppelgänger Rival – They’re living the life you were supposed to have
 4. The Cabaret Confidant – Knows all your secrets, sings them on stage
 5. The Bourgeois Parasite – Uses you for entertainment, discards you when bored
-6. The Revolutionary Compatriot – Together, you’ll burn the system down—or die trying
+6. The Revolutionary Compatriot – Together, you’ll burn the system down, or die trying
 
 ### 6. Cosmic and Uncanny
 1. The Thing That Wears Your Face – It stole your identity and no one notices
 2. The Voice in the Walls – Only you can hear it. Is it real or madness?
 3. The Omen You Ignored – A stranger warned you, and now doom follows
 4. The Living Portrait – A painting that changes when you’re not looking
-5. The Clockwork Twin – A perfect replica of you—but who is the original?
+5. The Clockwork Twin – A perfect replica of you, but who is the original?
 6. The Entity You Bargained With – It gave you power, but the price is still unpaid
 
 ===== Needs =====
@@ -108,7 +108,7 @@ Vivid and Smart German expressionism, Dazzle painting applied to Literature, the
 1. Escape the Surgeon’s Table – They’ve experimented on you before. Never again
 2. Starve the Beast Within – Your hunger is unnatural. Feed it, or resist?
 3. Preserve the Last Beautiful Thing – Your body is decaying, but your face must stay perfect
-4. Replace the Missing Piece – A limb, an eye, your voice—you’ll steal it back if you must
+4. Replace the Missing Piece – A limb, an eye, your voice, you’ll steal it back if you must
 5. Outrun the Diagnosis – The doctor said you have six months to live. Prove them wrong
 6. Become Pure Light – Shed this mortal shell; transcend into something luminous and terrible
 
@@ -122,7 +122,7 @@ Vivid and Smart German expressionism, Dazzle painting applied to Literature, the
 
 ### 3. The Soul is a Battleground
 1. Kill Your God – They are false, or cruel, or absent. They must fall
-2. Become a God – If no one will save you, you’ll save yourself—by ascending
+2. Become a God – If no one will save you, you’ll save yourself, by ascending
 3. Sell Your Soul (Again) – The first deal wasn’t enough. One more, just one more…
 4. Redeem the Irredeemable – You are damned. But maybe, just maybe…
 5. Summon the Forbidden – The world needs to meet its true makers
@@ -366,7 +366,7 @@ Vivid and Smart German expressionism, Dazzle painting applied to Literature, the
 1. The Detective is the Killer – Their investigation is a cover for planting evidence
 2. The Lovers are Siblings – Raised apart, drawn together by fate’s cruel joke
 3. The Surgeon Operates on Ghosts – His patients were already dead when he saved them
-4. The Revolution’s Icon is a Puppet – Literally—a ventriloquist’s dummy controlled by the secret police
+4. The Revolution’s Icon is a Puppet – Literally, a ventriloquist’s dummy controlled by the secret police
 5. The Prophecy is a Scam – Written last week by a drunk forger
 6. The Cure is the Disease – The medicine creates the plague it claims to fight
 
@@ -418,7 +418,7 @@ Vivid and Smart German expressionism, Dazzle painting applied to Literature, the
 3. The Clockwork Sedan – A self-driving car that only follows pre-programmed routes of oppression
 4. The Funeral Gondola – A black boat that ferries the wealthy through flooded slums
 5. The Painter’s Omnibus – Its interior is a shifting mural of its passengers’ fears
-6. The Bourgeois Zeppelin – A floating ballroom that jettisons ballast—live prisoners
+6. The Bourgeois Zeppelin – A floating ballroom that jettisons ballast, live prisoners
 
 ### 3. Criminal Transports
 1. The Sewer Barge – A raft of lashed-together doors, poled by orphan thieves
@@ -524,7 +524,7 @@ Vivid and Smart German expressionism, Dazzle painting applied to Literature, the
 1. A Single Glove on a Park Bench – Stained with ink, fingers too long
 2. A Dinner Plate with a Bullet Hole – Food arranged around it like a shrine
 3. A Child’s Drawing of a Family – Everyone has the same face
-4. A Broken Typewriter Key – The letter E is missing—all documents avoid it
+4. A Broken Typewriter Key – The letter E is missing, all documents avoid it
 5. A Pocket Watch Filled with Teeth – Wound with a surgical scalpel
 6. A Wedding Ring Soldered Shut – Cannot be removed, only cut off
 

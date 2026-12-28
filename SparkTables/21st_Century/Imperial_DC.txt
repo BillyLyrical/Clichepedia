@@ -160,7 +160,7 @@ Ancient Rome transposed into modern Washington DC. Use influences from "Veep", "
 3. The Lost Transcript - A recording that could end a presidency
 4. The Blood-Signed Contract - A deal so damning, it must be honored
 5. The Suicide Note (Forged) - A dead man’s confession, conveniently penned post-mortem
-6. The Master Keycard - Opens every door in the Capitol—even the forbidden ones
+6. The Master Keycard - Opens every door in the Capitol, even the forbidden ones
 
 ### 2. Weapons of Influence
 1. The Kompromat Dossier - Ruin anyone, but using it burns you too
@@ -175,7 +175,7 @@ Ancient Rome transposed into modern Washington DC. Use influences from "Veep", "
 2. The Ghost Account - Money that doesn’t exist, until it does
 3. The Crisis Playbook - A step-by-step guide to surviving scandal
 4. The Deepfake Generator - Truth is whatever you need it to be
-5. The “Suicide” Kit - A gun, pills, and a note—pre-staged
+5. The “Suicide” Kit - A gun, pills, and a note, pre-staged
 6. The Body Double - For when you absolutely need an alibi
 
 ### 4. Treasures of the Corrupt
@@ -240,7 +240,7 @@ Ancient Rome transposed into modern Washington DC. Use influences from "Veep", "
 1. The Diplomatic Limo (Mid-Escape) - Tinted windows, screaming tires
 2. The Private Island (Paper-Owned) - No extradition, no witnesses
 3. The Offshore Oil Rig - Money hides in the middle of nowhere
-4. The Last Flight to Zurich - One seat left—who gets it?
+4. The Last Flight to Zurich - One seat left, who gets it?
 5. The Fake Funeral - A closed casket, an open opportunity
 6. The Border Tunnel - For when the law is minutes behind
 
@@ -260,7 +260,7 @@ Ancient Rome transposed into modern Washington DC. Use influences from "Veep", "
 3. Retired Interrogator - Pension didn’t cover his taste for luxury
 4. Biker Gang on Patrol - Outfitted with federal budget surplus
 5. Off-Duty Secret Service - Knows all the weaknesses in the security plan
-6. The Cleaner - Not a killer—just makes problems go away
+6. The Cleaner - Not a killer, just makes problems go away
 
 ### 2. The Suits
 1. White Shoe Lawyer - Turns war crimes into policy discrepancies
@@ -276,7 +276,7 @@ Ancient Rome transposed into modern Washington DC. Use influences from "Veep", "
 3. Blackmail Photographer - Never without a long lens and a burner phone
 4. Human Trafficker - Moves people like chess pieces for the elite
 5. Arms Dealer (Boutique) - Custom tools for discreet jobs
-6. Crisis Actor - Protests, riots, terrorism—all staged
+6. Crisis Actor - Protests, riots, terrorism, all staged
 
 ### 4. The Fallen
 1. Turned Bodyguard - Knows your routines, your weak spots
@@ -326,7 +326,7 @@ Ancient Rome transposed into modern Washington DC. Use influences from "Veep", "
 3. The Federal Judges’ Club - Lifetime appointments, flexible morals
 4. The Congressional Black Caucus (or White, or Blue) - Party within a party
 5. The Pentagon’s Ghost Budget - Billions vanish, weapons appear
-6. The Civil Service Mafia - Bureaucrats who never retire—just rotate
+6. The Civil Service Mafia - Bureaucrats who never retire, just rotate
 
 ### 4. The Streets
 1. The Neighborhood Cartel - Drugs, votes, and community outreach
@@ -363,7 +363,7 @@ Ancient Rome transposed into modern Washington DC. Use influences from "Veep", "
 6. The Marriage Was a Spy Op - Your spouse was planted to ruin you
 
 ### 2. Power Shifts
-1. The Kingmaker Is Dead - The puppet master is gone—chaos follows
+1. The Kingmaker Is Dead - The puppet master is gone, chaos follows
 2. The Election Was Rigged (By Your Side) - Your victory is a lie, and the truth is coming
 3. The Money’s Gone - The offshore accounts are empty. Who stole it?
 4. The General Refuses the Order - The military won’t back your coup
@@ -373,10 +373,10 @@ Ancient Rome transposed into modern Washington DC. Use influences from "Veep", "
 ### 3. Secrets Exposed
 1. The Tape Exists - There’s footage, and it’s worse than imagined
 2. The Hero Is the Villain - The reformer you backed is just another crook
-3. The Scandal Was Manufactured - Your enemy framed you—and themselves—for leverage
+3. The Scandal Was Manufactured - Your enemy framed you, and themselves, for leverage
 4. The Assassin Missed on Purpose - The botched hit was a message, not a failure
 5. The ‘Dead’ Man Walks In - The corpse at the center of the cover-up is alive
-6. The Blackmail Backfires - The kompromat you held was fake—the real dirt is on you
+6. The Blackmail Backfires - The kompromat you held was fake, the real dirt is on you
 
 ### 4. Identity Reveals
 1. You’re the Pawn, Not the Player - Your grand scheme was someone else’s side project
@@ -388,7 +388,7 @@ Ancient Rome transposed into modern Washington DC. Use influences from "Veep", "
 
 ### 5. System Failures
 1. The AI Has Its Own Agenda - The algorithm rigging elections… wants to rule
-2. The Banks Freeze Everything - Your assets are locked—by design
+2. The Banks Freeze Everything - Your assets are locked, by design
 3. The Police Won’t Obey - The thin blue line just snapped
 4. The Prison Doors Open - Someone released the worst inmates on purpose
 5. The Grid Goes Dark - A blackout covers a massacre
@@ -492,7 +492,7 @@ Ancient Rome transposed into modern Washington DC. Use influences from "Veep", "
 3. The Purge Before the Purge - Eliminating allies who know too much
 4. The Dead Man’s Democracy - Voting machines rigged post-election
 5. The False Flag Family - A political dynasty built on lies
-6. The Backdated Coup - The takeover already happened—you just missed it
+6. The Backdated Coup - The takeover already happened, you just missed it
 
 ### 6. Social Epidemics
 1. The Great Resignation (of Morals) - Everyone’s for sale now
@@ -617,7 +617,7 @@ Ancient Rome transposed into modern Washington DC. Use influences from "Veep", "
 2. [WHISTLEBLOWER] leaks [DAMNING EVIDENCE], but it’s dismissed as [FAKE NEWS/DISTRACTION]
 3. [RIVAL] frames [PLAYER] for [CRIME THEY DIDN’T COMMIT], forcing them into [DESPERATE PACT]
 4. [MEDIA MOGUL] spins [PLAYER’S TRIUMPH] into [PUBLIC SHAMING], tanking their influence
-5. [FIXER] offers [PLAYER] a way out—if they sacrifice [INNOCENT PARTY] first
+5. [FIXER] offers [PLAYER] a way out, if they sacrifice [INNOCENT PARTY] first
 6. [BUREAUCRAT] buries [PLAYER’S AGENDA] under [RED TAPE], demanding [UNETHICAL FAVOR]
 
 ### 3. The Trap
@@ -634,7 +634,7 @@ Ancient Rome transposed into modern Washington DC. Use influences from "Veep", "
 3. [PLAYER] attempts [LAST-DITCH COUP] but is outmaneuvered by [UNEXPECTED TRAITOR]
 4. [ONCE-LOYAL MOB] turns on [PLAYER], demanding [BLOOD/SCAPEGOAT] for [FAILED PROMISES]
 5. [PLAYER] flees to [EXILE LOCATION], only to find [ENEMY’S ASSASSIN] waiting
-6. [PLAYER] is offered [REDEMPTION DEAL]—if they confess to [CRIMES THEY DIDN’T DO]
+6. [PLAYER] is offered [REDEMPTION DEAL], if they confess to [CRIMES THEY DIDN’T DO]
 
 ### 5. The Reckoning
 1. [VICTOR] purges [LOSER’S SUPPORTERS], but overlooks [HIDDEN SURVIVOR] plotting revenge
@@ -650,4 +650,4 @@ Ancient Rome transposed into modern Washington DC. Use influences from "Veep", "
 3. [REVOLUTIONARY] overthrows [TYRANT], only to become [THE SAME MONSTER]
 4. [HISTORY BOOKS] sanitize [PLAYER’S STORY], turning [COMPLEX FAILURE] into [MORAL FABLE]
 5. [CORRUPT INSTITUTION] survives [PURGE], adapting to [NEW MASTERS] without changing
-6. [NEW BETRAYAL] begins, mirroring [PLAYER’S FIRST SIN]—[THE CYCLE CONTINUES]
+6. [NEW BETRAYAL] begins, mirroring [PLAYER’S FIRST SIN], [THE CYCLE CONTINUES]

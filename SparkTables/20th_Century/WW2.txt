@@ -363,32 +363,32 @@ World War Two
 6. The Bitter Truce – You must cooperate with a hated enemy to survive
 
 ### 2. Secrets & Hidden Agendas
-1. The Lost Intel – Critical orders were never delivered—who sabotaged them?
+1. The Lost Intel – Critical orders were never delivered, who sabotaged them?
 2. The Phantom Unit – A rogue squad is impersonating your side, causing chaos
-3. The Stolen Weapon – A superweapon prototype vanishes—who took it?
+3. The Stolen Weapon – A superweapon prototype vanishes, who took it?
 4. The Forgotten Prisoner – A POW knows a secret that could end the war
 5. The Ghost Division – A supposedly destroyed battalion returns
 6. The Cursed Orders – Your mission was designed to get you killed
 
 ### 3. Sudden Disasters & Chaos
 1. Friendly Fire – Your own artillery is shelling your position
-2. The Bridge Too Far – Your retreat route is destroyed—now what?
+2. The Bridge Too Far – Your retreat route is destroyed, now what?
 3. The Frozen Hell – A blizzard cuts off all communication
-4. The Ammo Dump Blow – Your supplies explode—was it sabotage?
+4. The Ammo Dump Blow – Your supplies explode, was it sabotage?
 5. The Plague Outbreak – A biological weapon leaks into your ranks
 6. The Last Train – The only escape is a train already packed with enemies
 
 ### 4. Moral Quandaries & War Crimes
-1. The Massacre Order – You’re told to execute civilians—do you obey?
+1. The Massacre Order – You’re told to execute civilians, do you obey?
 2. The Hostage Dilemma – Enemy soldiers use children as human shields
 3. The Prisoner’s Secret – A captured spy claims your side is lying
 4. The War Trophy – A comrade loots something that could doom you all
-5. The Forgotten Village – You find a town untouched by war—do you protect or exploit it?
-6. The Surrender Gambit – The enemy fakes surrender—do you take prisoners?
+5. The Forgotten Village – You find a town untouched by war, do you protect or exploit it?
+6. The Surrender Gambit – The enemy fakes surrender, do you take prisoners?
 
 ### 5. Unexpected Alliances
 1. The Enemy of My Enemy – A hated foe offers to help against a greater threat
-2. The Partisan Truce – Resistance fighters demand your aid—or they’ll turn on you
+2. The Partisan Truce – Resistance fighters demand your aid, or they’ll turn on you
 3. The Deserters’ Pact – Soldiers from both sides abandon the war together
 4. The Wounded Officer – Saving an enemy commander could change everything
 5. The Neutral Mediator – A Swiss or Swedish observer forces negotiations
@@ -400,7 +400,7 @@ World War Two
 3. The Nazi Occult Experiment – A dark ritual goes horrifically wrong
 4. The Radio from the Future – Intercepted signals warn of impending doom
 5. The Immortal Soldier – A man who won’t die fights in every major battle
-6. The Vanishing Village – A town disappears overnight—what’s left is unexplainable
+6. The Vanishing Village – A town disappears overnight, what’s left is unexplainable
 
 ===== Rides =====
 
@@ -481,7 +481,7 @@ World War Two
 ### 4. Philosophical & Ethical Conflicts
 1. Just War Theory (When is violence morally permissible?)
 2. Duty vs. Conscience (Following orders vs. moral rebellion)
-3. Survival Ethics (Collaboration vs. resistance—costs of living)
+3. Survival Ethics (Collaboration vs. resistance, costs of living)
 4. Scientific Responsibility (Weapons research, medical experiments)
 5. National Identity (What defines a true patriot?)
 6. Postwar Reckoning (Justice, vengeance, or reconciliation?)
@@ -518,7 +518,7 @@ World War Two
 3. Air Raid Sirens – A rising, wailing pitch that chills the blood
 4. Boots on Cobblestones – Marching or fleeing, never casual
 5. Pigeon Wings – Messenger birds released from rooftop coops
-6. The Click of a Safety – Off or on—never ambiguous
+6. The Click of a Safety – Off or on, never ambiguous
 
 ### 3. Smells & Scents
 1. Diesel and Cordite – The acrid perfume of tank battalions

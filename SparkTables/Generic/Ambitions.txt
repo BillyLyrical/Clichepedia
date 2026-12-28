@@ -1,5 +1,9 @@
 ====== Ambitions ======
 
+Goals and drives that motivate characters and factions.
+
+===== TABLE =====
+
 ### 1. Power & Dominion
 1. Conquer the World – Alexander the Great, Dr. Evil
 2. Become Emperor/King – Julius Caesar, Macbeth

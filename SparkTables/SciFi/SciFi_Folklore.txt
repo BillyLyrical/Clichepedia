@@ -360,7 +360,7 @@ Fairy Tale and Folklore turned into Generic Mundane Low Level Science Fiction
 3. The Map is Wrong Navigation data was sabotaged by a rival crew
 4. The Vents Are Booby-Trapped Your escape route was rigged by your ally
 5. They Cloned the Wrong Person The DNA sample you stole isn’t the target’s
-6. The Reward Was a Lie The bounty doesn’t exist—it was a distraction
+6. The Reward Was a Lie The bounty doesn’t exist, it was a distraction
 
 ### 2. Tech Failures
 1. The Airlock is Stuck… Open Someone disabled the safety protocols
@@ -400,7 +400,7 @@ Fairy Tale and Folklore turned into Generic Mundane Low Level Science Fiction
 3. The Backup is the Real Threat Reinforcements are more ruthless than the first wave
 4. The ‘Prisoner’ is Willing Here The captive sabotaged their own rescue
 5. The Safe Room Isn’t The panic room locks from the outside
-6. The Corpse is Still Moving That’s not a body—it’s a skin-suit
+6. The Corpse is Still Moving That’s not a body, it’s a skin-suit
 
 ===== Ships =====
 
@@ -480,7 +480,7 @@ Fairy Tale and Folklore turned into Generic Mundane Low Level Science Fiction
 
 ### 4. Mythical Creatures as Gene-Modded Strains
 1. Unicorn Horned Surgeons – Medics with enhanced bone-growth tools in their foreheads
-2. Phoenix Clone Labor – Disposable workers who regenerate—but with memory loss
+2. Phoenix Clone Labor – Disposable workers who regenerate, but with memory loss
 3. Griffin Hybrid Pilots – Aviators spliced with avian reflexes, now suffering chronic back pain
 4. Kraken Tentacle Operators – Deep-sea workers with extra limbs, prone to nerve spasms
 5. Dragonfire Welders – Exhale plasma instead of breath; high insurance premiums

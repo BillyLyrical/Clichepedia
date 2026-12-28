@@ -292,7 +292,7 @@ Prioritising Classic Ancient Greek Myth, but also including pop culture, modern 
 1. The Python Mainframe – A sentient, planet-sized AI that once served Delphi, now spewing apocalyptic code
 2. The Fates’ Scissor-Drones – Three-linked machines that sever space-time threads, enforcing destiny through destruction
 3. The Oedipus Paradox – A rogue logic-virus that compels ships to collide with their own past/future echoes
-4. The Cassandra Node – A deranged prophet-core that broadcasts true visions of doom—but only in untranslatable static
+4. The Cassandra Node – A deranged prophet-core that broadcasts true visions of doom, but only in untranslatable static
 5. The Tantalus Core – A black hole generator that dangles escape just beyond reach, torturing trapped crews forever
 6. The Sisyphus Engine – A planet-cracker that endlessly rebuilds what it destroys, cursed by an unseen hand
 
@@ -359,7 +359,7 @@ Prioritising Classic Ancient Greek Myth, but also including pop culture, modern 
 ### 1. Divine Interventions
 1. A God Claims You as Their Champion – You’re suddenly the pawn of a deity… but so is your worst enemy
 2. The Fates Rewrite a Prophecy – A critical foretelling shifts mid-battle, altering who lives/dies
-3. Your Ship is Blessed… and Cursed – A god’s gift grants immense power—at a horrific price
+3. Your Ship is Blessed… and Cursed – A god’s gift grants immense power, at a horrific price
 4. A Titan Wakes Early – The prison breaks, and now the cosmos trembles
 5. The Gods Place a Bounty on You – Divine assassins hunt you for an offense you don’t remember
 6. Zeus Declares a Cosmic Game – You’re forced into an impossible contest with other heroes
@@ -375,7 +375,7 @@ Prioritising Classic Ancient Greek Myth, but also including pop culture, modern 
 ### 3. Cosmic Disasters
 1. A Black Hole Starts Following You – It’s sentient. And hungry
 2. The Stars Go Out – One by one, systems vanish. Is it the Titans… or something worse?
-3. Time Fractures – You meet future/past versions of yourself—and they’re all doomed
+3. Time Fractures – You meet future/past versions of yourself, and they’re all doomed
 4. Gravity Fails – Your ship’s artificial gravity turns off… permanently
 5. The Void Speaks – An entity older than the gods offers a bargain
 6. Your FTL Drive Opens a Gate to Tartarus – Oops
@@ -627,23 +627,23 @@ Prioritising Classic Ancient Greek Myth, but also including pop culture, modern 
 2. [GOD OF WAR] tests the party in the [HALL OF INFINITE BATTLES], where defeat means [ETERNAL SERVICE]
 3. [SIREN-FLECKED NEBULA] lures travelers into [MADNESS], forcing [HERO] to [PLUCK OUT THEIR EYES/BIND THEMSELVES TO THE MAST]
 4. [LABOR OF THE VOID]: [HERO] must slay the [HYDRA OF THE BLACK HOLE] before its heads regenerate
-5. [TEMPLE OF FATE] judges the party—each must [CONFRONT THEIR PAST] or be [TURNED TO STARDUST]
+5. [TEMPLE OF FATE] judges the party, each must [CONFRONT THEIR PAST] or be [TURNED TO STARDUST]
 6. [TITAN] offers aid in exchange for [FREEING THEM FROM CHAINS], but their freedom dooms [MORTAL REALMS]
 
 ### 4. THE DESCENT INTO COSMIC HUBRIS
 1. [HERO] defeats [LESSER GOD], only to realize they’ve been [MANIPULATED INTO KILLING A RIVAL]
 2. [SHIP’S CREW] mutinies, led by [JEALOUS RIVAL], stranding [HERO] on the [ISLE OF FORGOTTEN HEROES]
-3. [DIVINE PARENT] reveals themselves—not to aid [HERO], but to [CLAIM THEIR FATE AS THEIR OWN]
+3. [DIVINE PARENT] reveals themselves, not to aid [HERO], but to [CLAIM THEIR FATE AS THEIR OWN]
 4. [CURSED RELIC] grants [UNLIMITED POWER], but at the cost of [LOSING THEIR HUMANITY]
 5. [HERO] enters the [GODREALM], only to learn they are a [PUPPET IN A GREATER WAR]
-6. [PROPHECY] was a lie—the true threat is [HERO]’s own [FUTURE SELF], who became a [TYRANT GOD]
+6. [PROPHECY] was a lie, the true threat is [HERO]’s own [FUTURE SELF], who became a [TYRANT GOD]
 
 ### 5. THE COSMIC TRAGEDY
 1. [HERO]’s [BELOVED] dies because of their [PRIDE], and not even the [RIVER OF SOULS] can bring them back
 2. [FINAL CONFLICT] begins when [HERO] challenges [GOD] to single combat, shaking the [PILLARS OF REALITY]
 3. [CITY OF GOLD] is revealed as a [TRAP], its people [LIVING SACRIFICES] to sustain a [FALLEN GOD]
 4. [HERO] must choose: [DESTROY THE GODS] and free mortals, or [RESTORE BALANCE] and become [THE NEW PANTHEON]
-5. [FLEET OF DOOM] arrives—[HERO]’s past actions have unleashed the [TITANS OF CHAOS]
+5. [FLEET OF DOOM] arrives, [HERO]’s past actions have unleashed the [TITANS OF CHAOS]
 6. [IMMORTALITY] is offered, but accepting means [LOSING THEIR SOUL] to the [COSMIC WHEEL]
 
 ### 6. THE FATE OF STARS

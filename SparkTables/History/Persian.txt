@@ -57,31 +57,31 @@ Classical Persian Folklore and Mythlogy
 ### 1. Blood & Heritage
 1. Heir to a Fallen House – Must restore family honor
 2. Cursed Ancestry – Your bloodline bears a divine or demonic mark
-3. Sibling Rivalry – A brother/sister is your greatest foe—or ally
+3. Sibling Rivalry – A brother/sister is your greatest foe, or ally
 4. Adopted by Beasts – Raised by wolves, simurghs, or divs
 5. Royal Bastard – Illegitimate child of a Shah or noble
-6. Kin-Slayer – You killed a relative—was it justified?
+6. Kin-Slayer – You killed a relative, was it justified?
 
 ### 2. Oaths & Vendettas
-1. Blood Debt – You owe a life—or someone owes you
-2. Sworn to a Peri – A fairy holds your vow—what did you promise?
+1. Blood Debt – You owe a life, or someone owes you
+2. Sworn to a Peri – A fairy holds your vow, what did you promise?
 3. Hunted by the Assassins – The Old Mountain wants you dead
 4. Feud of the Caravans – A merchant dynasty seeks your ruin
 5. Cursed by a Dervish – Your arrogance earned divine wrath
-6. Oath of Silence – You cannot speak of what you know—why?
+6. Oath of Silence – You cannot speak of what you know, why?
 
 ### 3. Love & Longing
 1. Forbidden Lover – A noble, jinn, or rival’s kin
-2. Betrothed to a Stranger – Political marriage looms—do you flee or obey?
+2. Betrothed to a Stranger – Political marriage looms, do you flee or obey?
 3. Love Beyond Death – A ghost, statue, or enchanted portrait calls to you
-4. Poet’s Muse – A bard immortalized you—but twisted the truth
-5. Heart Stolen by a Peri – A fairy took your love—can you reclaim it?
+4. Poet’s Muse – A bard immortalized you, but twisted the truth
+5. Heart Stolen by a Peri – A fairy took your love, can you reclaim it?
 6. Scorned by the Sun – A celestial being loved and abandoned you
 
 ### 4. Mentorship & Servitude
-1. Disciple of a Sufi Master – Their teachings guide—or haunt—you
+1. Disciple of a Sufi Master – Their teachings guide, or haunt, you
 2. Sold to the Arena – A pahlavan trains you for deadly games
-3. Vizier’s Pawn – You’re a tool in a grand scheme—do you resist?
+3. Vizier’s Pawn – You’re a tool in a grand scheme, do you resist?
 4. Jinn-Bound Servant – A spirit commands your service
 5. Apprentice of the Fire Temple – You know secrets of sacred flames
 6. Slave to the Drum – A cursed rhythm controls your fate
@@ -95,12 +95,12 @@ Classical Persian Folklore and Mythlogy
 6. The Div Who Knows Your Name – It whispers your doom in dreams
 
 ### 6. Fate & Destiny
-1. Prophecy’s Child – A seer foretold your rise—or ruin
-2. Marked by the Simurgh – The phoenix chose you—for what?
+1. Prophecy’s Child – A seer foretold your rise, or ruin
+2. Marked by the Simurgh – The phoenix chose you, for what?
 3. Reincarnated Legend – You were a hero in a past life
 4. The Wheel Turns Against You – Fate itself is your enemy
 5. Bound to a Dying King – Their last breath is tied to your soul
-6. The Sandglass Watcher – You see time running out—but for whom?
+6. The Sandglass Watcher – You see time running out, but for whom?
 
 ===== Needs =====
 
@@ -130,7 +130,7 @@ Classical Persian Folklore and Mythlogy
 
 ### 4. Love & Obsession
 1. Win the Heart of a Celestial Peri
-2. Resurrect a Loved One—At Any Cost
+2. Resurrect a Loved One, At Any Cost
 3. Outshine a Rival in Poetry and War
 4. Break an Enchantment That Divides You from Your True Love
 5. Find the Reincarnation of a Past-Life Lover

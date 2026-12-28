@@ -57,49 +57,49 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 ### 1. Sacred Oaths
 1. Blood-Bound Siblings – Two souls bound by a ritual cutting of palms beneath a dying moon; their fates now mirror each other’s pain.
 2. Vow of the Storm-Sworn – A knight and a storm-godling pledged to protect each other’s honor, even as the sky itself fractures between them.
-3. Oath of the Whispered Name – One must speak the other’s true name aloud once per lunar cycle—or risk losing their voice forever.
+3. Oath of the Whispered Name – One must speak the other’s true name aloud once per lunar cycle, or risk losing their voice forever.
 4. Ashen Covenant – Two lovers sacrificed to a god; their souls now drift as twin embers, rekindling only when they touch in dreams.
 5. Throne and Thorn – A monarch and their sworn bodyguard are magically linked; harm to one inflicts equal agony upon the other.
-6. Sacred Debt – A hero saved a god’s life—now the god must serve them for seven lifetimes… whether they like it or not.
+6. Sacred Debt – A hero saved a god’s life, now the god must serve them for seven lifetimes… whether they like it or not.
 
 ### 2. Forbidden Loves
 1. Divine and Mortal – A goddess falls for a mortal thief, igniting celestial wrath and forbidden passion that burns brighter than sunfire.
 2. Demon and Devotee – A fallen demon secretly worships the saint who imprisoned them… and now they’re falling in love with their own redemption.
 3. Cursed Prince and Pearl Princess – Their families are mortal enemies, but their tears merge into living pearls when they kiss.
-4. Soul-Swapped Lovers – After a botched spell, two rivals now inhabit each other’s bodies—forced to live as one another, and falling helplessly in love.
+4. Soul-Swapped Lovers – After a botched spell, two rivals now inhabit each other’s bodies, forced to live as one another, and falling helplessly in love.
 5. Witch and Saint – A heretic witch and a holy knight share a vision every night: the same forest, the same embrace… but neither remembers the other by day.
-6. Ghost Bridegroom – A living princess is betrothed to the spirit of a drowned prince—his touch chills her skin, yet she dreams of his voice more than any suitor’s.
+6. Ghost Bridegroom – A living princess is betrothed to the spirit of a drowned prince, his touch chills her skin, yet she dreams of his voice more than any suitor’s.
 
 ### 3. Bloodline Ties
-1. The Twin Heirs – Two siblings born under a blood eclipse, one destined to rule, the other to destroy—yet their hearts beat as one.
+1. The Twin Heirs – Two siblings born under a blood eclipse, one destined to rule, the other to destroy, yet their hearts beat as one.
 2. Cursed Lineage – Every firstborn of the royal house becomes a monster at age 21… except the last heir, who may break the curse… or inherit it.
-3. Daughter of the Abyss – A noblewoman discovers her mother was a demon queen—now her blood sings to the dark, and her enemies fear her power.
+3. Daughter of the Abyss – A noblewoman discovers her mother was a demon queen, now her blood sings to the dark, and her enemies fear her power.
 4. The Last Descendant – The sole survivor of a wiped-out god-bloodline, their very presence reawakens ancient magic… and ancient hunters.
 5. Sons of the Forgotten God – Three half-brothers, each fathered by a different fallen deity, now locked in a deadly race to claim their father’s throne.
 6. The Mother’s Shadow – A daughter inherits not her mother’s magic… but her sins. Every spell she casts echoes with her mother’s crimes.
 
 ### 4. Spiritual Bonds
 1. Spirit-Companion – A warrior is bound to the ghost of a legendary beast; its rage fuels their strength, but its hunger threatens to consume them.
-2. Echo-Soul Pact – Two strangers share a single soul fragment; when one dies, the other wakes with their memories—and their grief.
+2. Echo-Soul Pact – Two strangers share a single soul fragment; when one dies, the other wakes with their memories, and their grief.
 3. Tree of Shared Breath – Two souls are rooted to the same ancient tree; their emotions ripple through its leaves, visible to all who know how to read them.
-4. Mirror Twin – A person’s reflection has gained sentience—and now walks beside them, whispering truths no one else dares speak.
+4. Mirror Twin – A person’s reflection has gained sentience, and now walks beside them, whispering truths no one else dares speak.
 5. Dreamweaver Bond – A wizard and a princess share every dream; what one fears, the other sees… and what one loves, the other feels in waking life.
-6. Ancestral Echo – A character hears the voices of their dead kin in the wind—each voice offering advice, warnings… or seductive lies.
+6. Ancestral Echo – A character hears the voices of their dead kin in the wind, each voice offering advice, warnings… or seductive lies.
 
 ### 5. Rivalries & Fated Feuds
 1. The Blade That Remembers – Two duelists are bound by a cursed sword that forces them to fight each other every new moon… and only one can survive to claim its power.
-2. Star-Cursed Rivals – Born under opposing constellations, their destinies are written to clash—yet their magic grows stronger when they stand together.
+2. Star-Cursed Rivals – Born under opposing constellations, their destinies are written to clash, yet their magic grows stronger when they stand together.
 3. The Last Priest vs. The First Heretic – One seeks to purify the world of magic; the other seeks to awaken every sleeping god. Their hatred is sacred.
-4. Thief and Protector – A rogue steals from a noble guardian who was once their mentor—now they play a deadly game of cat-and-mouse across kingdoms.
+4. Thief and Protector – A rogue steals from a noble guardian who was once their mentor, now they play a deadly game of cat-and-mouse across kingdoms.
 5. The Crown and the Shadow – A queen and her exiled twin, both claiming legitimacy, each convinced the other is the false one… and both are right.
 6. The God’s Favorite vs. The God’s Reject – One was chosen for divine ascension; the other was cast out for daring to love the same god. Now, they both want the same throne.
 
 ### 6. Found Family & Unlikely Alliances
 1. The Outcast Choir – Six outcasts, each marked by a different curse, who found each other in the ruins of a temple… and now sing to keep their magic alive.
-2. The Band of Broken Vows – A former knight, a traitor priest, a ghost thief, a demon-touched bard, a cursed princess, and a talking monkey—bound by loyalty, not blood.
+2. The Band of Broken Vows – A former knight, a traitor priest, a ghost thief, a demon-touched bard, a cursed princess, and a talking monkey, bound by loyalty, not blood.
 3. The Oracle and the Savage – A mute seer and a feral warrior who communicates only through touch; their bond lets them see the future… together.
 4. The Tavern of Lost Gods – A motley crew of minor deities, exiled spirits, and broken heroes who run a tavern where gods drink to forget their names.
-5. The Child of Two Worlds – A human raised by demons, now adopted by a royal family—who sees the truth in both sides and refuses to choose.
+5. The Child of Two Worlds – A human raised by demons, now adopted by a royal family, who sees the truth in both sides and refuses to choose.
 6. The Last Library Keepers – Five scholars from warring nations who stole the world’s last living book… and now guard it with their lives, bound by a promise whispered in the dark.
 
 ===== Needs =====
@@ -108,87 +108,87 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 1. Ascend to the Celestial Throne – A demigod seeks to overthrow the aging Sky Sovereign and claim godhood by absorbing the last sacred star.
 2. Reawaken the Forgotten Pantheon – A cult leader believes the old gods were not slain… only sleeping, and plans to wake them with human sacrifice and lullabies of bone.
 3. Become the New Face of Fate – A Star-Scribe seeks to rewrite destiny itself, erasing suffering by deleting entire bloodlines from the tapestry of time.
-4. Break the Chain of Divine Servitude – A cursed priestess vows to sever her bond with her god—no matter if it means killing them in their sleep.
+4. Break the Chain of Divine Servitude – A cursed priestess vows to sever her bond with her god, no matter if it means killing them in their sleep.
 5. Turn Mortals into Gods – An alchemist seeks to brew the Elixir of Divine Breath, turning ordinary people into living deities… one soul at a time.
 6. Become the Last God – A dying deity, fading from worship, seeks to consume the faith of all other gods and become the sole object of prayer in the world.
 
 ### 2. Shadowed Desires
 1. Unmake the Light – The Abyssal Tyrant seeks to extinguish the sun and plunge the world into eternal night, where only his children can thrive.
 2. Corrupt the Purest Soul – The Soul-Weaver Hag aims to twist the innocence of a divine princess into the vessel for her ultimate demonic incarnation.
-3. Rewrite History with Blood – The Plague Bringer doesn’t just spread disease—they rewrite the memories of the living, making entire civilizations believe they were always slaves.
+3. Rewrite History with Blood – The Plague Bringer doesn’t just spread disease, they rewrite the memories of the living, making entire civilizations believe they were always slaves.
 4. Claim the Throne of the Fallen – The Blood Oathbreaker seeks to usurp the divine seat of the god they betrayed, wearing their skin like a second soul.
-5. Become the World’s Only Truth – The Eclipse Demon wishes to devour all light, truth, and memory—so that only its whisper remains, the only thing left to believe in.
+5. Become the World’s Only Truth – The Eclipse Demon wishes to devour all light, truth, and memory, so that only its whisper remains, the only thing left to believe in.
 6. Turn Love into Chains – The Cursed Prince wants to bind every soul in the realm to him through enchanted kisses, so no one can ever leave him… not even death.
 
 ### 3. Heroic Vows
 1. Restore the Sacred Groves – The Jungle Warden must awaken the seven lost spirit-trees before the last root rots, or the world’s magic will wither into dust.
 2. Reclaim the Sky-City – The Sky Corsair seeks to recover their ancestral cloud-ship, lost in a storm of divine wrath, to end the tyranny of the floating tyrants.
-3. Break the Runeblade’s Curse – The Runeblade Sentinel must shatter their ancestral weapon—not to destroy it, but to free the ten thousand trapped souls within.
+3. Break the Runeblade’s Curse – The Runeblade Sentinel must shatter their ancestral weapon, not to destroy it, but to free the ten thousand trapped souls within.
 4. Ignite the Flame of Rebellion – The Flameheart Rebel aims to burn down the theocracy that outlawed magic… and replace it with a new faith: freedom.
-5. Recover the Pearl of the First Tide – The Pearl Diver Mystic must dive into the abyssal well beneath the ocean floor to retrieve the origin of all oceanic magic—and return before the tide turns against them.
+5. Recover the Pearl of the First Tide – The Pearl Diver Mystic must dive into the abyssal well beneath the ocean floor to retrieve the origin of all oceanic magic, and return before the tide turns against them.
 6. Unmask the Truth Behind the Prophecy – The Masked Avenger seeks not to kill the villain… but to prove the prophecy that named them the “Chosen One” was a lie written by the enemy.
 
 ### 4. Arcane Pursuits
 1. Decode the Language of the First Wind – The Star-Scribe Sage seeks to translate the wind’s ancient tongue, believing it holds the map to the lost Garden of the First Gods.
-2. Resurrect the First Song – The Bone-Chanter hunts for the original melody that summoned life from nothing—knowing if they sing it, they may unmake the world.
+2. Resurrect the First Song – The Bone-Chanter hunts for the original melody that summoned life from nothing, knowing if they sing it, they may unmake the world.
 3. Harness the Storm’s True Name – The Stormcaller Acolyte must learn the secret name of the first thunderclap… or risk being consumed by the very power they command.
 4. Trade One Memory for a Kingdom – The Spirit-Bargainer seeks to barter away their childhood memories to the gods in exchange for the power to rule a drowned empire.
-5. Brew the Elixir of Unremembering – The Verdant Alchemist wants to create a potion that erases pain from the soul—but fears what will be lost when joy vanishes too.
+5. Brew the Elixir of Unremembering – The Verdant Alchemist wants to create a potion that erases pain from the soul, but fears what will be lost when joy vanishes too.
 6. Shatter the Mirror of Infinite Reflections – The Mirror-Seer must destroy the artifact that shows all possible futures… because seeing them has driven them mad.
 
 ### 5. Noble Ambitions
 1. Dissolve the Royal Bloodline – The Jade Princess plans to end her dynasty not by war, but by revealing every royal secret… and letting the people choose their own rulers.
-2. Secure an Alliance with the Abyss – The Obsidian Prince secretly negotiates with demons to trade human souls for magical protection—believing it’s the only way to save his people.
+2. Secure an Alliance with the Abyss – The Obsidian Prince secretly negotiates with demons to trade human souls for magical protection, believing it’s the only way to save his people.
 3. Become the First Queen of the Sky – The Crimson Regent seeks to claim the floating citadel of the heavens, not to rule, but to break its chains and let it fall upon the corrupt earth.
-4. Awaken the God Beneath the Palace – The Lotus Heir must sacrifice their throne to let the slumbering deity rise—knowing it will either save the world… or drown it in dreams.
+4. Awaken the God Beneath the Palace – The Lotus Heir must sacrifice their throne to let the slumbering deity rise, knowing it will either save the world… or drown it in dreams.
 5. Rewrite the Laws of Love – The Pearl Consort wants to change the ancient decree that forbids mortals from marrying spirits… even if it means becoming the first dead bride to walk again.
 6. Replace the Divine Right with Merit – The Silk Diplomat seeks to dismantle the god-given monarchy and replace it with a council chosen by trials of wisdom, courage, and sacrifice.
 
 ### 6. Rogue Visions
-1. Steal the Sun’s Name – The Shadow-Market Thief plans to steal the true name of the sun from the Sky Sovereign’s vault—so it can be sold to the highest bidder.
+1. Steal the Sun’s Name – The Shadow-Market Thief plans to steal the true name of the sun from the Sky Sovereign’s vault, so it can be sold to the highest bidder.
 2. Become the Most Wanted in All Realms – The Drunken Monkey Brawler doesn’t want gold or power… just to be remembered in every tavern song, legend, and curse across seven kingdoms.
-3. Win the Game of Eternal Fortune – The Cursed Gambler seeks to outplay Death itself in a game of dice—winning back their lost centuries… or losing their soul for good.
+3. Win the Game of Eternal Fortune – The Cursed Gambler seeks to outplay Death itself in a game of dice, winning back their lost centuries… or losing their soul for good.
 4. Smuggle a God Out of the Afterlife – The Ghost-Tongue Smuggler carries a dying deity in a hollowed-out skull, racing to find a living body before the god fades into oblivion.
-5. Duel Every Ruler in the Realm – The Masked Duelist isn’t seeking glory—they want to force every monarch to answer for their sins in open combat… one blade at a time.
-6. Burn the World’s Libraries… and Rebuild Them – The Ember-Foot Bandit steals and burns sacred texts not to destroy knowledge, but to force humanity to rewrite its truths from memory—pure and uncorrupted.
+5. Duel Every Ruler in the Realm – The Masked Duelist isn’t seeking glory, they want to force every monarch to answer for their sins in open combat… one blade at a time.
+6. Burn the World’s Libraries… and Rebuild Them – The Ember-Foot Bandit steals and burns sacred texts not to destroy knowledge, but to force humanity to rewrite its truths from memory, pure and uncorrupted.
 
 ===== Things =====
 
 ### 1. Divine Artifacts
 1. The Crown of the First Dawn – A circlet forged from solidified sunlight, said to grant dominion over time… but each hour worn steals a memory from the wearer’s soul.
 2. The Heartstone of the Earth Matriarch – A pulsing emerald core buried in the roots of the World Tree; whoever holds it can command mountains… but must give up their voice forever.
-3. The Chalice of Whispered Prayers – A golden goblet that fills with the last words of the dying; drinking from it grants divine insight—but you hear every soul you’ve ever wronged.
+3. The Chalice of Whispered Prayers – A golden goblet that fills with the last words of the dying; drinking from it grants divine insight, but you hear every soul you’ve ever wronged.
 4. The Sky-Scribe’s Quill of Starlight – An inkless pen that writes prophecies in the air; once used, the words become reality… but the writer ages a decade with every sentence.
 5. The Mirror of the Moon Priestess – Not a mirror, but a pool of liquid silver that shows not your face, but the face you would have become had you made a different choice.
 6. The Thunder-Scepter of the Storm Herald – A rod of petrified lightning that summons storms at will… but each strike fractures the wielder’s spirit, leaving them colder, angrier, more alone.
 
 ### 2. Shadowbound Relics
 1. The Bone Lullaby – A necklace of finger-bones that sings when near death; those who hear it fall into eternal sleep… unless the singer dies first.
-2. The Mask of the Eclipse Demon – Worn by the damned, it absorbs all light from its surroundings—leaving only darkness, silence, and the echo of the wearer’s last scream.
-3. The Blood Oath Dagger – A blade forged from the traitor’s own heart; it only cuts those who have broken a sacred vow—and the wound never heals, only festers with guilt.
+2. The Mask of the Eclipse Demon – Worn by the damned, it absorbs all light from its surroundings, leaving only darkness, silence, and the echo of the wearer’s last scream.
+3. The Blood Oath Dagger – A blade forged from the traitor’s own heart; it only cuts those who have broken a sacred vow, and the wound never heals, only festers with guilt.
 4. The Soul-Weaver’s Thread – A single strand of black silk spun from the tears of a thousand lost children; it can stitch souls into new bodies… or unravel them into whispers.
 5. The Plague Bell – A bronze bell that rings only when a lie is spoken; its chime spreads a disease that makes victims believe they are already dead.
-6. The Cursed Prince’s Reflection – Not a mirror, but a shard of glass that contains the prince’s true self—the monstrous, broken soul he hides from the world. Touching it invites madness.
+6. The Cursed Prince’s Reflection – Not a mirror, but a shard of glass that contains the prince’s true self, the monstrous, broken soul he hides from the world. Touching it invites madness.
 
 ### 3. Heroic Emblems
 1. The Jungle Warden’s Vine-Sling – A whip woven from the living roots of the First Tree; it grows and adapts mid-swing, entangling enemies or healing wounds with equal grace.
 2. The Sky Corsair’s Storm-Sail – A tattered banner stitched from the wings of a fallen sky-whale; when unfurled, it catches the wind of destiny and carries the ship where it’s needed most.
 3. The Runeblade’s Heart-Anchor – A pendant shaped like a locked door; it binds the wielder to their ancestral weapon, preventing it from being stolen… or used against them.
-4. The Flameheart’s Ember-Brooch – A pin that glows red when truth is near; worn by rebels, it ignites into a torch when they stand for justice—no matter how small the act.
+4. The Flameheart’s Ember-Brooch – A pin that glows red when truth is near; worn by rebels, it ignites into a torch when they stand for justice, no matter how small the act.
 5. The Pearl Diver’s Breath-Gourd – A hollowed nautilus shell that lets its bearer breathe underwater for seven days… but only if they surrender one cherished memory to the sea each time they use it.
 6. The Masked Avenger’s Truth-Shard – A jagged obsidian fragment that, when pressed to a liar’s skin, forces them to speak their deepest secret aloud… and weep as they do.
 
 ### 4. Arcane Instruments
 1. The Star-Scribe’s Astrolabe of Echoes – A brass device that maps not stars, but forgotten dreams; it shows where lost hopes still linger, waiting to be reclaimed.
 2. The Bone-Chanter’s Rib-Flute – Made from the ribcage of a god, it plays melodies that summon ancestral spirits… or resurrect the dead as puppets who remember nothing but the tune.
-3. The Stormcaller’s Thunder-Tuning Fork – When struck, it resonates with the frequency of the first thunderclap; those nearby feel the raw emotion of the storm’s birth—fear, rage, or ecstasy.
+3. The Stormcaller’s Thunder-Tuning Fork – When struck, it resonates with the frequency of the first thunderclap; those nearby feel the raw emotion of the storm’s birth, fear, rage, or ecstasy.
 4. The Spirit-Bargainer’s Memory Jar – A sealed glass vessel that stores stolen memories as glowing motes; drinking the contents lets you live another’s life… but you lose your own in return.
 5. The Verdant Alchemist’s Bloom-Potion Vial – A vial containing a single flower that blooms only when held by someone truly pure of heart… and wilts instantly if they lie.
 6. The Mirror-Seer’s Shattered Lens – One fractured piece of glass that, when held to the eye, reveals not the present… but the most likely future. Use it too often, and you stop seeing reality at all.
 
 ### 5. Noble Regalia
 1. The Jade Princess’s Silk of Silent Truth – A gown woven from spider-silk spun under a blood moon; anyone who touches it cannot lie for the rest of the day.
-2. The Obsidian Prince’s Chain of Courtly Chains – A collar of interlocking black rings, each forged from the oath of a betrayed noble; worn, it grants political influence—but binds the wearer to every broken promise ever made in the realm.
+2. The Obsidian Prince’s Chain of Courtly Chains – A collar of interlocking black rings, each forged from the oath of a betrayed noble; worn, it grants political influence, but binds the wearer to every broken promise ever made in the realm.
 3. The Crimson Regent’s Throne-Scarlet Cloak – Dyed in the blood of eleven usurpers, it makes the wearer appear regal and untouchable… but the blood whispers their names at night.
 4. The Lotus Heir’s Dream-Petal Crown – A diadem of living lotus petals that bloom when the wearer dreams of the sleeping god beneath the palace; they fall one by one as the god awakens.
 5. The Pearl Consort’s Tide-Tear Earrings – Two teardrop pearls that weep saltwater when near the ocean’s soul; they grant the wearer the voice of the sea… but only if they speak in riddles.
@@ -196,11 +196,11 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 
 ### 6. Rogue Treasures & MacGuffins
 1. The Shadow-Market’s Key of a Thousand Locks – A rusted key that opens any door… but only if the holder truly desires what lies beyond. If they lie to themselves, it shatters.
-2. The Drunken Monkey Brawler’s Dice of Fate’s Jest – Two bones that roll themselves; they guarantee victory in any game… but the winner must pay the price in luck—next time they need fortune, it abandons them.
-3. The Cursed Gambler’s Last Bet – A single gold coin stamped with the face of Death; it can be used to re-roll any outcome… but the gambler must wager something irreplaceable—memory, voice, love, or soul.
+2. The Drunken Monkey Brawler’s Dice of Fate’s Jest – Two bones that roll themselves; they guarantee victory in any game… but the winner must pay the price in luck, next time they need fortune, it abandons them.
+3. The Cursed Gambler’s Last Bet – A single gold coin stamped with the face of Death; it can be used to re-roll any outcome… but the gambler must wager something irreplaceable, memory, voice, love, or soul.
 4. The Ghost-Tongue’s Soul-Satchel – A leather bag stitched from a ghost’s skin; it can hold one soul at a time, alive and whispering, for transport across realms. The soul inside remembers everything… and never forgets who carried them.
 5. The Masked Duelist’s Duelist’s Oath-Quill – A pen that writes the terms of any duel upon the air. Once both parties sign with their blood, the duel becomes magically binding… and the loser’s greatest fear becomes their new reality.
-6. The Ember-Foot Bandit’s Book of Unwritten Truths – A blank journal that fills with ink only when someone speaks a secret they’ve never told another soul. When complete, the book burns—and the truth it contained becomes legend.
+6. The Ember-Foot Bandit’s Book of Unwritten Truths – A blank journal that fills with ink only when someone speaks a secret they’ve never told another soul. When complete, the book burns, and the truth it contained becomes legend.
 
 ===== Places =====
 
@@ -273,17 +273,17 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 ### 3. Constructed Horrors
 1. Manikin Golems – Clay-and-bone puppets stitched from sacrificial remains, animated by whispered incantations and fueled by stolen laughter.
 2. Keris Automata – Sword-shaped golems with articulated blades for limbs, dancing in perfect, silent unison under the command of dark sorcerers.
-3. Temple Guardian Statues – Stone colossi carved from ancient temple reliefs, awakened by blood rites—each one a frozen myth given flesh and fury.
+3. Temple Guardian Statues – Stone colossi carved from ancient temple reliefs, awakened by blood rites, each one a frozen myth given flesh and fury.
 4. Shadow Looms – Living looms woven from cursed thread and screaming souls, weaving tapestries that trap victims inside their own nightmares.
-5. Jamu Golems – Animated medicinal dolls made from powdered herbs, bone ash, and enchanted spices—each one explodes into toxic clouds when slain.
+5. Jamu Golems – Animated medicinal dolls made from powdered herbs, bone ash, and enchanted spices, each one explodes into toxic clouds when slain.
 6. Bamboo Bone Engines – Mechanical constructs built from hollowed bamboo and reanimated vertebrae, firing poisoned darts with piston-like precision.
 
 ### 4. Cursed Mortals
-1. The Hollowed Priests – Former temple guardians whose skin has peeled away to reveal glowing, pulsing runes beneath—now mindless conduits of divine wrath.
+1. The Hollowed Priests – Former temple guardians whose skin has peeled away to reveal glowing, pulsing runes beneath, now mindless conduits of divine wrath.
 2. The Drowned Nobles – Aristocrats who drowned in ritual lakes and were resurrected as waterlogged aristocrats, their veins filled with brine and eels.
 3. The Whispering Soldiers – A battalion of soldiers whose tongues were ripped out and replaced with sentient wasp-nests, buzzing death-commands in unison.
 4. The Burnt Dancers – Court performers cursed to eternally dance in flames; their bodies charred black, yet they move with impossible grace, setting all they touch ablaze.
-5. The Faceless Peasants – Villagers whose faces were stolen by a demon’s curse—now they wear masks of their own peeled skin, speaking in chorus.
+5. The Faceless Peasants – Villagers whose faces were stolen by a demon’s curse, now they wear masks of their own peeled skin, speaking in chorus.
 6. The Chain-Bound Kings – Fallen sultans bound in living iron chains that grow from their spines, dragging behind them a retinue of weeping, chained slaves.
 
 ### 5. Elemental Abominations
@@ -291,16 +291,16 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 2. Mangrove Wraiths – Swarming masses of thorned vines, mud, and drowned corpses fused into a single, crawling entity that chokes land with rot.
 3. Storm Eels – Electric serpents born from lightning strikes, swimming through the air with crackling tails, capable of paralyzing entire squads.
 4. Tidal Gargoyles – Stone gargoyles fused with coral and barnacles, awakened during high tide to slam into ships and drag them into the abyss.
-5. Fog Wraiths of the Misty Highlands – Shifting, semi-corporeal clouds that solidify into humanoid shapes when they inhale—stealing warmth and voice from their victims.
+5. Fog Wraiths of the Misty Highlands – Shifting, semi-corporeal clouds that solidify into humanoid shapes when they inhale, stealing warmth and voice from their victims.
 6. Quicksand Golems – Living pits of black sand that rise into towering, limbless figures, swallowing entire units whole and dissolving armor into sludge.
 
 ### 6. Demonic Minions & Cultists
 1. Rangda’s Eye-Born – Cultists with hollowed-out eye sockets, each socket now a writhing, multi-lensed eye that sees through illusions and reveals hidden foes.
 2. Soul-Fed Harpies – Winged humanoids with the faces of the dead stitched onto their chests, shrieking the last words of their former selves to induce madness.
 3. Blood-Marked Zealots – Fanatics who carve their own flesh into sacred glyphs, then drink their own blood to enter a frenzy of unkillable rage.
-4. The Tongueless Choir – A squad of mute acolytes who communicate through synchronized finger-taps on bone drums—each tap releases a psychic scream.
+4. The Tongueless Choir – A squad of mute acolytes who communicate through synchronized finger-taps on bone drums, each tap releases a psychic scream.
 5. Bone-Sculptors – Twisted artisans who harvest bones from the fallen and sculpt them into new, twitching demons mid-battle.
-6. Dajjal’s Mirror-Walkers – Soldiers whose reflections move independently, sometimes stepping out of mirrors to attack from behind—each one a fractured soul.
+6. Dajjal’s Mirror-Walkers – Soldiers whose reflections move independently, sometimes stepping out of mirrors to attack from behind, each one a fractured soul.
 
 ===== Sides =====
 
@@ -318,7 +318,7 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 3. The Hollow Crowned – Corrupted nobles whose faces have been replaced by shifting masks of screaming children, ruling over cursed city-states.
 4. The Soul-Siphon Cult – Necromantic priests who drain the life-force of the living to fuel Rangda’s eternal youth, leaving husks that walk as puppets.
 5. The Wailing Legion – Armies of weeping warriors whose tears turn to acid when they fall, carving moats of腐蚀 around their encampments.
-6. The Mirror-Eaters – Fanatics who consume shards of enchanted mirrors to gain glimpses of alternate realities—each ingestion erodes their sanity.
+6. The Mirror-Eaters – Fanatics who consume shards of enchanted mirrors to gain glimpses of alternate realities, each ingestion erodes their sanity.
 
 ### 3. The Sky-Kingdom of Garuda
 1. The Windriders of Naga Puspa – Elite aerial knights mounted on colossal, feathered griffins, trained to dive from cloud-tops and spear enemies with javelins of lightning.
@@ -326,81 +326,81 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 3. The Sky-Scribe Guild – Archivists who record history on clouds using ink made from comet dust, their scrolls visible only to those with pure intent.
 4. The Feathered Nobility – Aristocrats with semi-translucent wings grown from their spines, who duel with fans that cut air into razor blades.
 5. The Sun-Sundered – Exiled warriors who sacrificed their shadows to gain eternal daylight, now burning with inner fire and unable to enter darkness.
-6. The Gilded Chorus – Singing courtesans whose voices can summon rain or drought—court entertainers who are also the kingdom’s most feared diplomats.
+6. The Gilded Chorus – Singing courtesans whose voices can summon rain or drought, court entertainers who are also the kingdom’s most feared diplomats.
 
 ### 4. The Coral Sultanate of Nyai Roro Kidul
 1. The Tidal Knights – Armored warriors encased in living coral, their limbs regenerating with each tide, wielding tridents forged from drowned kings’ bones.
 2. The Merrow Court – Aquatic nobles with iridescent scales and hair of kelp, who ride giant seahorses and command schools of venomous fish as cavalry.
-3. The Pearl Whisperers – Seers who extract prophecies from oysters, each pearl holding a fragment of a future—broken pearls mean doomed fates.
+3. The Pearl Whisperers – Seers who extract prophecies from oysters, each pearl holding a fragment of a future, broken pearls mean doomed fates.
 4. The Drowned Diplomats – Former land-dwellers transformed into amphibious envoys, speaking in gurgling tongues that compel obedience in all who hear them.
-5. The Tidebound Legions – Soldiers bound to the lunar cycle—powerful at high tide, powerless and crumbling at low tide, forcing strategic timing in all wars.
+5. The Tidebound Legions – Soldiers bound to the lunar cycle, powerful at high tide, powerless and crumbling at low tide, forcing strategic timing in all wars.
 6. The Siren Sovereigns – Ruler-queens whose songs can lure entire fleets to the seabed; their thrones are made of fused shipwrecks and the bones of admirals.
 
 ### 5. The Iron Jungle of Barong’s Legacy
 1. The Verdant Warclans – Tribes of jungle warriors clad in living vines and horned masks, who bond with spirit-tigers and fight with poisoned bamboo spears.
-2. The Rootbound Monks – Ascetics who grow roots into the earth, becoming immobile sentinels for centuries—awakening only when their land is threatened.
+2. The Rootbound Monks – Ascetics who grow roots into the earth, becoming immobile sentinels for centuries, awakening only when their land is threatened.
 3. The Ember Nomads – Fire-worshipping nomads who ride giant, flaming beetles, leaving trails of ash and singing songs that ignite dry forests.
 4. The Masked Stalkers – Stealth assassins who wear carved wooden masks that mimic the faces of their victims, infiltrating enemy camps with chilling precision.
 5. The Beast-Tongue Chieftains – Leaders who speak the language of all jungle creatures, commanding swarms of venomous spiders, howling gibbons, and thundering elephants.
 6. The Heartwood Guardians – Ancient treants born from the first sacred banyan, their bark etched with ancestral runes, each step shaking the earth.
 
 ### 6. The Fractured Khilafah of Dajjal
-1. The False Prophet’s Guard – Zealots with eyes sewn shut, guided by inner voices that claim to be the voice of God—each one carries a dagger that kills truth.
+1. The False Prophet’s Guard – Zealots with eyes sewn shut, guided by inner voices that claim to be the voice of God, each one carries a dagger that kills truth.
 2. The Chain-Born Slaves – Millions of mind-controlled laborers, their wrists bound in living metal that grows with them, forced to build the Obsidian Spire.
-3. The Liesmiths – Artisans who forge weapons and armor that distort perception—swords that appear as flowers, shields that show illusions of safety.
+3. The Liesmiths – Artisans who forge weapons and armor that distort perception, swords that appear as flowers, shields that show illusions of safety.
 4. The Mirror-Mages – Sorcerers who trap souls in reflective surfaces, using them as batteries to power their reality-warping rituals.
 5. The Hollow Choir – A mass of voiceless acolytes who chant in perfect silence; their presence drains color, sound, and hope from all nearby.
-6. The Throne-Born – Elite warriors grown from the throne of Dajjal itself—each one a living fragment of the false god’s will, with skin like cracked porcelain and eyes that weep black ink.
+6. The Throne-Born – Elite warriors grown from the throne of Dajjal itself, each one a living fragment of the false god’s will, with skin like cracked porcelain and eyes that weep black ink.
 
 ===== Twists =====
 
 ### 1. Divine Deceptions
-1. The “benevolent” sky-god Sanghyang Widhi is actually asleep—and all divine miracles are staged by his scheming archangels to maintain order.
+1. The “benevolent” sky-god Sanghyang Widhi is actually asleep, and all divine miracles are staged by his scheming archangels to maintain order.
 2. A revered oracle is not receiving visions… she’s broadcasting them to the enemy faction to manipulate both sides of the war.
-3. The sacred relic everyone seeks is a prison—and the hero is the final key needed to unleash the imprisoned demon queen Rangda.
-4. The hero’s divine birthmark? It’s not a blessing—it’s a tracking sigil used by celestial bounty hunters to harvest chosen ones.
-5. The goddess Dewi Sri never abandoned the land—the famine is her punishment for mortals rewriting her myths to fit their politics.
-6. The “holy war” was never ordained by the gods—it was invented by a mortal cult who forged the scriptures using ink mixed with divine blood.
+3. The sacred relic everyone seeks is a prison, and the hero is the final key needed to unleash the imprisoned demon queen Rangda.
+4. The hero’s divine birthmark? It’s not a blessing, it’s a tracking sigil used by celestial bounty hunters to harvest chosen ones.
+5. The goddess Dewi Sri never abandoned the land, the famine is her punishment for mortals rewriting her myths to fit their politics.
+6. The “holy war” was never ordained by the gods, it was invented by a mortal cult who forged the scriptures using ink mixed with divine blood.
 
 ### 2. Hidden Lineages
-1. The pirate captain hunting the Crimson Kraton is, in truth, the lost heir to its cursed throne—his ship’s hull carved from his cradle.
+1. The pirate captain hunting the Crimson Kraton is, in truth, the lost heir to its cursed throne, his ship’s hull carved from his cradle.
 2. The orphaned bard singing songs of rebellion is unknowingly channeling the voice of Barong’s last living son, trapped in a lute of bone.
-3. The tyrant sultan’s adopted daughter is actually Nyai Roro Kidul’s mortal vessel—her tears cause tsunamis she cannot control.
+3. The tyrant sultan’s adopted daughter is actually Nyai Roro Kidul’s mortal vessel, her tears cause tsunamis she cannot control.
 4. The mute blacksmith forging the hero’s sword is the exiled brother of Dajjal, hiding his identity to sabotage his own dark legacy.
-5. The revolutionary leader is a reincarnated colonial governor, cursed to fight tyranny in every life—but always becoming it by the end.
-6. The noble knight’s bloodline doesn’t descend from Garuda—it descends from the traitor who betrayed Garuda, cursed to serve what they destroyed.
+5. The revolutionary leader is a reincarnated colonial governor, cursed to fight tyranny in every life, but always becoming it by the end.
+6. The noble knight’s bloodline doesn’t descend from Garuda, it descends from the traitor who betrayed Garuda, cursed to serve what they destroyed.
 
 ### 3. Betrayals & Alliances
-1. The rebel alliance’s secret benefactor is Rangda herself—she’s fueling chaos to weaken the gods for her final return.
+1. The rebel alliance’s secret benefactor is Rangda herself, she’s fueling chaos to weaken the gods for her final return.
 2. The hero’s loyal companion has been dead since Chapter One; their “presence” is a ghost sustained by the hero’s guilt and a whispered wish.
-3. The peace treaty signed with the Coral Sultanate requires the sacrifice of the hero’s voice—their silence is the true price of the sea’s calm.
+3. The peace treaty signed with the Coral Sultanate requires the sacrifice of the hero’s voice, their silence is the true price of the sea’s calm.
 4. The faction selling weapons to both sides is run by the gods’ forgotten children, waging war to force their parents to acknowledge them.
-5. The wise old mentor isn’t guiding the hero—they’re harvesting their choices to power a spell that will unmake causality itself.
+5. The wise old mentor isn’t guiding the hero, they’re harvesting their choices to power a spell that will unmake causality itself.
 6. The sworn enemy who spared the hero’s life? They recognized the hero as their own future self, returned from a doomed timeline.
 
 ### 4. Cursed Truths
-1. The legendary “Island of Eternal Spring” exists—but it’s a sentient organism that lures travelers to digest their memories and dreams.
-2. The kingdom’s prosperity doesn’t come from divine favor—it’s fed by a hidden pact: every newborn’s first laugh is traded for golden rice.
-3. Magic doesn’t come from gods or nature—it’s leached from the suffering of a buried primordial titan chained beneath the archipelago.
-4. The hero’s amnesia isn’t accidental—they erased their own mind to forget they once led the massacre they now seek to avenge.
-5. The beautiful singing winds of the highlands? They’re the trapped souls of poets executed for writing truth—each note is a dying confession.
-6. The sacred dance that calms the volcanoes actually feeds the earth-demons beneath—stopping it would end eruptions but awaken something far worse.
+1. The legendary “Island of Eternal Spring” exists, but it’s a sentient organism that lures travelers to digest their memories and dreams.
+2. The kingdom’s prosperity doesn’t come from divine favor, it’s fed by a hidden pact: every newborn’s first laugh is traded for golden rice.
+3. Magic doesn’t come from gods or nature, it’s leached from the suffering of a buried primordial titan chained beneath the archipelago.
+4. The hero’s amnesia isn’t accidental, they erased their own mind to forget they once led the massacre they now seek to avenge.
+5. The beautiful singing winds of the highlands? They’re the trapped souls of poets executed for writing truth, each note is a dying confession.
+6. The sacred dance that calms the volcanoes actually feeds the earth-demons beneath, stopping it would end eruptions but awaken something far worse.
 
 ### 5. Temporal & Reality Shifts
-1. The war has already ended—in three different ways. The characters are unknowingly cycling through timelines, each believing theirs is the real one.
-2. Every time a prophecy is spoken aloud, reality rewrites itself slightly to accommodate it—even if it wasn’t true before.
+1. The war has already ended, in three different ways. The characters are unknowingly cycling through timelines, each believing theirs is the real one.
+2. Every time a prophecy is spoken aloud, reality rewrites itself slightly to accommodate it, even if it wasn’t true before.
 3. The “present day” is actually a dream being shared by the entire population while their bodies lie in stasis beneath the roots of a dying world-tree.
-4. The villain isn’t trying to conquer the world—they’re trying to prevent it from resetting into a darker timeline where they were the hero.
-5. The hero’s flashbacks are not memories—they’re glimpses of parallel selves, and each choice they make erases another version of their life.
-6. Time flows backward in the underworld. The dead are not gone—they’re waiting in the past for the living to catch up and join them.
+4. The villain isn’t trying to conquer the world, they’re trying to prevent it from resetting into a darker timeline where they were the hero.
+5. The hero’s flashbacks are not memories, they’re glimpses of parallel selves, and each choice they make erases another version of their life.
+6. Time flows backward in the underworld. The dead are not gone, they’re waiting in the past for the living to catch up and join them.
 
 ### 6. Symbolic Reversals
-1. The monstrous Rangda is not the villain—she’s the guardian who contains a far older evil the gods imprisoned in human form.
-2. The sacred Garuda isn’t a symbol of freedom—it’s a celestial jailer, and its wings are chains disguised as feathers.
+1. The monstrous Rangda is not the villain, she’s the guardian who contains a far older evil the gods imprisoned in human form.
+2. The sacred Garuda isn’t a symbol of freedom, it’s a celestial jailer, and its wings are chains disguised as feathers.
 3. The “cursed” island everyone avoids is the only place where free will exists; elsewhere, actions are subtly scripted by divine theater.
-4. The humble rice farmer the hero saves turns out to be the true avatar of chaos—his harvest will end the age of gods and heroes forever.
-5. The weapon forged to kill the demon king can only be wielded by someone who loves him—its edge is made of forgiven betrayal.
-6. The final battle isn’t between good and evil—it’s a ritual performance the gods require to renew the world, and both sides are actors who forgot the script.
+4. The humble rice farmer the hero saves turns out to be the true avatar of chaos, his harvest will end the age of gods and heroes forever.
+5. The weapon forged to kill the demon king can only be wielded by someone who loves him, its edge is made of forgiven betrayal.
+6. The final battle isn’t between good and evil, it’s a ritual performance the gods require to renew the world, and both sides are actors who forgot the script.
 
 ===== Rides =====
 
@@ -417,14 +417,14 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 2. Gajah Mina War Elephants – Towering pachyderms with tusks of blackened bone and armor forged from temple bells, each step shaking the earth like a god’s heartbeat.
 3. Naga-Scale Wyverns – Winged reptilian mounts with scales that drip venomous ichor, their tails ending in spiked whips that can sever magic wards.
 4. Kerbau Ghoul Steeds – Horned, bloated buffalo-beasts with rotting hides and eyes filled with swarming ants; they charge through fire and poison without harm.
-5. Buraq Sky-Horses – Winged equines with eagle heads and feathered limbs, capable of diving at supersonic speeds—used by elite sky-riders to snatch enemies mid-battle.
+5. Buraq Sky-Horses – Winged equines with eagle heads and feathered limbs, capable of diving at supersonic speeds, used by elite sky-riders to snatch enemies mid-battle.
 6. Harimau Raksasa Stalkers – Panther-human hybrids with retractable claws and fur that absorbs light, moving silently through forests as living shadows.
 
 ### 3. Cursed & Animated Vessels
 1. The Bone Jukung – A ghostly outrigger canoe carved from the ribs of drowned kings, steered by whispering spirits; it sails on land when the moon is black.
 2. The Soul-Loom Skiff – A floating vessel woven from threads of stolen memories, propelled by the silent screams of its passengers; the more you remember, the faster it goes.
 3. The Ash-Bark Galleon – A ship built from the petrified bark of a burnt sacred tree, its sails stitched from the skin of fallen warriors; it burns when touched by truth.
-4. The Puppeteer Longboat – A river barge controlled by invisible strings, piloted by a silent figure whose fingers twitch with every maneuver—no one knows who pulls the strings.
+4. The Puppeteer Longboat – A river barge controlled by invisible strings, piloted by a silent figure whose fingers twitch with every maneuver, no one knows who pulls the strings.
 5. The Inkwell Canoe – A small boat made of living parchment, its hull inscribed with forgotten spells; it only moves when its rider writes a confession on its sides.
 6. The Echo-Wraith Skimmer – A glassy, translucent vessel that rides on soundwaves; it becomes invisible when silence falls, but shatters if anyone speaks its true name.
 
@@ -433,7 +433,7 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 2. The Storm-Eel Skimmer – A sleek, serpentine vessel powered by a live storm-eel bound in its hull; it surges forward in lightning bursts, leaving ozone trails in its wake.
 3. The Coral Bloom Barge – A slow-moving, living ship grown from enchanted coral and sea-spirit flesh; it blooms with luminous jellyfish lanterns at dusk.
 4. The Quicksand Barge – A platform of sentient black sand that shifts its shape to avoid obstacles, swallowing anything that steps off its edges without warning.
-5. The Fog-Wraith Skiff – A mist-formed vessel that materializes only in thick highland fog; it carries no crew, only passengers who have lost their way—and never return the same.
+5. The Fog-Wraith Skiff – A mist-formed vessel that materializes only in thick highland fog; it carries no crew, only passengers who have lost their way, and never return the same.
 6. The Ember Barge of Merapi – A floating platform of cooled lava, carried by geothermal vents; its decks glow red-hot, and travelers must wear ash-cloaks to survive the journey.
 
 ### 5. Divine & Arcane Carriages
@@ -450,7 +450,7 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 3. The Crimson Kraken’s Kiss – A pirate ship shaped like a giant octopus, its tentacles used as grappling hooks; its captain is said to have kissed the sea-goddess and been cursed to never leave her embrace.
 4. The Jasmine Wind-Junk – A fragrant vessel scented with eternal jasmine, its hull carved with lovers’ names; it only appears to those who have lost someone and still dream of them.
 5. The Sky-Dock Galleon of the Garuda Corsairs – A colossal, winged warship with sails of living feathers, capable of diving into clouds and emerging in another kingdom’s sky within hours.
-6. The Pearl-Heart Yacht – A luxurious pleasure craft powered by a single, pulsing pearl embedded in its keel; it grants its passengers one perfect memory per night—but steals one in return.
+6. The Pearl-Heart Yacht – A luxurious pleasure craft powered by a single, pulsing pearl embedded in its keel; it grants its passengers one perfect memory per night, but steals one in return.
 
 ===== Folk =====
 
@@ -507,10 +507,10 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 ### 1. Divine Blessings
 1. Blessing of the Golden Rice – Granted by Dewi Sri; ensures bountiful harvests and wards off famine. Recipients glow faintly amber at dawn.
 2. Garuda’s Aegis – Divine protection from the eagle-god; deflects projectiles and nullifies aerial curses for one lunar cycle.
-3. Moonveil Benediction – Dewi Ratih bestows invisibility under moonlight and immunity to love potions—but only if the heart remains pure.
+3. Moonveil Benediction – Dewi Ratih bestows invisibility under moonlight and immunity to love potions, but only if the heart remains pure.
 4. Ancestral Echo – A spirit of a heroic forebear whispers warnings in dreams; grants advantage on death saves once per week.
 5. Volcano’s Favor – Temporary resistance to fire and tremorsense; eyes smolder like embers for 24 hours.
-6. Tide-Singer’s Grace – Safe passage over water, calm seas, and the ability to breathe underwater—revoked if one harms sea life.
+6. Tide-Singer’s Grace – Safe passage over water, calm seas, and the ability to breathe underwater, revoked if one harms sea life.
 
 ### 2. Dark Curses
 1. Rangda’s Widow’s Wail – Victim’s voice becomes a weapon of despair; every spoken word causes listeners to weep uncontrollably for an hour.
@@ -518,21 +518,21 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 3. Blood-Kris Hex – Any blade drawn in anger against kin will turn on its wielder; wounds fester with spectral thorns.
 4. Shadow-Puppeteer’s Strings – Victim’s limbs twitch involuntarily at dusk, mimicking wayang puppets; loses control for 10 minutes daily.
 5. Drought-Bound – Cursed land withers; crops fail, wells dry, and no rain falls within a mile of the afflicted until a sacred apology is made.
-6. Leák’s Hunger – Must consume raw jungle herbs or raw flesh nightly—or transform into a ravenous beast at moonrise.
+6. Leák’s Hunger – Must consume raw jungle herbs or raw flesh nightly, or transform into a ravenous beast at moonrise.
 
 ### 3. Battle & Combat Spells
 1. Barong’s Roar – Channel the lion-spirit’s fury to unleash a sonic blast that staggers demons and shatters weak enchantments.
 2. Monsoon Blade – Infuse a weapon with storm magic; each strike calls down a micro-thunderclap and leaves trails of rain.
 3. Dance of the Fire Serpent – Whirling martial incantation that wreathes the caster in protective flames and blinds foes with ember-trails.
 4. Kraken’s Grasp – Summon spectral tentacles from any water source to entangle and drown enemies within 30 feet.
-5. Wayang Illusion Barrage – Project six shadow-puppet warriors that mimic your attacks for one round—confusing and flanking foes.
+5. Wayang Illusion Barrage – Project six shadow-puppet warriors that mimic your attacks for one round, confusing and flanking foes.
 6. Volcanic Surge – Slam the ground to erupt molten rock in a cone; ignites armor and leaves terrain impassable for minutes.
 
 ### 4. Enchanted Artifacts
 1. Kris of Celestial Balance – A wavy dagger that glows when lies are spoken nearby; can sever spiritual bonds or geasa.
 2. Moon Orchid Lantern – Captures lost souls in its petals; releases them as allies for one night or reveals hidden truths when lit.
 3. Gamelan of the Ancestors – A bronze percussion set; when played, summons spectral warriors or calms raging nature spirits.
-4. Crown of the Naga King – Wearer commands serpents and breathes underwater—but slowly grows scales and loses human speech.
+4. Crown of the Naga King – Wearer commands serpents and breathes underwater, but slowly grows scales and loses human speech.
 5. Batik Map of Shifting Isles – A living cloth that charts uncharted islands and hidden spirit gates; rewrites itself with each dawn.
 6. Drumskin of Thunder – When beaten, calls lightning or summons monsoons; stolen from a storm jinn and bound in human hide.
 
@@ -540,13 +540,13 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 1. Canang Sari Circle – Offerings of flowers, rice, and incense create a sanctified zone that repels minor demons for 12 hours.
 2. Shadow-Binding Rite – Trap a spirit in a leather puppet during a lunar eclipse; use it as a familiar or extract secrets.
 3. Rice-Thread Ward – Weave blessed grains into a net that detects lies or traps ill intentions as tangled knots.
-4. Spirit Boat Ceremony – Launch a miniature vessel laden with candles to guide lost souls to the afterlife—or curse an enemy by naming them aboard.
+4. Spirit Boat Ceremony – Launch a miniature vessel laden with candles to guide lost souls to the afterlife, or curse an enemy by naming them aboard.
 5. Volcanic Ash Sigil – Paint protective runes with cooled ash; renders a building immune to fire and earthquake for a season.
 6. Dance of the Twin Masks – Perform Barong and Rangda’s sacred duel to purify a corrupted place; success banishes evil, failure unleashes chaos.
 
 ### 6. Geasa & Oaths
 1. Oath of the Silent Kraton – Sworn to never reveal court secrets; tongue turns to stone if broken.
-2. Geas of the Drowned – Must return any salvaged treasure from sunken cities—or drown in freshwater within a week.
+2. Geas of the Drowned – Must return any salvaged treasure from sunken cities, or drown in freshwater within a week.
 3. Pilgrim’s Vow – Walk barefoot to seven sacred volcanoes; if interrupted, all magic fails until completed.
 4. Blood-Oath to the Asura – Serve a fallen celestial for one year; gain immense strength but lose one memory per month.
 5. Weaver’s Pledge – Finish a batik tapestry depicting your destiny; if the pattern is altered, fate unravels violently.
@@ -568,31 +568,31 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 3. Ceremonial Masks of Dried Monkey Skin – Worn by wayang puppeteers; they weep real tears when the wearer lies, staining the wearer’s collar with salt.
 4. Veils of the Moonlit Princesses – Translucent silk spun from lunar mist; they cling like liquid silver and reveal the true form of anyone who gazes upon them for more than three heartbeats.
 5. Boots of Tidal Kelp and Shark Teeth – Worn by pirates; they leave no footprints on sand but echo with the sound of distant waves wherever they walk.
-6. Corsets Laced with Bone-Chant Strings – Worn by necromancers; each lace is a strand of a dead ancestor’s hair, whispering advice—or warnings—when pressed against the skin.
+6. Corsets Laced with Bone-Chant Strings – Worn by necromancers; each lace is a strand of a dead ancestor’s hair, whispering advice, or warnings, when pressed against the skin.
 
 ### 3. Smells, Sounds & Sensory Details
 1. The Scent of Burning Sandalwood and Ashen Tears – Permeates royal funerals; the smoke curls into the shapes of ancestral faces before vanishing.
 2. The Hum of the Gamelan in the Dark – Not played by hands, but by wind through hollow bamboo pipes embedded in temple walls; it plays only the melody of whoever is most afraid.
 3. The Rustle of Living Batik – When a curse is near, the patterns on silk writhe like snakes, and the fabric emits a low, mournful chime.
 4. The Whisper of the Orang Bunian – A sound like rustling leaves and children giggling… just behind you. Always just out of sight.
-5. The Taste of Storm-Infused Rain – During a celestial event, raindrops fall metallic on the tongue—some say it’s the tears of the sky gods.
+5. The Taste of Storm-Infused Rain – During a celestial event, raindrops fall metallic on the tongue, some say it’s the tears of the sky gods.
 6. The Echo of a Dying Kraken’s Song – If you stand near the sea at midnight after a great battle, you hear a deep, mournful chorus… and if you listen too long, your dreams become saltwater.
 
 ### 4. Materials & Natural Elements
 1. Dragon’s Breath Resin – Sticky, amber-gold sap exuded by naga trees; hardens into glass that traps memories. Used in spell vials and love charms.
 2. Ley-Line Quartz – Crystals that glow blue when near ancient spirit paths; used in wizard staves, but they bleed when touched by a liar.
 3. Jade-Weave Silk – Thread spun from the cocoons of celestial moths; woven into garments that never tear, but slowly absorb the wearer’s emotions.
-4. Bone-Flute Reed – Harvested from the ribs of fallen titans; when played, it summons echoes of the dead—not ghosts, but impressions of their final thoughts.
+4. Bone-Flute Reed – Harvested from the ribs of fallen titans; when played, it summons echoes of the dead, not ghosts, but impressions of their final thoughts.
 5. Lava-Glass – Obsidian cooled in sacred fire; used for mirrors that show not your reflection, but your soul’s most feared version of yourself.
 6. Pollen of the Dream Orchid – Golden dust that, when inhaled, lets you walk in another’s dream… but you must leave something of yourself behind to return.
 
 ### 5. Ritual & Ceremonial Aesthetics
 1. Offerings on Floating Lanterns – Tiny boats made of banana leaves, filled with jasmine, rice, and a single lock of hair; set adrift at dusk to appease spirits.
-2. Dance of the Twin Masks – Performers wear Barong (golden lion) and Rangda (crimson hag) masks, dancing in perfect, terrifying synchronicity—until one breaks rhythm.
-3. Blood-Calligraphy – Spells written in ink mixed with the caster’s blood; the script glows red and curls like smoke until the magic is fulfilled—or backfires.
+2. Dance of the Twin Masks – Performers wear Barong (golden lion) and Rangda (crimson hag) masks, dancing in perfect, terrifying synchronicity, until one breaks rhythm.
+3. Blood-Calligraphy – Spells written in ink mixed with the caster’s blood; the script glows red and curls like smoke until the magic is fulfilled, or backfires.
 4. Candle-Lit Processions of the Silent – Priests march barefoot, mouths sewn shut with silver thread, carrying jars filled with captured whispers from the wind.
 5. The Feast of Forgotten Names – A banquet where guests eat only dishes named after dead loved ones; the food tastes like memory, and those who weep are blessed.
-6. The Unbinding Ceremony – A ritual where a person’s fate is written on a silk scroll, then burned—but the ashes are collected and buried under a banyan tree. If the tree blooms, the curse is lifted.
+6. The Unbinding Ceremony – A ritual where a person’s fate is written on a silk scroll, then burned, but the ashes are collected and buried under a banyan tree. If the tree blooms, the curse is lifted.
 
 ### 6. Romantic & Melancholic Details
 1. Love Letters Written in Firefly Ink – The glow fades with time; if the light dims too fast, the love is fading.
@@ -600,7 +600,7 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 3. The Last Dance Before the Storm – Lovers waltz on a cliff’s edge as the sky darkens; if they don’t part before the first thunderclap, their souls are bound forever.
 4. A Scar That Glows When You Think of Them – A wound from a cursed blade, now a permanent mark that pulses with warmth near the beloved’s presence.
 5. A Mirror That Shows Your Lover as They Were on the Day You Met – But only when you’re alone… and only if you haven’t lied to them since.
-6. A Song Sung Only in the Rain – Composed by a drowned sorceress; if two people sing it together under a downpour, their voices become one—and they can never be apart again.
+6. A Song Sung Only in the Rain – Composed by a drowned sorceress; if two people sing it together under a downpour, their voices become one, and they can never be apart again.
 
 ===== Plot =====
 
@@ -621,7 +621,7 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 6. [PIRATE CAPTAIN] steals the [GONG OF SHATTERED TIDES] from a [DROWNED TEMPLE], cursing their crew to [WALK AS DRY BONES AT DAWN].
 
 ### 3. Trials of Shadow and Flame
-1. [HERO] must dance the [FIRE SERPENT RITE] in [VOLCANIC CAVE] to prove worthiness—failure means [SOUL BURNED TO ASH].
+1. [HERO] must dance the [FIRE SERPENT RITE] in [VOLCANIC CAVE] to prove worthiness, failure means [SOUL BURNED TO ASH].
 2. [ALLY] is revealed to be a [PONTIANAK IN DISGUISE], who lures [HERO] into a [BAMBOO MAZE] to steal their [MOON-VEIL BLESSING].
 3. [PRINCESS] survives the [WHISPERING JUNGLE] by answering riddles posed by [ORANG BUNIAN], winning a [MAP TO HEAVEN’S GATE].
 4. [DUELIST] fights [BARONG KNIGHT] atop a [FLOATING JADE PALACE], seeking [FORGIVENESS FOR PAST TREASON].
@@ -632,7 +632,7 @@ Indonesia mythology renamed and translated into western fantasy tropes, with God
 1. [TRUSTED ALLY] reveals they are [CHILD OF ASURA], and steals the [KRIS OF CELESTIAL BALANCE] to [OPEN DOOR TO UNDERWORLD].
 2. [LOVER] sacrifices [HERO] in a [RITUAL TO CALM THE STORMS], believing it [NECESSARY FOR NATION’S SURVIVAL].
 3. [ROYAL VIZIER] poisons the [GOLDEN RICE], framing [HERO] as a [CURSE-BRINGER] to seize the [THRONE OF DRAGON BLOOD].
-4. [MENTOR DUKUN] admits they [CURSED HERO AS A CHILD] to protect them—but now the [CURSE IS AWAKENING].
+4. [MENTOR DUKUN] admits they [CURSED HERO AS A CHILD] to protect them, but now the [CURSE IS AWAKENING].
 5. [GARUDA PALADIN] abandons their oath, joining [RANGDA’S COURT] after learning [GODS BETRAYED MORTALS LONG AGO].
 6. [SHADOW PRINCE] uses [HERO’S TRUE NAME] (learned from the [BATIK SCARF]) to bind their soul to a [SPIRIT ANCHOR].
 

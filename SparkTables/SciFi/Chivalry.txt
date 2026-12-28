@@ -128,7 +128,7 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 2. Forge a New Knightly Order – Gather warriors under your banner to reshape the galaxy
 3. Master the Forbidden Sword Art – Learn a legendary (and deadly) combat technique
 4. Awaken the Sleeping War-God – Unleash an ancient power to turn the tide of battle
-5. Control the Black Hole Fortress – Command the ultimate weapon—if you can tame it
+5. Control the Black Hole Fortress – Command the ultimate weapon, if you can tame it
 6. Become the Ultimate Champion – Defeat all rivals in the Grand Celestial Tournament
 
 ### 4. Redemption & Atonement
@@ -169,7 +169,7 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 1. The Astral Grail – A goblet that grants visions of the future or doom to those who drink from it
 2. Crown of the Lost King – A psychic circlet that forces the wearer to relive a dead monarch’s memories
 3. The Black Rose Mirror – A handheld looking glass that shows the true form of anyone reflected in it
-4. Phoenix Gauntlet – A glove that can resurrect the wearer once—but leaves them forever changed
+4. Phoenix Gauntlet – A glove that can resurrect the wearer once, but leaves them forever changed
 5. The Celestial Scroll – A star map that reveals hidden wormholes and lost worlds
 6. The Oathstone – A blood-red gem that binds sworn promises with lethal consequences for oathbreakers
 
@@ -179,7 +179,7 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 3. Heraldic Holograph – A wrist projector that displays a knight’s crest and challenges foes to duels
 4. Starlight Spurs – Magnetic boots that allow graceful movement in zero gravity
 5. The Healing Chalice – A small cup that synthesizes potent (but addictive) restorative elixirs
-6. Tourney Token – A coin that, when flipped, always lands in favor of its owner—until fate intervenes
+6. Tourney Token – A coin that, when flipped, always lands in favor of its owner, until fate intervenes
 
 ### 4. Ships & Cosmic Steeds
 1. The Round Table (Flagship) – A massive, circular dreadnought that serves as a mobile knightly citadel
@@ -201,8 +201,8 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 1. The Last Stellar Rose – A flower that blooms once every millennium and grants a single wish
 2. The God-King’s Sigil – A broken amulet that, when reassembled, unlocks a dormant war fleet
 3. The Knight’s Contract – A scroll signed in blood that binds signees to a doomed quest
-4. The Oracle’s Skull – A severed head that whispers prophecies—but only in riddles
-5. The Forgeheart Core – An ancient power source that could restore a dead star—or ignite a supernova
+4. The Oracle’s Skull – A severed head that whispers prophecies, but only in riddles
+5. The Forgeheart Core – An ancient power source that could restore a dead star, or ignite a supernova
 6. The Love Letter Bomb – A sealed missive that explodes with the force of a dying star when opened
 
 ===== Places =====
@@ -219,7 +219,7 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 1. The Grail Nebula – A glowing stellar nursery where the Astral Grail is said to reside
 2. The Witch-Queen’s Bower – A biodome filled with poisonous gardens and cryogenic suitors
 3. The Oracle’s Comet – A wandering iceball that speaks in the voices of the dead when it nears a star
-4. The Bridge of Sighs – A spaceborne causeway where lovers meet in secret—or vanish forever
+4. The Bridge of Sighs – A spaceborne causeway where lovers meet in secret, or vanish forever
 5. The Black Chapel – A derelict cathedral-ship where dark oaths are sworn and heretics are burned
 6. The Faerie Ring – A cluster of seven moons where time flows differently, and reality bends
 
@@ -236,8 +236,8 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 2. The Rust Crown – A hollowed-out megastructure where pirates auction stolen noble relics
 3. The Hedge-Knight’s Tavern – A pressurized saloon in an asteroid, where disgraced warriors drown their sorrows
 4. The Ghost Port – A space station that only appears on sensors once every seven years
-5. The Black Market Nebula – A glowing cloud where contraband—from weapons to souls—is traded
-6. The Hermit’s Cave – A sentient, biomechanical asteroid that offers shelter—for a price
+5. The Black Market Nebula – A glowing cloud where contraband, from weapons to souls, is traded
+6. The Hermit’s Cave – A sentient, biomechanical asteroid that offers shelter, for a price
 
 ### 5. Cosmic Wonders & Divine Realms
 1. The Eternal Tournament – A pocket dimension where legendary knights spar for eternity
@@ -444,7 +444,7 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 2. The Black Paladin – A corrupted knight’s dreadnought, armed with forbidden weaponry
 3. The Dullahan’s Ride – A headless pilot’s ship, appearing only before a great knight’s death
 4. The Green Knight’s Challenge – A regenerative warship that always returns after defeat
-5. The Witch’s Bargain – A sentient ship that grants power—for a terrible price
+5. The Witch’s Bargain – A sentient ship that grants power, for a terrible price
 6. The Doomed Lover’s Skiff – A drifting ghost ship, forever replaying its final tragic battle
 
 ### 6. Tournament & Grand Melee Vessels
@@ -579,7 +579,7 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 3. The Whispering Helm – Some helmets contain the faint voices of past wearers, offering advice – or madness
 4. The Ever-Burning Candle – A zero-G flame in chapels, said to be lit from the fires of Camelot
 5. Fae-Mirrors – Reflective surfaces that sometimes show not the viewer, but their possible futures
-6. The Green Knight’s Blood – If spilled, it’s not red—it’s chlorophyll-green, and it regrows like vines
+6. The Green Knight’s Blood – If spilled, it’s not red, it’s chlorophyll-green, and it regrows like vines
 
 ### 4. Sounds & Music
 1. Choir of the Void – A haunting, wordless hymn that plays over comms near holy sites
@@ -599,11 +599,11 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 
 ### 6. Food & Drink
 1. Mead of the Solar Winds – A bubbling, golden drink that glows faintly when poured
-2. Dragonfruit – A rare, spiked melon that bursts with fire-resistant gel—said to be a drake’s last gift
+2. Dragonfruit – A rare, spiked melon that bursts with fire-resistant gel, said to be a drake’s last gift
 3. The Everlasting Feast – A holographic banquet where the food is real, but the table is an illusion
 4. Knight’s Fast – Nutrient paste shaped like medieval delicacies, for long quests
 5. The Black Banquet – A tradition where traitors are served empty plates before exile
-6. Grail-Wine – A liquid so pure it’s said to heal—but only if the drinker is worthy
+6. Grail-Wine – A liquid so pure it’s said to heal, but only if the drinker is worthy
 
 ===== Plot =====
 
@@ -621,7 +621,7 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 3. [HERO] must answer the [RIDDLES OF THE SIREN OF THE ASTEROID BELT] to gain passage
 4. [TOURNAMENT OF THE FIVE WORLDS] pits [KNIGHTS] against [ROBOT LANCERS/ALIEN CHAMPIONS]
 5. [KNIGHT] encounters a [WILD MAN OF THE VOID], who teaches them the [LAWS OF THE COSMOS]
-6. [BETRAYAL]—[TRUSTED SQUIRE] is revealed as the [SECRET HEIR OF THE USURPER KING]
+6. [BETRAYAL], [TRUSTED SQUIRE] is revealed as the [SECRET HEIR OF THE USURPER KING]
 
 ### 3. THE ENCHANTMENTS OF LOVE & WAR
 1. [FAERIE QUEEN OF THE PLEIADES] tests the [KNIGHT’S VIRTUE] with [ILLUSIONS OF TEMPTATION]
@@ -648,9 +648,9 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 6. [HERO] leads the [LAST FREE STARSHIPS] in a [CHARGE AGAINST THE DARK FLEET]
 
 ### 6. THE FINAL REVELATION & RETURN
-1. [GRAIL] is revealed to be a [SYMBOL], not an object—the true quest was [SELF-DISCOVERY]
+1. [GRAIL] is revealed to be a [SYMBOL], not an object, the true quest was [SELF-DISCOVERY]
 2. [KNIGHT] defeats the [USURPER KING] in [SINGLE COMBAT], but [SPARES THEIR LIFE]
 3. [STAR-CROSSED LOVERS] are reunited, but one must [RETURN TO THE FAERIE REALM]
-4. [CORONATION]—the [RIGHTFUL RULER] is crowned under the [LIGHT OF A REBORN SUN]
+4. [CORONATION], the [RIGHTFUL RULER] is crowned under the [LIGHT OF A REBORN SUN]
 5. [DYING KING] passes the [THRONE] to the [KNIGHT], who weeps at the [COST OF VICTORY]
-6. [TWIST]—the [QUEST] was a [TEST] by the [COSMIC POWERS], and the [REALM] was [EARTH ALL ALONG]
+6. [TWIST], the [QUEST] was a [TEST] by the [COSMIC POWERS], and the [REALM] was [EARTH ALL ALONG]

@@ -275,7 +275,7 @@ Mobsters, The God Father, Meyer Lansky's Murder Inc, Good fellas, The Real Ameri
 2. The Judge with a Scalpel – Fixes cases… and removes problems surgically
 3. The Narcotics Agent (Actually a Cartel Plant) – Wears a badge but takes orders from them
 4. The Prison Guard Syndicate – Sell inmate lives for favors
-5. The Forensic Cleaner – Makes police evidence vanish—for a price
+5. The Forensic Cleaner – Makes police evidence vanish, for a price
 6. The Mayor’s Chaperone – Always beside him, always armed, never speaks
 
 ### 4. Monsters in Human Skin
@@ -373,7 +373,7 @@ Mobsters, The God Father, Meyer Lansky's Murder Inc, Good fellas, The Real Ameri
 ### 3. Power Shifts & Coups
 1. The Don’s Stroke Was Faked – He’s testing loyalty, and you just failed
 2. The Will Names an Unexpected Heir – The fortune goes to the disgraced daughter no one respects
-3. The Rival Boss Offers a Merger – It’s not surrender—it’s a hostile takeover
+3. The Rival Boss Offers a Merger – It’s not surrender, it’s a hostile takeover
 4. The Street Crew Revolts – The soldiers refuse orders and name their own boss
 5. The Casino Wins Are Rigged… Against You – The house always wins, but now it’s their house
 6. The War was a Misdirection – While you fought, someone stole your empire
@@ -397,7 +397,7 @@ Mobsters, The God Father, Meyer Lansky's Murder Inc, Good fellas, The Real Ameri
 ### 6. Existential Terrors
 1. The Don’s Ghost is Giving Orders – Either he’s not dead, or someone’s playing a long game
 2. The Family Priest is the Real Boss – Every confession was intelligence gathering
-3. You’re the Last One Alive – The massacre wasn’t random—you were spared
+3. You’re the Last One Alive – The massacre wasn’t random, you were spared
 4. The Child Knows Everything – Your kid witnessed the murder and wrote about it in school
 5. The Cop is Your Biological Father – And he’s the one who put you in the life
 6. The War was Over Nothing – The feud started because of a mistaken deli order in 1973
@@ -634,7 +634,7 @@ Mobsters, The God Father, Meyer Lansky's Murder Inc, Good fellas, The Real Ameri
 3. [AMBUSH] at [WAREHOUSE] leaves [RIGHT-HAND MAN] bleeding out, clutching [FAMILY PHOTO]
 4. [RIVAL FAMILY] frames [HERO] for [MURDER OF INNOCENT], turning [PUBLIC OPINION]
 5. [MISTRESS] steals [BLACK BOOK], selling it to [HIGHEST BIDDER]
-6. [FAKE FUNERAL] is a trap—[TRAITOR] is executed via [CEMENT SHOES]
+6. [FAKE FUNERAL] is a trap, [TRAITOR] is executed via [CEMENT SHOES]
 
 ### 5. The Fall
 1. [DON] is arrested in [SPECTACULAR RAID], dropping [SIGNET RING] in surrender

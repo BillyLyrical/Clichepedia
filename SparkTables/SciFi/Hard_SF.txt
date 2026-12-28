@@ -519,7 +519,7 @@ https:en.wikipedia.org/wiki/Hard_science_fiction
 1. The Citadel – A heavily armored station at a Lagrange point, home to system defense fleets and paranoid admirals
 2. Crossroads Station – A spinning torus where three major trade routes intersect; neutral ground for mercenaries, spies, and diplomats
 3. Ironhold – A fortress carved into an asteroid, bristling with railgun turrets and propaganda broadcasts
-4. The Watchtower – A sensor array station on the edge of known space, always scanning for threats—real or imagined
+4. The Watchtower – A sensor array station on the edge of known space, always scanning for threats, real or imagined
 5. The Dry Dock – A massive shipyard where vessels are built and scrapped in equal measure; a union-run hell of sparks and radiation
 6. The Boneyard – A graveyard of decommissioned warships, some stripped for parts, others hiding fugitives
 
@@ -534,7 +534,7 @@ https:en.wikipedia.org/wiki/Hard_science_fiction
 ### 4. Cosmic Phenomena
 1. The Maw – A neutron star with a debris disk of pulverized planets; navigation near it requires perfect precision
 2. The Vein Nebula – A filamentary cloud rich in rare isotopes, but its dust storms scramble sensors and comms
-3. The Silent Storm – A region of space where solar winds are eerily calm—until they suddenly aren’t, shredding ships without warning
+3. The Silent Storm – A region of space where solar winds are eerily calm, until they suddenly aren’t, shredding ships without warning
 4. The Eventide Rift – A gravitational anomaly where time dilation makes hours feel like minutes – or vice versa
 5. The Glass Fields – A belt of crystalline asteroids that reflect radar in deceptive ways, creating phantom signals
 6. The Howling Dark – A nebula where charged particles resonate like ghostly voices over comm channels
@@ -542,9 +542,9 @@ https:en.wikipedia.org/wiki/Hard_science_fiction
 ### 5. Corporate & Industrial Zones
 1. Venture Prime – A company-owned planet where workers live in corporate arcologies and owe their souls to the company store
 2. The Grinder – An automated mining station where drones chew asteroids into feedstock, overseen by a skeleton crew of expendable technicians
-3. The Golden Cage – A luxury resort for the ultra-wealthy, orbiting a pristine gas giant—while indentured staff live in cramped service decks below
+3. The Golden Cage – A luxury resort for the ultra-wealthy, orbiting a pristine gas giant, while indentured staff live in cramped service decks below
 4. The Spindle – A zero-G factory station where gene-modded laborers assemble high-tech components in silence
-5. The Black Market – A disguised station hidden in a debris field, where anything can be bought—for a price
+5. The Black Market – A disguised station hidden in a debris field, where anything can be bought, for a price
 6. The Profit Tomb – A failed corporate colony, now a cautionary tale of greed and mismanagement
 
 ### 6. Mysteries & Anomalies
@@ -553,7 +553,7 @@ https:en.wikipedia.org/wiki/Hard_science_fiction
 3. The Dyson Swarm – A partially completed megastructure of solar collectors, abandoned by its builders millennia ago
 4. The Ghost Signal – A repeating transmission from a dead system, containing encrypted data no one can crack
 5. The Frozen Fleet – A squadron of ancient warships adrift in deep space, perfectly preserved but devoid of crew
-6. The Oracle’s Well – A black hole with an inexplicable pattern of radiation bursts—some believe it’s a message
+6. The Oracle’s Well – A black hole with an inexplicable pattern of radiation bursts, some believe it’s a message
 
 ===== Vibes =====
 
@@ -583,11 +583,11 @@ https:en.wikipedia.org/wiki/Hard_science_fiction
 
 ### 4. Materials: The Stuff of the Future
 1. Scrap Alloys – Ships and tools are made from salvaged composites, never uniform, always stress-fractured
-2. Bio-Plastic – Grown from engineered bacteria, cheap and biodegradable—but stinks like rotting fruit during manufacturing
+2. Bio-Plastic – Grown from engineered bacteria, cheap and biodegradable, but stinks like rotting fruit during manufacturing
 3. Ceramic Weave – Heat-resistant suits layered with fragile tiles that crack under stress, leaving wearers sweating in patchwork protection
 4. Smart Glass – Electrochromic windows that tint against radiation, but flicker and fail during solar storms
 5. Recycled Bone – On resource-starved colonies, 3D printers use calcium extracted from cemetery remains for construction
-6. Nano-Paint – Self-healing hull coating that bleeds silvery liquid to seal micrometeorite holes—toxic to touch until cured
+6. Nano-Paint – Self-healing hull coating that bleeds silvery liquid to seal micrometeorite holes, toxic to touch until cured
 
 ### 5. Aesthetic: UI & Tech Design
 1. Chunky Keypads – Dust-proof, glove-friendly buttons, not touchscreens; input errors can mean death
@@ -600,7 +600,7 @@ https:en.wikipedia.org/wiki/Hard_science_fiction
 ### 6. Soundscapes & Background Noise
 1. The Hum of Reactors – A subsonic vibration in every station deck, felt in the teeth more than heard
 2. Air Vents Coughing – Life support systems that rattle like dying beasts, spewing condensation onto the floor
-3. EVA Suit Groans – The creak of joints under pressure, the hiss of oxygen—too loud in your own helmet
+3. EVA Suit Groans – The creak of joints under pressure, the hiss of oxygen, too loud in your own helmet
 4. The Morse of Damage – Distant, irregular pings of debris against hulls, each one a potential breach
 5. Lonely Comm Chatter – Half-heard transmissions from far-off ships, dissolving into static mid-sentence
 6. The Void’s Silence – The moment after explosive decompression, when sound ceases to exist
@@ -616,41 +616,41 @@ https:en.wikipedia.org/wiki/Hard_science_fiction
 6. [WHISTLEBLOWER] leaks [CORPORATE SECRET] proving [ILLEGAL EXPERIMENT] on [POPULATION]
 
 ### 2. THE INVESTIGATION / GATHERING RESOURCES
-1. [CREW] is assembled—[PILOT], [ENGINEER], [SCIENTIST], [SOLDIER]—each with [SKEPTICISM/SECRETS]
+1. [CREW] is assembled, [PILOT], [ENGINEER], [SCIENTIST], [SOLDIER], each with [SKEPTICISM/SECRETS]
 2. [PROTAGONIST] must negotiate with [RIVAL FACTIONS] for [SHIP/SUPPLIES/DATA] before [WINDOW CLOSES]
 3. [EXPEDITION] is launched to [LOCATION], but [POLITICS/TECH FAILURE] complicates the mission
 4. [AI/COMPUTER MODEL] predicts [CATASTROPHE], but authorities dismiss it as [ALARMIST/ERROR]
-5. [CREW] discovers [SABOTAGE]—someone doesn’t want them [LEARNING THE TRUTH]
-6. [LAW OF PHYSICS] becomes major obstacle—e.g., [RELATIVISTIC TIME DILATION], [HEAT DISSIPATION]
+5. [CREW] discovers [SABOTAGE], someone doesn’t want them [LEARNING THE TRUTH]
+6. [LAW OF PHYSICS] becomes major obstacle, e.g., [RELATIVISTIC TIME DILATION], [HEAT DISSIPATION]
 
 ### 3. THE CRISIS / FIRST MAJOR FAILURE
 1. [SHIP/STATION] suffers [CRITICAL SYSTEMS FAILURE] due to [HUMAN ERROR/TECH LIMITATION]
-2. [FIRST CONTACT] goes wrong—[ALIEN SIGNAL/ARTIFACT] is [INCOMPREHENSIBLE/DEADLY]
+2. [FIRST CONTACT] goes wrong, [ALIEN SIGNAL/ARTIFACT] is [INCOMPREHENSIBLE/DEADLY]
 3. [POLITICAL BETRAYAL] strands crew in [HOSTILE TERRITORY] with [NO SUPPORT]
 4. [CREW MEMBER] is [INJURED/INFECTED], forcing [ETHICAL MEDICAL DECISION] with [NO GOOD OUTCOME]
-5. [RESOURCE SHORTAGE] leads to [MUTINY/RIOT]—who gets [LAST OXYGEN/FOOD]?
+5. [RESOURCE SHORTAGE] leads to [MUTINY/RIOT], who gets [LAST OXYGEN/FOOD]?
 6. [OBSERVATIONAL DATA] contradicts [ESTABLISHED SCIENCE], forcing [PARADIGM SHIFT]
 
 ### 4. THE HARD CHOICE / MORAL TEST
-1. [PROTAGONIST] must [SACRIFICE ONE TO SAVE MANY]—but who?
+1. [PROTAGONIST] must [SACRIFICE ONE TO SAVE MANY], but who?
 2. [CREW] debates whether to [DESTROY ARTIFACT] or [RISK USING IT], knowing [CATASTROPHIC POTENTIAL]
 3. [WHISTLEBLOWER] faces [EXILE/EXECUTION] unless they [RECANT/BETRAY PRINCIPLES]
-4. [AI RIGHTS] become central—is it [ETHICAL TO SHUT IT DOWN] if it’s [SENTIENT]?
+4. [AI RIGHTS] become central, is it [ETHICAL TO SHUT IT DOWN] if it’s [SENTIENT]?
 5. [COLONY] must decide: [FIGHT FOR INDEPENDENCE] or [SURRENDER TO TYRANNY] for survival
-6. [DISCOVERY] could [REVOLUTIONIZE SCIENCE] but also [ARM DICTATORS]—do they [PUBLISH/DESTROY]?
+6. [DISCOVERY] could [REVOLUTIONIZE SCIENCE] but also [ARM DICTATORS], do they [PUBLISH/DESTROY]?
 
 ### 5. THE BREAKTHROUGH / FINAL CONFRONTATION
 1. [PROTAGONIST] solves [SCIENTIFIC PUZZLE] just in time to [AVOID DISASTER]
 2. [POLITICAL ALLIANCE] is forged under [EXTREME PRESSURE], but [TRUST IS FRAGILE]
 3. [TECHNOLOGY] is jury-rigged into [LAST-HOPE SOLUTION], despite [HIGH RISK OF FAILURE]
 4. [CREW] stages [DESPERATE MUTINY] against [AUTHORITY FIGURE] to [PREVENT ATROCITY]
-5. [ALIEN/ARTIFACT] is finally [UNDERSTOOD]—but the [TRUTH IS TERRIFYING]
+5. [ALIEN/ARTIFACT] is finally [UNDERSTOOD], but the [TRUTH IS TERRIFYING]
 6. [WAR] breaks out, forcing [PROTAGONIST] to [CHOOSE SIDES] or [FIND A THIRD WAY]
 
 ### 6. THE AFTERMATH / NEW REALITY
-1. [CREW] survives, but [MISSION FAILED]—now they must [LIVE WITH CONSEQUENCES]
+1. [CREW] survives, but [MISSION FAILED], now they must [LIVE WITH CONSEQUENCES]
 2. [DISCOVERY] changes [HUMANITY’S FUTURE], but at [GREAT PERSONAL COST]
 3. [POLITICAL ORDER] collapses, leading to [NEW ERA OF CHAOS/OPPORTUNITY]
 4. [TECHNOLOGY] is [RELEASED/BANNED], altering [SOCIETY FOREVER]
 5. [PROTAGONIST] is [EXILED/CELEBRATED], but their [ACTIONS HAUNT THEM]
-6. [MYSTERY REMAINS]—the [FINAL ANSWER] is still [OUT THERE, UNKNOWABLE]
+6. [MYSTERY REMAINS], the [FINAL ANSWER] is still [OUT THERE, UNKNOWABLE]

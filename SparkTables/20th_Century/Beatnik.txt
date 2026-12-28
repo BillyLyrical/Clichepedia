@@ -59,7 +59,7 @@ Beatniks, On the Road, Howl, The books of Jack Kerouac, Howl by Allen Ginsberg, 
 1. The Co-Author You Hate – Wrote a masterpiece together, now you can’t stand each other
 2. The Stolen Muse – They inspired your best work… then left you for a banker
 3. The Jazz Duelist – A fellow musician you constantly try (and fail) to outplay
-4. The Critic Who Gets You – The only one who understands your art—and eviscerates it
+4. The Critic Who Gets You – The only one who understands your art, and eviscerates it
 5. The Ghostwriter’s Ghost – You stole their words; now they haunt your readings
 6. The One Who Made It Big – Sold out, became famous, and won’t return your letters
 
@@ -69,7 +69,7 @@ Beatniks, On the Road, Howl, The books of Jack Kerouac, Howl by Allen Ginsberg, 
 3. The Runaway You Abandoned – Left them at a bus station; you still wonder if they’re alive
 4. The Gas Station Prophet – A stranger who told your future over bad coffee
 5. The Cop Who Lets You Go – Arrests you just to warn you about the next town
-6. The Ghost of Route 66 – A fellow traveler who died on the road—or did they?
+6. The Ghost of Route 66 – A fellow traveler who died on the road, or did they?
 
 ### 3. Love & Ruin
 1. The Ex Who Stole Your Manuscript – Took your novel and burned it in a drunken rage
@@ -132,10 +132,10 @@ Beatniks, On the Road, Howl, The books of Jack Kerouac, Howl by Allen Ginsberg, 
 ### 4. Folk & Blues Quests
 1. Find the Lost Dylan Lyric – The one he wrote but never sang
 2. Play a Gig at the Crossroads – Even if the only audience is the Devil
-3. Record an Album in One Take – No overdubs, no edits—just raw truth
+3. Record an Album in One Take – No overdubs, no edits, just raw truth
 4. Learn the Banjo from a Ghost – They’ll teach you, but the price is your shadow
 5. Write a Song That Breaks a Curse – If you can just find the right chords…
-6. Die Like a Blues Legend – Stabbed, poisoned, or vanished—just make it poetic
+6. Die Like a Blues Legend – Stabbed, poisoned, or vanished, just make it poetic
 
 ### 5. Personal Redemptions
 1. Apologize to Everyone You Wronged – Or just send them a drunk postcard
@@ -292,7 +292,7 @@ Beatniks, On the Road, Howl, The books of Jack Kerouac, Howl by Allen Ginsberg, 
 2. Private Detective (paid to dig up dirt)
 3. Off-Duty Prison Guard (moonlights as a leg-breaker)
 4. Strikebreaker (fists like anvils, no conscience)
-5. Motel Arsonist (burns evidence—and you)
+5. Motel Arsonist (burns evidence, and you)
 6. Repo Man with a Shotgun (takes more than your guitar)
 
 ### 6. Lone Wolves & Wild Cards
@@ -300,7 +300,7 @@ Beatniks, On the Road, Howl, The books of Jack Kerouac, Howl by Allen Ginsberg, 
 2. Vigilante Bus Driver (kicks you off in the middle of nowhere)
 3. Barfly with a Razor (you looked at me wrong)
 4. Drifter Who Knows Too Much (talks, then vanishes)
-5. Psychotic Fan (wants to be you—literally)
+5. Psychotic Fan (wants to be you, literally)
 6. Ex-Con with a Tape Recorder (sells secrets for smokes)
 
 ===== Sides =====
@@ -367,7 +367,7 @@ Beatniks, On the Road, Howl, The books of Jack Kerouac, Howl by Allen Ginsberg, 
 1. That Folk Singer is a Rich Kid Playing Dress-Up (daddy owns the record label)
 2. The Hobo Prophet is a Disgraced Professor (faked his own death)
 3. The Biker Gang Leader is an Ex-Cop (still on the payroll)
-4. Your Dead Mentor is Alive—And Working for the Enemy
+4. Your Dead Mentor is Alive, And Working for the Enemy
 5. The Jazz Club is a Front for a Tax Evasion Scheme
 6. The Revolutionary Manifesto Was Ghostwritten by a CIA Asset
 
@@ -377,7 +377,7 @@ Beatniks, On the Road, Howl, The books of Jack Kerouac, Howl by Allen Ginsberg, 
 3. The Underground Press is Funded by the Church (to control dissent)
 4. The Record Deal Requires You to Snitch on Your Friends
 5. The Protest Was Orchestrated by the Police (to justify a crackdown)
-6. The Hitchhiker You Picked Up is a Fugitive—And You’re the Fall Guy
+6. The Hitchhiker You Picked Up is a Fugitive, And You’re the Fall Guy
 
 ### 4. Dark Revelations
 1. The Jazz Legend You Idolize is a Wife Beater
@@ -391,7 +391,7 @@ Beatniks, On the Road, Howl, The books of Jack Kerouac, Howl by Allen Ginsberg, 
 1. The Cop Who Busts You is Your Estranged Brother
 2. The Motel Room You’re Hiding In Has a Corpse in the Mattress
 3. The Drifter Who Owes You Money is Actually Loaded (and testing you)
-4. The Rare Vinyl You Stole is Worthless—But the Sleeve Has a Map
+4. The Rare Vinyl You Stole is Worthless, But the Sleeve Has a Map
 5. The Gas Station Attendant Knows Your Alibi is a Lie
 6. The Train You’re Riding is Hauled by the Conductor You Scammed
 
@@ -619,31 +619,31 @@ Beatniks, On the Road, Howl, The books of Jack Kerouac, Howl by Allen Ginsberg, 
 3. [STOLEN TYPEWRITER] pawned for [BOTTLE OF WINE] and [FAKE ID]
 4. [DYLAN-LIKE FOLKIE] writes [PROTEST SONG] on [DINER NAPKINS], gets [THROWN OUT]
 5. [MYSTICAL TRAMP] teaches [HOW TO STEAL GAS] using [HOSE AND MOONLIGHT]
-6. [POLICE RAID] on [BASEMENT POETRY READING]—[MANUSCRIPTS FLUSHED DOWN TOILET]
+6. [POLICE RAID] on [BASEMENT POETRY READING], [MANUSCRIPTS FLUSHED DOWN TOILET]
 
 ### 3. THE HIGH & THE FALL
 1. [SPONTANEOUS KEROUACIAN PRAYER] atop [MOVING BOXCAR] turns into [NEAR-DEATH FALL]
 2. [LOVE AFFAIR] with [MARRIED WAITRESS] ends in [MOTEL KNIFE FIGHT]
-3. [BAD TRIP] in [DESERT GHOST TOWN]—visions of [OLD TESTAMENT FURY]
+3. [BAD TRIP] in [DESERT GHOST TOWN], visions of [OLD TESTAMENT FURY]
 4. [BEBOP SESSION] interrupted by [SWING-ERA FOGIES] calling cops for “[NOISE POLLUTION]”
 5. [GAS-STATION BIBLE THUMPER] screams “[REPENT!”] as [GROUP TRIES TO SCORE WEED]
 6. [FALSE PROPHET] (charismatic drifter) cons group into [CULT OF NOTHINGNESS]
 
 ### 4. THE CRASH
 1. [STOLEN CAR] crashes into [CACTUS/COP CAR], forcing [BARE-FOOT ESCAPE]
-2. [OVERDOSE] in [CHEAP MOTEL]—[ONE BURIAL], [ONE RUNNER], [ONE ARREST]
+2. [OVERDOSE] in [CHEAP MOTEL], [ONE BURIAL], [ONE RUNNER], [ONE ARREST]
 3. [POET] jailed for “[PUBLIC OBSCENITY]” after reading [HOWL-LIKE VERSE]
 4. [LOCAL HICK GANG] beats [BEATNIKS] for “[LOOKING COMMIE]”
 5. [FOLK MUSICIAN]’s guitar smashed by [ANGRY VETERAN] in [ROADSIDE DINER]
 6. [RAINY NIGHT] reveals: [THEY’RE ALL OUT OF MONEY, IDEAS, AND HOPE]
 
 ### 5. THE WALKING WOUNDED
-1. [SURVIVORS] split up—[ONE TO MEXICO], [ONE TO JAIL], [ONE TO MOTHER’S HOUSE]
+1. [SURVIVORS] split up, [ONE TO MEXICO], [ONE TO JAIL], [ONE TO MOTHER’S HOUSE]
 2. [LAST POEM] scrawled on [HOLDING-CELL WALL] before [BUS TO NOWHERE]
 3. [JAZZMAN]’s hands [TOO SHAKY TO PLAY], takes job as [DISHWASHER]
 4. [LONE HITCHHIKER] picked up by [SERIAL KILLER? SAINT? NO ONE KNOWS]
 5. [FINAL LETTER] to [OLD FLAME] returned, stamped: “[ADDRESSEE UNKNOWN]”
-6. [GHOST OF WOODY GUTHRIE] hums in distance—or is it just [THE WIND?]
+6. [GHOST OF WOODY GUTHRIE] hums in distance, or is it just [THE WIND?]
 
 ### 6. THE AFTERMATH
 1. [UNFINISHED NOVEL] found in [GREYHOUND LOST & FIVE YEARS LATER]

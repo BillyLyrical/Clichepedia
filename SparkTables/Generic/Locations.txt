@@ -1,5 +1,9 @@
 ====== Locations ======
 
+Everyday settings, from homes and schools to transit and leisure.
+
+===== TABLE =====
+
 ### 1. Home Spaces
 1. Living Room
 2. Kitchen

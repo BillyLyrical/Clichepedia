@@ -1,5 +1,9 @@
 ====== The Basic Plot ======
 
+A simple six-beat plot skeleton from setup to resolution.
+
+===== TABLE =====
+
 ### 1. The Setup
 1. [PROTAGONIST] discovers a hidden [SECRET] in [SMALL TOWN] that changes their life
 2. [HERO] meets [LOVE INTEREST] at [SUMMER CAMP] and sparks fly

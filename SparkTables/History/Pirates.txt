@@ -112,7 +112,7 @@ With any copyrighted material smartly renamed. Barbary Coast.
 3. The Ultimate Score – One last heist to retire in luxury
 4. The Merchant’s Ruin – Bankrupt a corrupt trading company
 5. The Pirate’s Tithe – Steal enough to appease a vengeful faction
-6. The Crew’s Cut – Get rich together—or die trying
+6. The Crew’s Cut – Get rich together, or die trying
 
 ### 2. Power & Control
 1. Claim a Ship – Command a vessel worthy of legend
@@ -215,7 +215,7 @@ With any copyrighted material smartly renamed. Barbary Coast.
 6. The Wreckers’ Den – A village that survives by luring ships to their doom
 
 ### 2. Naval Strongholds & Imperial Bastions
-1. Fort Ironjaw – A naval prison where the worst pirates are broken—or reborn
+1. Fort Ironjaw – A naval prison where the worst pirates are broken, or reborn
 2. Admiralty’s Fist – An impenetrable fortress guarding the empire’s trade routes
 3. The Crimson Docks – A shipyard where warships are built with slave labor
 4. The Lighthouse of the Damned – A beacon that guides ships into a deadly trap
@@ -251,7 +251,7 @@ With any copyrighted material smartly renamed. Barbary Coast.
 2. The Shifting Sands – An archipelago that moves with the tides
 3. The Stormwall – A perpetual hurricane encircling a lost paradise
 4. The Black Ice Shoals – Frozen waters where ships get trapped… and something hunts them
-5. The Bloodtide – A stretch of ocean that turns red twice a year—nobody knows why
+5. The Bloodtide – A stretch of ocean that turns red twice a year, nobody knows why
 6. The Phantom Atoll – An island that only appears under a full moon
 
 ===== Foes =====
@@ -262,7 +262,7 @@ With any copyrighted material smartly renamed. Barbary Coast.
 3. The Black Spot Assassin – Delivers a marked coin before killing their target
 4. The Rum-Soaked Brute – A hulking pirate who fights better when drunk – which is always
 5. The Mutineer’s Ghost – A former crewmember executed for treason… or so they thought
-6. The Corsair Surgeon – A doctor who removes more than bullets—for a price
+6. The Corsair Surgeon – A doctor who removes more than bullets, for a price
 
 ### 2. Naval & Colonial Forces
 1. The Iron Gauntlet Marine – Elite naval infantry in enchanted half-plate
@@ -301,7 +301,7 @@ With any copyrighted material smartly renamed. Barbary Coast.
 2. The Kraken’s Herald – A fanatic who carves runes into their own flesh
 3. The Bloody Tide Acolyte – Conducts rituals to summon crimson waves
 4. The Bone Oracle – Reads futures in the remains of the drowned
-5. The Stormcaller Disciple – Believes tempests are divine wrath—and spreads them
+5. The Stormcaller Disciple – Believes tempests are divine wrath, and spreads them
 6. The Fathom Knight – Armored in black coral, sworn to a deep abyss
 
 ===== Sides =====
@@ -382,9 +382,9 @@ With any copyrighted material smartly renamed. Barbary Coast.
 
 ### 4. Desperate Choices
 1. The Burning Ship – Fire spreads: abandon treasure or risk drowning
-2. The Split Crew – Half want to flee, half want to fight—now
+2. The Split Crew – Half want to flee, half want to fight, now
 3. The Prisoner’s Ultimatum – Your hostage knows where treasure is… but lies well
-4. The Cursed Compass – Points to safety or your heart’s desire—not both
+4. The Cursed Compass – Points to safety or your heart’s desire, not both
 5. The Fading Wind – The sea goes dead calm… and something is following you
 6. The Last Shot – One cannonball left: save yourselves or sink the enemy flagship?
 
@@ -583,7 +583,7 @@ With any copyrighted material smartly renamed. Barbary Coast.
 ### 4. Aesthetic Touches
 1. Naval uniforms with hidden blades – Elegant coats lined with throwing knives
 2. Pirate prosthetics – Peg legs filled with rum, hook hands that lock like pistols
-3. Figureheads with real teeth – Smiling women, snarling beasts—all too lifelike
+3. Figureheads with real teeth – Smiling women, snarling beasts, all too lifelike
 4. Maps drawn on human skin – The best charts are flayed from traitors
 5. Ships with black sails… and blacker shadows – They don’t match the light
 6. A tavern where every tankard is chained to the bar – So no one steals them – or gets stabbed with them
@@ -600,7 +600,7 @@ With any copyrighted material smartly renamed. Barbary Coast.
 1. Pirate funerals – The dead are sewn into sails, then cast overboard with lit cannonballs
 2. The “Captain’s Share” – The largest cut of loot… and the largest target
 3. Dueling scars – Treated like jewelry among the Brethren
-4. The Black Spot – Not just a mark—a ceremony, complete with cursed ink
+4. The Black Spot – Not just a mark, a ceremony, complete with cursed ink
 5. Navy superstitions – Never say drown, always touch iron before battle
 6. Smuggler’s code – Left boot on means I’m being watched
 
@@ -609,7 +609,7 @@ With any copyrighted material smartly renamed. Barbary Coast.
 ### 1. The Saltwater Start
 1. [YOUNG CABIN BOY] finds [MYSTERIOUS MAP] in [DEAD SAILOR'S SEA CHEST]
 2. [NAVAL CAPTAIN] presses [SMUGGLER] into service, threatening [FAMILY INKEEPER]
-3. [TAVERN BRAWL] erupts over [STOLEN SHIP'S LOG]—someone yells [PARLEY!]”
+3. [TAVERN BRAWL] erupts over [STOLEN SHIP'S LOG], someone yells [PARLEY!]”
 4. [DOCKMASTER] hires [CREW] for [INNOCENT MERCHANT RUN] (it's a slaver ship)
 5. [MUTINY] brews as [FIRST MATE] whispers of [CAPTAIN'S SECRET TREASURE]
 6. [STORM] wrecks [SHIP] on [CURSED ISLAND], stranding [SURVIVORS] with [WHISPERING STATUES]
@@ -618,38 +618,38 @@ With any copyrighted material smartly renamed. Barbary Coast.
 1. [PIRATE KING] offers [LETTER OF MARQUE] to raid [ENEMY NATION'S SHIPPING LANES]
 2. [GHOST SHIP] appears at midnight, crewed by [SILENT CORPSES IN ROTTING UNIFORMS]
 3. [TREASURE HUNT] begins when [MAD SAILOR] babbles about [THE ADMIRAL'S HOARD]”
-4. [NAVY SPY] infiltrates [CREW]—but they’re actually a [NOBLE'S RUNAWAY HEIR]
+4. [NAVY SPY] infiltrates [CREW], but they’re actually a [NOBLE'S RUNAWAY HEIR]
 5. [BARBARY CORSAIR] captures [SHIP], demanding [SERVITUDE OR 100,000 COINS]
-6. [SIREN'S SONG] lures [CREW] toward [RAZOR REEFS]—only [DEAF COOK] resists
+6. [SIREN'S SONG] lures [CREW] toward [RAZOR REEFS], only [DEAF COOK] resists
 
 ### 3. Blood & Thunder
-1. [SHIP BATTLE]—[GRAPPLING HOOKS] latch on as [SWIVEL GUNS] roar
+1. [SHIP BATTLE], [GRAPPLING HOOKS] latch on as [SWIVEL GUNS] roar
 2. [TREACHEROUS FIRST MATE] steals [LONG BOAT] with [TREASURE MAP]
-3. [MUTINY] succeeds—but the [NEW CAPTAIN] is [POSSESSED BY VOODOO IDOL]
+3. [MUTINY] succeeds, but the [NEW CAPTAIN] is [POSSESSED BY VOODOO IDOL]
 4. [SMUGGLER'S COVE] hides [STOLEN GOODS]... and a [GOVERNOR'S TRAITOROUS LEDGER]
 5. [CREW] votes to [MAROON TRAITOR] on [ISLE OF TERRORS] (they deserve worse)
 6. [DIVING BELL] expedition to [SUNKEN GALLEON] awakens [DROWNED GHOST CREW]
 
 ### 4. The Black Spot
-1. [CURSED GOLD] makes [CREW] hallucinate—[SHIP'S CAT] now speaks with [DEAD CAPTAIN'S VOICE]
-2. [PLAGUE] breaks out—[QUARANTINE] means tossing [SICK] overboard at dawn
-3. [NAVAL AMBUSH]—[SHIP] burns as [CREW] swims through [SHARK-INFESTED WATERS]
-4. [TREASURE MAP] is a [TRAP]—[X] marks a [LIVING ISLAND'S GULLET]
+1. [CURSED GOLD] makes [CREW] hallucinate, [SHIP'S CAT] now speaks with [DEAD CAPTAIN'S VOICE]
+2. [PLAGUE] breaks out, [QUARANTINE] means tossing [SICK] overboard at dawn
+3. [NAVAL AMBUSH], [SHIP] burns as [CREW] swims through [SHARK-INFESTED WATERS]
+4. [TREASURE MAP] is a [TRAP], [X] marks a [LIVING ISLAND'S GULLET]
 5. [VOODOO QUEEN] demands [FAVOR] to lift [ZOMBIE CURSE] from [FIRST MATE]
 6. [LAST BOTTLE OF RUM] contains [SEA DEVIL] that grants [WISH]... with [HORRIBLE TWIST]
 
 ### 5. Dead Men Tell Tales
-1. [DYING CAPTAIN] whispers [SECRET COVE] coordinates—but [COMPASS SPINS WILDLY]
+1. [DYING CAPTAIN] whispers [SECRET COVE] coordinates, but [COMPASS SPINS WILDLY]
 2. [CREW] stages [MUTINY] against [MAD CAPTAIN] who seeks [DAVY JONES' LOCKER]
-3. [KRAKEN] attacks—[SACRIFICIAL OFFERING] (a [LOYAL CREWMATE]) calms it
+3. [KRAKEN] attacks, [SACRIFICIAL OFFERING] (a [LOYAL CREWMATE]) calms it
 4. [TREASURE VAULT] is booby-trapped with [POISON DARTS/COLLAPSING CEILING]
-5. [NAVAL PARDON] arrives—but requires [BETRAYING PIRATE KING]
+5. [NAVAL PARDON] arrives, but requires [BETRAYING PIRATE KING]
 6. [GHOST CREW] offers [IMMORTALITY]... if you [JOIN THEIR CURSED RANKS]
 
 ### 6. The Final Voyage
 1. [RETIRED PIRATE] opens [TAVERN], hiding [TREASURE] under [FLOORBOARDS]
-2. [ONE LAST HEIST] goes wrong—[SHIP] sinks, but [LEGEND GROWS]
-3. [PIRATE KING] is hanged—their [LAST WORDS] spark [REVOLT IN PORT]
+2. [ONE LAST HEIST] goes wrong, [SHIP] sinks, but [LEGEND GROWS]
+3. [PIRATE KING] is hanged, their [LAST WORDS] spark [REVOLT IN PORT]
 4. [CREW] splits [HOARD]... but [CURSE] follows each [COIN]
-5. [LOST LOVE] is found ruling [ISLAND TRIBE]—they [FORGIVE/REJECT] you
+5. [LOST LOVE] is found ruling [ISLAND TRIBE], they [FORGIVE/REJECT] you
 6. [SHIP] sails into [ETERNAL SUNSET], crew chanting [OLD SEA SHANTY]

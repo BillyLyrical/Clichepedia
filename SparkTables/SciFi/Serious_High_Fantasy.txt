@@ -202,7 +202,7 @@ The roleplaying games -> AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 3. The Mask of a Thousand Faces – Wearer becomes whoever they believe they are
 4. The Unwritten Book – Blank pages that fill with the reader’s untold future
 5. The Echo Blade – Cuts not flesh, but the memory of the wound
-6. The Weightless Coin – When flipped, it never lands—until reality chooses
+6. The Weightless Coin – When flipped, it never lands, until reality chooses
 
 ===== Places =====
 
@@ -384,7 +384,7 @@ The roleplaying games -> AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 1. The Veil Tears – A gateway to another realm opens, spewing horrors
 2. The Forgotten God Wakes – An ancient entity stirs, demanding worship or sacrifice
 3. The Words Take Flesh – A lie (or prophecy) becomes reality
-4. The Reflection Steps Out – Mirrors no longer show the truth—they show hunger
+4. The Reflection Steps Out – Mirrors no longer show the truth, they show hunger
 5. The Blood Moon Rises – The dead walk, and the living hear their thoughts
 6. The Name is Spoken – An unspeakable power is invoked by accident
 
@@ -392,7 +392,7 @@ The roleplaying games -> AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 1. The Throne Topples – A ruler falls, leaving chaos in their wake
 2. The Usurper’s Hour – A hidden rival seizes control of a key faction
 3. The Currency Fails – Gold is worthless; a new economy emerges overnight
-4. The Silent Coup – A leadership change happens without bloodshed—yet
+4. The Silent Coup – A leadership change happens without bloodshed, yet
 5. The Old Ways Return – A banned magic/religion resurfaces violently
 6. The Legion at the Gates – An unstoppable force arrives, demanding surrender
 
@@ -517,7 +517,7 @@ The roleplaying games -> AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 ### 2. Fortified Spacestations
 1. The Iron Bastion – A mobile fortress commanded by mercenary warlords
 2. Starhaven – A sanctuary for refugees, hidden in a nebula’s heart
-3. The Black Bazaar – A lawless trading hub where anything can be bought—for a price
+3. The Black Bazaar – A lawless trading hub where anything can be bought, for a price
 4. The Celestial Forge – A dwarven megastructure that builds planet-killing weapons
 5. The Lich’s Crown – A necrotic station where the undead study forbidden lore
 6. The Stormwall – A defensive ring of lightning-wreathed platforms guarding an empire
@@ -644,7 +644,7 @@ The roleplaying games -> AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 3. [LAST BASTION OF LIGHT] is besieged as [HELLGATES OPEN]
 4. [SACRIFICE] must be made to activate the [FORGOTTEN WARDING SPELL]
 5. [BETRAYER] redeems themselves in a [HEROIC LAST STAND]
-6. [TRUE VILLAIN] emerges—[DARK GOD] possessing the [CORRUPTED KING]
+6. [TRUE VILLAIN] emerges, [DARK GOD] possessing the [CORRUPTED KING]
 
 ### 6. Resolution & Aftermath
 1. [SURVIVING HEROES] are forever scarred, some [RETIRING TO SOLITUDE]

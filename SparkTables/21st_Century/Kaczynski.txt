@@ -90,7 +90,7 @@ The writings of Ted Kaczynski
 1. Siblings on Opposite Sides – Family ties vs. ideological war
 2. Parent & Radicalized Child – One raised them, the other rejects their world
 3. The Torturer & The Survivor – A victim meets their abuser again
-4. The Replacement – One died, another took their place—does anyone notice?
+4. The Replacement – One died, another took their place, does anyone notice?
 5. The Inheritor of Guilt – Bears the sins of a predecessor they never knew
 6. The Clone & The Original – One is a copy, but which one is real?
 
@@ -99,7 +99,7 @@ The writings of Ted Kaczynski
 2. The Cursed Pair – Legends say they will destroy each other. Do they believe it?
 3. The False Messiah & The Disciple – A leader who knows they’re a fraud
 4. The Sacrifice & The Executioner – One must die, the other must kill
-5. The Twin Fates – One brings chaos, the other order—but which is which?
+5. The Twin Fates – One brings chaos, the other order, but which is which?
 6. The Last Witness – Only they remember the truth. Who wants them silenced?
 
 ===== Needs =====
@@ -123,7 +123,7 @@ The writings of Ted Kaczynski
 ### 3. Ideological Missions
 1. Spread the Unabomber Manifesto – Distribute forbidden texts at any cost
 2. De-Program the Brainwashed – Free addicts of tech/consumerism
-3. Execute a Corrupt Leader – Not just kill—make an example of them
+3. Execute a Corrupt Leader – Not just kill, make an example of them
 4. Establish an Anarcho-Primitivist Cell – Recruit, train, and radicalize
 5. Witness the End – Be there when society finally collapses
 6. Prove a Theory – Even if it requires horrific experiments
@@ -137,7 +137,7 @@ The writings of Ted Kaczynski
 6. Lose Yourself in Pain – Physical suffering as the only honest feeling
 
 ### 5. Obsessive Quests
-1. Hunt a Specific Target – Not just any enemy—this one
+1. Hunt a Specific Target – Not just any enemy, this one
 2. Recreate a Lost Technology – But only for personal use
 3. Map the Untouched Wilds – Chart lands civilization hasn’t poisoned
 4. Collect Scars – Each wound a story, each story a lesson
@@ -448,7 +448,7 @@ The writings of Ted Kaczynski
 1. . The Pedal-Powered Helicopter – A doomed rebel engineering project
 2. . The Human Cannonball Sling – Fires volunteers over walls – 50% survival rate
 3. . The Clockwork Tank – Wind-up gears, lasts 20 minutes per crank
-4. . The Solar Balloon – A slow, silent escape vessel—if the sun’s out
+4. . The Solar Balloon – A slow, silent escape vessel, if the sun’s out
 5. . The Brain-Jack Mule – A cyborg animal controlled via spinal implant
 6. . The Last Police Horse – Wears a corroded riot helmet, obeys no one
 
@@ -491,7 +491,7 @@ The writings of Ted Kaczynski
 2. . The Last Book Printed – A single copy of Industrial Society and Its Future, hidden
 3. . The Bunker Breeding Program – Engineering humans for subterranean life
 4. . The Suicide Think Tank – Philosophers testing theories via real-world atrocities
-5. . The Algorithm’s Heist – An AI quietly redistributing wealth—for its own ends
+5. . The Algorithm’s Heist – An AI quietly redistributing wealth, for its own ends
 6. . The Museum of Lost Causes – Archivists preserving dead ideologies as weapons
 
 ### 6. Cultural Absurdities
@@ -571,7 +571,7 @@ The writings of Ted Kaczynski
 6. . The Blood & Soil Uprising – Farmers burn GMO seed vaults, salt their own fields
 
 ### 3. Disasters & Plagues
-1. . The Big One (Silent Edition) – A seismic event destroys Silicon Valley—no cameras left to film it
+1. . The Big One (Silent Edition) – A seismic event destroys Silicon Valley, no cameras left to film it
 2. . The Plastic Plague – Mutated bacteria eat petroleum products; engines dissolve
 3. . The Sunburn Pandemic – Ozone collapse makes midday sunlight lethal
 4. . The Last Bees – A single hive survives; factions war over it for pollination rights
@@ -599,7 +599,7 @@ The writings of Ted Kaczynski
 2. . The Robot Pilgrimage – Autonomous machines abandon cities for unknown reasons
 3. . The Final Census – Governments declare population counts state secrets
 4. . The New Illiteracy – A generation raised on emojis can’t read warnings
-5. . The Eternal Strike – A labor action with no demands—just refusal
+5. . The Eternal Strike – A labor action with no demands, just refusal
 6. . The Quiet Extinction – No one notices the last bird species dies until years later
 
 ===== Plot =====
@@ -650,4 +650,4 @@ The writings of Ted Kaczynski
 3. . [SURVIVORS] rebuild using [SCRAPS OF OLD WORLD], repeating [HISTORIC MISTAKE]
 4. . [CHILD] finds [PROTAGONIST’S JOURNAL], beginning [CYCLE ANEW]
 5. . [NATURE] reclaims [CITY], but [REMNANT MACHINE] still [FUNCTIONS MYSTERIOUSLY]
-6. . [FINAL MESSAGE] is broadcast into [VOID], unanswered—or [IS IT?]
+6. . [FINAL MESSAGE] is broadcast into [VOID], unanswered, or [IS IT?]

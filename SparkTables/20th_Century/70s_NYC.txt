@@ -82,7 +82,7 @@ Dirty Old 1970's New York City, Donald Trump Playboy in Manhattan, going to club
 1. Cabbie & His Regular – The only person who listens to his rants
 2. Bartender & Barfly – Keeper of secrets and pourer of drinks
 3. Union Brothers – Stand together or get crushed by the bosses
-4. Partner Cops – One’s dirty, one’s clean—but they cover for each other
+4. Partner Cops – One’s dirty, one’s clean, but they cover for each other
 5. Bodega Owner & Neighborhood Kids – Feeds them, keeps them out of trouble – mostly
 6. Landlord & Tenant – Constant battle over rent, rats, and repairs
 
@@ -117,7 +117,7 @@ Dirty Old 1970's New York City, Donald Trump Playboy in Manhattan, going to club
 2. Become a Made Man – Prove your loyalty, earn your button
 3. Control the Block – From street gangs to corrupt cops, own your turf
 4. Build an Empire – From strip clubs to construction, go legit– ish
-5. Break a Union – Get the workers in line—by force if necessary
+5. Break a Union – Get the workers in line, by force if necessary
 6. Silence a Witness – Before they testify and bury you
 
 ### 3. Money & Hustles
@@ -125,7 +125,7 @@ Dirty Old 1970's New York City, Donald Trump Playboy in Manhattan, going to club
 2. Launder Dirty Cash – Turn drug money into something the IRS can’t touch
 3. Win Back Gambling Losses – Double or nothing, again and again
 4. Sell the Hot Merchandise – Stolen goods, counterfeit bills, or smuggled guns
-5. Open a Front Business – A diner, a club, a car wash—anything to clean money
+5. Open a Front Business – A diner, a club, a car wash, anything to clean money
 6. Get Paid & Disappear – Fake your death, skip town, start fresh
 
 ### 4. Revenge & Justice
@@ -133,7 +133,7 @@ Dirty Old 1970's New York City, Donald Trump Playboy in Manhattan, going to club
 2. Burn a Corrupt Cop – The one who framed you or shook you down
 3. Take Down the Mob Boss – For revenge, redemption, or sheer spite
 4. Protect the Neighborhood – Vigilante justice when the cops won’t act
-5. Expose the Conspiracy – City hall, the NYPD, the syndicate—someone’s hiding the truth
+5. Expose the Conspiracy – City hall, the NYPD, the syndicate, someone’s hiding the truth
 6. Get Even with a Snitch – Before they get you locked up for good
 
 ### 5. Escape & Reinvention
@@ -141,14 +141,14 @@ Dirty Old 1970's New York City, Donald Trump Playboy in Manhattan, going to club
 2. Flee the City – Get a bus ticket to anywhere but here
 3. Change Your Identity – New name, new papers, new chance
 4. Go Legit – Open a real business, leave the hustle behind
-5. Find Redemption – For the things you’ve done—or failed to do
+5. Find Redemption – For the things you’ve done, or failed to do
 6. Get Clean – If the drugs, the life, or the guilt doesn’t kill you first
 
 ### 6. Legacy & Recognition
 1. Become a Legend – The name everyone fears or respects
 2. Write the Great American Novel – About the streets, the war, the pain
-3. Leave Something Behind – A kid, a business, a mural—proof you existed
-4. Get Famous – Music, art, crime—whatever it takes to be remembered
+3. Leave Something Behind – A kid, a business, a mural, proof you existed
+4. Get Famous – Music, art, crime, whatever it takes to be remembered
 5. Outlive Your Enemies – Survive long enough to see them fall
 6. Prove Them Wrong – Show the doubters you were always meant for more
 
@@ -180,14 +180,14 @@ Dirty Old 1970's New York City, Donald Trump Playboy in Manhattan, going to club
 
 ### 4. Iconic NYC Objects
 1. Yellow Cab (with bullet holes) – The city’s lifeline and crime scene
-2. Subway Token – Your ticket anywhere—until someone mugs you for it
+2. Subway Token – Your ticket anywhere, until someone mugs you for it
 3. Bodega Cat – The only honest soul in the neighborhood
 4. Graffiti-Sprayed Train Car – Rolling urban canvas
 5. Broken Parking Meter – Either useless or hiding contraband
 6. Vinyl Record (scratched, rare, or stolen) – Soundtrack of the streets
 
 ### 5. MacGuffins
-1. Mafia Ledger – Names, dates, payoffs—whoever has it dies next
+1. Mafia Ledger – Names, dates, payoffs, whoever has it dies next
 2. Stolen Diamond (from the Diamond District) – Cursed, hot, or fake
 3. VHS Tape of a Murder – The thing that got a cop killed
 4. Vietnam Dog Tags (not yours) – A dead man’s identity up for grabs
@@ -242,7 +242,7 @@ Dirty Old 1970's New York City, Donald Trump Playboy in Manhattan, going to club
 3. Gentrification Construction Site – Future condos, current payoffs
 4. High-End Brothel (Disguised as a Massage Parlor) – Silk sheets, secrets
 5. Luxury Hotel Suite (Paid for in Cash) – One-night empire planning
-6. Mafia Lawyer’s Office – Where the guilty walk free—for a price
+6. Mafia Lawyer’s Office – Where the guilty walk free, for a price
 
 ### 6. Escape & Isolation
 1. Coney Island Off-Season – Empty Ferris wheel, salty wind, and secrets
@@ -367,13 +367,13 @@ Dirty Old 1970's New York City, Donald Trump Playboy in Manhattan, going to club
 2. Drive-By at the Disco – A hail of bullets turns the dance floor into a crime scene
 3. The Wrong Apartment – You bust in looking for a stash, but it’s an off-duty cop’s place
 4. The Subway Duel – A knife fight erupts on the 6 train, and you’re caught in the middle
-5. The Arson Job Goes Wild – The Bronx tenement burns too fast—squatters still inside
+5. The Arson Job Goes Wild – The Bronx tenement burns too fast, squatters still inside
 6. The Stolen Ambulance – A heist getaway vehicle is actually full of a dying patient
 
 ### 3. Money & Power Plays Gone Wrong
 1. The Heroin is Cut with Poison – Your big score is now a trail of bodies
 2. The Mayor’s Son is a Junkie – Your dealer client turns out to be political dynamite
-3. The Art Gallery is a Front – Your heist masterpiece is worthless—it was a money-laundering sham
+3. The Art Gallery is a Front – Your heist masterpiece is worthless, it was a money-laundering sham
 4. The Casino Boat Sinks – Your floating craps game goes down in the Hudson
 5. The Stock Broker’s Inside Tip is a Trap – The SEC is waiting at the trading floor
 6. The Union Pension Fund is Gone – The mob skimmed it, and now the workers want blood

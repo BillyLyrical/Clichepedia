@@ -166,7 +166,7 @@ The stories of Alexandre Dumas but set in Space and grounded in Hard SF
 1. The Black Chamber Cipher – A quantum-encrypted data slab holding dynastic secrets
 2. Neural Imprint of a Dead Spy – Memories stored in a decaying cortical chip
 3. The Treaty of Titan – A holographic document that could end a war… or start a new one
-4. Innocence Virus – Erases evidence from any database—but leaves traces in human dreams
+4. Innocence Virus – Erases evidence from any database, but leaves traces in human dreams
 5. The Mirror AI – A copy of a ruler’s mind, used to predict their decisions
 6. The Blood-Signed Epoxy – A noble house’s oath, sealed in genetically coded resin
 
@@ -584,7 +584,7 @@ The stories of Alexandre Dumas but set in Space and grounded in Hard SF
 3. The Bastille’s prisoners tapping Morse on steam pipes
 4. Aramis’ AI whispering scripture during gunfights
 5. The Black Tulip’s hull groaning like a dying whale
-6. The Iron Mask’s breath—always exactly 6 seconds between inhales
+6. The Iron Mask’s breath, always exactly 6 seconds between inhales
 
 ### 5. Recurring Visual Motifs
 1. Shattered Mirrors – In every major betrayal scene – even in spaceship corridors

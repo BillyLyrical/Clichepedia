@@ -116,7 +116,7 @@ Cockney SciFi, The Sweeny, Guy Ritchie's Lock, Stock and Two Smoking Barrels, Sn
 1. Take Over the Syndicate – The old boss? Yeah, he’s gotta go
 2. Build an Empire – Start small (a street gang), end big – a planet
 3. Become Untouchable – Enough blackmail, firepower, or favors to make the law blink
-4. Control the Supply – Hyperfuel, drugs, illegal cyberware—pick your monopoly
+4. Control the Supply – Hyperfuel, drugs, illegal cyberware, pick your monopoly
 5. Win the Gang War – For respect, revenge, or just survival
 6. Rule the Black Market – The ultimate middleman gig
 
@@ -124,7 +124,7 @@ Cockney SciFi, The Sweeny, Guy Ritchie's Lock, Stock and Two Smoking Barrels, Sn
 1. Outrun the Bounty – Someone put a price on your head – probably deserved
 2. Cure the Incurable – Cyber-plague, alien parasite, or just a really bad hangover
 3. Get Off-World Before the Bomb Drops – War’s coming, and you ain’t sticking around
-4. Break Out of Prison – Orbital, underwater, or a black-site lab—you’re leaving
+4. Break Out of Prison – Orbital, underwater, or a black-site lab, you’re leaving
 5. Shake the AI Stalker – It’s in the systems, it’s in your head, and it won’t stop
 6. Live to See Tomorrow – Not guaranteed in this line of work
 
@@ -313,7 +313,7 @@ Cockney SciFi, The Sweeny, Guy Ritchie's Lock, Stock and Two Smoking Barrels, Sn
 6. The Last Laugh – A clown-masked anarchist group that may or may not be an AI hive-mind
 
 ### 2. Corporate Overlords
-1. Helix Industries – Clones executives, workers, and assassins—all disposable
+1. Helix Industries – Clones executives, workers, and assassins, all disposable
 2. Gold-Skin Holdings – Liquid credit flows in their veins; everyone else pays in blood
 3. Nexus Prime Conglomerate – Owns entire planets but still charges for oxygen
 4. The Quota Lords – Factories never sleep, and neither do their indentured workers
@@ -365,7 +365,7 @@ Cockney SciFi, The Sweeny, Guy Ritchie's Lock, Stock and Two Smoking Barrels, Sn
 ### 2. Outside Forces Crash the Party
 1. The Rival Crew Strikes – Another gang hits the same target at the same time
 2. Corporate Black Ops – A silent kill-team arrives to clean up– you’re the mess
-3. The Law Shows Up – Not just any cops—the one who knows you
+3. The Law Shows Up – Not just any cops, the one who knows you
 4. Alien Interlopers – A third-party species decides now is the time to invade/raid
 5. The AI Awakens – The ship/station/mainframe becomes sentient mid-job
 6. The Cosmic Horror Stirs – That ancient artifact? Yeah, it’s alive
@@ -389,7 +389,7 @@ Cockney SciFi, The Sweeny, Guy Ritchie's Lock, Stock and Two Smoking Barrels, Sn
 ### 5. The MacGuffin Bites Back
 1. The Cursed Object – It whispers. It hungers. And it likes you
 2. The Living Weapon – It bonds to a host… permanently
-3. The AI in the Box – It’s not a tool—it’s a prisoner. And it’s pissed
+3. The AI in the Box – It’s not a tool, it’s a prisoner. And it’s pissed
 4. The Time-Lost Tech – Using it rewrites history… badly
 5. The Corporate Trap – It was designed to track/kill thieves like you
 6. The Divine Relic – It thinks you’re its chosen prophet. – You’re not
@@ -639,10 +639,10 @@ Cockney SciFi, The Sweeny, Guy Ritchie's Lock, Stock and Two Smoking Barrels, Sn
 ### 5. THE HAVING IT RIGHT OFF TURNABOUT
 1. [CREW] turns the [SHIP’S GRAV-DRIVE] into a [MAKE-SHIFT BOMB], bluffing their way out
 2. [USELESS SIDEKICK] suddenly [REMEMBERS A TALENT] – e.g., HYPNOTISING ROBOTS
-3. [HERO] challenges [CRIME LORD] to a [ZERO-G BAR FIGHT]—winner takes [SHIP/LOOT/LIFE]
+3. [HERO] challenges [CRIME LORD] to a [ZERO-G BAR FIGHT], winner takes [SHIP/LOOT/LIFE]
 4. [STOLEN GOODS] turn out to be [GOV BIOWEAPONS], so they [SELL THEM TO ALIEN REBELS]
 5. [FAKE SURRENDER] leads to [AIRLOCK AMBUSH] where [EVERYONE GETS SUCKED OUT BUT HIM]
-6. [SECRET WEAPON]—[HIS NAN’S OLD LASER] was [MILITARY GRADE] all along
+6. [SECRET WEAPON], [HIS NAN’S OLD LASER] was [MILITARY GRADE] all along
 
 ### 6. THE JOB’S A GOOD ‘UN RESOLUTION
 1. [HERO] escapes with [10% OF THE LOOT] and [A PERMANENT LIMP], calls it a win

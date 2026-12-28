@@ -197,7 +197,7 @@ Michael R. Fletcher's Manifest Delusions series of Books
 ### 6. Prophecy & Madness
 1. The Fractured Compass – Points to all possible futures
 2. The Bleeding Tome – Its pages rewrite themselves in blood
-3. The Knotted Thread – Ties lives together—or strangles them
+3. The Knotted Thread – Ties lives together, or strangles them
 4. The Ash-Tarot – Cards that burn after each reading
 5. The Whispering Skull – Knows only lies
 6. The Last Clock – Counts down to an imagined apocalypse
@@ -425,7 +425,7 @@ Michael R. Fletcher's Manifest Delusions series of Books
 2. Blackvein Schooner – Sails made from stitched arteries
 3. Husk-Longship – Hull built from petrified warriors
 4. The Godwreck – Floats on divine corpse-fat
-5. Fog Reaver – Cuts through mist—and reality
+5. Fog Reaver – Cuts through mist, and reality
 6. The Screaming Tide – Moves fastest when crew is tortured
 
 ### 4. Siege Beasts
@@ -450,7 +450,7 @@ Michael R. Fletcher's Manifest Delusions series of Books
 3. The Shadow Stallion – Rides through solid objects
 4. The Fracture Coach – Teleports by breaking reality briefly
 5. The Screaming Anchor – Holds ships in place with sonic pain
-6. The Godstep – Moves instantly—if you believe it can
+6. The Godstep – Moves instantly, if you believe it can
 
 ===== Folk =====
 
@@ -506,49 +506,49 @@ Michael R. Fletcher's Manifest Delusions series of Books
 
 ### 1. Blood Magic
 1. Vein Sigils – Write spells in your own blood; they vanish as you bleed out
-2. The Husk Pact – Kill to extend your life—but your victim’s face appears on your skin
+2. The Husk Pact – Kill to extend your life, but your victim’s face appears on your skin
 3. Scar-Sorcery – Carve runes into flesh for temporary power
-4. Blood Puppetry – Control others via ingested blood—but taste their memories
+4. Blood Puppetry – Control others via ingested blood, but taste their memories
 5. Rot Offering – Inflict decay on yourself to curse others
 6. The Last Drop – Die to cast one final, world-altering spell
 
 ### 2. Delusion Magic
-1. God-Nail Mirage – Stab yourself to manifest a weapon—if you believe it exists
-2. Mirrorwalking – Step into reflections—but your doubles may replace you
+1. God-Nail Mirage – Stab yourself to manifest a weapon, if you believe it exists
+2. Mirrorwalking – Step into reflections, but your doubles may replace you
 3. The Crowd’s Lie – Convince enough people of a falsehood to make it true
-4. Hollow Prayer – Summon a deity’s power—but it’s just your own madness given form
+4. Hollow Prayer – Summon a deity’s power, but it’s just your own madness given form
 5. Skin-Script – Write a new identity over someone’s flesh
-6. The Final Delusion – Die believing something—and it becomes your afterlife
+6. The Final Delusion – Die believing something, and it becomes your afterlife
 
 ### 3. Curses
 1. The Whisper Plague – Hear the victim’s darkest secret every time you speak their name
 2. Flesh Debt – Every wound you inflict returns to you tenfold upon death
-3. The Unforgotten – Your victim can no longer forget anything—even pain
-4. Chain of the Restless – Bind a soul to service—but their screams fill your dreams
+3. The Unforgotten – Your victim can no longer forget anything, even pain
+4. Chain of the Restless – Bind a soul to service, but their screams fill your dreams
 5. The Rot Blessing – Immortality as your body slowly putrefies
 6. The Laughing Curse – Infectious madness spreads through laughter
 
 ### 4. Artifacts of Power
-1. The God-Nail – A rusted spike that kills anything—including the wielder’s sanity
-2. The Husk Crown – Wear a corpse’s skull to inherit its memories—and nightmares
-3. The Screaming Quill – Writes truths in blood—but the author’s voice fades with each use
-4. The Black Lens – See the world as it truly is—a hellscape of writhing flesh
-5. The Bone Loom – Weave fate from skeletons—but the patterns demand sacrifice
-6. The Last Coin – Flip to decide a life—but it always lands on its edge
+1. The God-Nail – A rusted spike that kills anything, including the wielder’s sanity
+2. The Husk Crown – Wear a corpse’s skull to inherit its memories, and nightmares
+3. The Screaming Quill – Writes truths in blood, but the author’s voice fades with each use
+4. The Black Lens – See the world as it truly is, a hellscape of writhing flesh
+5. The Bone Loom – Weave fate from skeletons, but the patterns demand sacrifice
+6. The Last Coin – Flip to decide a life, but it always lands on its edge
 
 ### 5. Blessings
-1. The Martyr’s Gift – Heal others by taking their wounds—permanently
-2. The Saint’s Halo – Glow with divine light—but it burns your eyes blind
-3. The Chainless – Cannot be bound—but feel every restraint ever broken
-4. The Truth-Tongue – Compel honesty—while vomiting lies uncontrollably
-5. The Unseen Hand – Manipulate objects at will—using phantom limbs that rot over time
-6. The Final Breath – Hold your breath indefinitely—but exhaling kills someone you love
+1. The Martyr’s Gift – Heal others by taking their wounds, permanently
+2. The Saint’s Halo – Glow with divine light, but it burns your eyes blind
+3. The Chainless – Cannot be bound, but feel every restraint ever broken
+4. The Truth-Tongue – Compel honesty, while vomiting lies uncontrollably
+5. The Unseen Hand – Manipulate objects at will, using phantom limbs that rot over time
+6. The Final Breath – Hold your breath indefinitely, but exhaling kills someone you love
 
 ### 6. Geas & Oaths
-1. The Oath of Screams – Sworn on a scream—breaking it silences you forever
-2. The Flesh Contract – Sign in skin—violating it flays the signer
-3. The Burden of Names – Know someone’s true name to command them—but forget your own
-4. The Chain of Hunger – Sworn to never eat—but the hunger grows sentient
+1. The Oath of Screams – Sworn on a scream, breaking it silences you forever
+2. The Flesh Contract – Sign in skin, violating it flays the signer
+3. The Burden of Names – Know someone’s true name to command them, but forget your own
+4. The Chain of Hunger – Sworn to never eat, but the hunger grows sentient
 5. The Echo Vow – Every promise is heard by a dead god who enforces it
 6. The Last Word – A single spoken command that consumes the speaker’s soul upon completion
 
@@ -625,7 +625,7 @@ Michael R. Fletcher's Manifest Delusions series of Books
 2. [HERO] discovers their [GREAT DEED] was actually committed by [VILLAIN]
 3. [PARENT] reveals [CHILD] was sculpted from [DEAD SIBLING]’s remains
 4. [GOD] admits it’s just [MADMAN] who [BELIEVERS] made real
-5. [SURVIVOR] realizes [TRAUMA] never happened—they [INFLICTED IT ON OTHERS]
+5. [SURVIVOR] realizes [TRAUMA] never happened, they [INFLICTED IT ON OTHERS]
 6. [ARMY] awakens to find they’ve been [UNDEAD/CONSTRUCTS] all along
 
 ### 4. The God-Nail Crisis

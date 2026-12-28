@@ -1,5 +1,9 @@
 ====== Wild Places ======
 
+Wilderness settings: forests, deserts, mountains and strange places.
+
+===== TABLE =====
+
 ### 1. Forests & Woods
 1. Deep Pine Forest
 2. Mysterious Foggy Woods

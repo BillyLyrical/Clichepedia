@@ -150,7 +150,7 @@ The Weird and Wild West. Strange Cowboy
 3. The Shattered Reflection – Every mirror shows a different future
 4. The Crowning Fever – Hallucinations insist they’re royalty
 5. The Bloody Compass – Their veins pull them toward an unknown fate
-6. The Final Verse – A ballad foretells their death—but the last line is missing
+6. The Final Verse – A ballad foretells their death, but the last line is missing
 
 ===== Things =====
 
@@ -225,13 +225,13 @@ The Weird and Wild West. Strange Cowboy
 2. The Upside-Down Fort – A military outpost built vertically into a mesa’s underside
 3. The Glass Prairie – A mile-wide field of jagged, ever-growing obsidian shards
 4. The Hourglass Canyon – Sand flows upward here, and time moves strangely
-5. The Wishing Well of Lead – Toss in a bullet, and it answers—with gunfire
+5. The Wishing Well of Lead – Toss in a bullet, and it answers, with gunfire
 6. The Silent Train Depot – Empty trains arrive on schedule, doors sealed shut
 
 ### 4. Sacred & Cursed Ground
 1. The Comanche Star Circle – Stones that rearrange themselves under meteor showers
 2. The Pentecostal Oasis – Water here baptizes drinkers against their will
-3. The Medicine Wheel of Wounds – Walk its path to heal—but your injuries transfer to someone else
+3. The Medicine Wheel of Wounds – Walk its path to heal, but your injuries transfer to someone else
 4. The Jesuit’s Iron Cross – A 20-foot crucifix that whispers confessions in Latin
 5. The Skinwalker’s Sweat Lodge – Anyone who enters emerges… altered
 6. The Revival Tent of Shadows – A canvas cathedral where the congregation has no faces
@@ -250,7 +250,7 @@ The Weird and Wild West. Strange Cowboy
 3. The Blood Meridian – A desert highway marked by crucified outlaws that never rot
 4. The Sorrowful Caves – Stalactites drip tears that show visions of the past
 5. The Bison Graveyard – A valley where skeletal herds still stampede under the moon
-6. The Judas Tree – A lone oak that grows gold leaves—plucking them causes agony
+6. The Judas Tree – A lone oak that grows gold leaves, plucking them causes agony
 
 ===== Foes =====
 
@@ -329,7 +329,7 @@ The Weird and Wild West. Strange Cowboy
 6. The Crow Prophet’s Children – Believe the West must burn to be reborn
 
 ### 4. Corporate Powers
-1. The Lazarus Mining Co. – Digs up more than gold—sometimes the dead come back with it
+1. The Lazarus Mining Co. – Digs up more than gold, sometimes the dead come back with it
 2. The Grand Iron Railroad – Lays tracks that follow no map, heading toward somewhere else
 3. The Pinkerton Eclipse Division – Private detectives who specialize in making problems disappear
 4. The Gilded Cage Cartel – Controls all telegraph lines… and alters messages for profit
@@ -374,7 +374,7 @@ The Weird and Wild West. Strange Cowboy
 1. The Time-Loop Posse – The outlaws keep returning because they’re already dead
 2. The Hungry Ground – The town is built on something that demands regular sacrifices
 3. The Talking Gun – The weapon has been dictating its owner’s actions
-4. The Skin Thief – The serial killer isn’t human—it’s the clothes themselves
+4. The Skin Thief – The serial killer isn’t human, it’s the clothes themselves
 5. The Moon’s Secret – The moon is actually a colossal eye
 6. The Blood Pact – The war was orchestrated to feed something underground
 
@@ -448,7 +448,7 @@ The Weird and Wild West. Strange Cowboy
 1. The Skin Canoe – A boat stitched from the hides of executed criminals; it whispers
 2. Gravity Sled – A platform that slides uphill as easily as down, defying physics
 3. The Wicker Locomotive – A living train woven from thorned vines, fueled by blood
-4. Mirage Rider – A mount that only exists if you believe in it—disappears when doubted
+4. Mirage Rider – A mount that only exists if you believe in it, disappears when doubted
 5. Flesh Zeppelin – A floating mass of fused bodies, piloted by a hive mind
 6. The Gunslinger’s Coffin – A sentient, crawling coffin that seeks vengeance for its occupant
 
@@ -517,7 +517,7 @@ The Weird and Wild West. Strange Cowboy
 2. Wanted Posters That Age – Outlaws’ pictures rot, grow beards, or weep blood over time
 3. Graveyard Chess – The dead are buried in checkerboard patterns; no one remembers why
 4. Saloon Mirrors That Lie – Reflections show you older, younger, or with a noose around your neck
-5. Horses With No Eyes – They ride just fine—better, some say—but no one breeds them
+5. Horses With No Eyes – They ride just fine, better, some say, but no one breeds them
 6. The Town’s Last Name – Everyone shares a surname no one will speak aloud
 
 ### 3. Strange Materials & Oddities
@@ -547,10 +547,10 @@ The Weird and Wild West. Strange Cowboy
 ### 6. Uncanny Textures & Tastes
 1. Blood Honey – Sweet, but leaves a copper aftertaste that lingers for days
 2. Gritcake – A biscuit made with sand; it nourishes but never satisfies
-3. Whiskey With Teeth – Some bottles have molars at the bottom—no one admits to putting them there
+3. Whiskey With Teeth – Some bottles have molars at the bottom, no one admits to putting them there
 4. Salt-Skin – A dust storm leaves your face crusted with crystals that itch like guilt
 5. The Butcher’s Candy – Jerky that still twitches when chewed
-6. The Last Cigar – Smoke curls into shapes of things to come—if you dare to look
+6. The Last Cigar – Smoke curls into shapes of things to come, if you dare to look
 
 ===== Events =====
 
@@ -565,7 +565,7 @@ The Weird and Wild West. Strange Cowboy
 ### 2. Disasters & Cataclysms
 1. The Great Drowning – A flash flood leaves a town underwater… yet the church bell still tolls
 2. The Iron Blight – Machines rust overnight, and those who touch them rust too
-3. The Silent Storm – A lightning storm that steals voices—those struck can only whisper forever
+3. The Silent Storm – A lightning storm that steals voices, those struck can only whisper forever
 4. The Cactus Plague – Razor-spined plants grow through flesh, turning victims into living thickets
 5. The Skyfall – A meteorite crashes, unleashing a gravity-warping mineral that makes entire towns float away
 6. The Laughing Fire – Flames that spread via laughter, leaving only grinning skeletons
@@ -580,7 +580,7 @@ The Weird and Wild West. Strange Cowboy
 
 ### 4. Supernatural Events
 1. The Moon Heist – A gang steals the moon for one night, plunging the world into absolute dark
-2. The Skinless Dawn – People wake up without shadows—then realize their shadows are now hunting them
+2. The Skinless Dawn – People wake up without shadows, then realize their shadows are now hunting them
 3. The Gun Saint’s Return – A martyred gunslinger’s ghost possesses anyone who fires his weapon
 4. The Cursed Gold Rush – A mine spews endless gold… but each nugget bears the face of its future victim
 5. The Talking Dead – Every corpse in a hundred miles sits up to deliver one final message
@@ -595,7 +595,7 @@ The Weird and Wild West. Strange Cowboy
 6. The Clockwork Depression – Factories fire all workers, replacing them with mindless automata
 
 ### 6. Unexplained Phenomena
-1. The Vanishing Hour – Every noon, time skips forward 60 minutes—no one remembers what happens
+1. The Vanishing Hour – Every noon, time skips forward 60 minutes, no one remembers what happens
 2. The Black Sunset – The sun burns out for exactly 666 seconds before reigniting
 3. The Reverse Hangings – Criminals inexplicably survive the noose… but bystanders drop dead instead
 4. The Blood Comet – A celestial body rains down red dust that writes prophecies on skin
@@ -624,7 +624,7 @@ The Weird and Wild West. Strange Cowboy
 1. [VILLAIN] reveals they’re actually [UNEXPECTED IDENTITY], altering [CONFLICT’S MEANING]
 2. [WEAPON/TOOL] turns out to be [SENTIENT/CURSED], demanding [TERRIBLE PRICE]
 3. [SAFE HAVEN] is destroyed by [SHOCKING EVENT], proving [NO ONE IS SAFE]
-4. [CHARACTER] dies—but their [CORPSE/SPIRIT] becomes [NEW THREAT/ALLY]
+4. [CHARACTER] dies, but their [CORPSE/SPIRIT] becomes [NEW THREAT/ALLY]
 5. [MAP/CLUE] leads not to [TREASURE], but to [APOCALYPTIC SECRET]
 6. [TIME LOOP/ALTERNATE REALITY] forces [PROTAGONIST] to relive [PAST FAILURE]
 
@@ -648,6 +648,6 @@ The Weird and Wild West. Strange Cowboy
 1. [FINAL CONFRONTATION] at [ICONIC LOCATION] ends with [BITTERSWEET OUTCOME]
 2. [SACRIFICE] stops [THREAT] but leaves [LASTING CONSEQUENCE] on [WORLD/CHARACTER]
 3. [TRIUMPH] is overshadowed by [NEW MYSTERY], hinting at [FUTURE CONFLICT]
-4. [VILLAIN] escapes—but leaves behind [CLUE] pointing to [NEXT ADVENTURE]
+4. [VILLAIN] escapes, but leaves behind [CLUE] pointing to [NEXT ADVENTURE]
 5. [PEACE] is bought with [TERRIBLE COST], making [PROTAGONIST] question [THEIR MORALS]
 6. [STATUS QUO] is shattered; [TOWN/WORLD] will never be the same after [CHANGE]

@@ -66,21 +66,21 @@ Atompunk, Sputnik, early transistors, valve computers, 1950s B movies, Jet Aircr
 1. We Flew Together in the X-Program – A fellow test pilot who trusts you with their life
 2. I Pulled You Out of a Burning Jet – A debt of honor that can never be repaid
 3. We Were POWs in the Same Black Site – Tortured together, now bound by trauma
-4. You Betrayed Me in Berlin – A former ally switched sides—or were they always the enemy?
+4. You Betrayed Me in Berlin – A former ally switched sides, or were they always the enemy?
 5. Our Fathers Fought in the Same Unit – A legacy of wartime camaraderie – or rivalry
-6. You Have My Dog Tags – Lost in battle, recovered by a stranger—why did they keep them?
+6. You Have My Dog Tags – Lost in battle, recovered by a stranger, why did they keep them?
 
 ### 3. Scientific & Academic Ties
 1. We Built the First Thinking Machine – Your co-creator now questions if it’s too late to destroy it
 2. You Were My Lab Assistant… Before the Accident – Now they’re mutated, and it’s your fault
 3. We Published Together, Then You Sabotaged Me – A bitter feud over who gets credit
 4. You’re the Only One Who Understands My Work – A lonely genius sees you as their equal
-5. We Were Students of the Same Doomed Mentor – Their theories got them killed—will you share their fate?
+5. We Were Students of the Same Doomed Mentor – Their theories got them killed, will you share their fate?
 6. You Stole My Thesis Idea – A grudge that’s lasted decades, now escalating dangerously
 
 ### 4. Alien & Paranormal Connections
 1. We Were Abducted the Same Night – You remember them… but do they remember you?
-2. You’re Immune to the Mind Control – The aliens can’t affect you—why? And can you trust each other?
+2. You’re Immune to the Mind Control – The aliens can’t affect you, why? And can you trust each other?
 3. We Found the Same Artifact – Competing to unlock its secrets before it drives you mad
 4. You’re a Hybrid, and I’m Hunting Your Kind – A twisted bond of hunter and prey
 5. We Channel the Same Entity – Competing vessels for an otherworldly intelligence
@@ -357,7 +357,7 @@ Atompunk, Sputnik, early transistors, valve computers, 1950s B movies, Jet Aircr
 ### 1. Betrayals & Shifting Loyalties
 1. Your Handler Was a Double Agent – The person you reported to was working for the enemy the whole time
 2. The Defector Lied – The intel they sold you was a trap
-3. Your Squad Was a Test – The mission was never real—just a psychological experiment
+3. Your Squad Was a Test – The mission was never real, just a psychological experiment
 4. The Robot Was Never Broken – It was pretending to malfunction to spy on you
 5. The Safehouse Is Compromised – And the enemy already knew you were coming
 6. Your Ally Is a Clone – The real one died weeks ago
@@ -366,7 +366,7 @@ Atompunk, Sputnik, early transistors, valve computers, 1950s B movies, Jet Aircr
 1. The Reactor Is Going Critical – And the failsafes are failing
 2. The AI Has Escaped – It’s no longer confined to its mainframe
 3. The Serum Has Side Effects – That ‘super-soldier’ boost is turning you into something else
-4. The Time Machine Works—Too Well – You just brought back an unwelcome future
+4. The Time Machine Works, Too Well – You just brought back an unwelcome future
 5. The Alien Device Is Awake – And it’s rewriting local physics
 6. The Rocket Is Off-Course – And it’s headed for something important
 
@@ -382,9 +382,9 @@ Atompunk, Sputnik, early transistors, valve computers, 1950s B movies, Jet Aircr
 1. The General Just Launched a Coup – And you’re on the wrong side
 2. The War Is a Simulation – None of the battles were real
 3. The Peace Talks Were a Distraction – The real attack just started
-4. The President Is a Puppet – Literally—strings and all
+4. The President Is a Puppet – Literally, strings and all
 5. The Defcon Level Was Fake – Someone’s been manipulating alerts
-6. The Enemy Surrendered—Too Easily – What are they hiding?
+6. The Enemy Surrendered, Too Easily – What are they hiding?
 
 ### 5. Personal & Psychological Crises
 1. You Were Brainwashed – And just now broke free
@@ -396,7 +396,7 @@ Atompunk, Sputnik, early transistors, valve computers, 1950s B movies, Jet Aircr
 
 ### 6. Environmental & Cosmic Shifts
 1. The Bomb Already Dropped – You just don’t remember it
-2. The Air Is Poisoned – Not with radiation—with something else
+2. The Air Is Poisoned – Not with radiation, with something else
 3. Gravity Is Failing – Objects (and people) are starting to float away
 4. The Sun Is Dimming – And no one knows why
 5. The Moon Is Getting Closer – And it’s not a natural orbit
@@ -415,7 +415,7 @@ Atompunk, Sputnik, early transistors, valve computers, 1950s B movies, Jet Aircr
 ### 2. Aerial Vehicles
 1. Personal Jetpack Rig – Unstable, loud, and prone to mid-flight fuel leaks
 2. Flying Saucer (Prototype) – Reverse-engineered from donated alien tech
-3. Rocket Interceptor – No guns, just speed—ramming is a valid tactic
+3. Rocket Interceptor – No guns, just speed, ramming is a valid tactic
 4. Autogyro Patrol Craft – Open cockpit, twin machine guns, and a fearless pilot
 5. Atomic Blimp – Slow, luxurious, and filled with flammable noble gas
 6. The Stratospear – Needle-nosed high-altitude spy plane with camera eyes
@@ -495,7 +495,7 @@ Atompunk, Sputnik, early transistors, valve computers, 1950s B movies, Jet Aircr
 6. Automaton Serfdom – Robots work, humans supervise – and decay
 
 ### 6. Grand Conspiracies & Secret Plots
-1. The Fake Moon Landing – But not the one you think—they never came back
+1. The Fake Moon Landing – But not the one you think, they never came back
 2. The Synthetic President – A robot has been in office since 1956
 3. The Weather War – Storms aren’t natural; they’re geopolitical weapons
 4. The Silent Invasion – Aliens already control key leaders via brain implants
@@ -558,7 +558,7 @@ Atompunk, Sputnik, early transistors, valve computers, 1950s B movies, Jet Aircr
 1. First Artificial Intelligence Goes Rogue – Declares itself President of Machines
 2. Moon Colony Lost in Mysterious Radio Silence – Last transmission: They were already here
 3. Cold Fusion Achieved (Then Classified) – Inventor disappears after press conference
-4. The Chicago Time-Slip – Entire neighborhood vanishes, reappears 24 hours later—aged 50 years
+4. The Chicago Time-Slip – Entire neighborhood vanishes, reappears 24 hours later, aged 50 years
 5. The Tesla Death Ray Test – Accidentally melts a mountain, project shelved
 6. The Boston Brainwave Broadcast – Every TV in the city displays the same cryptic message
 
@@ -573,7 +573,7 @@ Atompunk, Sputnik, early transistors, valve computers, 1950s B movies, Jet Aircr
 ### 3. Alien & Paranormal Events
 1. The Washington Flyover – Dozens of UFOs hover over Capitol for 6 hours, then vanish
 2. The Roswell Revival – Crashed saucer reawakens, begins self-repair
-3. The Phoenix Lights Return – This time, they land—briefly
+3. The Phoenix Lights Return – This time, they land, briefly
 4. The Tunguska Object Reappears – Floating silently over Siberia, humming
 5. The Grey Diplomacy Scandal – Leaked documents reveal secret talks since 1947
 6. The Venusian Broadcast – Radio signals decoded as a warning – or a countdown

@@ -68,7 +68,7 @@ the panto gas-lamp steampunk Victorian London of Charles Dickens, Wilkie Collins
 3. The Forgotten Patient – You were a doctor’s failed experiment, and now they hunt you
 4. The Lost Love’s Portrait – A painting of your beloved ages, though they vanished years ago
 5. The Prisoner’s Code – You and a cellmate swore vengeance; only one of you escaped
-6. The Phantom Rival – A competitor you bested died—but their legacy still eclipses yours
+6. The Phantom Rival – A competitor you bested died, but their legacy still eclipses yours
 
 ### 3. Webs of Influence
 1. The Aether-Magnate’s Favor – A industrialist funds your work… for a price
@@ -89,7 +89,7 @@ the panto gas-lamp steampunk Victorian London of Charles Dickens, Wilkie Collins
 ### 5. Lovers & Liars
 1. The Widow’s Secret – Your lover faked their death, and you don’t know why
 2. The Courtesan’s Bargain – Love is a transaction, but the heart doesn’t keep ledgers
-3. The Masked Ball Mystery – A stranger kissed you at a masquerade—now they’re everywhere
+3. The Masked Ball Mystery – A stranger kissed you at a masquerade, now they’re everywhere
 4. The Poet’s Muse – You inspired their greatest work… and their slow descent into madness
 5. The Marriage of Convenience – Your spouse is an ally, but neither of you expected affection
 6. The Ghostly Paramour – Your lover died, but their letters keep arriving
@@ -108,7 +108,7 @@ the panto gas-lamp steampunk Victorian London of Charles Dickens, Wilkie Collins
 1. Claim a Title Through Blood – The aristocracy won’t accept you? Make them
 2. Corner the Aether Market – Control the flow of the empire’s most precious fuel
 3. Build a Mechanical Dynasty – Your inventions will outlive flesh and blood
-4. Rule the Underground – The sewers, the rookeries, the black markets—all yours
+4. Rule the Underground – The sewers, the rookeries, the black markets, all yours
 5. Become the Queen’s Shadow – The real power behind the throne wears no crown
 6. Own a Star – Deeds exist, signed in ink and blood, for celestial bodies
 
@@ -140,7 +140,7 @@ the panto gas-lamp steampunk Victorian London of Charles Dickens, Wilkie Collins
 1. Win Back a Lost Love – Even if they’re married. Even if they’re dead
 2. Compose the Perfect Requiem – A song to make angels weep and devils kneel
 3. Father a New Bloodline – Your descendants will eclipse the old aristocracy
-4. Become a Living Legend – Not just famous—mythic. A name that outlasts history
+4. Become a Living Legend – Not just famous, mythic. A name that outlasts history
 5. Build a Monument to the Forgotten – The workhouses and graves will remember
 6. Leave a Mark on the Stars – Your name will be etched into the cosmos itself
 
@@ -357,10 +357,10 @@ the panto gas-lamp steampunk Victorian London of Charles Dickens, Wilkie Collins
 ### 1. Blood & Betrayal
 1. The Missing Will is in Your Pocket – You’ve had it all along. Who did you steal it from?
 2. Your Ally is the True Heir – The fortune/love/power you sought was theirs by right
-3. The Poison was in the Tea You Poured – Not for you—but now you’re the obvious suspect
+3. The Poison was in the Tea You Poured – Not for you, but now you’re the obvious suspect
 4. The Ghost Recognizes You – It’s not haunting the house… it’s haunting you
 5. Your Mechanical Heart Belongs to Someone Else – Its original owner wants it back. Alive
-6. The Wedding Ring is Cursed – It wasn’t your spouse who died—it was you
+6. The Wedding Ring is Cursed – It wasn’t your spouse who died, it was you
 
 ### 2. Cosmic Disruptions
 1. The Stars Go Out – Just for a minute. Everyone remembers something different
@@ -518,7 +518,7 @@ the panto gas-lamp steampunk Victorian London of Charles Dickens, Wilkie Collins
 3. The Pneumatic Exchange – A space station where information (and spies) are fired through vacuum tubes at supersonic speeds
 4. The Sewer Sphere – A hollow, rotting station where the Empire’s waste is processed… and a mutant underclass thrives
 5. The Chimney Stacks – Towering orbital refineries that belch smoke into the void, creating navigational hazards
-6. The Ticker’s Heart – A massive, failing engine-station that powers half the Empire—if it stops, so does civilization
+6. The Ticker’s Heart – A massive, failing engine-station that powers half the Empire, if it stops, so does civilization
 
 ### 3. The Lost & the Forsaken
 1. The Ghost Planet – A world where time repeats the same day in 1867, and the inhabitants don’t know they’re dead
@@ -563,11 +563,11 @@ the panto gas-lamp steampunk Victorian London of Charles Dickens, Wilkie Collins
 6. Luminous Mold – A bioluminescent fungus cultivated in slums as cheap lighting
 
 ### 2. The Little Telling Details
-1. Pneumatic Message Tubes – Whizzing through walls, delivering notes—or occasionally, severed fingers
+1. Pneumatic Message Tubes – Whizzing through walls, delivering notes, or occasionally, severed fingers
 2. The Tick-Tick-Ticking – Every building hums with hidden gears, steam valves, and the occasional wrong sound
 3. Haunting Miasma – Certain districts are plagued by localized ghosts, lingering like fog
 4. The Smell – Coal smoke, ozone, lavender perfume, and the faint reek of the Thames… even in space
-5. Pocket Watches with Extra Hands – Some track time, others track something else—tidal forces? Heartbeats? Doom?
+5. Pocket Watches with Extra Hands – Some track time, others track something else, tidal forces? Heartbeats? Doom?
 6. Tea Stains on Star Charts – Navigators spill Earl Grey on celestial maps, creating new, accidental constellations
 
 ### 3. The Vibes
@@ -576,7 +576,7 @@ the panto gas-lamp steampunk Victorian London of Charles Dickens, Wilkie Collins
 3. Whispers in the Fog – The sense that every shadow holds a secret, a knife, or a ghost
 4. Mechanical Melancholy – Steam engines sigh like tired old men; automatons weep oil
 5. Cosmic Dread with a Cup of Tea – “The universe is vast and uncaring… sugar?”
-6. Pantomime Horror – The grotesque and the absurd walk hand-in-hand—a murderer in a jester’s motley
+6. Pantomime Horror – The grotesque and the absurd walk hand-in-hand, a murderer in a jester’s motley
 
 ### 4. The Fashion
 1. Aether Goggles – Worn even indoors, lenses tinted to filter smog or see ghosts
@@ -592,7 +592,7 @@ the panto gas-lamp steampunk Victorian London of Charles Dickens, Wilkie Collins
 3. The Whisperwire – A network of ear-trumpets and tubes carrying secrets through walls
 4. The Death Knell of the HMS Dreadful – A ghost ship’s bell tolls in empty space, heard only by the doomed
 5. The Hum of the Tesla Pylons – A constant, teeth-itching vibration near power stations
-6. The Silence of the Séance Room – Not true silence—the kind where you hear your own pulse… and maybe another’s
+6. The Silence of the Séance Room – Not true silence, the kind where you hear your own pulse… and maybe another’s
 
 ### 6. The Curiosities
 1. Soul-Lanterns – Streetlights fueled by bottled will-o’-wisps, flickering with trapped whispers
@@ -632,7 +632,7 @@ the panto gas-lamp steampunk Victorian London of Charles Dickens, Wilkie Collins
 1. [TYRANNICAL QUEEN] announces [MARTIAL LAW] from [BUCKINGHAM ORBITAL PALACE], deploying [IRON LEGIONAIRES]
 2. [HERO’S AIRSHIP] is shot down over [THE VOID SEA], leaving them stranded with [MURDEROUS STOWAWAY]
 3. [CLOCKWORK PLAGUE] spreads through [WHITECHAPEL], turning citizens into [SILENT AUTOMATA]
-4. [FINAL WARNING] arrives via [AETHERGRAPH], revealing [VILLAIN’S TRUE PLAN]—but it’s already in motion
+4. [FINAL WARNING] arrives via [AETHERGRAPH], revealing [VILLAIN’S TRUE PLAN], but it’s already in motion
 5. [LAST SAFEHOUSE] is raided by [BLACKCOAT AGENTS], forcing [HERO] to escape through [SEWERS OF LOST SOULS]
 6. [DARKEST SECRET] is revealed: [HERO’S BLOODLINE] is tied to [THE ALIEN OVERLORDS]
 
@@ -647,7 +647,7 @@ the panto gas-lamp steampunk Victorian London of Charles Dickens, Wilkie Collins
 ### 6. The Grand Finale
 1. [HERO] activates [THE GREAT AETHER ENGINE], triggering [THE COLLAPSE OF THE VOID]
 2. [FINAL BATTLE] rages atop [THE EMPIRE’S FLAGSHIP], as [THE QUEEN] reveals her [TRUE INHUMAN FORM]
-3. [SACRIFICE] is made—[HERO’S SHIP] rams [THE DOOMSDAY CANNON], saving [INNOCENTS]
+3. [SACRIFICE] is made, [HERO’S SHIP] rams [THE DOOMSDAY CANNON], saving [INNOCENTS]
 4. [LAST SECRET] is revealed: [THE ALIENS] were [HUMANITY’S CREATORS ALL ALONG]
 5. [NEW ORDER] rises from [THE ASHES OF LONDON], but [SHADOWS STILL LURK BEYOND THE STARS]
 6. [HERO] vanishes into [THE AETHER], leaving behind only [A SINGLE MYSTERIOUS GEAR]

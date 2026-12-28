@@ -111,7 +111,7 @@ with anti-Disney twists
 3. Break the Chains of Fate – Your house’s doom is prophesied; you will rewrite destiny
 4. Control the Last Sacred Poison – The key to immortality lies in a venom only you can wield
 5. Unite the Shattered Houses – Through force or seduction, you will be the first to rule all in millennia
-6. Master the Forbidden Art – A lost magic (fleshcrafting, time-warping, etc.) will be yours—no matter the cost
+6. Master the Forbidden Art – A lost magic (fleshcrafting, time-warping, etc.) will be yours, no matter the cost
 
 ### 2. Love & Ruin
 1. Make Them Love You (Then Destroy Them) – Seduce your greatest rival, then break them utterly
@@ -127,7 +127,7 @@ with anti-Disney twists
 3. Turn Their Greatest Triumph into Tragedy – Their coronation/wedding/victory will drown in blood
 4. Prove Yourself to a Dead Parent – Even in death, their disapproval haunts you
 5. Destroy a Rival’s Masterpiece – Their art is praised above yours? Then reduce it to ruin
-6. Make Them Acknowledge You – The one who denied your worth will kneel—or die screaming
+6. Make Them Acknowledge You – The one who denied your worth will kneel, or die screaming
 
 ### 4. Knowledge & Forbidden Truths
 1. Learn the True Name of a God – To enslave or slay them
@@ -311,7 +311,7 @@ with anti-Disney twists
 3. The Gilded Arcade – A merchant-house that trades in memories, not gold
 4. The Hollowbloods – Nobles who replace their veins with liquid shadow
 5. The Chainfire Dynasty – Their palaces are built from the collars of conquered foes
-6. The Penitent Throne – A humble house that publicly flagellates—while scheming
+6. The Penitent Throne – A humble house that publicly flagellates, while scheming
 
 ### 2. Religious Cults
 1. The Cult of the Silent Scream – Worship pain as divine language
@@ -334,7 +334,7 @@ with anti-Disney twists
 2. The Ghostbloods – Half-faded elves who exist between life and death
 3. The Last Laugh – Jester-rebels who assassinate with cursed punchlines
 4. The Hollow Mask – A secret society where all members wear the same face
-5. The Duskharrow Pact – Sworn to burn every noble house—including their own
+5. The Duskharrow Pact – Sworn to burn every noble house, including their own
 6. The Forgotten Choir – Sing revolution into being… but forget their own lyrics
 
 ### 5. Outsider Powers
@@ -442,7 +442,7 @@ with anti-Disney twists
 2. The Bonewheel Coach – A carriage with wheels made of interlocked femurs
 3. The Skin-Sail Skiff – A boat with sails stitched from flayed traitors
 4. The Last Ride – A hearse that delivers the living to their own funerals
-5. The Echo-Horse – A steed that leaves no hoofprints—just whispers of past riders
+5. The Echo-Horse – A steed that leaves no hoofprints, just whispers of past riders
 6. The Glass Sled – A crystalline vehicle that shatters if it slows down
 
 ### 6. Monstrous Mounts
@@ -509,7 +509,7 @@ with anti-Disney twists
 1. Crimson Marionette – Control a target by stitching their shadow with your own veins
 2. The Last Breath Theft – Steal a dying creature’s final gasp to fuel necromancy
 3. Scar-Scribed Oath – Vows carved into flesh; breaking them reopens every wound
-4. Hateflame Ignition – Set your own blood ablaze—burns hotter with fury
+4. Hateflame Ignition – Set your own blood ablaze, burns hotter with fury
 5. Sanguine Puppetry – Animate corpses by replacing their blood with yours
 6. The Price of Knowing – Learn one secret per drop of blood spilled into a black mirror
 
@@ -607,48 +607,48 @@ with anti-Disney twists
 
 ### 1. The Surface Dies
 1. [SURFACE ELF] is [EXILED/BETRAYED], forced to flee into the [GATES OF THE UNDERREALM]
-2. [DROW SLAVER RAID] captures [PLAYERS/INNOCENTS]—dragged in chains to the [OBSIDIAN SPIRES]
-3. [ANCIENT TUNNEL] collapses, stranding [PLAYERS] in the [FUNGAL ABYSS]—where [LIGHT ATTRACS PREDATORS]
-4. [PALE MERCHANT] offers [GUIDANCE] through the [LABYRINTH OF WHISPERS]—for a [TERRIBLE PRICE]
-5. [DROW NOBLE] hosts a [HUNTING PARTY]—surface-dwellers are the [PREY]
-6. [FORGOTTEN GOD’S SHRINE] whispers promises—[POWER] in exchange for [SACRIFICING A COMPANION]
+2. [DROW SLAVER RAID] captures [PLAYERS/INNOCENTS], dragged in chains to the [OBSIDIAN SPIRES]
+3. [ANCIENT TUNNEL] collapses, stranding [PLAYERS] in the [FUNGAL ABYSS], where [LIGHT ATTRACS PREDATORS]
+4. [PALE MERCHANT] offers [GUIDANCE] through the [LABYRINTH OF WHISPERS], for a [TERRIBLE PRICE]
+5. [DROW NOBLE] hosts a [HUNTING PARTY], surface-dwellers are the [PREY]
+6. [FORGOTTEN GOD’S SHRINE] whispers promises, [POWER] in exchange for [SACRIFICING A COMPANION]
 
 ### 2. The City of Silk and Blood
-1. [PLAYERS] must [NAVIGATE THE GREAT BAZAAR]—where [POISONED WINE] is cheaper than water
-2. [HOUSE MATRON] invites [PLAYERS] to a [FEAST OF LIVING FLESH]—declining is treason
-3. [SPIDER-PRIESTESS] demands a [TRIAL BY PAIN]—winners become [HONORED GUESTS], losers become [LIVING TAPESTRIES]
-4. [RIVAL HOUSES] teeter on [OPEN WAR]—players must [PICK A SIDE] or [PLAY THEM AGAINST EACH OTHER]
-5. [SLAVE REVOLT] begins—players can [JOIN THE REBELS] or [SELL THEM OUT FOR FAVORS]
-6. [PSIONIC AMBASSADOR] arrives, offering [UNTHINKABLE KNOWLEDGE]—if the city [SURRENDERS ITS STRONGEST MINDS]
+1. [PLAYERS] must [NAVIGATE THE GREAT BAZAAR], where [POISONED WINE] is cheaper than water
+2. [HOUSE MATRON] invites [PLAYERS] to a [FEAST OF LIVING FLESH], declining is treason
+3. [SPIDER-PRIESTESS] demands a [TRIAL BY PAIN], winners become [HONORED GUESTS], losers become [LIVING TAPESTRIES]
+4. [RIVAL HOUSES] teeter on [OPEN WAR], players must [PICK A SIDE] or [PLAY THEM AGAINST EACH OTHER]
+5. [SLAVE REVOLT] begins, players can [JOIN THE REBELS] or [SELL THEM OUT FOR FAVORS]
+6. [PSIONIC AMBASSADOR] arrives, offering [UNTHINKABLE KNOWLEDGE], if the city [SURRENDERS ITS STRONGEST MINDS]
 
 ### 3. The Web of Shadows
-1. [PLAYERS] discover the [MATRON’S SECRET]—she is [BREEDING HALF-DEMON HEIRS]
-2. [ASSASSIN GUILD] marks [PLAYERS] for death—unless they [KILL A HIGH-RANKING TARGET]
-3. [FALLEN PALADIN] offers [REDEMPTION]—but first, [BURN AN INNOCENT]
+1. [PLAYERS] discover the [MATRON’S SECRET], she is [BREEDING HALF-DEMON HEIRS]
+2. [ASSASSIN GUILD] marks [PLAYERS] for death, unless they [KILL A HIGH-RANKING TARGET]
+3. [FALLEN PALADIN] offers [REDEMPTION], but first, [BURN AN INNOCENT]
 4. [BLOOD MAGE] seeks [PLAYERS’ HELP] to [STEAL A GOD’S HEART] from the [TEMPLE OF THE VOID]
-5. [DROW PRINCE] falls in love with a [SURFACE SLAVE]—a crime punishable by [FLESH SCULPTING]
-6. [ANCIENT DRACOLICH] stirs beneath the city—its [AWAKENING] could [DESTROY EVERYTHING]
+5. [DROW PRINCE] falls in love with a [SURFACE SLAVE], a crime punishable by [FLESH SCULPTING]
+6. [ANCIENT DRACOLICH] stirs beneath the city, its [AWAKENING] could [DESTROY EVERYTHING]
 
 ### 4. The War of Knives
-1. [HOUSE WAR] erupts—players must [SABOTAGE ENEMY FORCES] or [FLEE THE CHAOS]
-2. [POISONED WATER SUPPLY] turns [CITIZENS INTO BERSERKERS]—who is [BEHIND IT]?
-3. [PLAYERS] are framed for [REGICIDE]—must [CLEAR THEIR NAMES] or [DIE IN THE ARENA]
+1. [HOUSE WAR] erupts, players must [SABOTAGE ENEMY FORCES] or [FLEE THE CHAOS]
+2. [POISONED WATER SUPPLY] turns [CITIZENS INTO BERSERKERS], who is [BEHIND IT]?
+3. [PLAYERS] are framed for [REGICIDE], must [CLEAR THEIR NAMES] or [DIE IN THE ARENA]
 4. [SPIDER-GOD’S CHOSEN] emerges, demanding [A THOUSAND SACRIFICES] to [SPARE THE CITY]
-5. [PSIONIC INVASION] begins—drow and slaves must [UNITE] or [PERISH]
-6. [LAST SANE NOBLE] offers [SAFE PASSAGE]—if players [KILL THEIR OWN ALLIES]
+5. [PSIONIC INVASION] begins, drow and slaves must [UNITE] or [PERISH]
+6. [LAST SANE NOBLE] offers [SAFE PASSAGE], if players [KILL THEIR OWN ALLIES]
 
 ### 5. The Throne of Lies
-1. [PLAYERS] can [SEIZE POWER]—but the [THRONE IS CURSED] to [DRIVE KINGS MAD]
-2. [TRUE HEIR TO THE UNDERREALM] is revealed—a [HALF-PSIONIC CHILD] with [UNLIMITED POWER]
-3. [SPIDER-GOD AWAKENS]—demanding [ETERNAL WAR] as [TRIBUTE]
-4. [PLAYERS] must [BIND A DEMON LORD] to [SAVE THE CITY]—but the [COST IS THEIR SOULS]
-5. [FINAL BATTLE] atop the [SILVER BRIDGE]—fighting [TRAITORS, MONSTERS, AND FORMER FRIENDS]
-6. [LAST OPTION]—[BLOW UP THE ENTIRE CITY] and [FLEE INTO THE DEPTHS]
+1. [PLAYERS] can [SEIZE POWER], but the [THRONE IS CURSED] to [DRIVE KINGS MAD]
+2. [TRUE HEIR TO THE UNDERREALM] is revealed, a [HALF-PSIONIC CHILD] with [UNLIMITED POWER]
+3. [SPIDER-GOD AWAKENS], demanding [ETERNAL WAR] as [TRIBUTE]
+4. [PLAYERS] must [BIND A DEMON LORD] to [SAVE THE CITY], but the [COST IS THEIR SOULS]
+5. [FINAL BATTLE] atop the [SILVER BRIDGE], fighting [TRAITORS, MONSTERS, AND FORMER FRIENDS]
+6. [LAST OPTION], [BLOW UP THE ENTIRE CITY] and [FLEE INTO THE DEPTHS]
 
 ### 6. The Eternal Dark
-1. [PLAYERS RULE]—but the [PEOPLE WHISPER] that they are [NO BETTER THAN THE OLD MATRONS]
-2. [LAST SHIPMENT OF SURFACE SLAVES] arrives—will players [FREE THEM] or [CONTINUE THE CYCLE]?
-3. [SPIDER-GOD’S PROPHECY] comes true—[A NEW RACE] rises to [OVERTHROW THE DROW]
-4. [PLAYERS] escape to the surface—but [THEY ARE CHANGED, CURSED, UNWELCOME]
-5. [UNDERREALM COLLAPSES]—only [ONE GREAT HOUSE] survives, [MORE CRUEL THAN BEFORE]
-6. [EPILOGUE]—[A CHILD] finds a [DROW DAGGER] in the ruins, whispering Kill them all
+1. [PLAYERS RULE], but the [PEOPLE WHISPER] that they are [NO BETTER THAN THE OLD MATRONS]
+2. [LAST SHIPMENT OF SURFACE SLAVES] arrives, will players [FREE THEM] or [CONTINUE THE CYCLE]?
+3. [SPIDER-GOD’S PROPHECY] comes true, [A NEW RACE] rises to [OVERTHROW THE DROW]
+4. [PLAYERS] escape to the surface, but [THEY ARE CHANGED, CURSED, UNWELCOME]
+5. [UNDERREALM COLLAPSES], only [ONE GREAT HOUSE] survives, [MORE CRUEL THAN BEFORE]
+6. [EPILOGUE], [A CHILD] finds a [DROW DAGGER] in the ruins, whispering Kill them all

@@ -356,10 +356,10 @@ Ancient Chinese  Mythology and Folklore
 
 ### 1. Divine Revelations
 1. The Jade Emperor is a Figurehead – Heaven is secretly ruled by a council of forgotten gods
-2. The Sun is Dying – The Ten Suns were never truly slain, just imprisoned—and they’re breaking free
-3. Immortality is a Curse – Those who drink the elixir don’t live forever—they become the next hungry ghosts
+2. The Sun is Dying – The Ten Suns were never truly slain, just imprisoned, and they’re breaking free
+3. Immortality is a Curse – Those who drink the elixir don’t live forever, they become the next hungry ghosts
 4. The Stars are Liars – Celestial omens have been falsified for centuries to manipulate mortals
-5. The Moon is Hollow – Chang’e isn’t hiding—she’s trapped inside it, screaming
+5. The Moon is Hollow – Chang’e isn’t hiding, she’s trapped inside it, screaming
 6. Dragons are Parasites – They don’t control rivers; they’re feeding on the souls of the drowned
 
 ### 2. Identity & Betrayal
@@ -367,14 +367,14 @@ Ancient Chinese  Mythology and Folklore
 2. Your Ally is Already Dead – They’ve been a ghost since the first act, hiding their wounds
 3. The Hero is the Reincarnation of the Villain – Their past self’s sins are returning
 4. The Peasant is the True Emperor – The rightful heir was hidden among the poor all along
-5. The Fox Spirit Loves You – Its schemes weren’t malice—it was trying to protect you
+5. The Fox Spirit Loves You – Its schemes weren’t malice, it was trying to protect you
 6. The Demon was Right – The evil force was trying to prevent a greater apocalypse
 
 ### 3. Cosmic & Prophecy Twists
 1. The Prophecy is a Loop – The chosen one has lived this cycle thousands of times
-2. Fate Can Be Rewritten – The celestial bureaucracy made a mistake—and you’re the error
+2. Fate Can Be Rewritten – The celestial bureaucracy made a mistake, and you’re the error
 3. The Underworld is Full – No more souls can be judged; the dead walk because Hell is closed
-4. The Phoenix Won’t Rebirth – This time, its death is permanent—and winter will never end
+4. The Phoenix Won’t Rebirth – This time, its death is permanent, and winter will never end
 5. The Zodiac is a Prison – The 12 animals are seals holding back an elder god
 6. The World is a Painting – A bored immortal artist is redrawing reality
 
@@ -396,7 +396,7 @@ Ancient Chinese  Mythology and Folklore
 
 ### 6. Moral & Choice Twists
 1. Mercy is the Cruel Option – Sparing the villain dooms thousands
-2. The Ritual Requires a Volunteer – But the sacrifice won’t die—they’ll become the new evil
+2. The Ritual Requires a Volunteer – But the sacrifice won’t die, they’ll become the new evil
 3. The Cure is Worse – Healing the land means becoming the monster that poisons it
 4. The Noble Quest is a Scam – The patron is using you to cover their crimes
 5. The Monster was Human – Its form was punishment for opposing heaven
@@ -617,7 +617,7 @@ Ancient Chinese  Mythology and Folklore
 2. [TAOIST SAGE] tests [HERO] with [PARADOX RIDDLE] before offering [MAGICAL AID]
 3. [FOX SPIRIT] offers [DEAL]: [HEART'S DESIRE] in exchange for [UNKNOWN COST]
 4. [JADE EMPEROR] decrees that [MORTAL] must [PROVE WORTHINESS] to [ASCEND]
-5. [DRAGON KING] demands [TRIBUTE]—[HERO] must journey to [UNDERWATER PALACE]
+5. [DRAGON KING] demands [TRIBUTE], [HERO] must journey to [UNDERWATER PALACE]
 6. [GHOST BRIDE] seeks [LIVING SPOUSE] to break [CENTURIES-OLD CURSE]
 
 ### 3. The Trial
@@ -641,7 +641,7 @@ Ancient Chinese  Mythology and Folklore
 2. [SEALING RITUAL] requires [HERO] to [TRAP THEMSELVES] with [ESCAPED EVIL]
 3. [LOVED ONE] must be [FORGOTTEN] to restore [NATURAL ORDER]
 4. [HERO] returns [MAGICAL GIFT] to its [RIGHTFUL OWNER], losing [POWER]
-5. [FINAL BATTLE] under [BLOOD MOON]—[HERO] fights with [BROKEN WEAPON]
+5. [FINAL BATTLE] under [BLOOD MOON], [HERO] fights with [BROKEN WEAPON]
 6. [IMMORTALITY] is offered, but [HERO] chooses [MORTALITY] to save [KINDRED]
 
 ### 6. The Transcendence

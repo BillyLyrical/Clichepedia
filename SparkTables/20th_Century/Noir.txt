@@ -15,7 +15,7 @@ Hardboiled Private eye Noir Pulp Fiction. The novels of Dashiell Hammett, Raymon
 ### 2. The Femme Fatales & Dangerous Dames
 1. The Classic Femme Fatale – Seductive, mysterious, and probably lying
 2. The Gangster’s Moll – Loyal to her man… until she isn’t
-3. The Black Widow – Already buried two husbands—who’s next?
+3. The Black Widow – Already buried two husbands, who’s next?
 4. The Fallen Socialite – Desperate, broke, and willing to do anything
 5. The Tough-as-Nails Nightclub Singer – Knows all the secrets, sings the blues
 6. The Innocent (Or Is She?) – Seems sweet, but there’s a razor in her purse
@@ -106,10 +106,10 @@ Hardboiled Private eye Noir Pulp Fiction. The novels of Dashiell Hammett, Raymon
 
 ### 1. Desperate Survival
 1. I need to disappear before they find me
-2. I’ve got 24 hours to pay back the mob—or I’m dead
+2. I’ve got 24 hours to pay back the mob, or I’m dead
 3. The cops think I did it. I need to prove I didn’t
 4. Someone’s trying to kill me. I don’t even know why
-5. I need to get out of this city—for good
+5. I need to get out of this city, for good
 6. If I don’t find that evidence, I’m going to prison
 
 ### 2. Vengeance & Retribution
@@ -118,13 +118,13 @@ Hardboiled Private eye Noir Pulp Fiction. The novels of Dashiell Hammett, Raymon
 3. Ten years in prison because of them. Now it’s my turn
 4. She betrayed me. I’ll make sure she regrets it
 5. They took everything from me. Now I take from them
-6. I don’t care if it kills me—they’re going down
+6. I don’t care if it kills me, they’re going down
 
 ### 3. Greed & Power
 1. There’s a fortune in that vault, and it’s mine
 2. I’ll be the one running this city soon
-3. Blackmail is just business—and business is good
-4. The casino, the girls, the booze—I want it all
+3. Blackmail is just business, and business is good
+4. The casino, the girls, the booze, I want it all
 5. I didn’t get this far to let some punk take it from me
 6. Money talks. I’m going to make it scream
 
@@ -132,23 +132,23 @@ Hardboiled Private eye Noir Pulp Fiction. The novels of Dashiell Hammett, Raymon
 1. I need to know who really killed her
 2. The system’s rigged. I’ll break it open
 3. They buried the truth. I’m digging it up
-4. The public deserves to know—even if it destroys me
+4. The public deserves to know, even if it destroys me
 5. I don’t care about the law. I care about what’s right
 6. If the cops won’t solve it, I will
 
 ### 5. Escape & Reinvention
 1. One last job, then I’m out
-2. I need a new identity—and a clean slate
+2. I need a new identity, and a clean slate
 3. This town’s a coffin. I’m clawing my way out
 4. I’ll fake my death and start over
 5. If I can just get to Mexico, I’m free
 6. I’m done being a pawn. Time to disappear
 
 ### 6. Self-Destruction & Fatalism
-1. I don’t care if I die—as long as they go first
+1. I don’t care if I die, as long as they go first
 2. I’ve got nothing left to lose
 3. Maybe I deserve this
-4. I’ll burn it all down—myself included
+4. I’ll burn it all down, myself included
 5. I’m already dead. I’m just taking my time
 6. The whiskey’s running out, and so am I
 
@@ -315,7 +315,7 @@ Hardboiled Private eye Noir Pulp Fiction. The novels of Dashiell Hammett, Raymon
 ### 2. Law Enforcement
 1. The 12th Precinct – Where justice comes with a price tag
 2. Federal Bureau of Investigation – Clean suits, dirty tactics
-3. The Vice Squad – They don’t stop crime—they tax it
+3. The Vice Squad – They don’t stop crime, they tax it
 4. Private Detectives’ Guild – Licensed snoops with loose morals
 5. The Coroner’s Office – Dead men tell tales… if the coroner allows it
 6. The State Prosecutor’s Office – Where cases are won before they reach court
@@ -323,7 +323,7 @@ Hardboiled Private eye Noir Pulp Fiction. The novels of Dashiell Hammett, Raymon
 ### 3. Political Machines & Power Brokers
 1. City Hall – Marble halls, backroom deals, and skeletons in every closet
 2. The Dockworkers’ Union – Controls the ports, the shipments, and the bodies that sink in them
-3. The Newspaper Moguls – They don’t report the news—they manufacture it
+3. The Newspaper Moguls – They don’t report the news, they manufacture it
 4. The Country Club Elite – Old money, older secrets, and zero remorse
 5. The Mayoral Campaign – Votes are bought, opponents disappear
 6. The Judges’ Bench – Gavel in one hand, bribe envelope in the other
@@ -626,7 +626,7 @@ Hardboiled Private eye Noir Pulp Fiction. The novels of Dashiell Hammett, Raymon
 3. [FEMALE FATALE] seduces [DETECTIVE], then steals their [GUN/NOTES] while they sleep
 4. [DETECTIVE] tails [SUSPECT] to [SEEDY LOCATION], witnessing a [SECRET MEETING]
 5. Flashback: [VILLAIN] and [DETECTIVE] shared [PAST CONNECTION], now twisted by betrayal
-6. [INNOCENT BYSTANDER] is killed to send a message—[DETECTIVE] blames themselves
+6. [INNOCENT BYSTANDER] is killed to send a message, [DETECTIVE] blames themselves
 
 ### 4. THE ABYSS: ALLIES LOST
 1. [LAST FRIEND] betrays [DETECTIVE] for [REASON], leaving them truly alone
@@ -640,7 +640,7 @@ Hardboiled Private eye Noir Pulp Fiction. The novels of Dashiell Hammett, Raymon
 1. [DETECTIVE] deciphers [CLUE], realizing [SHOCKING TRUTH] about [VILLAIN]
 2. A [DEAD MAN’S DIARY] reveals [SECRET], hidden in [UNEXPECTED PLACE]
 3. [DETECTIVE] turns the tables on [TRAITOR], leaving them [POETIC FATE]
-4. [FEMALE FATALE] returns, begging for help—but can she be trusted?
+4. [FEMALE FATALE] returns, begging for help, but can she be trusted?
 5. [DETECTIVE] stages [RISKY PLAN] using [DISTRACTION] and [WEAPON]
 6. Final confrontation set: [LOCATION] at [TIME], where “[LAST LINE OF DIALOGUE]” is spoken
 

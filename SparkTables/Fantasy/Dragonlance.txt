@@ -88,7 +88,7 @@ ADnD Dragonlance
 
 ### 5. Debt & Obligation
 1. Owes Money to the Thieves’ Guild
-2. Saved by a Minotaur—Now They Collect
+2. Saved by a Minotaur, Now They Collect
 3. Owed a Favor by a High Clerist Knight
 4. Indentured to a Gnome’s Mad Invention
 5. Harboring a Fugitive – e.g., Silvanesti Rebel
@@ -168,7 +168,7 @@ ADnD Dragonlance
 3. Everflame Lantern, fueled by Mishakal’s light
 4. Cursed Silver Armlet of Soth
 5. Gnomefire Gem – unstable teleportation device
-6. Black Robe’s Bargain—a contract with a dark price
+6. Black Robe’s Bargain, a contract with a dark price
 
 ### 3. Divine Relics
 1. Blue Crystal Staff – or a broken shard
@@ -360,14 +360,14 @@ ADnD Dragonlance
 3. A redeemed villain relapses – e.g., a Draconian rejects its cure and sabotages the party
 4. A faction’s leader is an impostor – replaced by a doppelgänger, polymorphed dragon, or undead
 5. A martyr was actually a coward – their heroic death was staged to escape debt/vengeance
-6. The enemy commander surrenders—but only to the PCs, sparking a political crisis
+6. The enemy commander surrenders, but only to the PCs, sparking a political crisis
 
 ### 2. Divine Interventions & Curses
 1. A god revokes/reassigns a cleric’s powers mid-crisis – e.g., for disobedience or a hidden test
-2. The party is marked by opposing deities – one blesses them, another curses them—balance demands both
+2. The party is marked by opposing deities – one blesses them, another curses them, balance demands both
 3. A holy artifact is sentient… and evil – it’s been whispering to the paladin for weeks
 4. A prayer is answered literally – e.g., Give us a sign! → a meteor strike
-5. The dead rise—but not as undead – ghosts return to finish mortal business, demanding help
+5. The dead rise, but not as undead – ghosts return to finish mortal business, demanding help
 6. A PC’s bloodline is divine/demonic – and now a cult knows
 
 ### 3. Secrets of War
@@ -375,7 +375,7 @@ ADnD Dragonlance
 2. The enemy’s superweapon is a bluff – e.g., a fake dragon orb, a hollow golem
 3. A ceasefire is called… to hunt the PCs – both sides blame them for an atrocity
 4. The losing side wants to lose – their defeat triggers a prophecy/portal/release
-5. A mercenary company switches sides—but only if the PCs assassinate their own employer
+5. A mercenary company switches sides, but only if the PCs assassinate their own employer
 6. The map is a lie – the fortress they’re besieging? Already ruins. The real threat is elsewhere
 
 ### 4. Personal Revelations
@@ -383,20 +383,20 @@ ADnD Dragonlance
 2. A villain is a PC’s lost sibling/parent/child – raised by foes or twisted by magic
 3. A love interest is a spy – sent to manipulate, but now they do care
 4. A PC’s past self committed the atrocity they’re trying to stop – time travel or reincarnation
-5. The prophesied hero is a fraud – the real chosen one is a NPC—or another PC
+5. The prophesied hero is a fraud – the real chosen one is a NPC, or another PC
 6. A PC’s soul is bound to a foe – kill the enemy, and the PC dies too
 
 ### 5. Nature’s Wrath
 1. The land itself rebels – rivers flow backward, trees attack, storms target one race
 2. A dragon orb is leaking – wild magic zones warp reality in expanding circles
-3. The Cataclysm wasn’t the gods’ fault – mortals triggered it—and could do so again
+3. The Cataclysm wasn’t the gods’ fault – mortals triggered it, and could do so again
 4. Animals flee toward the danger – a sign of something worse coming
 5. A plague only affects spellcasters – or only non-humans, or only the virtuous
-6. The stars vanish – no one can cast spells tied to constellations—or the gods are gone
+6. The stars vanish – no one can cast spells tied to constellations, or the gods are gone
 
 ### 6. Cosmic Twists
 1. The gods are trapped/stolen – and the PCs’ foes are trying to fill the vacuum
-2. Time is fractured – PCs meet future selves—or prevent their own births
+2. Time is fractured – PCs meet future selves, or prevent their own births
 3. The Material Plane is a prison – Krynn’s gods are jailers keeping something worse sealed
 4. The afterlife is closed – newly dead souls linger, demanding the PCs fix it
 5. Dragons are the world – their deaths cause earthquakes, their sleep causes seasons
@@ -531,7 +531,7 @@ ADnD Dragonlance
 ### 4. Blessings – Divine Boons
 1. Paladine’s Hand – Once, when you’d die, you instead vanish in a flash of light… and reappear days later with no memory of where you were
 2. Chislev’s Whispers – Animals bring you warnings – though rarely in a useful way
-3. The Blue Phoenix – If burned alive, you rise from ashes once—with a fear of fire
+3. The Blue Phoenix – If burned alive, you rise from ashes once, with a fear of fire
 4. Branchala’s Ballad – Your voice can calm beasts… or stir revolutions
 5. Reorx’s Edge – Your weapon never dulls, but it loudly critiques your fighting style
 6. The Green Path – Plants grow rapidly where you walk… including inside wounds if you rest too long
@@ -571,7 +571,7 @@ ADnD Dragonlance
 6. Kender Maps – Accurate if you ignore the doodles and added landmarks
 
 ### 3. Vibes & Atmospheres
-1. The Silence Before the Storm – Birds stop singing. Metal tastes sour. Then—dragons
+1. The Silence Before the Storm – Birds stop singing. Metal tastes sour. Then, dragons
 2. A Tavern’s Last Night – The innkeeper gives away free ale; everyone knows why
 3. The Weight of Dead Gods – Temples feel like tombs. Prayers echo too long
 4. Kender Optimism – They’re humming while looting a battlefield. It’s unsettling

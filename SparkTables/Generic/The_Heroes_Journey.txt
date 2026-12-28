@@ -1,5 +1,9 @@
 ====== The Heroes Journey ======
 
+Campbell's monomyth as six journey stages.
+
+===== TABLE =====
+
 ### 1. THE ORDINARY WORLD
 1. [HERO] resists [FOE]’s demand to [NEED], clinging to [THING]
 2. [HERO] ignores [FOLK]’s warnings about [EVENT], until [TWIST] strikes
@@ -22,7 +26,7 @@
 3. [HERO] bargains with [FOE] for passage, risking [THING]
 4. [HERO] leaps into [EVENT], trusting [MAGIC] to guide them
 5. [HERO] and [SIDE] defy [POLITIC], fleeing toward [TWIST]
-6. [HERO] drinks [THING], awakening [VIBE]—and [FOE]’s wrath
+6. [HERO] drinks [THING], awakening [VIBE], and [FOE]’s wrath
 
 ### 4. TRIALS & ALLIES
 1. [HERO] survives [PLACE]’s trials, earning [SIDE]’s [NEED]

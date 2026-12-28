@@ -158,7 +158,7 @@ Terry Pratchett's Discworld
 1. The Piecemaker (It’s a crossbow… technically.)
 2. Carrot’s Sword (Probably just ceremonial. Probably.)
 3. Nanny Ogg’s Cast-Iron Frying Pan (Doubles as a melee weapon.)
-4. The Gonne (It’s not just a gun—it’s an idea.)
+4. The Gonne (It’s not just a gun, it’s an idea.)
 5. Cohen’s Notched Axe (Handle replaced 8 times, head twice.)
 6. Hex’s Paperclip Arsenal (Surprisingly lethal when annoyed.)
 
@@ -255,7 +255,7 @@ Terry Pratchett's Discworld
 ===== Foes =====
 
 ### 1. Classic Fantasy Foes
-1. Troll Gangs (We don’t smash—we strategically impact)
+1. Troll Gangs (We don’t smash, we strategically impact)
 2. Zombie Labor Union (Fair wages for fair decay!)
 3. Werewolf Pack (Moon-Schedule Obsessed) (Can we reschedule the battle? It’s waxing.)
 4. Vampire Black Ribboners (We don’t drink… much.)
@@ -273,7 +273,7 @@ Terry Pratchett's Discworld
 ### 3. Assorted Human(ish) Adversaries
 1. CMOT Dibbler’s Bodyguards (Mostly here for the sausages.)
 2. Ankh-Morpork Thieves (Unlicensed) (We didn’t get the memo.)
-3. Klatchian D’regs (We’re not barbarians—we’re enthusiasts.)
+3. Klatchian D’regs (We’re not barbarians, we’re enthusiasts.)
 4. Quirmian Chefs (The soufflé will kill you.)
 5. Lancre Morris Dancers (Those sticks aren’t just for dancing.)
 6. The Smoking Gnu (Rebellion via bad poetry.)
@@ -507,42 +507,42 @@ Terry Pratchett's Discworld
 ### 1. Unseen University Spells
 1. The Rite of AshkEnte (Summons Death for awkward chats)
 2. The Squiggly Curse (Makes words wriggle off the page)
-3. Ponder’s Probability Hex (Makes unlikely things certain—like socks always vanishing)
+3. Ponder’s Probability Hex (Makes unlikely things certain, like socks always vanishing)
 4. The Invisible Binding (Traps victim in a chair until tea is served)
 5. The Spell of the Spells (A spell that casts other spells… poorly)
 6. The Ultimate Rejection (Makes a wizard’s hat reject the wearer forever)
 
 ### 2. Witch Magic
-1. The Borrowing (See through an animal’s eyes—side effects may include feathers)
-2. The Shove (A nudge of will—makes doors slam, pies drop, bullies trip)
+1. The Borrowing (See through an animal’s eyes, side effects may include feathers)
+2. The Shove (A nudge of will, makes doors slam, pies drop, bullies trip)
 3. The Dried Frog Pills Effect (Not magic, but everyone acts like it is)
-4. The Cackle Geas (Once heard, never forgotten—haunts dreams)
+4. The Cackle Geas (Once heard, never forgotten, haunts dreams)
 5. The Second Thoughts Spell (Know what someone will say before they do)
 6. The Broomstick Rebuke (Makes a broom follow you home, nagging)
 
 ### 3. Divine Interventions
-1. The Answered Prayer (Granted literally—be careful what you wish for)
+1. The Answered Prayer (Granted literally, be careful what you wish for)
 2. The Small God’s Bargain (Gain power if you spread the word… or else)
 3. The Prophetic Dream (Vague, confusing, and arrives at 3 AM)
 4. The Miracle Tax (Every divine favor comes with paperwork)
-5. The Holy Geas (You must complete a quest—no snacks allowed)
+5. The Holy Geas (You must complete a quest, no snacks allowed)
 6. The Atheist’s Curse (Gods definitely don’t mess with you… probably)
 
 ### 4. Folk Magic
 1. The Nail-Clipping Hex (Bury someone’s clippings to give them bad luck)
 2. The Cow’s Approval (If a cow licks you, good fortune follows)
-3. The Threshold Spell (A well-swept doorstep keeps evil out—mostly)
+3. The Threshold Spell (A well-swept doorstep keeps evil out, mostly)
 4. The Love Spoon Charm (Carve right, find love; carve wrong, find bees)
-5. The Dwarf’s Oath (Swear on stone—break it, and the stone remembers)
+5. The Dwarf’s Oath (Swear on stone, break it, and the stone remembers)
 6. The Shepherd’s Warning (If the hills echo oddly, don’t ask why)
 
 ### 5. Dark & Forbidden Magic
 1. The Necrotelicomnicon’s Invocation (Summons things that should not be)
 2. The Quantum Weather Spell (Makes it rain frogs somewhere)
 3. The Banana Skin Curse (Every step risks slapstick disaster)
-4. The Mirror of Souls (Traps reflections—they get impatient)
+4. The Mirror of Souls (Traps reflections, they get impatient)
 5. The Geas of Pedantry (Victim must correct grammar or combust)
-6. The Eighth Son’s Birthright (Accidental wizardry—chaos included)
+6. The Eighth Son’s Birthright (Accidental wizardry, chaos included)
 
 ### 6. Magical Mishaps
 1. The Invisible Unicorn Summoning (You’ll never know if it worked)

@@ -407,7 +407,7 @@ https:en.wikipedia.org/wiki/Space_Western
 
 ===== Ships =====
 
-1. Classic Western Steeds (Space-Adapted)
+### 1. Classic Western Steeds (Space-Adapted)
 1. Cyber-Mustang - Genetically enhanced mustang with neural interface
 2. Solar Stallion - Photosynthetic horse that feeds on starlight
 3. Dust Devil - Mechanical bronco with hover-tech for asteroid rodeos
@@ -415,7 +415,7 @@ https:en.wikipedia.org/wiki/Space_Western
 5. Ion Clydesdale - Massive freight-pulling equine with reactor-core stamina
 6. Nebula Mare - Bioengineered horse that breathes in vacuum
 
-2. Rugged Planetary Rovers
+### 2. Rugged Planetary Rovers
 1. Wagon Trailblazer - Covered wagon with force-field and thruster boost
 2. Canyon Hopper - Spring-legged rover for Martian mesa terrain
 3. Sand Shark - Subsurface drilling vehicle for desert world mining
@@ -423,7 +423,7 @@ https:en.wikipedia.org/wiki/Space_Western
 5. Oasis RV - Mobile homestead with hydroponics and water recyclers
 6. Stampede Pod - Armored escape vehicle that mimics herd movements
 
-3. Deep Space Workhorses
+### 3. Deep Space Workhorses
 1. Longhorn Freighter - Horn-shaped cargo ship with defensive "gore" ram
 2. Lariat Tug - Grappling-equipped ship for wrangling space debris
 3. Bounty Hauler - Prisoner transport with neural-dampening cells
@@ -431,7 +431,7 @@ https:en.wikipedia.org/wiki/Space_Western
 5. Prospector's Pride - Mineral scanner ship with retractable drill arms
 6. Pony Express Courier - High-speed mail runner with quantum entanglement comms
 
-4. Outlaw Speedsters
+### 4. Outlaw Speedsters
 1. Bandit's Blur - Smuggling ship with holographic disguise tech
 2. Quickdraw - Fastest gun-ship in the sector (weapons deploy in 0.04s)
 3. Ghost Rider - Leaves no engine signature; perfect for heists
@@ -439,7 +439,7 @@ https:en.wikipedia.org/wiki/Space_Western
 5. Blackjack - Illegal racing ship with concealed boosters
 6. Varmint - Tiny but vicious, covered in scavenged armor plating
 
-5. Native-Inspired Vessels
+### 5. Native-Inspired Vessels
 1. Thunderbird Skiff - Solar sail ship shaped like tribal totems
 2. Spirit Canoe - Biomechanical ship grown from asteroid fungi
 3. Dreamcatcher - Web-like ship that traps cosmic radiation for fuel
@@ -447,7 +447,7 @@ https:en.wikipedia.org/wiki/Space_Western
 5. Buffalo Charger - Durable ramming ship with curved hull "horns"
 6. Vision Quest Pod - Psy-active ship that navigates by pilot's intuition
 
-6. Legendary/Mythic Mounts
+### 6. Legendary/Mythic Mounts
 1. Pegasus-X - Winged horse with foldable graphene wingspace for atmosphere
 2. Bellerophon - AI warship that bonds with one pilot for life
 3. Chimera Rover - Hybrid walker/tracker/flyer for extreme worlds
@@ -520,7 +520,7 @@ https:en.wikipedia.org/wiki/Space_Western
 2. Banshee’s Maw – A storm-wracked world where the wind screams in human voices, and lost ships circle eternally in its atmosphere
 3. The Bone Desert – A planet covered in the fossilized remains of an extinct alien race, said to whisper secrets to those who listen
 4. The Judas Moon – A rogue moon where a colony vanished overnight, leaving only a single repeating transmission: We deserved it
-5. The Preacher’s Folly – A holy world where a cult uploaded their minds into the soil—now the ground itself begs travelers to join them
+5. The Preacher’s Folly – A holy world where a cult uploaded their minds into the soil, now the ground itself begs travelers to join them
 6. The Widow’s Veil – A planet shrouded in perpetual twilight, where shadows move on their own, and guns refuse to fire
 
 ### 3. Space Stations & Orbital Outposts
@@ -534,7 +534,7 @@ https:en.wikipedia.org/wiki/Space_Western
 ### 4. Nebulas & Cosmic Phenomena
 1. The Devil’s Lasso – A glowing red nebula shaped like a noose, where ships that enter never come out the same
 2. The Stampede – A fast-moving cluster of rogue planets that herd comets like cattle, crushing anything in their path
-3. The Oracle’s Haze – A psychic nebula that shows visions of the future—but each glimpse costs a memory
+3. The Oracle’s Haze – A psychic nebula that shows visions of the future, but each glimpse costs a memory
 4. The Dead Man’s Hand – Five black holes arranged like poker cards, rumored to be the remains of an ancient god’s gamble
 5. The Rust Veil – A metallic cloud that corrodes ships within hours, forcing travelers to barter for safe passage with scavengers
 6. The Siren’s Breath – A neon-blue nebula that broadcasts an addictive melody, luring ships into its crushing depths
@@ -551,16 +551,16 @@ https:en.wikipedia.org/wiki/Space_Western
 1. El Dorado V – A mythic golden planet that moves between systems, guarded by an AI that kills the greedy
 2. The Gunslinger’s Grave – A rogue asteroid where the greatest shooters in history go to die, their weapons still floating in its orbit
 3. The First Homestead – The original human colony ship, now a drifting tomb filled with pre-FTL tech and frozen pioneers
-4. The Iron Serpent – A derelict space train, its cars filled with treasure, horrors, or both—depending on who tells the tale
-5. The Outlaw Star – A sentient, malevolent star that grants power to those who pledge loyalty—before burning them alive
-6. The Last Sheriff’s Stand – A ruined space fort where the final lawman of the frontier held off an entire outlaw armada—alone
+4. The Iron Serpent – A derelict space train, its cars filled with treasure, horrors, or both, depending on who tells the tale
+5. The Outlaw Star – A sentient, malevolent star that grants power to those who pledge loyalty, before burning them alive
+6. The Last Sheriff’s Stand – A ruined space fort where the final lawman of the frontier held off an entire outlaw armada, alone
 
 ===== Vibes =====
 
 ### 1. Grit & Grime of the Frontier
 1. Oxidized Brass & Scorched Steel – Every surface is pitted with micro-meteor scars, and nothing shines unless it’s brand new – or a lie
 2. Leather That’s Seen Too Much – Frayed holsters, cracked pilot seats, and jackets with the stench of a hundred jumps
-3. Dust That Never Settles – A fine, iridescent powder clings to everything—ground-up asteroid residue and dead skin cells
+3. Dust That Never Settles – A fine, iridescent powder clings to everything, ground-up asteroid residue and dead skin cells
 4. Flickering Neon Cacti – Bio-luminescent plants in docking bays, their glow uneven from poor maintenance
 5. The Smell of Burnt Coffee & Ozone – The universal scent of a starship engine room after a hard jump
 6. Whiskey With a Side of Radiation – The good stuff is always just a little toxic, served in lead-lined glasses
@@ -583,7 +583,7 @@ https:en.wikipedia.org/wiki/Space_Western
 
 ### 4. Fashion of the Final Frontier
 1. Duster Coats with Heat Shielding – For those sudden re-entry emergencies
-2. Goggles That Do Too Much – Night vision, comm-links, targeting scopes—if they work today
+2. Goggles That Do Too Much – Night vision, comm-links, targeting scopes, if they work today
 3. Spurs That Double as Tools – Magnetic for hull-walking, or sharp enough to crack open a suit helmet
 4. Patched-Up Flight Suits – Stitched with whatever thread was handy, often in clashing colors
 5. Bounty Hunter Badges – Not official, just something they picked up in a poker game
@@ -628,7 +628,7 @@ https:en.wikipedia.org/wiki/Space_Western
 2. [CREW] steals [AI TRAIN ENGINE], unaware it's [PROGRAMMED FOR SUICIDE RUN]
 3. [SHERIFF'S BADGE] found on [MASSACRED SETTLERS] matches [HERO'S OLD ONE]
 4. [NANITE PLAGUE] turns [ENTIRE MINING TOWN] into [RAGE-ZOMBIES]
-5. [BETRAYAL]—[TRUSTED COMPANION] is actually [CORPORATE SPY]
+5. [BETRAYAL], [TRUSTED COMPANION] is actually [CORPORATE SPY]
 6. [GUNFIGHT] at [TWO SUNS HIGH NOON] leaves both shooters [BLINDED BY SOLAR FLARE]
 
 ### 4. THE DEMON CANYON SHOWDOWN
@@ -636,7 +636,7 @@ https:en.wikipedia.org/wiki/Space_Western
 2. [HERO] buried under [CAVE-IN] in [TITAN'S METHANE VALLEY], left for dead
 3. [SHIP'S AI] sacrifices itself to [CRASH INTO WARLORD'S FORTRESS]
 4. [LOVER'S GHOST] appears in [STARLIGHT], says [YOU GOTTA LET ME GO, SPACE COWBOY]
-5. [FINAL BULLET] is a [DUD]—now facing [ENEMY] with [KNIFE IN TEETH]
+5. [FINAL BULLET] is a [DUD], now facing [ENEMY] with [KNIFE IN TEETH]
 6. [TWIST] The [REAL VILLAIN] was [HERO'S CLONE/BROTHER/FUTURE SELF]
 
 ### 5. THE SHOOTOUT AT ANDROMEDA GULCH
@@ -644,7 +644,7 @@ https:en.wikipedia.org/wiki/Space_Western
 2. [DYNAMITE STICK] tossed into [VILLAIN'S POWER ARMOR] with [3 SECONDS LEFT]
 3. [HACKED DRONE ARMY] turns on [CORPORATE OVERLORDS] in mid-battle
 4. [LAWMAN & OUTLAW] team up to [BLOW UP THE DAM], flooding [ROGUE AI'S LAIR]
-5. [DEATH RIDE]—[HERO CHARGES WARLORD'S SHIP] on [STOLEN BATTLE-MECH]
+5. [DEATH RIDE], [HERO CHARGES WARLORD'S SHIP] on [STOLEN BATTLE-MECH]
 6. [LAST SHOT] ricochets off [SATELLITE DISH], kills [VILLAIN THROUGH EYE SOCKET]
 
 ### 6. RIDING INTO THE NEBULA SUNSET
@@ -652,5 +652,5 @@ https:en.wikipedia.org/wiki/Space_Western
 2. [SURVIVORS] found [NEW COLONY] on [UNCHARTED MOON], name it [HERO'S] FOLLY
 3. [WOUNDED GUNSLINGER] teaches [ORPHAN KID] to shoot before [DYING OF RADIATION POISONING]
 4. [MYSTIC PROPHECY] fulfilled when [HERO'S NAME] becomes [LEGEND/STAR SYSTEM]
-5. [TWIST] The [GOLD] was [FOOL'S IRIDIUM] all along—but [FRIENDSHIP WAS REAL]
+5. [TWIST] The [GOLD] was [FOOL'S IRIDIUM] all along, but [FRIENDSHIP WAS REAL]
 6. [POST-CREDITS] [OLD ENEMY'S CYBORG ARM] twitches in [JUNKYARD]

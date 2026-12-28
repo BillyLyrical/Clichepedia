@@ -358,7 +358,7 @@ Undead, Liche, Vampired, Mummies, Zombies etc for Fantasy rpg
 1. The Blood Bond Breaks – A vampire’s thralls suddenly regain free will
 2. The Wrong Chalice – A sacred relic turns out to be cursed, poisoning the drinker
 3. Daywalker’s Bane – A vampire gains sunlight immunity… but now burns under moonlight
-4. The Turned Hunter – A vampire slayer is turned mid-battle—and now hunts their allies
+4. The Turned Hunter – A vampire slayer is turned mid-battle, and now hunts their allies
 5. The Masquerade Shatters – The undead’s existence is exposed, sparking panic
 6. The Sire Returns – An ancient vampire arrives to reclaim their stolen progeny
 
@@ -366,7 +366,7 @@ Undead, Liche, Vampired, Mummies, Zombies etc for Fantasy rpg
 1. The Corpse Remembers – A zombie recalls its past life… and seeks revenge
 2. The Cursed Inheritance – A will reveals the heir must die to claim their title
 3. The Unholy Relic Speaks – A mummy’s artifact starts whispering forbidden truths
-4. The Graveyard Shift – All buried dead rise at once—but only for one night
+4. The Graveyard Shift – All buried dead rise at once, but only for one night
 5. The Forgotten Name – A lich’s phylactery is found… but its true name is lost
 6. The Death Pact – A slain enemy returns, demanding their killer honor an oath
 
@@ -381,7 +381,7 @@ Undead, Liche, Vampired, Mummies, Zombies etc for Fantasy rpg
 ### 4. Dust & Doom
 1. The Sandstorm of Souls – A desert wind carries the screams of mummified pharaohs
 2. The Unwrapped – A mummy’s bandages unravel, revealing something inhuman
-3. The Scarab Swarm – A tomb’s beetles don’t just eat flesh—they eat memories
+3. The Scarab Swarm – A tomb’s beetles don’t just eat flesh, they eat memories
 4. The Hourglass Shatters – A lich’s time magic backfires, aging everyone nearby
 5. The False Pharaoh – A usurper’s spirit possesses a living ruler
 6. The Cursed Offering – A sacrifice meant to appease the dead instead enrages them
@@ -389,7 +389,7 @@ Undead, Liche, Vampired, Mummies, Zombies etc for Fantasy rpg
 ### 5. Bone & Rebellion
 1. The Necromancer’s Folly – Raised skeletons now obey their original souls
 2. The Ghoul Uprising – Undead cannibals revolt against their vampire overlords
-3. The Lich’s Regret – A phylactery’s destruction doesn’t kill the lich—it frees them
+3. The Lich’s Regret – A phylactery’s destruction doesn’t kill the lich, it frees them
 4. The Death Knight’s Oath – An undead warrior switches sides, honoring an old bond
 5. The Hollow Prophet – A zombie preaches a gospel of true death
 6. The Bone Storm – A whirlwind of animated bones scours the land clean
@@ -400,14 +400,14 @@ Undead, Liche, Vampired, Mummies, Zombies etc for Fantasy rpg
 3. The Laughing Skull – A severed head won’t stop mocking its killer
 4. The Crow’s Omen – Birds speak with the voices of the recently deceased
 5. The Blood Writing – A victim’s wounds form words revealing a secret
-6. The Silent Choir – The wind carries the voices of the dead—but only children hear them
+6. The Silent Choir – The wind carries the voices of the dead, but only children hear them
 
 ===== Ships =====
 
 ### 1. Ships of the Damned
 1. The Drowned Revenge – A vampire’s galleon crewed by sailors drained of blood, forever sailing against the wind
 2. The Bone Dhow – A ship with ribs of fused skeletons, its sails made of funeral shrouds
-3. The Hanged Man’s Skiff – A rotten ferry where no oars are needed—the drowned dead pull it from below
+3. The Hanged Man’s Skiff – A rotten ferry where no oars are needed, the drowned dead pull it from below
 4. The Ashen Brigantine – A ship that burned centuries ago, still sailing as a blackened ghost ship
 5. The Plague Hulk – A floating charnel house, leaking pestilence into the waves
 6. The Lich’s Barge – A floating tomb, its deck inscribed with necrotic runes that repel the living
@@ -617,7 +617,7 @@ Undead, Liche, Vampired, Mummies, Zombies etc for Fantasy rpg
 ### 2. Haunting Atmospheres
 1. The air smells faintly of embalming spices and wet earth
 2. Shadows cling unnaturally to corners, as if hiding something
-3. A distant, rhythmic knocking—like a coffin lid being tested
+3. A distant, rhythmic knocking, like a coffin lid being tested
 4. Whispers in a language no living throat should speak
 5. Frost forms in breathless rooms
 6. Mirrors show figures standing just behind you, but no one is there
@@ -633,16 +633,16 @@ Undead, Liche, Vampired, Mummies, Zombies etc for Fantasy rpg
 ### 4. Undead Aesthetics
 1. A vampire’s shadow moves independently, reaching for things before they do
 2. Mummies trail whispers of ancient curses in their footprints
-3. Liches have tiny motes of light in their eye sockets—distant, screaming souls
+3. Liches have tiny motes of light in their eye sockets, distant, screaming souls
 4. Zombies with mismatched limbs, stitched together from multiple bodies
 5. Ghosts leave wet, rotting handprints where they touch walls
-6. Revenants always have a single, perfectly preserved wound—the one that killed them
+6. Revenants always have a single, perfectly preserved wound, the one that killed them
 
 ### 5. Chilling Sounds
 1. The sound of a heartbeat coming from inside a hollow chest
 2. A child’s giggle, echoing from an empty crypt
 3. The creak of a gallows rope, though no one swings there
-4. A lich’s voice—like pages turning in a forgotten library
+4. A lich’s voice, like pages turning in a forgotten library
 5. The wet, gurgling breath of a drowned zombie
 6. A vampire’s whisper that lingers in the ear like a spider’s legs
 
@@ -658,49 +658,49 @@ Undead, Liche, Vampired, Mummies, Zombies etc for Fantasy rpg
 ===== Plot =====
 
 ### 1. Whispers in the Crypt
-1. [GRAVEDIGGER] finds [FRESH CORPSES MOVED]—[NO CLAW MARKS, NO BEASTS]
+1. [GRAVEDIGGER] finds [FRESH CORPSES MOVED], [NO CLAW MARKS, NO BEASTS]
 2. [LOCAL PRIEST] burns [HAUNTED RELIC], unleashing [RESTLESS SHADES]
-3. [VILLAGE ELDER] hides [NECROTIC BITE]—by dawn, they [RISE HUNGRY]
+3. [VILLAGE ELDER] hides [NECROTIC BITE], by dawn, they [RISE HUNGRY]
 4. [MERCENARY BAND] returns from [CURSED BATTLEFIELD]... [SILENT, PALE, NEVER EATING]
-5. [ANCIENT TOME] reveals [FORGOTTEN BURIAL RITE]—but [PAGES ARE MISSING]
-6. [FARMSTEAD] reports [LIVESTOCK DRAINED OF BLOOD]—[TEETH MARKS TOO HUMAN]
+5. [ANCIENT TOME] reveals [FORGOTTEN BURIAL RITE], but [PAGES ARE MISSING]
+6. [FARMSTEAD] reports [LIVESTOCK DRAINED OF BLOOD], [TEETH MARKS TOO HUMAN]
 
 ### 2. The Dead Walk
-1. [NIGHT OF SCREAMS]—[HORDES OF SHAMBLERS] pour from [CHURCHYARD CATACOMBS]
-2. [QUARANTINE FAILS]—[MAYOR’S GUARD] slaughter [INFECTED], but [THEY RISE MINUTES LATER]
-3. [HERMIT MAGE] claims [ONLY SACRED GROUND] is safe—then [WARDS START FAILING]
-4. [BLACK MARKET] sells [FAKE HOLY SYMBOLS]—buyers become [FIRST FEAST]
-5. [ESCAPE CARAVAN] leaves [DOOMED TOWN]—but [ONE PASSENGER IS ALREADY BITTEN]
+1. [NIGHT OF SCREAMS], [HORDES OF SHAMBLERS] pour from [CHURCHYARD CATACOMBS]
+2. [QUARANTINE FAILS], [MAYOR’S GUARD] slaughter [INFECTED], but [THEY RISE MINUTES LATER]
+3. [HERMIT MAGE] claims [ONLY SACRED GROUND] is safe, then [WARDS START FAILING]
+4. [BLACK MARKET] sells [FAKE HOLY SYMBOLS], buyers become [FIRST FEAST]
+5. [ESCAPE CARAVAN] leaves [DOOMED TOWN], but [ONE PASSENGER IS ALREADY BITTEN]
 6. [SCOUT PARTY] finds [MASS GRAVE]... and the [DEAD ARE GONE]
 
 ### 3. Necrotic Strongholds
-1. [VAMPIRE LORD] turns [NOBLE HOUSE] into [COURT OF THE DAMNED]—inviting [FOOLS TO DINNER]
-2. [LICH’S TOWER] emits [GREEN FLAME]—sages warn [IT’S HARVESTING SOULS]
+1. [VAMPIRE LORD] turns [NOBLE HOUSE] into [COURT OF THE DAMNED], inviting [FOOLS TO DINNER]
+2. [LICH’S TOWER] emits [GREEN FLAME], sages warn [IT’S HARVESTING SOULS]
 3. [MUMMY PRIEST] awakens in [SUNKEN TEMPLE], demanding [TRIBUTE OR JOIN HIS LEGION]
 4. [GHOUL KING] rules [SEWER KINGDOM], breeding [HALF-LIVING ABOMINATIONS]
-5. [ZOMBIE PLAGUE] mutates—some dead now [SPRINT, CLIMB, WHISPER COHERENTLY]
+5. [ZOMBIE PLAGUE] mutates, some dead now [SPRINT, CLIMB, WHISPER COHERENTLY]
 6. [CURSED OASIS] revives [DRINKERS] as [DUST-WRAITHS] bound to [PHARAOH’S WILL]
 
 ### 4. The Death Cult Rises
-1. [CULT OF THE GRAVE] infiltrates [ROYAL COURT]—[QUEEN’S HAND IS A ZOMBIE]
-2. [WARLOCK] reveals [UNDEAD ARE JUST TOOLS]—the true foe is [THE GOD OF NECROSIS]
-3. [SACRIFICIAL RITUAL] begins—[100 SOULS] to summon [DEATH’S HERALD]
-4. [PALADIN ORDER] falls—[LAST HOLY KNIGHT] becomes [BLACKGUARD GENERAL]
+1. [CULT OF THE GRAVE] infiltrates [ROYAL COURT], [QUEEN’S HAND IS A ZOMBIE]
+2. [WARLOCK] reveals [UNDEAD ARE JUST TOOLS], the true foe is [THE GOD OF NECROSIS]
+3. [SACRIFICIAL RITUAL] begins, [100 SOULS] to summon [DEATH’S HERALD]
+4. [PALADIN ORDER] falls, [LAST HOLY KNIGHT] becomes [BLACKGUARD GENERAL]
 5. [GHOST FLEET] docks at [CAPITAL], crewed by [DROWNED SAILORS] seeking [VENGEANCE]
-6. [PLAYERS] learn [THEY CAN’T WIN]—only [DELAY THE INEVITABLE]
+6. [PLAYERS] learn [THEY CAN’T WIN], only [DELAY THE INEVITABLE]
 
 ### 5. The God of Bones Awakens
-1. [MOON TURNS RED]—[GRAVES OPEN WORLDWIDE]
-2. [LAST BASTION] is [CATHEDRAL OF LIGHT]—its [PRIESTS SECRETLY WORSHIP DEATH]
-3. [LICH QUEEN] completes [SOUL-CAGE]—now [DYING MAKES YOU HER SOLDIER]
-4. [PLAYERS] must [DESTROY NECROTIC RELIC]—but it’s [PROTECTED BY THEIR UNDEAD LOVED ONES]
-5. [FINAL RITUAL] begins—[GOD OF NECROSIS] will rise unless [SUN IS BLOTTED OUT FIRST]
-6. [LAST LIVING CITY] falls—[PLAYERS MUST FLEE] or [BECOME THE NEXT ARCHLICHES]
+1. [MOON TURNS RED], [GRAVES OPEN WORLDWIDE]
+2. [LAST BASTION] is [CATHEDRAL OF LIGHT], its [PRIESTS SECRETLY WORSHIP DEATH]
+3. [LICH QUEEN] completes [SOUL-CAGE], now [DYING MAKES YOU HER SOLDIER]
+4. [PLAYERS] must [DESTROY NECROTIC RELIC], but it’s [PROTECTED BY THEIR UNDEAD LOVED ONES]
+5. [FINAL RITUAL] begins, [GOD OF NECROSIS] will rise unless [SUN IS BLOTTED OUT FIRST]
+6. [LAST LIVING CITY] falls, [PLAYERS MUST FLEE] or [BECOME THE NEXT ARCHLICHES]
 
 ### 6. Ashes & Epitaphs
-1. [WORLD IS A GRAVEYARD]—[SURVIVORS] eat [MAGGOT BREAD] under [ETERNAL CLOUDS]
-2. [LAST HOLY RELIC] dims—[GODS HAVE ABANDONED] the world
-3. [VAMPIRE LORD] offers [IMMORTALITY]—to rule [WHAT REMAINS]
-4. [CHILD OF PROPHECY] is born—[IMMUNE TO UNDEATH], but [CULTS WANT THEIR BLOOD]
-5. [PLAYERS] build [ARK OF BONES]—to sail [BEYOND THE DYING LANDS]
-6. [FINAL SCENE]—[LAST LIVING HERO] watches [SUN RISE BLACK], whispering We lost before we began
+1. [WORLD IS A GRAVEYARD], [SURVIVORS] eat [MAGGOT BREAD] under [ETERNAL CLOUDS]
+2. [LAST HOLY RELIC] dims, [GODS HAVE ABANDONED] the world
+3. [VAMPIRE LORD] offers [IMMORTALITY], to rule [WHAT REMAINS]
+4. [CHILD OF PROPHECY] is born, [IMMUNE TO UNDEATH], but [CULTS WANT THEIR BLOOD]
+5. [PLAYERS] build [ARK OF BONES], to sail [BEYOND THE DYING LANDS]
+6. [FINAL SCENE], [LAST LIVING HERO] watches [SUN RISE BLACK], whispering We lost before we began

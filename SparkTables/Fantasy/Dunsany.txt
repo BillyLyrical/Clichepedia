@@ -290,7 +290,7 @@ The Literary works of Lord Dunsany
 1. The Bishop’s New Hands – pale, many-fingered things that crawl from reliquaries
 2. The Doorwardens – faceless figures who grow from locked thresholds
 3. The Starchildren – pale youths with constellations for eyes
-4. The Hush Hounds – canines with mouths stitched shut—until they hunt
+4. The Hush Hounds – canines with mouths stitched shut, until they hunt
 5. The Well-Dwellers – slimy figures who trade secrets for teeth
 6. The Linen Horrors – animated bandages clutching surgical tools
 
@@ -355,52 +355,52 @@ The Literary works of Lord Dunsany
 ===== Twists =====
 
 ### 1. Cosmic Revelations
-1. The stars are not lights—they are holes in a prison
+1. The stars are not lights, they are holes in a prison
 2. The moon is not a celestial body, but a sleeping god’s blind eye
 3. The world is a discarded draft of a greater story
-4. Time is not linear—it’s a mosaic reassembled by unseen hands
+4. Time is not linear, it’s a mosaic reassembled by unseen hands
 5. The sun rises only because something terrible chases it
-6. The dead are not gone—they are merely waiting in the pauses between words
+6. The dead are not gone, they are merely waiting in the pauses between words
 
 ### 2. Identity & Memory Shifts
-1. The hero is not the chosen one—they are the decoy
+1. The hero is not the chosen one, they are the decoy
 2. The villain was the true protector all along
-3. The mentor never existed—they were a figment of collective belief
+3. The mentor never existed, they were a figment of collective belief
 4. The protagonist is already dead, and the story is their afterlife
 5. The quest was a test of failure, not success
 6. The narrator is the forgotten enemy
 
 ### 3. Prophecy & Fate Subversions
 1. The prophecy was a self-fulfilling lie
-2. The oracle has been dead for centuries—her visions are echoes
+2. The oracle has been dead for centuries, her visions are echoes
 3. The chosen one is a title passed like a curse, not a blessing
-4. The foretold doom is not an event—it’s a person
+4. The foretold doom is not an event, it’s a person
 5. The hero’s destiny was stolen by a beggar long ago
 6. The gods fear the prophecy, not mortals
 
 ### 4. Reality & Illusion Shattered
-1. The kingdom is a dream—waking means its destruction
+1. The kingdom is a dream, waking means its destruction
 2. The war was staged to feed an elder horror
-3. The map is not of the land—the land obeys the map
+3. The map is not of the land, the land obeys the map
 4. The magic system is a leash, not a gift
 5. The forbidden book writes its readers into its pages
 6. The world is a tale being told to distract a greater evil
 
 ### 5. Betrayals & Hidden Agendas
-1. The ally is the true villain’s pawn—unwittingly
+1. The ally is the true villain’s pawn, unwittingly
 2. The rebellion was engineered by the tyrant to cull the weak
 3. The artifact sought is a trap, not a weapon
 4. The lover is a spy, but not for the side you think
-5. The sacrifice was never needed—the ritual was a fraud
+5. The sacrifice was never needed, the ritual was a fraud
 6. The war was a game between bored deities
 
 ### 6. Existential & Ironic Turns
 1. The quest was a distraction from the real threat
 2. The hero’s victory ensures the villain’s triumph
-3. The gods are mortal—and the mortals are their jailers
+3. The gods are mortal, and the mortals are their jailers
 4. The world is ending because someone stopped believing in it
 5. The treasure is the loss it took to find it
-6. The story is a loop—this is the second time
+6. The story is a loop, this is the second time
 
 ===== Rides =====
 
@@ -531,7 +531,7 @@ The Literary works of Lord Dunsany
 ### 4. Blessings With Hidden Costs
 1. The Blessing of Perfect Memory – But only for things you wish to forget
 2. The Gift of the Unseen Hand – Helps in need… and meddles when unasked
-3. The Mantle of the Moon’s Favor – Glows beautifully—and draws hungry things
+3. The Mantle of the Moon’s Favor – Glows beautifully, and draws hungry things
 4. The Charm of the Last Laugh – Always get the final jest… at your expense
 5. The Boon of the Uncut Thread – Cannot die by blade… but still feel its edge
 6. The Favor of the Paper Saint – Answers prayers in origami fortunes
@@ -618,19 +618,19 @@ The Literary works of Lord Dunsany
 3. [SENTIENT STORM] challenges [NAVIGATOR] to [SAIL OFF THE MAP] or [DROWN IN TRUTH]
 4. [MIRROR-MAZE] forces [EXPLORER] to [CONFRONT THEIR UNLIVED LIVES]
 5. [UNDERGROUND KING] bargains for [HERO’S FIRST TEAR] to [STOP TIME’S FLOW]
-6. [CURSED CHOIR] sings [HERO’S NAME] backward—if answered, [THEY FORGET THEIR QUEST]
+6. [CURSED CHOIR] sings [HERO’S NAME] backward, if answered, [THEY FORGET THEIR QUEST]
 
 ### 3. The Darkest Hour
 1. [HERO] realizes [THEIR WEAPON] was [THE THREAT ALL ALONG]
 2. [LAST ALLY] reveals they were [THE VILLAIN’S SHADOW CAST AT DAWN]
 3. [GOD OF LOST THINGS] claims [HERO’S VICTORY] as [FINAL OFFERING]
-4. [TOWER CLOCK STRIKES THIRTEEN]—[HERO] must [UNDO WHAT THEY JUST DID]
+4. [TOWER CLOCK STRIKES THIRTEEN], [HERO] must [UNDO WHAT THEY JUST DID]
 5. [ANCIENT OATH] compels [HERO] to [BETRAY THEIR CAUSE] or [CEASE TO BE]
 6. [THE MOON] falls from the sky, and [HERO] must [DECIDE WHO CATCHES IT]
 
 ### 4. Revelation & Transformation
 1. [HERO] learns [THEY ARE THE CURSE] they sought to [DESTROY]
-2. [DYING DRAGON] whispers [TRUE NAME OF GOD]—it’s [HERO’S CHILDHOOD NICKNAME]
+2. [DYING DRAGON] whispers [TRUE NAME OF GOD], it’s [HERO’S CHILDHOOD NICKNAME]
 3. [SUNRISE] reveals [THE BATTLEFIELD] was [A CHESSBOARD ALL ALONG]
 4. [LIBRARIAN] proves [THE VILLAIN’S ACTIONS] were [WRITTEN IN HER OWN HAND]
 5. [HERO’S REFLECTION] steps from [MIRROR] to [FINISH WHAT THEY STARTED]
@@ -638,7 +638,7 @@ The Literary works of Lord Dunsany
 
 ### 5. Climax & Confrontation
 1. [HERO] and [ANTAGONIST] duel with [OPPOSITE HALVES OF THE SAME SWORD]
-2. [CLOCKTOWER BELLS] toll—[BOTH SIDES] must [SURRENDER WEAPONS] or [FREEZE IN TIME]
+2. [CLOCKTOWER BELLS] toll, [BOTH SIDES] must [SURRENDER WEAPONS] or [FREEZE IN TIME]
 3. [GODS] demand [HERO] [CHOOSE WHICH STAR TO EXTINGUISH] as [FINAL SACRIFICE]
 4. [CITY OF STATUES] awakens to [JUDGE] [HERO’S RIGHT TO RULE]
 5. [HERO] must [SPEAK THEIR OWN NAME BACKWARD] to [UNMAKE THE CONFLICT]
@@ -649,5 +649,5 @@ The Literary works of Lord Dunsany
 2. [CHILD] inherits [HERO’S LEGEND] and [BEGINS WRITING THE NEXT CHAPTER]
 3. [CROWS] carry [HERO’S STORY] to [A LAND WHERE IT ALREADY HAPPENED]
 4. [VILLAIN’S GHOST] is [HERO’S ONLY COMPANION] in [EMPTY VICTORY]
-5. [HERO] plants [LAST SEED] in [CRACKED EARTH]—it grows [A MONUMENT TO WHAT WAS LOST]
+5. [HERO] plants [LAST SEED] in [CRACKED EARTH], it grows [A MONUMENT TO WHAT WAS LOST]
 6. [BOOK] closes itself as [HERO] realizes [THEY WERE READING THEIR OWN FATE]

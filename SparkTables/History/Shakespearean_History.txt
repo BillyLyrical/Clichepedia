@@ -105,7 +105,7 @@ gritty Shakespearean History Plays
 ===== Needs =====
 
 ### 1. Power & Dominion
-1. Seize the Throne at Any Cost – Murder, war, or treachery—just win
+1. Seize the Throne at Any Cost – Murder, war, or treachery, just win
 2. Hold Power Against All Challengers – Trust no one; crush dissent
 3. Restore a Fallen Dynasty – A lost heir reclaims their birthright
 4. Break Free from a Puppet King – Nobles conspire to rule from shadows
@@ -125,7 +125,7 @@ gritty Shakespearean History Plays
 2. Protect the Last Heir – A child holds a kingdom’s future
 3. Escape a Forced Marriage – Wedding bells or a death sentence?
 4. Outlive the War – Just one more battle… maybe
-5. Break Free from Servitude – A slave, a prisoner, a pawn—no more
+5. Break Free from Servitude – A slave, a prisoner, a pawn, no more
 6. Disappear and Start Anew – If they think you’re dead, you win
 
 ### 4. Faith & Destiny
@@ -283,7 +283,7 @@ gritty Shakespearean History Plays
 2. The Plague Cart Man – Collects corpses, sometimes prematurely
 3. The Gallows Prophet – A hanged man who still speaks
 4. The War Dog Pack – Trained to hunt deserters by scent
-5. The Cursed Archer – His arrows always find the heart—but at what cost?
+5. The Cursed Archer – His arrows always find the heart, but at what cost?
 6. The Siege Beast – A half-mad ox used to batter gates
 
 ### 5. The People’s Wrath
@@ -365,7 +365,7 @@ gritty Shakespearean History Plays
 ### 2. Disasters & Bloody Turns
 1. The Bridge Collapses – Retreat is cut off; the enemy has the high ground
 2. Poison in the Feast – The wrong people die, sparking panicked accusations
-3. The Assassin Misses – Their blade kills an innocent instead—now you look guilty
+3. The Assassin Misses – Their blade kills an innocent instead, now you look guilty
 4. The Letter Burns – Proof of innocence/treason is lost to flames
 5. The Storm Swallows the Fleet – Reinforcements drown before arrival
 6. The Banner Falls – Your army sees it as an omen and breaks ranks
@@ -390,7 +390,7 @@ gritty Shakespearean History Plays
 1. The Vote is Rigged – A fair election is stolen in plain sight
 2. The Will is Forged – Inheritance goes to the worst possible heir
 3. The Favorite Falls – The king’s most trusted advisor is suddenly disgraced
-4. The Army Won’t Move – Soldiers demand payment in advance—or mutiny
+4. The Army Won’t Move – Soldiers demand payment in advance, or mutiny
 5. The Hostage is Worthless – Their captors no longer care if they live
 6. The Spy Master is Spy – The head of intelligence works for the enemy
 
@@ -433,7 +433,7 @@ gritty Shakespearean History Plays
 2. The Leper’s Sledge – Dragged by dogs; bells warn of its approach
 3. The Miller’s Broken Cart – Axle snaps weekly, but never when chased
 4. The Tanner’s Stench-Wagon – Smells like death, carries worse
-5. The Shepherd’s Treacherous Path – Only goats—and smugglers—know it
+5. The Shepherd’s Treacherous Path – Only goats, and smugglers, know it
 6. The Gravedigger’s Barrow – Transports both tools and fresh corpses
 
 ### 5. Siege Engines & Machines of War
@@ -509,7 +509,7 @@ gritty Shakespearean History Plays
 2. The Oath of Severed Hands – Sworn on a severed limb; break it, and yours withers
 3. The Plague-Blessing – Immunity to disease… but you carry its rot forever
 4. The Widow’s Spite – A widow’s tears, drunk as poison, kill her husband’s slayer
-5. The Bastard’s Brand – Illegitimate children can be burned with a name—or a lie
+5. The Bastard’s Brand – Illegitimate children can be burned with a name, or a lie
 6. The Gallows Pact – Hangmen gain the memories of those they execute
 
 ### 2. Battlefield Sorcery
@@ -522,7 +522,7 @@ gritty Shakespearean History Plays
 
 ### 3. Prophecy & Fate
 1. The Doom-Sayer’s Coin – Flip it; heads you hear truth, tails you hear your death
-2. The Unborn’s Oath – A pregnant woman swears for her child—who is then bound
+2. The Unborn’s Oath – A pregnant woman swears for her child, who is then bound
 3. The Crow’s Counsel – Eat a crow’s heart to see your fate… but it’s always grim
 4. The Mirror of Lost Kings – Shows rulers how they die, but drives them to cause it
 5. The Geas of the Last Word – A dying man’s command must be obeyed by his killer
@@ -530,7 +530,7 @@ gritty Shakespearean History Plays
 
 ### 4. Dark Bargains
 1. The Price of a Name – Speak a true name thrice to control someone… but lose your own
-2. The Debt of Flesh – Magic requires payment in body parts—yours or others’
+2. The Debt of Flesh – Magic requires payment in body parts, yours or others’
 3. The Wine of Forgotten Sins – Drink to erase guilt… but the sins return tenfold
 4. The Contract in Blood – Sign with a wound; break it, and the wound never heals
 5. The Gift of the Hungry Ghost – A spirit aids you, but demands you feed it memories
@@ -547,7 +547,7 @@ gritty Shakespearean History Plays
 ### 6. Folk Magic & Brutal Charms
 1. The Hangman’s Rope – Keeps a man alive until sundown… so he suffers longer
 2. The Bride’s Knotted Hair – Each knot holds a secret; unknot one to learn it
-3. The Butcher’s Blessing – Meat carved with a blessed knife never rots—but whispers
+3. The Butcher’s Blessing – Meat carved with a blessed knife never rots, but whispers
 4. The Shepherd’s Sleep – Play a flute to make wolves sleep… and shepherds forget
 5. The Blacksmith’s Folly – Forge a blade at midnight, and it will always thirst
 6. The Miller’s Curse – Grind a name into flour, and the named starves slowly
@@ -615,13 +615,13 @@ gritty Shakespearean History Plays
 ### 2. THE BATTLE
 1. [ROLE] leads [SIDE] into [PLACE], hacking through [FOE] for [THING]
 2. [FOLK] drown in [VIBE] as [RIDE] tramples [TWIST]
-3. [NEED] is sacrificed—[ROLE] burns [PLACE] to spite [FOE]
+3. [NEED] is sacrificed, [ROLE] burns [PLACE] to spite [FOE]
 4. [POLITIC] shatters: [SIDE]’s [EVENT] dooms [THING]
 5. [FOE] ambushes [ROLE]’s [RIDE], leaving [PLACE] in ruins
 6. [TWIST] reveals [ROLE]’s corpse was [THING] all along
 
 ### 3. THE BETRAYAL
-1. [ROLE] kneels to [FOE]—but [TWIST] hides a dagger
+1. [ROLE] kneels to [FOE], but [TWIST] hides a dagger
 2. [FOLK] swear oaths at [PLACE], yet [EVENT] proves them false
 3. [POLITIC] demands [NEED], so [SIDE] slaughters [VIBE]
 4. [RIDE] carries [ROLE] to safety, but [THING] is already lost
@@ -629,16 +629,16 @@ gritty Shakespearean History Plays
 6. [SIDE]’s [EVENT] leaves [FOLK] chanting for [ROLE]’s head
 
 ### 4. THE FALL
-1. [ROLE] staggers through [PLACE], clutching [THING]—now cursed
+1. [ROLE] staggers through [PLACE], clutching [THING], now cursed
 2. [FOE] parades [TWIST] through [VIBE], breaking [SIDE]’s will
 3. [NEED] rots in [PLACE] as [FOLK] defect to [POLITIC]
-4. [RIDE] throws [ROLE] down—[EVENT] crowns [FOE]
+4. [RIDE] throws [ROLE] down, [EVENT] crowns [FOE]
 5. [SIDE]’s last stand at [PLACE] ends with [THING] in flames
 6. [VIBE] whispers: [ROLE]’s [TWIST] was [FOE]’s work all along
 
 ### 5. THE RECKONING
 1. [ROLE] drags [FOE] through [PLACE], demanding [NEED]
-2. [FOLK] riot—[EVENT] turns [POLITIC] into [TWIST]
+2. [FOLK] riot, [EVENT] turns [POLITIC] into [TWIST]
 3. [SIDE]’s ghosts haunt [VIBE], screaming for [THING]
 4. [RIDE] arrives too late: [PLACE] is just [ROLE]’s corpse
 5. [TWIST] reveals [FOE] was [ROLE]’s lost [NEED]
@@ -646,7 +646,7 @@ gritty Shakespearean History Plays
 
 ### 6. THE AFTERMATH
 1. [ROLE]’s [THING] is nailed to [PLACE] by laughing [FOLK]
-2. [VIBE] settles—[SIDE] eats [FOE]’s [TWIST] in triumph
+2. [VIBE] settles, [SIDE] eats [FOE]’s [TWIST] in triumph
 3. [NEED] is forgotten, [RIDE] now carries [POLITIC]’s puppet
 4. [EVENT] leaves [PLACE] silent, [THING] buried with [ROLE]
 5. [FOE] writes history, branding [SIDE] as [TWIST]

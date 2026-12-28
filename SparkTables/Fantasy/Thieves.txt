@@ -357,13 +357,13 @@ Fantasy Criminals, Fantasy Thieves Guilds, Thieves World, Smugglers, Bandits, Ho
 ### 1. Betrayals & Double-Crosses
 1. The guildmaster was a spy for the city guard all along
 2. A trusted ally is secretly the child of your greatest enemy
-3. The heist was a setup—the real target was you
+3. The heist was a setup, the real target was you
 4. The informant sold you out, but only because their family was held hostage
 5. The rival gang leader was your mentor in disguise
 6. The dead partner resurfaces, now working for the opposition
 
 ### 2. Hidden Agendas
-1. The stolen artifact is cursed—and the buyer knew
+1. The stolen artifact is cursed, and the buyer knew
 2. The smuggling job was a distraction for a royal assassination
 3. The thieves' guild is a front for a cult summoning a demon
 4. The bandit king is actually a deposed noble seeking revenge
@@ -371,7 +371,7 @@ Fantasy Criminals, Fantasy Thieves Guilds, Thieves World, Smugglers, Bandits, Ho
 6. The pirate captain is a doppelgänger replacing the real one
 
 ### 3. Unexpected Allies
-1. The guard captain offers to help—for a price
+1. The guard captain offers to help, for a price
 2. A rival gang saves you, only to claim a life-debt later
 3. The orphan pickpocket is a polymorphed dragon
 4. The tavern drunk is a retired master thief with a grudge
@@ -380,16 +380,16 @@ Fantasy Criminals, Fantasy Thieves Guilds, Thieves World, Smugglers, Bandits, Ho
 
 ### 4. Power Shifts
 1. The guild’s second-in-command stages a coup tonight
-2. A new crime lord emerges—backed by dark magic
+2. A new crime lord emerges, backed by dark magic
 3. The thieves’ guild is bankrupt; everyone’s gone rogue
 4. The city guard dissolves, leaving a gang war in its wake
 5. A religious inquisition takes over, outlawing all crime
 6. The underworld is now ruled by a sentient artifact
 
 ### 5. Mysteries & Secrets
-1. The stolen jewels are fake—the real ones vanished years ago
+1. The stolen jewels are fake, the real ones vanished years ago
 2. The bandit hideout sits atop an ancient tomb
-3. The smuggled cargo is alive—and talking
+3. The smuggled cargo is alive, and talking
 4. The assassins’ guild has no leader; orders come from a ghost
 5. The map to the vault is written in a dead thief’s blood
 6. The crime spree was a test by a god of mischief
@@ -399,7 +399,7 @@ Fantasy Criminals, Fantasy Thieves Guilds, Thieves World, Smugglers, Bandits, Ho
 2. The tavern safehouse is engulfed in magical flames
 3. A rival crew frames you for regicide
 4. The smuggler’s route is now a warzone
-5. The guild’s vault is empty—raided by something inhuman
+5. The guild’s vault is empty, raided by something inhuman
 6. The crime lord’s son is kidnapped… by you – but you don’t remember
 
 ===== Ships =====
@@ -410,7 +410,7 @@ Fantasy Criminals, Fantasy Thieves Guilds, Thieves World, Smugglers, Bandits, Ho
 3. The Phantom Dhow – A ghostly vessel that only appears under fog; some say it’s cursed
 4. The Brass Leviathan – A steam-powered smuggling submersible – rare and illegal
 5. The Siren’s Lament – A former pleasure barge turned pirate hideout, still gilded but bloodstained
-6. The Oarless Revenant – A ship that moves without crew or wind—rumored to be undead-powered
+6. The Oarless Revenant – A ship that moves without crew or wind, rumored to be undead-powered
 
 ### 2. Thieves’ Wagons & Rides
 1. The Nightjar Caravan – A traveling merchant wagon with false-bottomed compartments
@@ -450,7 +450,7 @@ Fantasy Criminals, Fantasy Thieves Guilds, Thieves World, Smugglers, Bandits, Ho
 3. The Blood-Horse – A steed that never tires… because it drinks riders’ blood
 4. The Screaming Wheelbarrow – A cursed tool that wails when stolen goods are inside
 5. The Lantern Barge – A phantom ship that lures smugglers onto rocks
-6. The Skinless Steed – A horse flayed alive, still running—its rider bound to it eternally
+6. The Skinless Steed – A horse flayed alive, still running, its rider bound to it eternally
 
 ===== Folk =====
 
@@ -542,7 +542,7 @@ Fantasy Criminals, Fantasy Thieves Guilds, Thieves World, Smugglers, Bandits, Ho
 3. The Last Word – You must kill the next person who speaks your name
 4. The Gambler’s Doom – Win too much? Next loss costs a body part
 5. The Hollow Vow – Lie after swearing on this? Your voice fades for a week
-6. The Price of Silence – Know a secret? You can’t speak it aloud—only in writing
+6. The Price of Silence – Know a secret? You can’t speak it aloud, only in writing
 
 ### 6. Urban Witchcraft
 1. Candle of the False Alibi – Light it; witnesses remember you elsewhere
@@ -606,48 +606,48 @@ Fantasy Criminals, Fantasy Thieves Guilds, Thieves World, Smugglers, Bandits, Ho
 
 ### 1. The Streets Run Red
 1. [GUTTER THIEF] steals [NOBLE’S SEAL] from [DRUNKEN MERCHANT], unaware it’s [CURSED/BLACKMAIL EVIDENCE]
-2. [SMUGGLER’S BOAT] caught in [HARBORMASTER’S RAID]—must [DITCH CARGO] or [TAKE THE FALL]
-3. [LOCAL GANG] recruits [PLAYER] for [INITIATION HEIST]—target is [RIVAL GANG’S STASH]
-4. [ASSASSIN’S MARK] dies mysteriously before the hit—now [CLIENT] wants [PLAYERS SILENCED]
+2. [SMUGGLER’S BOAT] caught in [HARBORMASTER’S RAID], must [DITCH CARGO] or [TAKE THE FALL]
+3. [LOCAL GANG] recruits [PLAYER] for [INITIATION HEIST], target is [RIVAL GANG’S STASH]
+4. [ASSASSIN’S MARK] dies mysteriously before the hit, now [CLIENT] wants [PLAYERS SILENCED]
 5. [TAVERN BRAWL] escalates when [CITY WATCH CAPTAIN] is [KILLED BY ACCIDENT]
-6. [FENCE] offers [LUCKY BREAK]—but the job is a [SETUP BY THE THIEVES’ GUILD]
+6. [FENCE] offers [LUCKY BREAK], but the job is a [SETUP BY THE THIEVES’ GUILD]
 
 ### 2. The Guild’s Shadow
-1. [GUILD ENFORCER] tests [PLAYERS] with [NEARLY IMPOSSIBLE SCORE]—a [VAULT BELOW THE TEMPLE]
-2. [RIVAL CREW] burns down [PLAYER’S FAVORITE DEN]—time for [REVENGE/BLOODY TRUCE]
+1. [GUILD ENFORCER] tests [PLAYERS] with [NEARLY IMPOSSIBLE SCORE], a [VAULT BELOW THE TEMPLE]
+2. [RIVAL CREW] burns down [PLAYER’S FAVORITE DEN], time for [REVENGE/BLOODY TRUCE]
 3. [CORRUPT OFFICIAL] demands [PLAYERS] [PLANT EVIDENCE] on [INNOCENT RIVAL]
-4. [HEIST GONE WRONG]—[UNKNOWN THIRD PARTY] steals the prize first, leaving [PLAYERS FRAMED]
+4. [HEIST GONE WRONG], [UNKNOWN THIRD PARTY] steals the prize first, leaving [PLAYERS FRAMED]
 5. [MOB BOSS] offers [PROTECTION] in exchange for [ILLEGAL MAGIC SMUGGLING]
-6. [BARD] knows [PLAYERS’ SECRETS]—will they [BUY SILENCE], [KILL THEM], or [BRING THEM INTO THE CREW]?
+6. [BARD] knows [PLAYERS’ SECRETS], will they [BUY SILENCE], [KILL THEM], or [BRING THEM INTO THE CREW]?
 
 ### 3. Blood & Coin
-1. [WAR BREAKS OUT]—[PLAYERS’ CREW] vs. [RIVAL FAMILY] in [STREET-TO-STREET BUTCHERY]
+1. [WAR BREAKS OUT], [PLAYERS’ CREW] vs. [RIVAL FAMILY] in [STREET-TO-STREET BUTCHERY]
 2. [TRAITOR IN THE RANKS] leaks [PLANS] to [CITY WATCH/ASSASSINS’ GUILD]
 3. [BLACKMAILED NOBLE] hires [PLAYERS] to [STEAL BACK INCIMINATING LETTERS] from [RIVAL CRIME LORD]
-4. [ASSASSIN GUILD] declares [OPEN SEASON]—players are [MARKED FOR DEATH] unless they [PAY THE BLOOD TAX]
+4. [ASSASSIN GUILD] declares [OPEN SEASON], players are [MARKED FOR DEATH] unless they [PAY THE BLOOD TAX]
 5. [SMUGGLING ROUTE] collapses when [PIRATE QUEEN] betrays [PLAYERS] for [BETTER DEAL]
-6. [ANCIENT THIEF-LORD’S TOMB] holds [LEGENDARY TOOL]—but the [GUILD WILL KILL TO KEEP IT SECRET]
+6. [ANCIENT THIEF-LORD’S TOMB] holds [LEGENDARY TOOL], but the [GUILD WILL KILL TO KEEP IT SECRET]
 
 ### 4. The Underworld Trembles
-1. [PLAYERS] uncover [GUILD MASTER’S SECRET]—they’re a [VAMPIRE/DOPPELGANGER/DEMON]
-2. [CITY COUP] begins—players must [PICK SIDE] between [MOB BOSSES] or [PLAY THEIR OWN GAME]
-3. [JUDGE’S DAUGHTER] is kidnapped—players can [RESCUE HER FOR FAVORS] or [RANSOM HER TO THE HIGHEST BIDDER]
-4. [ROGUE MAGE] offers [CURSED RELIC] to [DOMINATE THE GUILD]—but it [HUNGERS FOR SOULS]
-5. [PIRATE KING] invites [PLAYERS] to [GRAND TOURNAMENT OF THIEVES]—winner becomes [UNDERWORLD LEGEND]
-6. [PLAYERS’ BASE] is infiltrated by [SHADOWY RIVAL] who leaves [SINGLE COIN ON EACH PILLOW]—a death threat
+1. [PLAYERS] uncover [GUILD MASTER’S SECRET], they’re a [VAMPIRE/DOPPELGANGER/DEMON]
+2. [CITY COUP] begins, players must [PICK SIDE] between [MOB BOSSES] or [PLAY THEIR OWN GAME]
+3. [JUDGE’S DAUGHTER] is kidnapped, players can [RESCUE HER FOR FAVORS] or [RANSOM HER TO THE HIGHEST BIDDER]
+4. [ROGUE MAGE] offers [CURSED RELIC] to [DOMINATE THE GUILD], but it [HUNGERS FOR SOULS]
+5. [PIRATE KING] invites [PLAYERS] to [GRAND TOURNAMENT OF THIEVES], winner becomes [UNDERWORLD LEGEND]
+6. [PLAYERS’ BASE] is infiltrated by [SHADOWY RIVAL] who leaves [SINGLE COIN ON EACH PILLOW], a death threat
 
 ### 5. Kings of the Ashes
-1. [PLAYERS] overthrow [CRIME LORD]—now they must [DEAL WITH REBELS] or [BECOME WORSE TYRANTS]
-2. [ASSASSIN GUILD] offers [PARTNERSHIP]—if players [SACRIFICE A FRIEND] to prove loyalty
-3. [CITY BURNS] in gang war—players can [SAVE IT FOR PROFIT] or [LET IT FALL TO LOOT]
-4. [ROYAL SPY] infiltrates [PLAYERS’ ORGANIZATION]—will they [FLIP THEM] or [GUT THEM]?
+1. [PLAYERS] overthrow [CRIME LORD], now they must [DEAL WITH REBELS] or [BECOME WORSE TYRANTS]
+2. [ASSASSIN GUILD] offers [PARTNERSHIP], if players [SACRIFICE A FRIEND] to prove loyalty
+3. [CITY BURNS] in gang war, players can [SAVE IT FOR PROFIT] or [LET IT FALL TO LOOT]
+4. [ROYAL SPY] infiltrates [PLAYERS’ ORGANIZATION], will they [FLIP THEM] or [GUT THEM]?
 5. [ANCIENT CRIME CULT] awakens, demanding [PLAYERS SERVE THEIR DARK GOD] or [DIE]
 6. [PLAYERS] discover the [THIEVES’ GUILD] answers to a [SECRET DRAGON WHO HOARDS LAWFUL CHAOS]
 
 ### 6. The Last Score
-1. [GREATEST HEIST]—steal the [KING’S OWN CROWN] from [IMPREGNABLE FORTRESS]
-2. [ONE LAST BETRAYAL]—a [TRUSTED LIUTENANT] makes [DEAL WITH HELL] to usurp players
+1. [GREATEST HEIST], steal the [KING’S OWN CROWN] from [IMPREGNABLE FORTRESS]
+2. [ONE LAST BETRAYAL], a [TRUSTED LIUTENANT] makes [DEAL WITH HELL] to usurp players
 3. [PLAYERS] must [ESCAPE THE CITY] before [THEIR OWN BOMBS] destroy it
 4. [GHOST OF FIRST VICTIM] returns, offering [REDEMPTION] if players [SURRENDER THEIR ILL-GOTTEN GAIN]
-5. [PLAYERS] become [LEGENDS]—either as [FEARED OVERLORDS] or [MARTYRS OF THE UNDERWORLD]
-6. [FINAL SHOWDOWN] atop [BURNING GUILD HALL]—against [RIVALS, TRAITORS, AND THEIR OWN GHOSTS]
+5. [PLAYERS] become [LEGENDS], either as [FEARED OVERLORDS] or [MARTYRS OF THE UNDERWORLD]
+6. [FINAL SHOWDOWN] atop [BURNING GUILD HALL], against [RIVALS, TRAITORS, AND THEIR OWN GHOSTS]

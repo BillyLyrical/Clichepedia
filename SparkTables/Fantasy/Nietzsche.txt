@@ -506,7 +506,7 @@ Friedrich Nietzsche's & Richard Wagner's ideas, themes and images, as a Fantasy 
 
 ### 1. Übermenschian Sorceries
 1. The Transfiguring Gaze – Target must resist or be remade in the caster’s idealized image
-2. Chainbreaker’s Cry – Shatters all enchantments binding the caster—physical or metaphysical
+2. Chainbreaker’s Cry – Shatters all enchantments binding the caster, physical or metaphysical
 3. Zarathustra’s Ladder – Creates a stairway of pure willpower to ascend any obstacle
 4. Eternal Recurrence Echo – Forces a target to relive their worst failure for 1d6 rounds
 5. Blonde Beast’s Prowess – Grants predatory instincts, +5 to hunt, duel, or dominate
@@ -514,10 +514,10 @@ Friedrich Nietzsche's & Richard Wagner's ideas, themes and images, as a Fantasy 
 
 ### 2. Wagnerian Curses
 1. Rheingold’s Bargain – Gain immense power, but all you love will turn to gold and crumble
-2. Valkyrie’s Choosing – Mark a warrior for death—they die gloriously within 24 hours
+2. Valkyrie’s Choosing – Mark a warrior for death, they die gloriously within 24 hours
 3. Tristan’s Paradox – Two targets share wounds, pleasure, and ultimately, a fatal bond
 4. The Nibelung’s Hate – Infuse a weapon with grudges; it deals +dmg but slowly possess wielder
-5. Liebestod’s Embrace – Kill a willing target to resurrect another—love demands sacrifice
+5. Liebestod’s Embrace – Kill a willing target to resurrect another, love demands sacrifice
 6. The Ring’s Geas – Wearer gains dominion over others but is fated to betrayal and ruin
 
 ### 3. Decadent Enchantments
@@ -531,16 +531,16 @@ Friedrich Nietzsche's & Richard Wagner's ideas, themes and images, as a Fantasy 
 ### 4. Mytho-Cosmic Invocations
 1. Dionysian Frenzy – Unleash primal chaos; allies gain berserk strength, foes see hallucinations
 2. Apollo’s Lie – Rewrite a single memory in a target’s mind as something harmonious
-3. Schopenhauer’s Veil – Part the illusion of reality for 1 round—witness the screaming Will
+3. Schopenhauer’s Veil – Part the illusion of reality for 1 round, witness the screaming Will
 4. Wotan’s Bargain – Gain infinite knowledge for 1 minute, then lose an eye and a loved one
 5. The Erlkönig’s Gift – Offer a child to the fey king for boundless inspiration… and eventual theft
 6. Eternal Silence – Target hears the void’s whisper; must resist or gain 1 permanent insanity
 
 ### 5. Tragic Spells
 1. Siegfried’s Blind Spot – Become invincible… except for one hidden, fatal weakness
-2. Isolde’s Draught – Brew a potion that binds two souls—drinkers share life and death
+2. Isolde’s Draught – Brew a potion that binds two souls, drinkers share life and death
 3. The Grail’s Promise – Heal any wound, but the healed is bound to a quest that will destroy them
-4. Cassandra’s Clarity – Speak absolute truth for 1 hour—no one will believe you
+4. Cassandra’s Clarity – Speak absolute truth for 1 hour, no one will believe you
 5. Promethean Theft – Steal fire from the gods; deal 3d6 fire dmg but burn eternally
 6. The Unwritten Tragedy – Script a target’s death in 3 acts; they may delay, but not avoid it
 
@@ -649,4 +649,4 @@ Friedrich Nietzsche's & Richard Wagner's ideas, themes and images, as a Fantasy 
 3. [DANCING STAR] is born from [CHAOS], destined to [REPEAT THE CYCLE]
 4. [PHANTOM] of [NIETZSCHE] whispers [YOU MUST BECOME WHO YOU ARE] to [NO ONE]
 5. [WHEEL OF TIME] turns, grinding [ALL HOPE] into [INDIFFERENT COSMOS]
-6. [SILENCE]. Then—[A SINGLE NOTE]. The [MUSIC BEGINS AGAIN.]
+6. [SILENCE]. Then, [A SINGLE NOTE]. The [MUSIC BEGINS AGAIN.]

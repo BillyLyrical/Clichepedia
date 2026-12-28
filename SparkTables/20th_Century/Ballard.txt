@@ -100,7 +100,7 @@ The books of J.G. Ballard
 3. Artist and the serial killer who inspires them
 4. Homeless prophet and the police officer who protects them
 5. Astronaut and the alien hallucination guiding them
-6. Last two humans on Earth—who hate each other
+6. Last two humans on Earth, who hate each other
 
 ===== Needs =====
 
@@ -313,7 +313,7 @@ The books of J.G. Ballard
 6. The Last Gated Community (A billionaire enclave slowly eating its own staff)
 
 ### 2. Cults of Control
-1. The Church of the Amber Light (Worshippers of eternal hesitation—no green, no red)
+1. The Church of the Amber Light (Worshippers of eternal hesitation, no green, no red)
 2. The Surgeons of Metamorphosis (Plastic surgeons who liberate patients from identity)
 3. The Traffic Flow Purists (Urban planners who erase pedestrian rights as heresy)
 4. The Algorithmic Monks (AI-trained ascetics who speak only in auto-complete)
@@ -346,7 +346,7 @@ The books of J.G. Ballard
 
 ### 6. Failed Utopias
 1. The Solar Condo Initiative (A desert housing project that mirrors a dying star)
-2. The Autonomous Shopping Republic (A mall that declared sovereignty—then cannibalism)
+2. The Autonomous Shopping Republic (A mall that declared sovereignty, then cannibalism)
 3. The Last Gated City (A walled enclave where residents pay to breathe)
 4. The Zero Crime Zone (A police state where crime is redefined hourly)
 5. The Vertical Democracy (A skyscraper where each floor is a political system)
@@ -358,7 +358,7 @@ The books of J.G. Ballard
 1. The protagonist is a clone of their own therapist
 2. The rebel leader is an AI trained on their own manifesto
 3. The detective is the killer, but only in a parallel simulation
-4. The missing person never existed—they’re a crowd-sourced hallucination
+4. The missing person never existed, they’re a crowd-sourced hallucination
 5. The narrator is a coma patient, and the story is their dying brain’s dream
 6. The city is a model in a deranged urban planner’s basement
 
@@ -389,7 +389,7 @@ The books of J.G. Ballard
 ### 5. Bodily Revolts
 1. The protagonist’s organs have separate consciousnesses
 2. The plastic surgery is merging patients into a single entity
-3. The virus doesn’t kill—it rewrites personal memories
+3. The virus doesn’t kill, it rewrites personal memories
 4. The prosthetics are harvesting their users’ motor skills
 5. The protagonist is a lab-grown body for a billionaire’s mind
 6. The medication is erasing faces from the user’s perception

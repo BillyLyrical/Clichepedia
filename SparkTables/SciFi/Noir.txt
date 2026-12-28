@@ -29,7 +29,7 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 ### 3. The Criminals & Underworld
 1. The Aging Crime Boss – Too powerful to kill, too paranoid to trust
 2. The Cybernetic Enforcer – Half-machine, all brutality
-3. The Smuggler with a Heart (Sometimes) – Moves anything, for a price—even people
+3. The Smuggler with a Heart (Sometimes) – Moves anything, for a price, even people
 4. The Forger of Lives – Sells new identities… and erases old ones
 5. The Addicted Hired Gun – Killer skills, but the stims are eating their mind
 6. The Ghost Thief – Steals data so well, some say they don’t exist
@@ -86,11 +86,11 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 
 ### 4. The Detective & the Past
 1. A dead partner haunting their memories
-2. A case they couldn’t solve—until now
+2. A case they couldn’t solve, until now
 3. A betrayal that still stings like synth-whiskey
 4. A lost love who might still be alive… or a clone
 5. A war veteran with unfinished business
-6. A criminal they put away—now free and vengeful
+6. A criminal they put away, now free and vengeful
 
 ### 5. The Detective & the System
 1. A megacorp that wants them dead or silenced
@@ -111,52 +111,52 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 ===== Needs =====
 
 ### 1. The Detective’s Code
-1. Find the truth—even if it burns you
-2. Get paid—enough to cover the whiskey and the rent
-3. Stay alive—preferably without too much bloodshed – yours
-4. Outsmart the system—because it sure as hell won’t help you
-5. Keep the past buried—but it always claws its way back
-6. Don’t trust anyone—especially the dame with the sad eyes
+1. Find the truth, even if it burns you
+2. Get paid, enough to cover the whiskey and the rent
+3. Stay alive, preferably without too much bloodshed – yours
+4. Outsmart the system, because it sure as hell won’t help you
+5. Keep the past buried, but it always claws its way back
+6. Don’t trust anyone, especially the dame with the sad eyes
 
 ### 2. The Femme Fatale’s Game
-1. Manipulate the detective—just enough to get what she wants
-2. Escape her past—but it’s always one step behind
-3. Play both sides—because loyalty gets you killed
-4. Get off this damn planet—preferably with a fortune
-5. Leave no loose ends—including the detective, if necessary
-6. Survive—even if it means someone else doesn’t
+1. Manipulate the detective, just enough to get what she wants
+2. Escape her past, but it’s always one step behind
+3. Play both sides, because loyalty gets you killed
+4. Get off this damn planet, preferably with a fortune
+5. Leave no loose ends, including the detective, if necessary
+6. Survive, even if it means someone else doesn’t
 
 ### 3. The Crime Boss’s Priorities
-1. Control the black market—especially the off-world smuggling
-2. Eliminate rivals—permanently and messily
-3. Own the cops—or replace them with your own
-4. Keep the detective in check—bribe, threaten, or bury them
-5. Exploit the colony worlds—cheap labor, cheaper lives
-6. Never get your hands dirty—that’s what expendable thugs are for
+1. Control the black market, especially the off-world smuggling
+2. Eliminate rivals, permanently and messily
+3. Own the cops, or replace them with your own
+4. Keep the detective in check, bribe, threaten, or bury them
+5. Exploit the colony worlds, cheap labor, cheaper lives
+6. Never get your hands dirty, that’s what expendable thugs are for
 
 ### 4. The Corrupt Official’s Agenda
-1. Maintain the illusion of order—while skimming off the top
-2. Cover up the scandal—before the press (or the detective) digs too deep
-3. Serve the corporate overlords—they sign the checks, after all
-4. Frame a patsy—preferably someone who won’t be missed
-5. Destroy evidence—with fire, if necessary
-6. Retire rich—before the knives come out
+1. Maintain the illusion of order, while skimming off the top
+2. Cover up the scandal, before the press (or the detective) digs too deep
+3. Serve the corporate overlords, they sign the checks, after all
+4. Frame a patsy, preferably someone who won’t be missed
+5. Destroy evidence, with fire, if necessary
+6. Retire rich, before the knives come out
 
 ### 5. The Fallen Idealist’s Regrets
-1. Remember when justice mattered—before the rot set in
-2. Try to do one decent thing—even if it’s too late
-3. Warn the detective—if they’ll listen – they won’t
-4. Drink to forget—it never works
-5. Die with some dignity—unlikely, but worth a shot
-6. Leave a message—maybe someone will care
+1. Remember when justice mattered, before the rot set in
+2. Try to do one decent thing, even if it’s too late
+3. Warn the detective, if they’ll listen – they won’t
+4. Drink to forget, it never works
+5. Die with some dignity, unlikely, but worth a shot
+6. Leave a message, maybe someone will care
 
 ### 6. The System’s Inevitable Grind
-1. Crush the little guy—because it’s easier than fixing anything
-2. Protect the powerful—they make the rules, after all
-3. Offer false hope—just enough to keep the masses quiet
-4. Bury the truth—deep, where no one will look
-5. Replace the detective—if they get too close
-6. Repeat the cycle—because nothing ever changes
+1. Crush the little guy, because it’s easier than fixing anything
+2. Protect the powerful, they make the rules, after all
+3. Offer false hope, just enough to keep the masses quiet
+4. Bury the truth, deep, where no one will look
+5. Replace the detective, if they get too close
+6. Repeat the cycle, because nothing ever changes
 
 ===== Things =====
 
@@ -356,7 +356,7 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 3. The Dustborn – Survivors of a dead colony; now scavengers and relic hunters
 4. The Silver Tongues – Interstellar con artists who play all sides
 5. The Phantom Cartographers – Map the uncharted void… and sell the coordinates to the highest bidder
-6. The Last Judges – A dying order that still believes in real justice—delivered at gunpoint
+6. The Last Judges – A dying order that still believes in real justice, delivered at gunpoint
 
 ===== Twists =====
 
@@ -395,7 +395,7 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 ### 5. Noir Nightmares
 1. The Girl/Guy is Gone – The person you were trying to save? Vanished without a trace
 2. The Truth is Worse – The conspiracy goes all the way to the top… and you’re part of it
-3. The Kill Switch is in You – That bomb isn’t in the building—it’s in your chest
+3. The Kill Switch is in You – That bomb isn’t in the building, it’s in your chest
 4. The City is Poisoned – The toxin is in the water, and you just took a sip
 5. You’re the Fall Guy – Every piece of evidence points to you as the mastermind
 6. The Case Never Ends – Solving it just opens a deeper, darker mystery
@@ -416,11 +416,11 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 3. The Dame’s Delight – A crimson grav-cycle, fast enough to outrun regrets – but not the past
 4. The Last Call – A dented armored sedan with a trunk full of secrets and a backseat stained with blood
 5. The Neon Coffin – A hearse-turned-getaway car, favored by mobsters and doomed lovers
-6. The Smog Crawler – A diesel-punk tanker truck that hauls more than just fuel—black market goods, fugitives, and lies
+6. The Smog Crawler – A diesel-punk tanker truck that hauls more than just fuel, black market goods, fugitives, and lies
 
 ### 2. Hardboiled Spaceships
 1. The Maltese Falcon – A fast, unmarked frigate with a hold full of contraband and a captain who doesn’t ask questions
-2. The Black Lament – A stealth corvette that disappears like a ghost—if you can keep the reactor from blowing
+2. The Black Lament – A stealth corvette that disappears like a ghost, if you can keep the reactor from blowing
 3. The Double Cross – A backstabbing freighter with hidden compartments and a crew that won’t last the trip
 4. The Dame’s Revenge – A luxury yacht turned pirate ship, its halls echoing with gunfire and broken promises
 5. The Neon Noose – A bounty hunter’s gunship, wired with surveillance tech and a freezer for corpses
@@ -466,7 +466,7 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 3. The Neon Tong Triad – A hyper-advanced Yakuza offshoot that deals in illegal wetware and rigged gambling dens
 4. The Black Sand Nomads – Desert-dwelling smugglers who traffic in outlawed AIs and stolen war drones
 5. The Hollow Men – Faceless corporate enforcers, their identities erased, their loyalty bought
-6. The Siren Cartel – All-female assassins who kill with pheromone-induced euphoria—their victims die smiling
+6. The Siren Cartel – All-female assassins who kill with pheromone-induced euphoria, their victims die smiling
 
 ### 2. The Law
 1. The Titan Marshals – Augmented lawmen with hydraulic fists and zero patience for excuses
@@ -474,7 +474,7 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 3. The Jury of Echoes – A tribunal of uploaded minds who judge cases based on probability, not evidence
 4. The Silver Badge Brotherhood – Corrupt cops who take bribes in untraceable crypto and blood favors
 5. The Blackout Division – Covert ops who “disappear” problems before they become scandals
-6. The Last Honest Detective – A lone investigator who still believes in justice—too bad the system doesn’t
+6. The Last Honest Detective – A lone investigator who still believes in justice, too bad the system doesn’t
 
 ### 3. The Outsiders
 1. The Glitchborn – Mutant hackers whose brains are wired into the datastream, slowly losing their humanity
@@ -488,7 +488,7 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 1. The Void Sirens – Alluring, amphibious assassins who drown their targets in zero-gravity
 2. The Chrome Widows – Cyborg courtesans with retractable blades and broken hearts
 3. The Black Lotus Guild – A sisterhood of poisoners who kill with a kiss and a contract
-4. The Neon Mourners – Professional mourners who know where the bodies are buried—literally
+4. The Neon Mourners – Professional mourners who know where the bodies are buried, literally
 5. The Mirage Dancers – Shapeshifting con artists who leave their lovers penniless and paranoid
 6. The Razor Roses – Gangsters in pearls and plasma pistols, running the deadliest speakeasies in the galaxy
 
@@ -544,7 +544,7 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 
 ### 5. The Corporate Hellscapes
 1. Obsidian Prime – A planet-sized corporate HQ where employees work until they drop – literally
-2. The Gray Market – A bazaar-station where everything’s for sale—organs, souls, and silence
+2. The Gray Market – A bazaar-station where everything’s for sale, organs, souls, and silence
 3. The Lazarus Refinery – A factory world where the dead are reanimated as cheap labor
 4. The Blood Dividend – A financial hub where stock prices rise with every assassination
 5. The Chrome Womb – A cloning facility where the rich grow backup bodies… and worse
@@ -556,7 +556,7 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 3. The Midnight Junction – A crossroads station where every path leads to trouble
 4. The Lonely Detective’s Moon – A barren rock with one bar, one case, and no happy endings
 5. The Phantom Line – A hyperspace route where ships disappear… and sometimes return wrong
-6. The Final Stop – A graveyard-world where PIs go to bury their last case—and themselves
+6. The Final Stop – A graveyard-world where PIs go to bury their last case, and themselves
 
 ===== Vibes =====
 
@@ -588,7 +588,7 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 1. Retro-Future Decay – 1940s fashion meets cybernetic limbs and cracked VR headsets
 2. Dirty Glamour – Sequined dresses under trench coats, gold watches with broken gears
 3. Flickering Lightboxes – Faded advertisements for off-world vacations no one can afford
-4. Smoke-Filled Rooms – Not from cigarettes—from overheating machines and bad wiring
+4. Smoke-Filled Rooms – Not from cigarettes, from overheating machines and bad wiring
 5. Overcrowded & Lonely – Streets packed with people, but everyone’s a stranger
 6. The Last Light in the Dark – A single working streetlamp in a mile of blackout
 
@@ -637,7 +637,7 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 ### 4. THE TWIST – SMOKE AND MIRRORS
 1. [AI PARTNER]’s backup reveals [DETECTIVE] was [CLONED] during [WARZONE BLACKOUT]
 2. [MISSING TYCOON] is actually [DETECTIVE]’s [AMNESIAC FATHER], hiding in [SLUM CHURCH]
-3. [KEY EVIDENCE] was inside [WHISKEY BOTTLE] all along—a [DNA-ENCRYPTED MICROFILM]
+3. [KEY EVIDENCE] was inside [WHISKEY BOTTLE] all along, a [DNA-ENCRYPTED MICROFILM]
 4. [POLICE COMMISSIONER] is [CRIME LORD]’s [SYNTHETIC BODY DOUBLE]
 5. [CHURCH ORGAN] plays a [DEATH-SQUAD FREQUENCY], summoning [KILLER ANDROIDS]
 6. [TRUSTED ALLY]’s ghost appears via [HOLOGRAM], begging [DETECTIVE] to “[BURN IT ALL]”
@@ -654,6 +654,6 @@ chain-smoking whiskey drinking, the 1940s and '50s were the classic period
 1. [NEWSPAPER DRONE] declares “[DETECTIVE] DEAD IN [ORBITAL WRECKAGE]” – they’re not
 2. [DETECTIVE] limps into [SUNRISE], tossing [BADGE] into [ACID OCEAN]
 3. [SHADOWY FIGURE] offers [NEW CASE], sliding [BLOODY HOLO-CUBE] across [BAR]
-4. [WHISKEY GLASS] reflects [DETECTIVE]’s face—but [ONE EYE GLOWS RED]
+4. [WHISKEY GLASS] reflects [DETECTIVE]’s face, but [ONE EYE GLOWS RED]
 5. [POLICE FREQUENCY] crackles: “[ANOTHER SUICIDE… JUST LIKE THE OTHERS]”
 6. [CREDITS ROLL] over [RAIN-DRENCHED CITY], [JAZZ SYNTH] playing [FINAL NOTE]

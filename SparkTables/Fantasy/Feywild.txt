@@ -157,50 +157,50 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 ### 1. Weapons of Whimsy & Woe
 1. The Thornblade – Sword that grows flowers from wounds it inflicts
 2. Liar’s Dagger – Only harms those who believe it’s fake
-3. The Gossamer Bow – Fires arrows made of memories—forgets the shot afterward
+3. The Gossamer Bow – Fires arrows made of memories, forgets the shot afterward
 4. Moonlit Rapier – Gleams brightest when fighting for a hopeless cause
 5. The Unkindness – A flock of dagger-birds that return bloodied to their perch
 6. The Last Laugh – A jester’s scepter that kills if the victim doesn’t laugh first
 
 ### 2. Tools of Trickery
 1. Everfull Teapot – Pours what the drinker thinks is inside
-2. Thimble of Mending – Repairs anything—but replaces missing pieces with dreams
-3. The Snipsnap Scissors – Cuts through lies—and occasionally the truth
+2. Thimble of Mending – Repairs anything, but replaces missing pieces with dreams
+3. The Snipsnap Scissors – Cuts through lies, and occasionally the truth
 4. Lantern of Lost Faces – Shows the visage of whoever last held it
-5. The Bottomless Purse – Always has exact change—but coins bear future dates
+5. The Bottomless Purse – Always has exact change, but coins bear future dates
 6. The Silent Bell – Rings only for things that shouldn’t be heard
 
 ### 3. MacGuffins of Power
 1. The Unfinished Song – Completing it rewrites reality’s rules
-2. The Crown of Maybe – Grants rulership over possibilities—not certainties
+2. The Crown of Maybe – Grants rulership over possibilities, not certainties
 3. The Last Leaf – Prevents autumn from ending while held
-4. The Glass Heart – Holds one pure emotion—shatters if the feeling fades
-5. The Nameless Key – Opens every door—including ones that shouldn’t exist
+4. The Glass Heart – Holds one pure emotion, shatters if the feeling fades
+5. The Nameless Key – Opens every door, including ones that shouldn’t exist
 6. The Mirror of Elsewhere – Reflects a version of you that made different choices
 
 ### 4. Living Objects
 1. The Cloak of Many Owners – Whispers previous wearers’ secrets in storms
-2. The Hungry Lute – Sings on its own—but only using stolen voices
+2. The Hungry Lute – Sings on its own, but only using stolen voices
 3. The Wanderer’s Map – Changes destinations to match the holder’s fears
-4. The Clockwork Owl – Knows every secret—but tells them in riddles
+4. The Clockwork Owl – Knows every secret, but tells them in riddles
 5. The Parasol of Passing Storms – Creates rain wherever it’s opened
 6. The Doll That Remembers – Acts out scenes from its past owners’ lives
 
 ### 5. Ships & Vehicles
-1. The Moon’s Bargain – Skiff that sails on moonbeams—but only for the lovelorn
+1. The Moon’s Bargain – Skiff that sails on moonbeams, but only for the lovelorn
 2. The Rootworm – Living train that tunnels through giant trees
 3. The Cloud Thief – Floating gondola pulled by captive winds
 4. The Dusk-Diver – Submersible that explores dreams like oceans
-5. The Ever-Turning Carriage – Arrives before it leaves—passengers age backward
-6. The Starback Tortoise – Rides between realms—slowly, and only if fed riddles
+5. The Ever-Turning Carriage – Arrives before it leaves, passengers age backward
+6. The Starback Tortoise – Rides between realms, slowly, and only if fed riddles
 
 ### 6. Cursed Treasures
-1. The Kindness Coin – Compels honesty—but flips to reveal the holder’s worst act
-2. The Ever-Blooming Rose – Never wilts—but roots grow in the owner’s veins
-3. The Lover’s Quill – Writes perfect letters—but sends them to the wrong person
-4. The Weighted Dice – Always win—but each roll erases a memory of victory
-5. The Symphony in a Box – Plays a tune that compels dance—until exhaustion
-6. The Hourglass of Almost – Grants extra time—taken from someone random
+1. The Kindness Coin – Compels honesty, but flips to reveal the holder’s worst act
+2. The Ever-Blooming Rose – Never wilts, but roots grow in the owner’s veins
+3. The Lover’s Quill – Writes perfect letters, but sends them to the wrong person
+4. The Weighted Dice – Always win, but each roll erases a memory of victory
+5. The Symphony in a Box – Plays a tune that compels dance, until exhaustion
+6. The Hourglass of Almost – Grants extra time, taken from someone random
 
 ===== Places =====
 
@@ -210,7 +210,7 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 3. The Court of Lost Hats – Rule: no one remembers whose crown is whose
 4. The Paper Throne – Monarch’s power wanes as their edicts burn away
 5. The Chessboard Citadel – Living pieces wage endless war for visitors’ amusement
-6. The Hollow Coronation Hall – Where rulers are crowned—then immediately forgotten
+6. The Hollow Coronation Hall – Where rulers are crowned, then immediately forgotten
 
 ### 2. Wild & Untamed
 1. The Forest of Folded Time – Trees grow in reverse during moonlight
@@ -225,7 +225,7 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 2. The Cobweb Vault – Safehold guarded by spiders that spin memories into silk
 3. The Oubliette of Small Favors – Prison where escape requires granting a wish
 4. The Tilted Tower – Leans toward temptation; straightens when resisting
-5. The Fox’s Post Office – Letters arrive before being written—if you can find it
+5. The Fox’s Post Office – Letters arrive before being written, if you can find it
 6. The Cabinet of Lost Things – Drawers contain objects you didn’t know you’d lost
 
 ### 4. Roads & Crossings
@@ -240,17 +240,17 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 1. The Clocktower of Stopped Sighs – Frozen at the moment of its keeper’s despair
 2. The Library of Buried Endings – Books missing their final chapters
 3. The Gazebo of Unanswered Proposals – Echoes with phantom yes and no
-4. The Dollhouse Cathedral – Perfect replica of a real church—inhabited by tiny saints
-5. The Well of Spilled Secrets – Drink to learn one—and forget another
+4. The Dollhouse Cathedral – Perfect replica of a real church, inhabited by tiny saints
+5. The Well of Spilled Secrets – Drink to learn one, and forget another
 6. The Black Carnival – Sets up at crossroads to tempt the directionless
 
 ### 6. Eldritch Wonders
 1. The Edge of the Map – Where geography becomes metaphor
 2. The Cabinet of Infinite Drawers – Each contains a world’s dawn
-3. The Theater of Unacted Plays – Stages dramas that never happened—but could
+3. The Theater of Unacted Plays – Stages dramas that never happened, but could
 4. The Garden of Rootless Trees – Their fruits grant knowledge of unborn futures
 5. The Clockwork Eclipse – Artificial moon that ticks like a bomb
-6. The Door That Is Also a Key – Opens differently for everyone—including itself
+6. The Door That Is Also a Key – Opens differently for everyone, including itself
 
 ===== Foes =====
 
@@ -290,7 +290,7 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 1. Autumn Reapers – Scythe-wielders who harvest maturity from victims
 2. Midwinter Hags – Blue-skinned crones who trade warmth for wishes
 3. Spring Fever Spirits – Flower-masked revelers who dance foes to death
-4. Solstice Hounds – Two-headed dogs—one head lies, one tells unbearable truths
+4. Solstice Hounds – Two-headed dogs, one head lies, one tells unbearable truths
 5. Equinox Marionettes – Puppets controlled by the balance of day/night
 6. Storm’s Lullaby – A singing thunderhead that drowns out all other sounds
 
@@ -355,16 +355,16 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 ===== Twists =====
 
 ### 1. Identity Revelations
-1. The Doppelgänger Deal – Your reflection steps out of the mirror—with rights to your life
+1. The Doppelgänger Deal – Your reflection steps out of the mirror, with rights to your life
 2. The Name Thief – Someone just stole your true name from your own memory
 3. The Forgotten Birthright – You’re heir to a throne that shouldn’t exist
-4. The Hollow Mask – Your face is a borrowed glamour—the original owner wants it back
+4. The Hollow Mask – Your face is a borrowed glamour, the original owner wants it back
 5. The Split Shadow – Your shadow now has its own opinions… and agenda
 6. The Ancestor’s Eyes – You’re seeing through the eyes of your future descendant
 
 ### 2. Twisted Bargains
 1. The Literal Wish – Your heartfelt desire was granted… exactly as worded
-2. The Unpaid Debt – A favor you owe has been called in—by your worst enemy
+2. The Unpaid Debt – A favor you owe has been called in, by your worst enemy
 3. The Gift That Grows – That harmless trinket? It’s now consuming the local magic
 4. The Time-Locked Promise – You swore an oath in a moment that no longer exists
 5. The Inherited Curse – Someone just willed you their divine punishment
@@ -375,19 +375,19 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 2. The River’s Judgment – Water refuses to carry/reflect anyone who’s lied today
 3. The Moon’s Displeasure – Lunar phases now align with your worst decisions
 4. The Animal Jury – Beasts gather to put you on trial for a crime you forgot
-5. The Climate of Emotion – Weather now mirrors your inner turmoil—publicly
+5. The Climate of Emotion – Weather now mirrors your inner turmoil, publicly
 6. The Singing Stones – Every lie you’ve told is now being broadcast by pebbles
 
 ### 4. Social Upheavals
 1. The New Etiquette – Misspelling someone’s name is now a capital offense
-2. The Reverse Masquerade – Everyone must wear their heart on their sleeve—literally
+2. The Reverse Masquerade – Everyone must wear their heart on their sleeve, literally
 3. The Chain of Command – Leadership is determined by who holds a literal chain
 4. The Rumor Plague – Whatever you deny becomes true for everyone else
 5. The Dance Diplomacy – All conflicts must be settled via competitive waltzing
-6. The Truth Carnival – Lying gets you carnival prizes—but the prizes are curses
+6. The Truth Carnival – Lying gets you carnival prizes, but the prizes are curses
 
 ### 5. Time & Memory Warps
-1. The Unhappened Event – Something important never occurred—but only you recall it
+1. The Unhappened Event – Something important never occurred, but only you recall it
 2. The Borrowed Yesterday – You’re reliving today… but as someone else
 3. The Future Heirloom – An artifact from your descendant’s era appears in your hand
 4. The Age Theft – Every compliment about your youth makes someone else older
@@ -422,7 +422,7 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 
 ### 3. Aquatic Oddities
 1. The Lilypad Gondola – Grows larger with each secret shared aboard
-2. The Minnow Submersible – Small exterior, vast interior—if you believe it
+2. The Minnow Submersible – Small exterior, vast interior, if you believe it
 3. The Wine-Dark Bark – Sails better when crew is intoxicated
 4. The Salmon’s Regret – Swims upstream through time
 5. The Frogmouth Ferry – Giant amphibian that swallows passengers for safekeeping
@@ -434,7 +434,7 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 3. The Nightmare Stallion – Gets faster the more afraid its rider becomes
 4. The Lullaby Locomotive – Runs on tracks of rhyming couplets
 5. The Inkwell Canoe – Paddles through the margins of storybooks
-6. The Reverie Rider – Hovers inches above ground—except when dreaming
+6. The Reverie Rider – Hovers inches above ground, except when dreaming
 
 ### 5. Time-Twisting Transport
 1. The Yesterday Caravan – Arrives before it departs
@@ -458,7 +458,7 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 1. The Moon-Crowned – Rule the Night Court; their moods change the tides
 2. The Sunspurned – Exiled daylight aristocracy; skin burns in direct sun
 3. The Hollow Monarchs – Rule ruined palaces; their crowns are made of lost time
-4. The Laughing Lords – Govern through jokes—the crueler, the higher their rank
+4. The Laughing Lords – Govern through jokes, the crueler, the higher their rank
 5. The Mirrorbloods – Nobles who trade reflections instead of faces
 6. The Starvelings – Once-glorious, now sustain themselves on others’ memories
 
@@ -468,15 +468,15 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 3. The Riversingers – Marry streams; drown but never die
 4. The Ashenkin – Born from wildfires; carry their ancestors’ cinders in jars
 5. The Hollowfolk – Tree-dwelling fey with bark skin and hollow hearts
-6. The Everdancers – Celebrate endless festivals—stopping means fading away
+6. The Everdancers – Celebrate endless festivals, stopping means fading away
 
 ### 3. The Cursed
 1. The Unseen – Forgotten by all; only animals remember them
-2. The Clockwork Fey – Cursed with immortality—wind them up or they rust
+2. The Clockwork Fey – Cursed with immortality, wind them up or they rust
 3. The Last Lovers – Share a single heart between two bodies
 4. The Wickerborn – Fey of living twigs; burn easily but regrow from ashes
-5. The Sundered – Split into twins at birth—one gets the face, the other the voice
-6. The Ghostlings – Died in the Feywild—now stuck between worlds
+5. The Sundered – Split into twins at birth, one gets the face, the other the voice
+6. The Ghostlings – Died in the Feywild, now stuck between worlds
 
 ### 4. The Artisans
 1. The Glassblowers – Shape emotions into fragile sculptures
@@ -484,12 +484,12 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 3. The Songsmiths – Forget every melody after singing it once
 4. The Puzzlewrights – Build labyrinths that rearrange the mind
 5. The Inkbloods – Tattoo living stories onto skin
-6. The Candlemakers – Use memories as wax—burning one erases it forever
+6. The Candlemakers – Use memories as wax, burning one erases it forever
 
 ### 5. The Lost & Stolen
 1. The Changelingborn – Half-fey, half-human; belong to neither world
 2. The Ever-Afters – Children who never grew up; don’t realize they’re aging now
-3. The Bargain-Struck – Traded something vital for magic—and regret it
+3. The Bargain-Struck – Traded something vital for magic, and regret it
 4. The Hollowhearts – Left their souls as collateral in the mortal world
 5. The Clock-Chasers – Trying to reclaim time stolen by the fey
 6. The Storyeaten – Their past was rewritten by fey tales
@@ -497,10 +497,10 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 ### 6. The Eldritch
 1. The First Laughter – Eldest fey; its giggles spawn new tricksters
 2. The Endless Moment – A living fragment of frozen time
-3. The Weightless Ones – Fey who traded their shadows for flight—and their morals
+3. The Weightless Ones – Fey who traded their shadows for flight, and their morals
 4. The Godshards – Pieces of forgotten deities, pretending to be mortal
-5. The Neverborn – Fey that haven’t happened yet—but already remember you
-6. The Silence – Not a fey at all—the absence where one used to be
+5. The Neverborn – Fey that haven’t happened yet, but already remember you
+6. The Silence – Not a fey at all, the absence where one used to be
 
 ===== Magic =====
 
@@ -510,47 +510,47 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 3. Moonlit Mendacity – Weaves truth and lies into a single unbreakable story
 4. Dapplelight Disguise – Takes on the appearance of whatever the shadows resemble
 5. Silver Tongue – Words manifest as literal gold… but only if spoken sincerely
-6. Ever-After Echo – Repeats a moment of joy endlessly—until someone cries
+6. Ever-After Echo – Repeats a moment of joy endlessly, until someone cries
 
 ### 2. Curses & Bargains
-1. Heart’s Heavy Anchor – Love becomes literal weight—the deeper, the harder to move
+1. Heart’s Heavy Anchor – Love becomes literal weight, the deeper, the harder to move
 2. The Unfinished Riddle – Victim must complete a story or remain trapped in it
 3. Laughter’s Leash – Bound to obey anyone who makes you laugh genuinely
 4. Seven-Year Sigh – Age only when sighing; live centuries if you never relent
-5. Favor for a Favor – Helping someone binds them to reciprocate—with interest
-6. The Hollow Promise – Words vanish from memory unless kept—even accidental ones
+5. Favor for a Favor – Helping someone binds them to reciprocate, with interest
+6. The Hollow Promise – Words vanish from memory unless kept, even accidental ones
 
 ### 3. Nature’s Whimsy
 1. Dewdrop Divination – See the future in a drop of water… but only what’s already forgotten
-2. Rootbound Loyalty – A tree grows where you swear an oath; breaking it withers the tree—and you
+2. Rootbound Loyalty – A tree grows where you swear an oath; breaking it withers the tree, and you
 3. Butterfly Bargain – Carry a message as a butterfly, but forget it upon returning to human form
 4. Thorned Blessing – Wounds heal faster, but scars grow flowers that whisper your secrets
 5. The River’s Memory – Drink to remember everything the water has seen… including your own death
-6. Fickle Harvest – Plants grow abundantly, but only if you sing to them—off-key, and they grow thorns
+6. Fickle Harvest – Plants grow abundantly, but only if you sing to them, off-key, and they grow thorns
 
 ### 4. Time & Memory
-1. Yesterday’s Reflection – Swap places with your past self for an hour—but they might not want to switch back
-2. The Missing Hour – Erase 60 minutes from the world’s memory—including your own
+1. Yesterday’s Reflection – Swap places with your past self for an hour, but they might not want to switch back
+2. The Missing Hour – Erase 60 minutes from the world’s memory, including your own
 3. Ever-Turning Page – Re-live a day repeatedly until you change one key detail
-4. Name Upon the Wind – Whisper a forgotten name to summon its owner—alive, dead, or never-born
+4. Name Upon the Wind – Whisper a forgotten name to summon its owner, alive, dead, or never-born
 5. Clock of Lost Chances – See every path not taken… but only the ones that lead to ruin
-6. The Slowest Sunset – Stretch a moment into an eternity—but age accordingly
+6. The Slowest Sunset – Stretch a moment into an eternity, but age accordingly
 
 ### 5. Emotions Given Form
-1. Sorrow’s Spire – Tears crystallize into a tower—the taller it grows, the harder it is to leave
+1. Sorrow’s Spire – Tears crystallize into a tower, the taller it grows, the harder it is to leave
 2. Joy’s Unseen Wings – Laughter lets you fly… but only as long as someone else is crying nearby
-3. The Envy Mirror – Reflects what you desire most—and steals it from whoever owns it
-4. Wrath’s Red Thread – Strike anyone who’s ever angered you—but the thread connects you forever
+3. The Envy Mirror – Reflects what you desire most, and steals it from whoever owns it
+4. Wrath’s Red Thread – Strike anyone who’s ever angered you, but the thread connects you forever
 5. Fear’s Favorite Shadow – Your shadow acts out your deepest dread when you’re not looking
-6. Love’s Unfinished Symphony – Compose a melody that binds souls—but the last note is always missing
+6. Love’s Unfinished Symphony – Compose a melody that binds souls, but the last note is always missing
 
 ### 6. Feywild’s Absurdity
 1. The Backwards Law – The harder you try to do something, the less likely it is to work
-2. Cat’s Cradle Fate – Weave a destiny from string—but the more precise you are, the more tangled it becomes
+2. Cat’s Cradle Fate – Weave a destiny from string, but the more precise you are, the more tangled it becomes
 3. The Lost-and-Found Wind – Breeze steals unimportant items, returns them with minor curses
 4. Rule of Three – Third request must be granted, third lie must come true, third step always stumbles
 5. The Ever-Changing Rulebook – Magic follows strict guidelines… which change when least convenient
-6. The Uninvited Guest – Any celebration you host must include someone you’ve wronged—alive or dead
+6. The Uninvited Guest – Any celebration you host must include someone you’ve wronged, alive or dead
 
 ===== Vibes =====
 
@@ -560,7 +560,7 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 3. Fruit that tastes like childhood memories
 4. Paths that shift when you blink
 5. Clocks that tick in reverse at midnight
-6. Portraits where the eyes follow you—but a beat too late
+6. Portraits where the eyes follow you, but a beat too late
 
 ### 2. Nature Alive With Intent
 1. Rivers that hum lullabies in a forgotten tongue
@@ -576,7 +576,7 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 3. Cutlery that bites back if used rudely
 4. Mirrors that show your face as others see you
 5. Crowns that grow heavier with each lie spoken
-6. Doors that only open if you answer a riddle—or tell one
+6. Doors that only open if you answer a riddle, or tell one
 
 ### 4. Shadows That Dance
 1. Candle flames that burn blue when someone lies
@@ -584,22 +584,22 @@ The Feywild, also known as Faerie, Generic Anonymised Forgotten Realms Feywild, 
 3. Shadows that detach and mimic passersby
 4. Dappled sunlight that moves like liquid gold
 5. Lanterns fueled by bottled starlight
-6. A sun that never rises or sets—just lingers in perpetual twilight
+6. A sun that never rises or sets, just lingers in perpetual twilight
 
 ### 5. Time Out of Joint
 1. Pocket watches filled with sand from an hourglass that shattered centuries ago
 2. Calendars where holidays appear and vanish at random
 3. Clocks that chime thirteen times at midnight
-4. A ballroom where the dancers never tire—because they’re all ghosts of the same party, forever looping
+4. A ballroom where the dancers never tire, because they’re all ghosts of the same party, forever looping
 5. Books where the endings rewrite themselves
 6. A season that lasts only a day, but feels like a lifetime
 
 ### 6. The Language of Objects
 1. Broken toys that weep when abandoned
 2. Quills that write in the ink of the writer’s memories
-3. Keys that fit every lock—but only once
+3. Keys that fit every lock, but only once
 4. Teacups that refill with whatever the drinker most desires
-5. Hats that whisper advice—but only in rhymes
+5. Hats that whisper advice, but only in rhymes
 6. Shoes that dance on their own when music plays
 
 ===== Plot =====

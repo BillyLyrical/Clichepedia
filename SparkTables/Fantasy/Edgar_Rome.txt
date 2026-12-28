@@ -1,8 +1,8 @@
 ====== Edgar Rome ======
 
 If Edgar Rice Burroughs lived in Ancient Rome and wrote Mythological Pulp Epics
-A Mythic Pulp Epic — as if Edgar Rice Burroughs wrote sword-and-sandal tales beneath the Colosseum’s shadow, fueled by wine, war, and the whisper of forgotten gods.
-A world where Roman legions march through jungles of giant ferns beneath alien moons, gladiators duel sky-serpents in volcanic arenas, and barbarian queens ride armored lions across the ruins of Atlantis. Gods walk among mortals—some as patrons, others as prey.
+A Mythic Pulp Epic, as if Edgar Rice Burroughs wrote sword-and-sandal tales beneath the Colosseum’s shadow, fueled by wine, war, and the whisper of forgotten gods.
+A world where Roman legions march through jungles of giant ferns beneath alien moons, gladiators duel sky-serpents in volcanic arenas, and barbarian queens ride armored lions across the ruins of Atlantis. Gods walk among mortals, some as patrons, others as prey.
 
 === ROLES ===
 
@@ -898,12 +898,12 @@ A world where Roman legions march through jungles of giant ferns beneath alien m
 
 
 ### 6. Aftermath
-1. [HERO] walks into [SUNLESS SEA]—legend born.
+1. [HERO] walks into [SUNLESS SEA], legend born.
 2. [EMPIRE] pretends nothing happened.
 3. [HERO] buries [THING] under [STAR STONE].
 4. [HERO] becomes song in [BAZAAR].
 5. [RIDE]’s bones mark [BATTLEFIELD].
-6. [HERO]’s [TIE] inherits [MISSION]—cycle continues.
+6. [HERO]’s [TIE] inherits [MISSION], cycle continues.
 
 
 

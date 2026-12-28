@@ -36,7 +36,7 @@ Pendragon RPG
 5. Poacher-Turned-Hero
 6. Fey-Touched Wanderer
 
-### 5.  The Faithful & Zealous
+### 5. The Faithful & Zealous
 1. Pilgrim Priest
 2. Flagellant Prophet
 3. Relic Hunter
@@ -78,7 +78,7 @@ Pendragon RPG
 5. Forbidden Love (tormented)
 6. Betrayed Partner (vengeful)
 
-### 4.  Spiritual & Mythic Bonds
+### 4. Spiritual & Mythic Bonds
 1. Divine Patron (blessed)
 2. ncestral Spirit (guided)
 3. Druid Mentor (wise)
@@ -365,7 +365,7 @@ Pendragon RPG
 
 ### 2. Shifting Alliances
 1. A hated enemy offers aid against a greater threat
-2. Two rival factions unite—against the PCs
+2. Two rival factions unite, against the PCs
 3. A neutral power declares war, altering the balance
 4. A faction splinters, creating chaos
 5. A PC’s family/clan switches sides
@@ -374,26 +374,26 @@ Pendragon RPG
 ### 3. Supernatural Intrigues
 1. A ghost reveals a hidden crime that changes everything
 2. A PC is marked by a deity/demon for an unknown purpose
-3. The weather is cursed—storms herald doom
+3. The weather is cursed, storms herald doom
 4. Animals begin acting as spies for an unseen force
 5. Time loops in a localized area
-6. A PC’s weapon/armor is sentient—and malevolent
+6. A PC’s weapon/armor is sentient, and malevolent
 
 ### 4. Moral Dilemmas
 1. Victory requires sacrificing an innocent
-2. A PC’s loved one is taken hostage—comply or resist?
+2. A PC’s loved one is taken hostage, comply or resist?
 3. The only cure for a plague is morally abhorrent
 4. A law forces the party to betray their ideals
-5. A foe surrenders, begging mercy—but can they be trusted?
+5. A foe surrenders, begging mercy, but can they be trusted?
 6. The right choice will damn the party’s reputation
 
 ### 5. Sudden Disasters
 1. A natural disaster (flame, famine, etc.) strikes mid-quest
 2. A castle/stronghold collapses, burying secrets
 3. A portal to Hell/Otherworld opens unexpectedly
-4. A beloved NPC dies abruptly—no chance to save them
+4. A beloved NPC dies abruptly, no chance to save them
 5. A rival group completes the quest first – with dire consequences
-6. The true villain awakens—far earlier than prophesied
+6. The true villain awakens, far earlier than prophesied
 
 ### 6. Betrayals & Deceptions
 1. A trusted ally is secretly working for the enemy
@@ -636,12 +636,12 @@ Pendragon RPG
 3. [HERMIT] reveals [PC’S SECRET SIN], demanding [PENANCE BEFORE GLORY]
 4. [FAERIE LORD] offers [GRAIL CLUE] if [KNIGHT] will [FORSAKE GOD FOR A YEAR AND A DAY]
 5. [GHOST OF PAST KING] judges [KNIGHT’S WORTH], granting [BLESSING OR CURSE]
-6. [KNIGHT] returns [EMPTY-HANDED], but [HEART CHANGED]—or [FOREVER BROKEN]
+6. [KNIGHT] returns [EMPTY-HANDED], but [HEART CHANGED], or [FOREVER BROKEN]
 
 ### 5. The Fall of Logres
 1. [MORDRED] seizes [THRONE] while [ARTHUR] is [AWAY AT WAR]
 2. [FAMILIAR FOE] rides under [MORDRED’S BANNER], forcing [FINAL CONFRONTATION]
-3. [BATTLE OF CAMLANN] begins—[FRIEND KILLS FRIEND] in [FOG OF WAR]
+3. [BATTLE OF CAMLANN] begins, [FRIEND KILLS FRIEND] in [FOG OF WAR]
 4. [DYING ARTHUR] commands [LOYAL KNIGHT] to [CAST SWORD INTO LAKE], but [THEY HESITATE]
 5. [CAMELOT BURNS] as [QUEEN GUINEVERE] flees to [NUNNERY/EXILE]
 6. [LAST COMPANION] dies in [KNIGHT’S ARMS], whispering [WAS IT WORTH IT?]

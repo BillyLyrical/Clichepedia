@@ -62,7 +62,7 @@ Subiaco • Monteriggioni • Montepulciano • Sansepolcro • Cortona • Grad
 ### 1. The Holy & The Heretical
 1. Flagellant Mystic, A zealot who channels divine wrath through self-mortification, wielding sacred blood magic
 2. Heresiarch, A rogue theologian who twists scripture into blasphemous power, leading secret cults
-3. Stigmatic Saint, Bearer of Christ’s wounds, performing miracles—but are they divine or diabolical?
+3. Stigmatic Saint, Bearer of Christ’s wounds, performing miracles, but are they divine or diabolical?
 4. Exorcist Inquisitor, A relentless hunter of demons, armed with holy relics and forbidden knowledge
 5. False Prophet, A silver-tongued demagogue, preaching either revolution or damnation
 6. Witchfinder Bravo, A duelist-priest who hunts witches with rapier and rosary
@@ -120,7 +120,7 @@ Subiaco • Monteriggioni • Montepulciano • Sansepolcro • Cortona • Grad
 ### 2. Love & Obsession
 1. Forbidden Lover (Heretic/Inquisitor), Every kiss is treason
 2. Unrequited Muse, You’d ruin the world to inspire them… or ruin them to be free
-3. Dead Beloved’s Ghost, They won’t leave until you join them—or avenge them
+3. Dead Beloved’s Ghost, They won’t leave until you join them, or avenge them
 4. Rival Turned Lover, You dueled to the death… then something else sparked
 5. Courtesan Who Knows Your Sins, Their silence costs more than gold
 6. Plague-Time Marriage, You wed in a dying city; was it love or desperation?
@@ -131,13 +131,13 @@ Subiaco • Monteriggioni • Montepulciano • Sansepolcro • Cortona • Grad
 3. Spy in a Noble’s Household, You serve another master, but the lies are becoming real
 4. Indentured to a Demon, Your contract expires at midnight on All Saints’ Day
 5. Student of a Forbidden Scholar, They vanished, leaving only a cursed book with your name in it
-6. Bodyguard to a Dying Pope, If they die, the world burns—and so do you
+6. Bodyguard to a Dying Pope, If they die, the world burns, and so do you
 
 ### 4. Bonds of War & Survival
 1. Condottieri Warband Survivor, Only you two made it out alive… and you don’t trust each other
 2. Plague-Quarantine Cellmates, You starved together; now they’re the only one who knows your crimes
 3. Childhood Friend Turned Inquisitor, They hunt heretics. You are one
-4. Fellow Heretic on the Run, One of you will betray the other—it’s inevitable
+4. Fellow Heretic on the Run, One of you will betray the other, it’s inevitable
 5. Rival Duelists (Respect/Hatred), You’ve crossed blades a dozen times, but never dealt the killing stroke
 6. Soldier Who Saved Your Life, Now they own you, and the debt is crushing
 
@@ -152,7 +152,7 @@ Subiaco • Monteriggioni • Montepulciano • Sansepolcro • Cortona • Grad
 ### 6. Shadows & Secrets
 1. Blackmailer/Blackmailed, You each hold a knife to the other’s throat
 2. Fence for Stolen Relics, They sell your loot… and your secrets
-3. Fellow Mask at a Venetian Ball, You shared one night under false names—now they’re back
+3. Fellow Mask at a Venetian Ball, You shared one night under false names, now they’re back
 4. Poison-Tester for a Prince, If they die, you die. If they live, you’re still trapped
 5. Graverobber Who Knows Where You’re Buried, Metaphorically. Or literally
 6. The One Who Knows Your True Name, And that’s power over you
@@ -211,7 +211,7 @@ Subiaco • Monteriggioni • Montepulciano • Sansepolcro • Cortona • Grad
 
 ### 1. Sacred & Profane Relics
 1. The Bleeding Crown of Thorns, Heals the pious, burns the wicked., Or does it judge something deeper?
-2. The Black Eucharist, A consecrated host that grants power—but to whom?
+2. The Black Eucharist, A consecrated host that grants power, but to whom?
 3. St. Lucy’s Eyes, Gemstones that show the truth… or drive men mad
 4. The Whip of Flagellants, A scourge that intoxicates with divine pain
 5. The Devil’s Missal, A bible written in infernal script, whispering to its reader
@@ -245,9 +245,9 @@ Subiaco • Monteriggioni • Montepulciano • Sansepolcro • Cortona • Grad
 1. The Medici’s Last Loan, A promissory note that can ruin kingdoms
 2. The Judas Coins, Thirty pieces of silver that bring betrayal wherever they go
 3. The Mummy of a Banker-Saint, Its hollow chest cavity swallows gold… and souls
-4. The Diamond Mask of Venice, Wear it to become someone else—permanently
+4. The Diamond Mask of Venice, Wear it to become someone else, permanently
 5. The Bone Chess Set, Each piece is carved from a different saint. Who’s the king?
-6. The Unpaid Debt of a Dead Prince, Collect it from his ghost—or become its next target
+6. The Unpaid Debt of a Dead Prince, Collect it from his ghost, or become its next target
 
 ### 6. Oddities & Omens
 1. The Tarot Deck of the Mad Pope, Every reading comes true, eventually
@@ -416,7 +416,7 @@ Subiaco • Monteriggioni • Montepulciano • Sansepolcro • Cortona • Grad
 3. The Black Orchestra, Musicians whose songs summon storms, madness, or worse
 4. The Lamplighters, A secret society that burns heretics… or protects them, for a price
 5. The Brotherhood of the Empty Grave, Those who have died and returned, but are no longer human
-6. The Laughing Mad, Jesters and fools who see the world’s truth—and mock God for it
+6. The Laughing Mad, Jesters and fools who see the world’s truth, and mock God for it
 
 ===== Twists =====
 

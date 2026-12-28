@@ -43,12 +43,12 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 3. The Hollow Mask – Wears faces of the damned to steal their power
 4. Black Sun Alchemist – Brews elixirs from liquefied sin
 5. Chain-Summoner – Binds demons into objects… for now
-6. The Dread Name – Knows the true names of things—and unmakes them
+6. The Dread Name – Knows the true names of things, and unmakes them
 
 ### 6. The Broken Survivors
 1. The Forgotten – A nobody even the gods ignore – for now
 2. The Caged Light – Holds a spark of hope in a dying heart
-3. The Last Child – Innocence is their shield—but for how long?
+3. The Last Child – Innocence is their shield, but for how long?
 4. Whisper-Thief – Steals secrets to stay one step ahead of fate
 5. The Unmarked – Somehow escaped divine notice… but why?
 6. The Final Witness – Sworn to record the world’s end
@@ -127,7 +127,7 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 3. Map the Labyrinth – Chart the ever-shifting corridors of the world
 4. Speak to the First Prisoner – Find the oldest being trapped here
 5. Unlock Past Lives – Remember who you were in other cycles
-6. Discover the Architect – Learn who built the prison—and why
+6. Discover the Architect – Learn who built the prison, and why
 
 ### 4. Survival & Madness
 1. Outlive the Next Purge – Survive when the gods cull the herd
@@ -161,7 +161,7 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 3. The Black Nail – A rusted spike that, when driven into flesh, binds a demon into the victim
 4. The Wound – A sentient sword that whispers and bleeds, growing stronger with each life it takes
 5. The Last Bullet – A single round that always kills, but the shooter forgets who they were
-6. The Hollow Axe – Its edge cuts nothing physical—only lies, illusions, and the soul
+6. The Hollow Axe – Its edge cuts nothing physical, only lies, illusions, and the soul
 
 ### 2. Forbidden Tools
 1. The God-Lens – A cracked monocle that reveals the prison’s hidden architecture
@@ -175,17 +175,17 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 1. The Warden’s Sigil – A badge of office that compels obedience from mortals – but draws godly attention
 2. The Chain of the First Prisoner – A broken shackle that weighs nothing… unless you try to escape
 3. The Blindfold of the Martyr – Wearing it lets you see the world as it truly is – madness guaranteed
-4. The God-Heart – A still-beating organ in a jar; consuming it grants power—and a curse
+4. The God-Heart – A still-beating organ in a jar; consuming it grants power, and a curse
 5. The Mask of the Faceless – Adopts the face of whoever you last killed
 6. The Ash of the Fallen – Sprinkle it on a corpse to ask one question of the dead – they always lie
 
 ### 4. MacGuffins of Power
 1. The Last Page of the World – A scrap of parchment that, when burned, rewrites one law of reality
-2. The Silent Bell – Ringing it summons something—but no one remembers what
+2. The Silent Bell – Ringing it summons something, but no one remembers what
 3. The Prisoner’s Coin – Always lands on edge; flipping it decides fate in unnatural ways
 4. The Echo Box – Holds a scream from before the prison existed; playing it unravels nearby minds
 5. The Black Seed – Plant it in a corpse to grow a loyal, monstrous servant
-6. The Blood Contract – Signing it grants a wish—but the terms are written in scars on your skin
+6. The Blood Contract – Signing it grants a wish, but the terms are written in scars on your skin
 
 ### 5. Tools of Madness
 1. The Needle of Unraveling – Sewing with it mends flesh but unravels the soul
@@ -211,7 +211,7 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 3. The Drowning Library – A sunken archive of forbidden knowledge, accessible only at low tide
 4. The Hollow Tower – A structure with no interior; those who enter step into another’s memories
 5. The Silent Market – A bazaar where deals are made in gestures, and the currency is regret
-6. The God’s Empty Throne – A seat of power abandoned by its deity—now a battleground for usurpers
+6. The God’s Empty Throne – A seat of power abandoned by its deity, now a battleground for usurpers
 
 ### 2. Prison-World Horrors
 1. The Flesh Atrium – A living chamber of pulsating meat, grown from a forgotten titan’s remains
@@ -219,7 +219,7 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 3. The Screaming Well – A pit that echoes with the voices of those who tried to escape the prison
 4. The Black Orchard – Trees bear fruit filled with teeth; eating one grafts a new memory into your mind
 5. The Hollow Cathedral – A church with no congregation, where the hymns summon something from below
-6. The Razor Maze – Shifting corridors lined with blades that cut the unworthy—or the unlucky
+6. The Razor Maze – Shifting corridors lined with blades that cut the unworthy, or the unlucky
 
 ### 3. Strongholds of the Damned
 1. The Apostate’s Keep – A fortress ruled by a heretic who defied the gods and lived – for now
@@ -231,7 +231,7 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 
 ### 4. Gates & Thresholds
 1. The Broken Gate – A doorway that opens to a different place each midnight
-2. The Mirror Pool – Step into the reflection—but the world on the other side is wrong
+2. The Mirror Pool – Step into the reflection, but the world on the other side is wrong
 3. The Staircase of Knives – A spiral ascent where each step cuts away a piece of the climber’s past
 4. The Door Without a Key – It’s always locked, yet people vanish near it all the same
 5. The Threshold of Eyes – An archway lined with blinking orbs; passing through demands a sacrifice
@@ -251,7 +251,7 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 3. The Clockwork Basilica – A mechanical cathedral that ticks backward toward an unknown end
 4. The Pillar of Screams – A column of fused faces, eternally whispering secrets
 5. The Ashen Throne Room – Where a dead god’s skeleton still sits, clutching a weapon no one can lift
-6. The Well of Absolution – Drinking from it erases sin—along with the drinker’s identity
+6. The Well of Absolution – Drinking from it erases sin, along with the drinker’s identity
 
 ===== Foes =====
 
@@ -260,7 +260,7 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 2. The Chainborn – Prisoners reforged into living iron, their mouths sewn shut with divine law
 3. The Penitent Blades – Zealots who carve scripture into their flesh; their wounds whisper damnation
 4. The Echo Knights – Warriors whose every strike replays the pain of their past victims
-5. The Blind Justiciars – Judges with empty eye sockets, seeing only sin—and burning it away with white fire
+5. The Blind Justiciars – Judges with empty eye sockets, seeing only sin, and burning it away with white fire
 6. The Husk Apostles – Failed saints, their bodies hollowed out to serve as vessels for divine wrath
 
 ### 2. Failed Experiments & Broken Things
@@ -301,7 +301,7 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 3. The Last King – A ruler of a dead nation, his crown fused to his skull, commanding ghostly legions
 4. The Bleeding Angel – A winged warrior whose feathers are shards of broken mirrors
 5. The Hollow Prophet – A seer with no eyes, whispering the future into its own open ribcage
-6. The God-Butcher’s Apprentice – A mortal who once helped kill a deity—now cursed to eternally rehearse the act
+6. The God-Butcher’s Apprentice – A mortal who once helped kill a deity, now cursed to eternally rehearse the act
 
 ===== Sides =====
 
@@ -358,16 +358,16 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 ### 1. Divine Revelations
 1. The God You Serve is Dead – Your patron deity has been a corpse for centuries; who’s been answering your prayers?
 2. You Were the Warden All Along – A buried memory reveals you once helped maintain the prison
-3. The Gods Fear Something Worse – The fallen gods aren’t the jailers—they’re hiding from the real architects
+3. The Gods Fear Something Worse – The fallen gods aren’t the jailers, they’re hiding from the real architects
 4. Your Soul is a Relic – You’re not alive; you’re a sentient fragment of a shattered divinity
-5. The World is a Recruiting Ground – The prison isn’t for punishment—it’s to test who’s worthy of joining the gods
+5. The World is a Recruiting Ground – The prison isn’t for punishment, it’s to test who’s worthy of joining the gods
 6. The Creator is Still Here – The being who built the prison is trapped inside it with you
 
 ### 2. Betrayals & Broken Trust
 1. The Mentor is the Final Boss – Your guide has been steering you toward apocalypse
 2. The Demon You Bound is Your Future Self – Time is a loop; your damnation is self-inflicted
 3. The Rebellion is a Lie – The resistance is a god’s experiment to weed out dissenters
-4. Your Loved One is a Willing Prisoner – They chose this hell over freedom—and will fight to stay
+4. Your Loved One is a Willing Prisoner – They chose this hell over freedom, and will fight to stay
 5. The Party’s Traitor Doesn’t Know – Their mind was overwritten; even they believe they’re loyal
 6. The Cure is the Plague – The salvation you seek is the very thing that dooms you
 
@@ -380,7 +380,7 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 6. Time is a Noose – The present is a snapshot; the future and past are already fixed
 
 ### 4. Hidden Agendas
-1. The Artifact is a Prison – The relic you’re carrying contains a bound entity—and it’s whispering to you
+1. The Artifact is a Prison – The relic you’re carrying contains a bound entity, and it’s whispering to you
 2. The Quest is a Sacrifice – The mission was designed to lure you to an altar
 3. The Enemy is Your Salvation – The monster you’ve been hunting is the only one who can free you
 4. The War is a Distraction – The cosmic conflict hides a secret both sides want buried
@@ -397,7 +397,7 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 
 ### 6. Cosmic Escalation
 1. The Gods are Begging for Help – Even they can’t stop what’s coming
-2. The Prison is a Nursery – The world exists to breed a new god—and it’s almost born
+2. The Prison is a Nursery – The world exists to breed a new god, and it’s almost born
 3. The True Prison is You – Your mind is the cage; the world is your hallucination
 4. The Key is a Curse – Escaping means becoming the new jailer
 5. The End is a Loop – The apocalypse resets the prison; you’ve lived this a thousand times
@@ -507,7 +507,7 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 
 ### 1. Blood Magic
 1. Vein Vow – Swear an oath sealed with blood; breaking it makes your arteries unravel
-2. Hematomancy – Sculpt fresh blood into tools or weapons—they last until they dry
+2. Hematomancy – Sculpt fresh blood into tools or weapons, they last until they dry
 3. The Crimson Debt – Borrow power now, but the interest is paid in others’ lives
 4. Sanguine Puppetry – Control a body by drinking its blood – the victim feels everything
 5. Rapture of the Thirst – Temporarily gain a demon’s strength by drinking your own blood
@@ -519,11 +519,11 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 3. Chain of the Penitent – Invisible shackles grow heavier with each sin
 4. The God’s Blind Eye – You become imperceptible to deities… and all their followers
 5. Hollow Blessing – Your prayers are answered, but the help comes from something else
-6. Final Psalm – Speak a god’s true name to die beautifully—your corpse becomes holy ground
+6. Final Psalm – Speak a god’s true name to die beautifully, your corpse becomes holy ground
 
 ### 3. Infernal Bargains
 1. The Laughing Contract – Your signature giggles when you’re about to break the terms
-2. Devil’s Hourglass – Gain 1 extra hour per day—sand is made of ground-up alternate versions of you
+2. Devil’s Hourglass – Gain 1 extra hour per day, sand is made of ground-up alternate versions of you
 3. Skin Interest – Borrow power by promising patches of your flesh; collection is random
 4. The Reverse Gift – Anything given to you becomes cursed; anything you give becomes blessed
 5. Echo Damnation – Your sins replay endlessly in your mind, growing louder each time
@@ -541,14 +541,14 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 1. Knife of Forgetting – Cut someone to remove a memory – yours or theirs
 2. Fracture Walk – Step through mirrors, but each time a shard of your soul stays behind
 3. The Last Word – Speak a language that kills whoever hears it – including you, eventually
-4. Hollow Invocation – Summon an entity to possess you—it won’t leave when asked
+4. Hollow Invocation – Summon an entity to possess you, it won’t leave when asked
 5. Skin Scripture – Tattoo spells on your body; casting erases the skin permanently
 6. Clockwork Resurrection – Bring back the dead, but their heart ticks like a bomb
 
 ### 6. Geas & Oaths
 1. The Debt of Hours – You must sleep exactly when someone else is waking
 2. Feast of Silence – Can only speak while chewing raw meat
-3. The Third Secret – You must always keep three truths hidden—even from yourself
+3. The Third Secret – You must always keep three truths hidden, even from yourself
 4. The Reverse Oath – Your promises must be fulfilled by others, not you
 5. The Unseen Hand – You cannot touch anything living without gloves
 6. The Final Geas – Your last spoken word before death becomes law for those who heard it
@@ -610,46 +610,46 @@ doomed lunatics who summon demons in an effort to stay one-step ahead of their i
 2. [GLITCH IN REALITY]: A [FAMILIAR STREET] loops endlessly, or a [LOVED ONE] repeats the same phrase for hours
 3. [DERANGED PROPHET] grabs [PROTAGONIST], screaming “[YOU ARE STILL ASLEEP]” before bursting into flames
 4. [MIRROR] reflects a [DIFFERENT PERSON] who mouths words [PROTAGONIST] hasn’t said yet
-5. [CHILD’S DRAWING] depicts [PROTAGONIST]’s death in exact detail—dated next week
+5. [CHILD’S DRAWING] depicts [PROTAGONIST]’s death in exact detail, dated next week
 6. [OLD BOOK] found in a [ABANDONED HOUSE] describes [PROTAGONIST]’s life… but the last page is missing
 
 ### 2. The First Taste of Madness
-1. [PROTAGONIST] wakes up with [OCULT SYMBOLS] carved into their skin—they did it themselves
-2. [TRUSTED FRIEND] insists they’ve never met—but [PROTAGONIST] remembers [SHARED TRAUMA]
+1. [PROTAGONIST] wakes up with [OCULT SYMBOLS] carved into their skin, they did it themselves
+2. [TRUSTED FRIEND] insists they’ve never met, but [PROTAGONIST] remembers [SHARED TRAUMA]
 3. [FOOD/DRINK] tastes like [ASH/BLOOD], but no one else notices
-4. [PHONE CALL] from a [DEAD RELATIVE]—the voice whispers coordinates to a [CURSED PLACE]
+4. [PHONE CALL] from a [DEAD RELATIVE], the voice whispers coordinates to a [CURSED PLACE]
 5. [NIGHTMARE] leaves a [PHYSICAL OBJECT] in [PROTAGONIST]’s hand: a [KEY/TOOTH/FINGER]
 6. [SHADOW] moves on its own, forming the shape of a [RUNED DOOR] that doesn’t exist
 
 ### 3. The Blood Pact
 1. [CULT] offers [PROTAGONIST] [SECRET KNOWLEDGE] in exchange for [SACRIFICE]
 2. [DEMON IN HUMAN SKIN] proposes a deal: “[I WILL SAVE YOUR SOUL IF YOU DAMN ANOTHER].”
-3. [PROTAGONIST]’s [BODY PART] begins changing—their [EYE/HAND] is no longer theirs
+3. [PROTAGONIST]’s [BODY PART] begins changing, their [EYE/HAND] is no longer theirs
 4. [FORGOTTEN MEMORY] resurfaces: [PROTAGONIST] once willingly participated in a [RITUAL]
 5. [MAGIC WEAPON] whispers secrets, but using it erases [PROTAGONIST]’s [HAPPY MEMORY]
-6. [PROTAGONIST] is marked by a [GOD]—now both hunters and prey can sense them
+6. [PROTAGONIST] is marked by a [GOD], now both hunters and prey can sense them
 
 ### 4. The Unraveling
-1. [LOVED ONE] is revealed to be a [PUPPET/ILLUSION]—they never existed
+1. [LOVED ONE] is revealed to be a [PUPPET/ILLUSION], they never existed
 2. [PROTAGONIST] walks through a [DOOR] and emerges into [THEIR OWN CHILDHOOM BEDROOM]
 3. [TIME LOOP]: [PROTAGONIST] relives the same [TERRIBLE EVENT], each time remembering more
-4. [HIDDEN CITY] appears in [PROTAGONIST]’s dreams—its streets are lined with [FACELESS STATUES]
-5. [PROTAGONIST]’s [REFLECTION] steps out of a mirror and strangles them—then takes their place
+4. [HIDDEN CITY] appears in [PROTAGONIST]’s dreams, its streets are lined with [FACELESS STATUES]
+5. [PROTAGONIST]’s [REFLECTION] steps out of a mirror and strangles them, then takes their place
 6. [GOD’S WHISPER]: “You are not real. We made you to suffer.”
 
 ### 5. The Descent Into the Labyrinth
-1. [PROTAGONIST] enters a [BUILDING] that should not exist—its halls shift like a living thing
-2. [CULT LEADER] offers [PROTAGONIST] a [MASK]—wearing it reveals the true faces of everyone
+1. [PROTAGONIST] enters a [BUILDING] that should not exist, its halls shift like a living thing
+2. [CULT LEADER] offers [PROTAGONIST] a [MASK], wearing it reveals the true faces of everyone
 3. [PROTAGONIST] finds their own [NAME] in a [LIST OF THE DAMNED], dated centuries ago
-4. [DEMON] offers to remove [PROTAGONIST]’s pain—if they surrender their [ABILITY TO LOVE]
+4. [DEMON] offers to remove [PROTAGONIST]’s pain, if they surrender their [ABILITY TO LOVE]
 5. [PROTAGONIST] is hunted by [TWISTED VERSION OF THEMSELVES] through a [DREAM CITY]
-6. [THE PRISON’S ARCHITECT] appears—a [GOD] who asks, “Why do you resist?”
+6. [THE PRISON’S ARCHITECT] appears, a [GOD] who asks, “Why do you resist?”
 
 ### 6. The Final Revelation
-1. [PROTAGONIST] learns they are a failed experiment—[GODS] were trying to make something better
-2. [TRUE NAME] is spoken aloud—[PROTAGONIST]’s body begins unmaking itself
+1. [PROTAGONIST] learns they are a failed experiment, [GODS] were trying to make something better
+2. [TRUE NAME] is spoken aloud, [PROTAGONIST]’s body begins unmaking itself
 3. [PROTAGONIST] kills a [GOD]… only to realize they’ve become the new jailer
 4. [LAST DOOR] opens, revealing [PROTAGONIST] still asleep in a [COFFIN/PRISON CELL]
-5. [PROTAGONIST] chooses to forget everything—waking up “normal,” but something is watching
-6. [EPILOGUE]: A [NEW VICTIM] finds [PROTAGONIST]’s journal—the first page reads “Don’t remember.”
+5. [PROTAGONIST] chooses to forget everything, waking up “normal,” but something is watching
+6. [EPILOGUE]: A [NEW VICTIM] finds [PROTAGONIST]’s journal, the first page reads “Don’t remember.”
 

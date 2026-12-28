@@ -163,7 +163,7 @@ The 1940s, The Fifth decade of the 20th Century
 6. V-Mail Love Letter (Never delivered, holds a shocking secret)
 
 ### 2. Crime & Noir Objects
-1. Black Book of Names (Who’s on the take—and who’s marked for death)
+1. Black Book of Names (Who’s on the take, and who’s marked for death)
 2. Smuggler’s Crate (Marked “Machine Parts,” full of contraband)
 3. Detective’s Flask (Always full, even when the case is empty)
 4. Gangster’s Custom Revolver (Engraved with his victims’ initials)
@@ -176,7 +176,7 @@ The 1940s, The Fifth decade of the 20th Century
 3. Sunken Submarine Coordinates (Full of stolen art)
 4. Alchemist’s Journal (Claims to turn lead into gold)
 5. Missing Jazz Masterpiece (Last recording of a murdered musician)
-6. Locked Attache Case (Everyone kills for it—nobody knows what’s inside)
+6. Locked Attache Case (Everyone kills for it, nobody knows what’s inside)
 
 ### 4. Tools of the Trade
 1. Reporter’s Mini Camera (Hidden in a pocket watch)
@@ -187,18 +187,18 @@ The 1940s, The Fifth decade of the 20th Century
 6. Spy’s Coded Cigarettes (Messages hidden in the filters)
 
 ### 5. Weapons of War & Revenge
-1. Sniper’s Modified Rifle (One bullet left—for the right target)
+1. Sniper’s Modified Rifle (One bullet left, for the right target)
 2. Commando Knife (Notched with kill marks)
 3. Stolen Panzer Blueprints (Allied spies died retrieving them)
 4. Homemade Molotov Cocktail (For one last stand)
-5. Experimental Superweapon (Works too well—must be destroyed)
+5. Experimental Superweapon (Works too well, must be destroyed)
 6. Executioner’s Noose (Waiting for the right neck)
 
 ### 6. Everyday Items with Dark Secrets
 1. Grandfather’s Pocket Watch (Holds a microfilm secret)
 2. Diner’s Jukebox (Plays coded messages for spies)
 3. Orphan’s Teddy Bear (Stuffed with stolen diamonds)
-4. Wedding Ring (Never taken off—hides a poison capsule)
+4. Wedding Ring (Never taken off, hides a poison capsule)
 5. Library Book (Checkout card reveals a killer’s pattern)
 6. Bible with Hollow Pages (Perfect for smuggling, or hiding a pistol)
 
@@ -216,7 +216,7 @@ The 1940s, The Fifth decade of the 20th Century
 1. Rooftop Jazz Club (Where deals and betrayals happen after hours)
 2. Underground Boxing Gym (Run by a mobster with a soft spot)
 3. Tenement Fire Escape (Perfect for watching, waiting, or escaping)
-4. Derelict Movie Theater (Projector still works—shows illegal films)
+4. Derelict Movie Theater (Projector still works, shows illegal films)
 5. Chinatown Herbal Shop (Front for an opium den)
 6. Hotel for the Disappeared (Where guests check in but never leave)
 
@@ -226,7 +226,7 @@ The 1940s, The Fifth decade of the 20th Century
 3. Orphanage on the Moor (Children whisper about the night teacher)
 4. Farmhouse with a Root Cellar (Hiding more than preserves)
 5. Abandoned Rail Yard (Where hobos and fugitives swap stories)
-6. Isolated Hunting Lodge (Walls lined with trophies—some human)
+6. Isolated Hunting Lodge (Walls lined with trophies, some human)
 
 ### 4. High Society & Illusions
 1. Penthouse with a Panic Room (Art collector’s fortress)
@@ -387,7 +387,7 @@ The 1940s, The Fifth decade of the 20th Century
 6. Your Memories Are False - That past you remember? It never happened
 
 ### 5. Supernatural & Science
-1. The Gas Doesn’t Kill—It Changes - Victims become something else
+1. The Gas Doesn’t Kill, It Changes - Victims become something else
 2. The Artifact is Alive - That relic from the dig is conscious
 3. The Bomb Split Reality - The test created parallel timelines
 4. The Asylum Patients Were Right - Their “delusions” are real

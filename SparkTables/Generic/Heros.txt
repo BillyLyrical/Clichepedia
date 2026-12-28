@@ -1,5 +1,9 @@
 ====== Heros ======
 
+Hero archetypes across fantasy, sci-fi, myth and action.
+
+===== TABLE =====
+
 ### 1. Fantasy Heroes  
 1. The Swordmage  
 2. The Elven Archer  

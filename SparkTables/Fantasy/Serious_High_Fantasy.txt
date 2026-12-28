@@ -144,7 +144,7 @@ The roleplaying games -> AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 3. Defy Destiny – Refuse to play the role fate assigned you
 4. Unshackle the Cursed – Free a people from an ancient bondage
 5. Live Beyond the Law – Reject all crowns, codes, and creeds
-6. The Great Exodus – Lead your people to a promised land—or die trying
+6. The Great Exodus – Lead your people to a promised land, or die trying
 
 ### 6. Destruction & Ruin
 1. Unmake the World – Bring about the apocalypse you were born to herald
@@ -368,14 +368,14 @@ The roleplaying games -> AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 1. The Sundered Veil – The barrier between worlds tears; something crawls through
 2. The Dying Sun – The light fades. Permanently
 3. The Silent Curse – All magic stops working for 24 hours
-4. The Reversed Death – The slain begin returning to life—not as undead, but as if nothing happened
+4. The Reversed Death – The slain begin returning to life, not as undead, but as if nothing happened
 5. The God’s Whisper – A deity speaks directly to a mortal… but their words make no sense
 6. The Hollow Prophecy – A foretold event doesn’t happen, unraveling fate itself
 
 ### 3. War & Siege Catastrophes
 1. The Last General Falls – The enemy commander dies… and their army becomes more dangerous
 2. The Walls Betray – A fortress’s defenses turn against its defenders
-3. The False Truce – Peace talks were a ruse—the real attack begins elsewhere
+3. The False Truce – Peace talks were a ruse, the real attack begins elsewhere
 4. The Hungry Horde – Reinforcements arrive… but they’re starving and desperate
 5. The Cursed Banner – Whoever holds the army’s standard begins to slowly petrify
 6. The Siege of Shadows – An entire battalion vanishes overnight, leaving only their weapons behind
@@ -399,7 +399,7 @@ The roleplaying games -> AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 ### 6. Power Shifts & Political Earthquakes
 1. The Empty Throne – The ruler vanishes, leaving only a cryptic note
 2. The Peasant King – A nobody is crowned by divine mandate
-3. The Silent Coup – The government has already been replaced—no one noticed
+3. The Silent Coup – The government has already been replaced, no one noticed
 4. The Broken Line – The royal bloodline is proven false
 5. The Traitor’s Reward – The betrayer inherits exactly what they sought to destroy
 6. The Last Edict – A dying ruler’s final command dooms the kingdom
@@ -462,7 +462,7 @@ The roleplaying games -> AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 3. The Bleeding Ones – Their wounds never close, a perpetual reminder of an ancient betrayal
 4. The Chainbound – Born with ghostly manacles, forever dragging the weight of a forgotten crime
 5. The Whisperfolk – Their voices were stolen; now they communicate only through signs and written oaths
-6. The Sundered – A people split into two halves—one in the material world, the other trapped in a mirror realm
+6. The Sundered – A people split into two halves, one in the material world, the other trapped in a mirror realm
 
 ### 2. The War-Torn & The Broken
 1. The Iron Remnant – The last survivors of a genocidal war, who replaced lost limbs with weapons
@@ -520,7 +520,7 @@ The roleplaying games -> AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 3. Skycleave – A single sword-strike that splits the air like thunder
 4. Iron Plague – Metal rusts, weapons crumble, armor fuses to flesh
 5. Hundred-Armed Slaughter – For one minute, you wield every discarded weapon on the battlefield
-6. The General’s Decree – Speak a command, and allies must obey—even to their death
+6. The General’s Decree – Speak a command, and allies must obey, even to their death
 
 ### 3. Curses & Geases
 1. The Weight of Names – Speak a foe’s true name aloud, and they grow heavier with each step
@@ -540,7 +540,7 @@ The roleplaying games -> AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 
 ### 5. Divine & Profane Miracles
 1. Martyr’s Pyre – Burn yourself alive to unleash a purifying inferno
-2. The Last Prayer – Call upon a dead god’s fading power—once
+2. The Last Prayer – Call upon a dead god’s fading power, once
 3. The Trial of Tongues – Speak a divine truth, and all who hear it must prove their faith or combust
 4. The Blood Hymn – Sing a sacred chant that turns spilled blood into golden light
 5. The Penitent’s Brand – A searing mark that burns worse when the bearer sins
@@ -607,49 +607,49 @@ The roleplaying games -> AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 ===== Plot =====
 
 ### 1. The Gathering Storm
-1. [VILLAGE ELDER] speaks of [DARK OMENS]—[BIRDS FLYING BACKWARDS, MILK TURNING SOUR]
+1. [VILLAGE ELDER] speaks of [DARK OMENS], [BIRDS FLYING BACKWARDS, MILK TURNING SOUR]
 2. [MERCENARY COMPANY] arrives in [TOWN], fleeing [UNSPEAKABLE HORROR] in the [NORTHERN WASTES]
-3. [LOCAL LORD] hires [ADVENTURERS] to investigate [DISAPPEARING LIVESTOCK]—tracks lead to [CAVE OF FANGED SHADOWS]
+3. [LOCAL LORD] hires [ADVENTURERS] to investigate [DISAPPEARING LIVESTOCK], tracks lead to [CAVE OF FANGED SHADOWS]
 4. [WISE HERMIT] warns of [THE SLEEPING LICH] beneath [ANCIENT RUINS], but [NO ONE BELIEVES THEM]
 5. [ORC WARBAND] raids [BORDER VILLAGE], leaving behind [CURSED RUNE-CARVED SKULLS]
 6. [APPRENTICE MAGE] accidentally unleashes [LESSER DEMON] while studying [FORBIDDEN TOME]
 
 ### 2. The Blades Unsheathed
-1. [DWARVEN CLAN] calls for aid—their [UNDERHOLD] has been breached by [PALE-CRAWLERS]
+1. [DWARVEN CLAN] calls for aid, their [UNDERHOLD] has been breached by [PALE-CRAWLERS]
 2. [ELF SCOUT] reveals [FOREST BLIGHT] spreading from [BLACK TOWER OF THE NECROTHAUM]
-3. [ROGUE WIZARD] seeks [PARTY’S HELP] to destroy [BETRAYER FORMER APPRENTICE]—who now serves [LORD OF BONES]
+3. [ROGUE WIZARD] seeks [PARTY’S HELP] to destroy [BETRAYER FORMER APPRENTICE], who now serves [LORD OF BONES]
 4. [HOLY ORDER] declares [CRUSADE] against [CULT OF THE ECLIPSED SUN], burning [INNOCENTS] in their zeal
 5. [ANCIENT DRAGON] stirs in [VOLCANIC LAIR], sending [HALF-DRAGON EMISSARIES] to test the world’s strength
-6. [BANDIT KING] unites [OUTLAW TRIBES] under [BANNER OF THE FALLEN STAR]—his sword thirsts for [ROYAL BLOOD]
+6. [BANDIT KING] unites [OUTLAW TRIBES] under [BANNER OF THE FALLEN STAR], his sword thirsts for [ROYAL BLOOD]
 
 ### 3. The Fires of War
 1. [USURPER PRINCE] poisons [AGING KING], framing the [PARTY] for regicide
 2. [LEGION OF THE DAMNED] marches from [CRACKED REALM], led by [DEATHKNIGHT WHO ONCE WAS HERO]
 3. [HIGH MAGE COUNCIL] collapses into [ARCANE WAR], shattering [CRYSTAL SPIRE OF AETHYS]
-4. [DWARVEN THRONE] falls to [DUERGAR USURPERS]—last heir flees with [ANCESTRAL AXE OF GRIMNIR]
-5. [ELF QUEEN] calls for [GREAT HUNT] to slay [BEAST GOD] corrupting her woods—but the hunt [CORRUPTS THE HUNTERS]
+4. [DWARVEN THRONE] falls to [DUERGAR USURPERS], last heir flees with [ANCESTRAL AXE OF GRIMNIR]
+5. [ELF QUEEN] calls for [GREAT HUNT] to slay [BEAST GOD] corrupting her woods, but the hunt [CORRUPTS THE HUNTERS]
 6. [ORC WARLORD] unites [GREAT HORDE] under [BLOOD-OATH], swearing to drown the world in [FIRE AND AXE]
 
 ### 4. The Shadow’s Ascension
 1. [LICH LORD] completes [SOUL-CAGE RITUAL], sacrificing [ENTIRE CITY] to become [DEMIGOD OF NECROSIS]
 2. [FALLEN PALADIN] raises [EBON CITADEL] atop [MOUNTAIN OF SKULLS], declaring [CRUSADE AGAINST THE LIVING]
 3. [DEMON PRINCE] breaches the [VEIL], dragging [FLOATING KINGDOM] into [ABYSS]
-4. [ANCIENT WYRM] awakens, its [WINGBEATS CAUSING STORMS]—it seeks the [HEART OF THE WORLD] to devour
+4. [ANCIENT WYRM] awakens, its [WINGBEATS CAUSING STORMS], it seeks the [HEART OF THE WORLD] to devour
 5. [MAD PROPHET] reveals [TRUE NAME OF THE DARK GOD], and the sky [BLEEDS BLACK]
 6. [LAST BASTION] of [HUMAN KINGDOM] falls, its [CRUMBLING WALLS] lit by [FUNERAL PYRES]
 
 ### 5. The Final Gambit
-1. [DWARVEN SMITH-LORD] forges [GODSLAYER BLADE]—but it requires [HEARTBLOOD OF A HERO]
-2. [ELF HIGHBORN] offers [PEACE WITH ORCS]—if they join to storm [THE DARK TOWER]
+1. [DWARVEN SMITH-LORD] forges [GODSLAYER BLADE], but it requires [HEARTBLOOD OF A HERO]
+2. [ELF HIGHBORN] offers [PEACE WITH ORCS], if they join to storm [THE DARK TOWER]
 3. [REMNANT ARMIES] gather at [LAST FORTRESS], led by [DISGRACED GENERAL] with [NOTHING LEFT TO LOSE]
-4. [ARCHMAGE] performs [FORBIDDEN RITUAL] to [BIND DEMON LEGIONS]—but the cost is [HALF THE PARTY’S SOULS]
+4. [ARCHMAGE] performs [FORBIDDEN RITUAL] to [BIND DEMON LEGIONS], but the cost is [HALF THE PARTY’S SOULS]
 5. [PALADIN ORDER] rides [FINAL CHARGE] into [TEETH OF THE ABYSS], knowing they [WILL NOT RETURN]
-6. [PARTY] enters [DARK LORD’S SANCTUM]—only to find [ONE OF THEIR OWN] on the [EBON THRONE]
+6. [PARTY] enters [DARK LORD’S SANCTUM], only to find [ONE OF THEIR OWN] on the [EBON THRONE]
 
 ### 6. The World’s End
-1. [HERO] strikes [KILLING BLOW]—but the [DARK GOD’S ESSENCE] begins possessing [THEM]
-2. [LAST SPELL] is cast, sealing [THE VOID]—but magic [DIES FOREVER] in the process
-3. [CROWN OF THE VANQUISHED] is placed on [NEW KING’S HEAD]—but the land is [ASHES AND RUIN]
-4. [PARTY] escapes [COLLAPSING REALM]—only to emerge in [A WORLD THAT REMEMBERS THEM AS MONSTERS]
-5. [SURVIVORS] wander [BLIGHTED LANDS], carrying [SEEDS OF NEW WORLD]—if they can [FIND UNTAINTED SOIL]
+1. [HERO] strikes [KILLING BLOW], but the [DARK GOD’S ESSENCE] begins possessing [THEM]
+2. [LAST SPELL] is cast, sealing [THE VOID], but magic [DIES FOREVER] in the process
+3. [CROWN OF THE VANQUISHED] is placed on [NEW KING’S HEAD], but the land is [ASHES AND RUIN]
+4. [PARTY] escapes [COLLAPSING REALM], only to emerge in [A WORLD THAT REMEMBERS THEM AS MONSTERS]
+5. [SURVIVORS] wander [BLIGHTED LANDS], carrying [SEEDS OF NEW WORLD], if they can [FIND UNTAINTED SOIL]
 6. [EPITAPH] is carved into [LAST STANDING STONE]: They fought. It was not enough

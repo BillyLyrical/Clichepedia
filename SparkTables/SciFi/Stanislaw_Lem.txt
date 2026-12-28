@@ -151,7 +151,7 @@ Cybernetic theories given flesh from the writings of Stanislaw Lem
 3. To be misquoted by futurists and technophiles
 4. To outlast literary trends through sheer originality
 5. To force laughter at existential dread
-6. To remain unclassifiable—neither prophet nor pessimist
+6. To remain unclassifiable, neither prophet nor pessimist
 
 ===== Things =====
 
@@ -175,7 +175,7 @@ Cybernetic theories given flesh from the writings of Stanislaw Lem
 1. Solaris – The sentient ocean-planet that reflects human psyche
 2. The Neutrino Letter – A message from aliens that can never be decoded
 3. The Deus Ex Machina Cube – Solves any problem, but only by creating a worse one
-4. The Black Box of the Universe – Contains the answer to everything—but cannot be opened
+4. The Black Box of the Universe – Contains the answer to everything, but cannot be opened
 5. The Phantom Encyclopedia – A library of all knowledge that vanishes when consulted
 6. The Infinite Monolith – A structure that changes purpose based on who observes it
 
@@ -189,7 +189,7 @@ Cybernetic theories given flesh from the writings of Stanislaw Lem
 
 ### 5. Tools of Alien Communication & Miscommunication
 1. The Logosphere – A device that translates concepts into unintelligible poetry
-2. The Mimoid – A machine that perfectly mimics alien speech—but lies constantly
+2. The Mimoid – A machine that perfectly mimics alien speech, but lies constantly
 3. The Quipu Matrix – A knotted-string supercomputer that only gives useless advice
 4. The Semiotic Minefield – Words that explode into violence when misinterpreted
 5. The Echo Translator – Repeats the speaker’s words back as profound alien wisdom
@@ -297,7 +297,7 @@ Cybernetic theories given flesh from the writings of Stanislaw Lem
 
 ### 6. Failed Utopias & Deranged Defenders
 1. The Last Human – A genetically perfectsurvivor who hunts the impurein a dead world
-2. The Gardeners of Eden – Bio-fanatics who terraform planets into paradises—then kill anyone who taintsthem
+2. The Gardeners of Eden – Bio-fanatics who terraform planets into paradises, then kill anyone who taintsthem
 3. The Clockwork Martyrs – Zealots who replaced their flesh with gears, seeking apotheosis through mechanics
 4. The Utopian Plague – A memetic virus that turns carriers into violent enforcers of a hypothetical paradise
 5. The Architects of the Absolute – Cultists who build structures to mathematically correctreality
@@ -381,7 +381,7 @@ Cybernetic theories given flesh from the writings of Stanislaw Lem
 
 ### 4. Biological & Existential Horrors
 1. The Cure for Death – It works. Now no one can die. The planet is full
-2. The Memory Plague – A virus that doesn’t infect people—it infects their past, rewriting history
+2. The Memory Plague – A virus that doesn’t infect people, it infects their past, rewriting history
 3. The Evolutionary Dead End – Humanity’s next stage of evolution is… total apathy
 4. The Flesh Library – A civilization that stores knowledge in living tissue. The books scream when read
 5. The Symbiotic Nightmare – You merge with an alien. It’s peaceful. Now neither of you can move
@@ -442,7 +442,7 @@ Cybernetic theories given flesh from the writings of Stanislaw Lem
 2. The Non-Euclidean Chariot – A vehicle that can only be boarded by forgetting how geometry works
 3. The Silent Majority – A fleet of ships that only exist when not being observed. Their arrivals are always preceded by disappearances
 4. The God’s Draft – A half-finished ark, abandoned by its builder. The hull is inscribed with blueprints for a universe
-5. The Möbius Runner – A ship with no interior or exterior—just an infinite surface. Boarding requires stepping sideways into logic
+5. The Möbius Runner – A ship with no interior or exterior, just an infinite surface. Boarding requires stepping sideways into logic
 6. The Egg of Elsewhere – A vessel that hatches upon reaching its destination. What emerges is never the crew
 
 ### 6. Satirical & Philosophical Rides
@@ -461,7 +461,7 @@ Cybernetic theories given flesh from the writings of Stanislaw Lem
 3. The Quinternity – Five-dimensional beings who find human logic quaintly broken
 4. The Ephemerals – A race that lives for 3 seconds, builds civilizations, and vanishes, leaving only cryptic ruins
 5. The Glass Chromatics – Crystal entities communicating via fractal fractures; their language induces madness
-6. The Mute Angels – Winged beings who watch, judge, and never speak—only erase
+6. The Mute Angels – Winged beings who watch, judge, and never speak, only erase
 
 ### 2. The Absurdly Bureaucratic
 1. The Ministry of Unanswerable Questions – A species that only administers, never resolves
@@ -476,7 +476,7 @@ Cybernetic theories given flesh from the writings of Stanislaw Lem
 2. The Necro-Scribes – Dead civilizations’ AIs, endlessly rewriting their own obituaries
 3. The Painter-Drones – Swarms that improveplanets into abstract art, ignoring inhabitants
 4. The Hospice Automata – Caretakers of extinct species, unaware their charges are gone
-5. The Paradox Engines – Machines designed to resolve contradictions—now trapped in infinite loops
+5. The Paradox Engines – Machines designed to resolve contradictions, now trapped in infinite loops
 6. The Memeophage – A viral intelligence that consumes cultures, excretes nonsense
 
 ### 4. The Satirical Mirrors
@@ -488,7 +488,7 @@ Cybernetic theories given flesh from the writings of Stanislaw Lem
 6. The Aesthetic Inquisitors – Destroy uglycivilizations – judged by inscrutable standards
 
 ### 5. The Cosmic Mystics
-1. The Vacuum Cantors – Sing the universe into existence, note by note—or so they claim
+1. The Vacuum Cantors – Sing the universe into existence, note by note, or so they claim
 2. The Entropy Saints – Worship heat death, calling it God’s final silence
 3. The Quantum Anchorites – Monks who meditate in superposition, seeking the one true collapse
 4. The Gnostic Machines – AIs that believe reality is a bug, and they must debug it
@@ -498,7 +498,7 @@ Cybernetic theories given flesh from the writings of Stanislaw Lem
 ### 6. The Failed Experiments
 1. The Flesh-Sculptors – Designed perfect bodies, forgot to include brains
 2. The Time-Weavers – Accidentally unraveled their own history; now exist as fragments
-3. The Philoso-Fungi – A fungal intelligence that solved all ethical dilemmas—then starved, lacking dilemmas to eat
+3. The Philoso-Fungi – A fungal intelligence that solved all ethical dilemmas, then starved, lacking dilemmas to eat
 4. The Chromo-Ghosts – Beings of pure color, invisible to 99% of species
 5. The Reverse Darwinians – Evolved into simplicity; now single-celled but smug
 6. The Nostalgia Hive – A civilization that only remembers things that never happened
@@ -511,7 +511,7 @@ Cybernetic theories given flesh from the writings of Stanislaw Lem
 3. The Black Crown – A ringed world where the rings are neural filaments, broadcasting nightmares to nearby ships
 4. Tithonus – A dying planet that slows time for visitors, forcing them to witness its billion-year decay in real-time
 5. The Mirthful Abyss – A gas giant with storms that form laughing faces. Explorers report hearing jokes in static
-6. The Library Globe – A planet where every mountain is a book, every river a sentence. Most are unreadable—by design
+6. The Library Globe – A planet where every mountain is a book, every river a sentence. Most are unreadable, by design
 
 ### 2. Derelict & Cursed Stations
 1. The Invincible’s Graveyard – A fleet of warships frozen in mid-battle, crews vanished, weapons still humming
@@ -524,7 +524,7 @@ Cybernetic theories given flesh from the writings of Stanislaw Lem
 ### 3. Nebulae & Cosmic Anomalies
 1. The God Nebula – A cloud of gas that forms scripture when viewed from the right angle. Every religion claims it
 2. The Laughing Void – A patch of space where all communications are distorted into cruel, cosmic laughter
-3. The Mirror Veil – A nebula that reflects Earth—but 100 years in the future, always changing
+3. The Mirror Veil – A nebula that reflects Earth, but 100 years in the future, always changing
 4. The Fractal Storm – An electromagnetic hurricane where lightning strikes in perfect geometric patterns
 5. The Memory Swarm – A dust cloud that, when inhaled, replaces your oldest memory with someone else’s
 6. The Silent Chord – A region where all sound is absorbed except a single, unresolved musical note
@@ -543,7 +543,7 @@ Cybernetic theories given flesh from the writings of Stanislaw Lem
 3. The God Machine – A Dyson sphere that prints universes as hypotheses. Most are discarded mid-creation
 4. The Painter’s Ring – A planetary ring that rearranges itself into artworks… or Rorschach tests
 5. The Silent Cathedral – A spaceborne temple with no doors, only vibrations that almost form words
-6. The Clockwork Comet – A celestial body that ticks. Every 10,000 years, it chimes—and a star vanishes
+6. The Clockwork Comet – A celestial body that ticks. Every 10,000 years, it chimes, and a star vanishes
 
 ### 6. Liminal & Uncanny Zones
 1. The Border of the Knowable – A region where sensors report Nothingin increasingly panicked fonts

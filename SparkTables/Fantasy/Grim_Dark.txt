@@ -59,7 +59,7 @@ Generic Anonymized  Grim Dark Warhammer Fantasy. The huge Warhammer Fantasy cult
 2. The Debt of Skulls – A life owed, paid only when the creditor demands a head in return
 3. Marked by the Hollow Sigil – Both bear a cursed brand that flares with pain if they betray one another
 4. The Chain of Vengeance – Bound together by a shared enemy, fated to die if the other falls first
-5. Flesh-Bound Kin – Two bodies share one wound—if one is cut, the other bleeds
+5. Flesh-Bound Kin – Two bodies share one wound, if one is cut, the other bleeds
 6. The Last Oath – A dying promise that lingers as a ghostly whisper, driving the survivor forward
 
 ### 2. Dark Loyalties
@@ -124,7 +124,7 @@ Generic Anonymized  Grim Dark Warhammer Fantasy. The huge Warhammer Fantasy cult
 1. To Outlive the Plague-That-Walks – A living disease hunts you personally
 2. To Escape the Iron Harem – A warlord’s pleasure-dungeon where no one leaves alive
 3. To Starve the Worm in Your Heart – A parasite feeds on your emotions; you must numb yourself
-4. To Find the Last Unpoisoned Well – All water is tainted—except one hidden source
+4. To Find the Last Unpoisoned Well – All water is tainted, except one hidden source
 5. To Die Without a Grave – To ensure your corpse cannot be raised as undead
 6. To Silence the Howling in Your Skull – A voice that isn’t yours demands sacrifice
 
@@ -368,7 +368,7 @@ Generic Anonymized  Grim Dark Warhammer Fantasy. The huge Warhammer Fantasy cult
 3. The Weight of Sin – Gravity increases for those with guilty souls
 4. The Flesh War – Living tissue rebels; weapons grow teeth, armor seethes
 5. The Cavern Awakes – The earth splits, revealing something ancient and hungry
-6. The Dead Remember – Corpses rise—not as mindless zombies, but vengeful witnesses
+6. The Dead Remember – Corpses rise, not as mindless zombies, but vengeful witnesses
 
 ### 3. Power Backfires
 1. The Cursed Gift – The artifact you coveted now owns you
@@ -388,7 +388,7 @@ Generic Anonymized  Grim Dark Warhammer Fantasy. The huge Warhammer Fantasy cult
 
 ### 5. Descent Into Madness
 1. The Laughing Fear – You can’t stop giggling in the face of horror
-2. The Shattered Name – You forget your own identity—and so does everyone else
+2. The Shattered Name – You forget your own identity, and so does everyone else
 3. The Hundred Voices – The dead (or demons) won’t stop talking to you
 4. The False Memory – You recall a crime you didn’t commit… or did you?
 5. The Hollow Truth – Your life’s purpose was a lie
@@ -524,7 +524,7 @@ Generic Anonymized  Grim Dark Warhammer Fantasy. The huge Warhammer Fantasy cult
 1. Knife-Crow Summoning – Plunge a dagger into shadow; it reappears in an enemy’s back
 2. Voidfang Cloak – Steal a shadow to wear as armor; the original owner forgets their reflection
 3. Ironjaw’s Hunger – A blade gains teeth and bites wounds deeper with each strike
-4. Sanguine Dervish Waltz – Move like liquid for three heartbeats—long enough to kill
+4. Sanguine Dervish Waltz – Move like liquid for three heartbeats, long enough to kill
 5. Bleakstar Mark – An arrow glows with dying starlight; it never misses but dooms the shooter
 6. Wraithpike Phantasm – Strike a foe’s shadow to wound the flesh
 
@@ -540,7 +540,7 @@ Generic Anonymized  Grim Dark Warhammer Fantasy. The huge Warhammer Fantasy cult
 1. Abyssal Gaze – Open a third eye that sees the void… and lets it see back
 2. Dread Wyrm Invocation – Summon a worm that tunnels through reality to eat a target
 3. Obsidian Tome’s Revelation – Read a page and gain knowledge… but a random sense dies
-4. Flesh-Scribe’s Amendment – Rewrite your body—swap limbs, grow eyes, or worse
+4. Flesh-Scribe’s Amendment – Rewrite your body, swap limbs, grow eyes, or worse
 5. Bleeding Grail Communion – Drink from the chalice to heal… but age a year per wound
 6. The Howling Choir’s Dirge – Sing a note that shatters glass, skulls, and sanity
 
@@ -560,7 +560,7 @@ Generic Anonymized  Grim Dark Warhammer Fantasy. The huge Warhammer Fantasy cult
 3. Blightwood – Petrified trees that bleed when cut, used for coffins and gallows
 4. Hollowglass – Murky, semi-translucent material that traps faint screams inside
 5. Rustvein Ore – A metal that corrodes only when exposed to lies
-6. Gallows Rope – Hemp woven with hanged men’s hair—never frays, always feels damp
+6. Gallows Rope – Hemp woven with hanged men’s hair, never frays, always feels damp
 
 ### 2. Colors & Tones
 1. Duskgrave Violet – The hue of a bruise just before it rots

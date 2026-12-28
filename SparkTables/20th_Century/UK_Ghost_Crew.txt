@@ -222,7 +222,7 @@
 
 ### 3. Working-Class Haunts & Urban Decay
 1. A boarded-up East End pub, the cellar rumoured to open into plague pits
-2. A Coventry tower block with one lift working—sometimes—and odd graffiti
+2. A Coventry tower block with one lift working, sometimes, and odd graffiti
 3. A Blackpool B&B where the landladies keep disappearing every few years
 4. A Leeds textile mill, half-demolished, where the looms start up at 3 AM
 5. A Merseyside dockyard warehouse storing things that shouldn’t be there
@@ -242,7 +242,7 @@
 3. A Brighton pier amusement arcade doubling as a dead-letter drop
 4. A Cambridge don’s study, bookshelf concealing a listening post
 5. A Portsmouth dockyard sub-pen, unofficially still in use
-6. A Shetland radar station picking up voices in Russian—and something else
+6. A Shetland radar station picking up voices in Russian, and something else
 
 ### 6. Transport & Liminal Non-Places
 1. A British Rail waiting room where the timetable lists trains that don’t exist
@@ -356,7 +356,7 @@
 
 ### 1. Betrayals & Shifting Loyalties
 1. Your Handler Was the Target All Along – The agent who assigned the case is the cult’s inside man
-2. The Informant is a Ghost – Your best source has been dead for weeks—they just don’t know it yet
+2. The Informant is a Ghost – Your best source has been dead for weeks, they just don’t know it yet
 3. The Rival Team is Right – The arrogant MI5 unit you’ve been undermining had the real solution
 4. The Asset is the Weapon – The defector you extracted was designed to carry a curse back to the UK
 5. The Villain is Following Orders – The ritual killer is a civil servant acting under legitimate authority
@@ -372,7 +372,7 @@
 
 ### 3. Cosmic & Occult Revelations
 1. The Haunting is a Broadcast – The ghost is a signal from a 1940s experiment
-2. The Artifact is British – The cursed relic isn’t ancient—it’s a WWII military prototype
+2. The Artifact is British – The cursed relic isn’t ancient, it’s a WWII military prototype
 3. The Cult is the Containment – Their sacrifices keep something worse asleep
 4. The Demon is a Civil Servant – It’s been rubber-stamping damned souls for decades
 5. The UFO is a Tudor Ghost – The alien is a time-lost Elizabethan wizard
@@ -556,7 +556,7 @@
 
 ### 1. Government & Institutional Scandals
 1. The Whitehall Silence - 3 days where all civil servants stopped speaking mid-meeting. Files later marked auditory containment breach
-2. The Dagenham Meltdown – Not nuclear—a factory’s night shift liquefied in their overalls. Ruled industrial accident
+2. The Dagenham Meltdown – Not nuclear, a factory’s night shift liquefied in their overalls. Ruled industrial accident
 3. The Brighton Protocol Leak – Revealed MI5 had a haunted asset program. Denied, then memory-holed
 4. The Ministry of Works Cover-Up – Bulldozed a Neolithic barrow for a motorway; workers reported shadow strikes
 5. The Black Crown Affair – 12 MPs resigned after a séance tape surfaced. BBC called it satire
@@ -564,31 +564,31 @@
 
 ### 2. Supernatural & Occult Disasters
 1. The Chelsea Sleepwalkers – 30 residents marched into the Thames. Coroner: Moonlight confusion
-2. The Highgate Event – Not just vampires—a cemetery’s graves realigned themselves overnight
+2. The Highgate Event – Not just vampires, a cemetery’s graves realigned themselves overnight
 3. The Cornish Stone Plague – Standing stones began appearing in suburban gardens. Council removed them; they returned
 4. The M62 Echo – Motorway reports of a phantom crash. No wreckage, just bloodstains that evaporated by dawn
 5. The Blackpool Illumination Incident – Lights spelled out Enochian for 3 nights. Faulty wiring
-6. The Silent Choir – A Yorkshire church’s congregation sang in perfect unison—with no voices
+6. The Silent Choir – A Yorkshire church’s congregation sang in perfect unison, with no voices
 
 ### 3. Cold War & Espionage Horrors
 1. The Wallasey Signal – Soviet sub broadcast 12 hours of unidentifiable biological noise before sinking
 2. The Cambridge Codex – Professors found dead with their eyes replaced by microfilm. Heart attacks
 3. The Orford Ness Experiment – Radar technicians reported angels circling the facility. Records burned
-4. The Berlin Exchange – British spy swapped with a Stasi agent—both had identical scars not from surgery
+4. The Berlin Exchange – British spy swapped with a Stasi agent, both had identical scars not from surgery
 5. The Lockerbie Anomaly – 1971 plane wreckage contained a passenger list from 1988. Classified until 2050
 6. The Shetland Standoff – NATO and USSR ships both fled the same patch of sea. No explanation given
 
 ### 4. Folk Horror & Rural Catastrophes
 1. The Dartmoor Shepherds’ Strike – Sheep found stacked in ritual patterns. Union blamed stress
-2. The Norfolk Drowning – A village flooded overnight—with no rain or breached levees
+2. The Norfolk Drowning – A village flooded overnight, with no rain or breached levees
 3. The Hexham Heads Panic – Carved stone heads caused appliances to fail. Mass electromagnetic sensitivity
 4. The Yorkshire Witching – 13 farmers hanged themselves on the same oak. Ruled suicide pact
-5. The Cornwall Skin Thefts – Fishermen found with patches of skin removed—same Celtic spiral each time
+5. The Cornwall Skin Thefts – Fishermen found with patches of skin removed, same Celtic spiral each time
 6. The Suffolk Silent Harvest – A field of wheat grew overnight, already milled into flour
 
 ### 5. Economic & Social Collapses
 1. The Winter of Disappearing Pensions – 2000 retirees vanished after visiting post offices. Data error
-2. The Liverpool Shipout – Dockworkers loaded a freighter with their own possessions—then scuttled it
+2. The Liverpool Shipout – Dockworkers loaded a freighter with their own possessions, then scuttled it
 3. The Glasgow Coin Crisis – All currency in the city briefly bore the same unknown face
 4. The London Tube Strike Mass Hysteria – Commuters reported the tunnels breathing. Ventilation failure
 5. The Nottinghamshire Payroll Haunting – Miners received wages in coal dust-filled envelopes. Union denied it
@@ -597,7 +597,7 @@
 ### 6. Unexplained & Borderline Events
 1. The Blackout Broadcast – TV signals hijacked for 6 minutes by a figure reciting Malleus Maleficarum
 2. The M25 Ouroboros – Drivers circled for hours without passing exits. Signage error
-3. The Post Office Letters – Dead soldiers’ WWII correspondence delivered 30 years late—still damp with trench water
+3. The Post Office Letters – Dead soldiers’ WWII correspondence delivered 30 years late, still damp with trench water
 4. The Silent Phone Box Epidemic – Every red kiosk in Manchester rang simultaneously. No voices heard
 5. The British Museum Lock-In – Night guards found all exhibits facing the wrong way. Prank
 6. The White Cliffs Sighting – Thousands reported the Dover cliffs blinking. Geological survey: No comment

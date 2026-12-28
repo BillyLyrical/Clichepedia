@@ -1,5 +1,9 @@
 ====== The Sitcom ======
 
+Sitcom plot rhythm, from setup back to normal.
+
+===== TABLE =====
+
 ### 1. The Setup (Establishing Normalcy)  
 1. [MAIN CHARACTER] tries to impress [LOVE INTEREST/CRUSH] with [OUTLANDISH PLAN].  
 2. [EVERYDAY PROBLEM] disrupts [MAIN CHARACTER]’s routine, forcing them to [OVERREACT].  

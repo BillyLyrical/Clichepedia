@@ -74,7 +74,7 @@ Early 21st century silicon valley techbros. Wired magazine.  Linux, Open Source,
 1. Boardroom Backstabbers – The CEO thinks they’re in charge… the board disagrees
 2. The Disruptor & The Regulator – One wants to break the rules, the other exists to enforce them
 3. Tech Journalist & Their Inside Source – Leaks fuel careers… until the source gets burned
-4. The Engineer & The Business Guy – One builds, the other sells—constant friction
+4. The Engineer & The Business Guy – One builds, the other sells, constant friction
 5. The Overpromising Sales Rep & The Overworked Dev – You said it could do what?
 6. The Corporate Spy & The Security Analyst – A silent war of intrusion and detection
 
@@ -113,16 +113,16 @@ Early 21st century silicon valley techbros. Wired magazine.  Linux, Open Source,
 6. Infilitrate the System – Gain insider access, exploit it, leave no trace
 
 ### 2. Money & Survival
-1. Get Rich Before 30 – IPO, acquisition, or crypto moonshot—just get the bag
+1. Get Rich Before 30 – IPO, acquisition, or crypto moonshot, just get the bag
 2. Escape the Grind – Burned out, wants to retire early to a cabin with fiber internet
 3. Launder Reputation – From disgraced founder to contrarian investor
 4. Secure the Bag & Bail – Cash out stock options before the company tanks
 5. Hustle for Seed Money – Fake it till you make it, even if the product doesn’t exist yet
-6. Survive the Crash – Dot-com, crypto, AI bubble—whatever’s next, don’t get wiped out
+6. Survive the Crash – Dot-com, crypto, AI bubble, whatever’s next, don’t get wiped out
 
 ### 3. Technology & Innovation
 1. Build the Next Big OS – Out-Linux Linux, out-Windows Windows
-2. Create True AI – Not just chatbots—actual machine consciousness
+2. Create True AI – Not just chatbots, actual machine consciousness
 3. Hack the Impossible – Break into unhackable systems, just to prove it can be done
 4. Revive Dead Tech – Bring back Usenet, IRC, or the glory days of Napster
 5. Open-Source Everything – No proprietary code, no corporate overlords
@@ -138,7 +138,7 @@ Early 21st century silicon valley techbros. Wired magazine.  Linux, Open Source,
 
 ### 5. Personal & Existential
 1. Escape Identity – New name, new life, zero digital footprint
-2. Prove They’re the Best – Not just smart—the smartest in the room
+2. Prove They’re the Best – Not just smart, the smartest in the room
 3. Find Meaning After the Exit – Sold the company… now what?
 4. Fix Their Reputation – From failed founder to visionary who was ahead of their time
 5. Outrun Burnout – One more startup, one more hack, one last big score
@@ -148,9 +148,9 @@ Early 21st century silicon valley techbros. Wired magazine.  Linux, Open Source,
 1. Build a Cult (Oops, Community) – Loyal followers who believe in the mission – and the merch
 2. Preserve Hacker History – Archive the old net before it’s erased
 3. Mentor the Next Generation – Pass on the knowledge… or exploit young talent
-4. Create a Movement – Not just a product—a cultural shift
+4. Create a Movement – Not just a product, a cultural shift
 5. Gatekeep the Scene – Keep the posers and MBA types out
-6. Be Remembered – Not just rich or powerful—iconic
+6. Be Remembered – Not just rich or powerful, iconic
 
 ===== Things =====
 
@@ -360,10 +360,10 @@ Early 21st century silicon valley techbros. Wired magazine.  Linux, Open Source,
 3. The Whistleblower’s Dead Man’s Switch – Leaks go live if they disappear
 4. The Boardroom Coup – You’re locked out of your own company at dawn
 5. The Employee Uprising – The interns have taken over the server room
-6. The Patent Troll’s Ambush – They own your tech—sue or settle
+6. The Patent Troll’s Ambush – They own your tech, sue or settle
 
 ### 2. Tech Disasters & Meltdowns
-1. The AI Goes Rogue – It’s not just a bug—it’s learning
+1. The AI Goes Rogue – It’s not just a bug, it’s learning
 2. The Data Center Inferno – All backups were in one place
 3. The Quantum Hack – Every encryption just became worthless
 4. The Viral Logic Bomb – Your code is now bricking devices worldwide
@@ -463,7 +463,7 @@ Early 21st century silicon valley techbros. Wired magazine.  Linux, Open Source,
 6. Crypto-Anarcho-Feudalism – Warlords rule, but they accept Bitcoin
 
 ### 2. Philosophical & Ethical Conflicts
-1. The Rights of AI – Is a sentient algorithm a person—or property?
+1. The Rights of AI – Is a sentient algorithm a person, or property?
 2. The Privacy Paradox – Nothing to hide vs. Everything to lose
 3. The Hacker Ethic, Corrupted – Was open access a mistake?
 4. The Automation Crisis – Universal basic income… or mass obsolescence?

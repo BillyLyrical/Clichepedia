@@ -4,7 +4,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 
 ===== Roles =====
 
-### 1 - The Law
+### 1. The Law
 1. Hard-Boiled Street Detective
 2. Rookie Uniform Patrol
 3. State Trooper Specialist
@@ -12,7 +12,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Federal Bureau Suit
 6. Maverick Precinct Chief
 
-### 2 - High Octane
+### 2. High Octane
 1. Professional Getaway Driver
 2. Long-Haul Trucker
 3. Outlaw Moonshine Runner
@@ -20,7 +20,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Stock Car Champion
 6. Hot Rod Mechanic
 
-### 3 - The Streets
+### 3. The Streets
 1. Soulful Vigilante Hero
 2. Kung-Fu Dojo Master
 3. Smooth Talking Hustler
@@ -28,7 +28,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Reformed Gang Leader
 6. Disco Queen Avenger
 
-### 4 - Specialized Assets
+### 4. Specialized Assets
 1. Ex-Military Mercenary
 2. Bionic Prototype Operative
 3. International Master Spy
@@ -36,7 +36,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Demolitions Technical Expert
 6. Elite S.W.A.T. Sniper
 
-### 5 - Private Eyes
+### 5. Private Eyes
 1. Scruffy Beachfront Investigator
 2. High-Society Socialite Sleuth
 3. Disgraced Ex-Cop
@@ -44,7 +44,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Shrewd Insurance Investigator
 6. Fast-Talking Skip Tracer
 
-### 6 - Outsiders
+### 6. Outsiders
 1. Drifting Nam Veteran
 2. Carnival Knife Thrower
 3. Bare-Knuckle Brawler
@@ -54,7 +54,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 
 ===== Ties =====
 
-### 1 - Professional
+### 1. Professional
 1. Bitter Precinct Rivals
 2. Veteran-Rookie Partnership
 3. Reluctant Informant Bond
@@ -62,7 +62,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Deep Cover Handler
 6. Agency Internal Affairs
 
-### 2 - Criminal
+### 2. Criminal
 1. Unpaid Gambling Debt
 2. Shared Prison Stint
 3. Heist Crew Loyalty
@@ -70,7 +70,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Rival Syndicate Scion
 6. Parole Officer Connection
 
-### 3 - Personal
+### 3. Personal
 1. Estranged High-School Sweethearts
 2. War Zone Camouflage
 3. Childhood Neighbourhood Friends
@@ -78,7 +78,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Secret Love Affair
 6. Grateful Rescue Victim
 
-### 4 - High Stakes
+### 4. High Stakes
 1. Life-Saving Blood Debt
 2. Shared Traumatic Incident
 3. Mutual Revenge Goal
@@ -86,7 +86,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Framed for Crime
 6. Held Hostage Together
 
-### 5 - The Job
+### 5. The Job
 1. Favoured Watering Hole
 2. Monthly Poker Circle
 3. Freelance Bounty Team
@@ -94,7 +94,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Disparate Support Crew
 6. Undercover Identity Cover
 
-### 6 - Antagonistic
+### 6. Antagonistic
 1. Deadly Grudge Match
 2. Jealous Professional Envy
 3. Betrayed During Bust
@@ -104,7 +104,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 
 ===== Needs =====
 
-### 1 - Justice
+### 1. Justice
 1. Clear My Name
 2. Protect The Innocent
 3. Bust The Kingpin
@@ -112,7 +112,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Expose City Corruption
 6. Final Deadly Reckoning
 
-### 2 - Personal Gain
+### 2. Personal Gain
 1. One Big Score
 2. Pay Off Debt
 3. Retire To Beach
@@ -120,7 +120,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Win The Race
 6. Support The Family
 
-### 3 - Duty
+### 3. Duty
 1. Follow The Orders
 2. Protect The Partner
 3. Uphold The Code
@@ -128,7 +128,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Complete The Contract
 6. Close The Case
 
-### 4 - Redemption
+### 4. Redemption
 1. Right Past Wrongs
 2. Find Missing Person
 3. Prove My Worth
@@ -136,7 +136,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Escape The Past
 6. Earn Back Badge
 
-### 5 - Revenge
+### 5. Revenge
 1. Avenge Fallen Partner
 2. Settle Old Grudge
 3. Hunt Down Traitor
@@ -144,7 +144,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Burn It Down
 6. Eye For Eye
 
-### 6 - Survival
+### 6. Survival
 1. Avoid The Heat
 2. Keep Moving Forward
 3. Stay Out Jail
@@ -154,7 +154,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 
 ===== Things =====
 
-### 1 - Firepower
+### 1. Firepower
 1. Snub-Nosed .38 Special
 2. Chrome Magnum Revolver
 3. Sawed-Off Pump Shotgun
@@ -162,7 +162,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. High-Velocity Sniper Rifle
 6. Standard Issue Sidearm
 
-### 2 - High Speed Hardware
+### 2. High Speed Hardware
 1. Nitrous Oxide Tank
 2. Police Band Radio
 3. Magnetic Roof Siren
@@ -170,7 +170,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Modified Carburetor Kit
 6. Hidden Tracking Device
 
-### 3 - The MacGuffins
+### 3. The MacGuffins
 1. Encrypted Microfilm Strip
 2. Briefcase Of Unmarked Cash
 3. Stolen Diamond Shipment
@@ -178,7 +178,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Prototype Bionic Chip
 6. Key To Locker
 
-### 4 - Street Tools
+### 4. Street Tools
 1. Heavy Brass Knuckles
 2. Spring-Loaded Switchblade
 3. Weighted Blackjack Sap
@@ -186,7 +186,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Lockpick Tension Wrench
 6. Molotov Cocktail Bottle
 
-### 5 - Surveillance & Tech
+### 5. Surveillance & Tech
 1. Grainy Surveillance Photo
 2. Reel-To-Reel Tape Recorder
 3. Long-Range Binoculars
@@ -194,7 +194,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Night Vision Goggles
 6. Miniature Button Camera
 
-### 6 - Personal Effects
+### 6. Personal Effects
 1. Tarnished Silver Badge
 2. Gold Zippo Lighter
 3. Lucky Pocket Coin
@@ -204,7 +204,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 
 ===== Places =====
 
-### 1 - Urban Grit
+### 1. Urban Grit
 1. Abandoned Brick Warehouse
 2. Neon Lit Poolhall
 3. Rooftop Pigeon Coop
@@ -212,7 +212,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Dilapidated Tenement Flat
 6. High Rise Penthouse
 
-### 2 - Roadside Stops
+### 2. Roadside Stops
 1. Greasy Spoon Diner
 2. Dusty Truck Stop
 3. Remote Desert Shack
@@ -220,7 +220,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Rusty Auto Scrapyard
 6. Isolated Mountain Cabin
 
-### 3 - The Waterfront
+### 3. The Waterfront
 1. Foggy Shipping Pier
 2. Luxury Yacht Deck
 3. Seafood Cannery Floor
@@ -228,7 +228,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Industrial Pumping Station
 6. Hidden Sea Cave
 
-### 4 - High Society
+### 4. High Society
 1. Exclusive Disco Lounge
 2. Private Country Club
 3. Underground Baccarat Room
@@ -236,7 +236,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Art Deco Hotel
 6. High Stakes Casino
 
-### 5 - Institutional
+### 5. Institutional
 1. Sterile Research Lab
 2. Maximum Security Ward
 3. Concrete Police Precinct
@@ -244,7 +244,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Local Records Office
 6. Veterans Hospital Wing
 
-### 6 - Outlaw Turf
+### 6. Outlaw Turf
 1. Biker Bar Basement
 2. Backcountry Moonshine Still
 3. Suburban Safe House
@@ -254,7 +254,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 
 ===== Foes =====
 
-### 1 - Street Thugs
+### 1. Street Thugs
 1. Switchblade Street Punk
 2. Leather Clad Biker
 3. Disrespectful Gang Enforcer
@@ -262,7 +262,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Muggings Specialist Crew
 6. Martial Arts Acolyte
 
-### 2 - Professional Muscle
+### 2. Professional Muscle
 1. Silent Suit Assassin
 2. Syndicate Wheel Man
 3. Corporate Security Guard
@@ -270,7 +270,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Trenchcoat Hit Squad
 6. Underground Fight Champ
 
-### 3 - Corrupt Authority
+### 3. Corrupt Authority
 1. Greedy Precinct Sergeant
 2. Dirty Narcotics Detective
 3. Rogue Special Agent
@@ -278,7 +278,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Bribed State Official
 6. Mercenary S.W.A.T. Team
 
-### 4 - Specialized Foes
+### 4. Specialized Foes
 1. Cold Soviet Spy
 2. High-Tech Saboteur
 3. Radical Guerrilla Fighter
@@ -286,7 +286,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Ruthless Bounty Hunter
 6. Bionic Combat Prototype
 
-### 5 - Rural Menace
+### 5. Rural Menace
 1. Corrupt Backwoods Deputy
 2. Hostile Moonshine Clan
 3. Territorial Local Outlaw
@@ -294,7 +294,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Rogue Hunting Party
 6. Fanatical Cult Follower
 
-### 6 - Elite Enforcers
+### 6. Elite Enforcers
 1. Silent Martial Artist
 2. Syndicate Underboss
 3. Psychopathic Serial Arsonist
@@ -304,7 +304,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 
 ===== Sides =====
 
-### 1 - Criminal Empires
+### 1. Criminal Empires
 1. Five Boroughs Syndicate
 2. West Coast Cartel
 3. Inner City Kings
@@ -312,7 +312,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Triad Smuggling Ring
 6. Dockworkers Union Mob
 
-### 2 - Deep State
+### 2. Deep State
 1. Project Alpha Command
 2. Bureau Internal Oversight
 3. Global Intelligence Network
@@ -320,7 +320,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Military Industrial Board
 6. Shadow Cabinet Council
 
-### 3 - The Law
+### 3. The Law
 1. Metro Vice Squad
 2. State Highway Patrol
 3. Federal Strike Force
@@ -328,7 +328,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. County Sheriff Department
 6. Port Authority Police
 
-### 4 - Street Movements
+### 4. Street Movements
 1. People's Liberation Front
 2. Black Power Vanguard
 3. Neighborhood Watch Militia
@@ -336,7 +336,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Radical Student Union
 6. Underground Press Collective
 
-### 5 - High Finance
+### 5. High Finance
 1. Continental Banking Group
 2. Petro-Chemical Monopoly
 3. Real Estate Syndicate
@@ -344,7 +344,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Luxury Hotel Conglomerate
 6. Media Empire Trust
 
-### 6 - Rural Factions
+### 6. Rural Factions
 1. Appalachian Moonshine Clan
 2. Independent Trucker Union
 3. Sovereign Landowners Association
@@ -354,7 +354,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 
 ===== Twists =====
 
-### 1 - Betrayals
+### 1. Betrayals
 1. Partner Is Informant
 2. Client Staged Crime
 3. Handler Burned You
@@ -362,7 +362,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Friend Framed You
 6. Inside Job Connection
 
-### 2 - Hidden Identities
+### 2. Hidden Identities
 1. Cop Is Undercover
 2. Victim Is Assassin
 3. Target Is Relative
@@ -370,7 +370,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Witness Is Killer
 6. Hero Is Imposter
 
-### 3 - Shifted Stakes
+### 3. Shifted Stakes
 1. Money Is Counterfeit
 2. Evidence Is Planted
 3. Device Is Fake
@@ -378,7 +378,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Ledger Is Code
 6. Map Is Trap
 
-### 4 - Deep Conspiracies
+### 4. Deep Conspiracies
 1. Agency Protects Villain
 2. Case Is Diversion
 3. Corruption Reaches Top
@@ -386,7 +386,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. System Is Rigged
 6. War Was Business
 
-### 5 - Environmental Twists
+### 5. Environmental Twists
 1. Brakes Were Cut
 2. Radio Is Jammed
 3. Backup Never Coming
@@ -394,7 +394,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Exit Is Blocked
 6. Clock Is Fast
 
-### 6 - Double Crosses
+### 6. Double Crosses
 1. Buyer Kills Seller
 2. Muscle Switches Sides
 3. Thief Robs Thief
@@ -404,7 +404,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 
 ===== Rides =====
 
-### 1 - Muscle Cars
+### 1. Muscle Cars
 1. Black Supercharged Interceptor
 2. Flamed Out GTO
 3. Striped Fastback Coupe
@@ -412,7 +412,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Primer Grey Chevelle
 6. Polished Steel Mustang
 
-### 2 - Working Steel
+### 2. Working Steel
 1. Chrome Grill Semi
 2. Beat Up Flatbed
 3. Armoured Security Van
@@ -420,7 +420,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Modified Panel Van
 6. Heavy Duty Lowboy
 
-### 3 - Law Enforcement
+### 3. Law Enforcement
 1. Marked Cruiser Interceptor
 2. Slick Top Unmarked
 3. Thumping Police Chopper
@@ -428,7 +428,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Highway Patrol Pursuit
 6. Coast Guard Cutter
 
-### 4 - Two-Wheeled Rebels
+### 4. Two-Wheeled Rebels
 1. Chopped Harley Panhead
 2. High Revving Cafe-Racer
 3. Rugged Trail Dirtbike
@@ -436,7 +436,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Scuffed Courier Scooter
 6. Classic European Vespa
 
-### 5 - The High Life
+### 5. The High Life
 1. Sleek Italian Sportscar
 2. Luxury Long-Base Limo
 3. Private Executive Jet
@@ -444,7 +444,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. British Racing Convertible
 6. Silver Grand Tourer
 
-### 6 - Utility & Off-Road
+### 6. Utility & Off-Road
 1. Camouflage Military Jeep
 2. Lifted 4x4 Pickup
 3. Yellow Checker Cab
@@ -454,7 +454,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 
 ===== Politics =====
 
-### 1 - Political Tensions
+### 1. Political Tensions
 1. Cold War Paranoia
 2. Anti-Establishment Protest
 3. Urban Renewal Conflict
@@ -462,7 +462,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Civil Rights March
 6. Deep State Oversight
 
-### 2 - Social Philosophies
+### 2. Social Philosophies
 1. Power To People
 2. Me Generation Hedonism
 3. Radical New Left
@@ -470,7 +470,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Back To Nature
 6. Zen Combat Focus
 
-### 3 - Fashion & Style
+### 3. Fashion & Style
 1. Bell Bottom Denim
 2. Wide Butterfly Collars
 3. Leather Flight Jackets
@@ -478,7 +478,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Shag Haircut Cool
 6. Aviator Mirror Shades
 
-### 4 - Street Trends
+### 4. Street Trends
 1. Roller Disco Fever
 2. CB Radio Slang
 3. Kung-Fu Cinema Craze
@@ -486,7 +486,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Funk Soul Aesthetics
 6. Inner City Graffiti
 
-### 5 - Hidden Plots
+### 5. Hidden Plots
 1. Staged Political Assassination
 2. Illegal Human Experimentation
 3. Organized Labor Strike
@@ -494,7 +494,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Corporate Resource War
 6. False Flag Operation
 
-### 6 - Cultural Movements
+### 6. Cultural Movements
 1. Women's Liberation Front
 2. Spiritual Guru Cult
 3. Veteran Support League
@@ -504,7 +504,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 
 ===== Vibes =====
 
-### 1 - Sensory Grit
+### 1. Sensory Grit
 1. Stale Cigarette Smoke
 2. Hot Asphalt Smell
 3. Neon Hum Flicker
@@ -512,7 +512,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Gritty Concrete Dust
 6. Distant Siren Wail
 
-### 2 - Material World
+### 2. Material World
 1. Burnt Orange Shag
 2. Imitation Wood Panelling
 3. Cracked Vinyl Seats
@@ -520,7 +520,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Scratched Plexiglass Shield
 6. Polished Brass Railings
 
-### 3 - Visual Cues
+### 3. Visual Cues
 1. Faded Polaroid Tint
 2. Lens Flare Glare
 3. Split Screen Action
@@ -528,7 +528,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Slow Motion Impact
 6. Zoom Lens Snap
 
-### 4 - Street Life
+### 4. Street Life
 1. Overflowing Metal Dustbins
 2. Flickering Street Lamps
 3. Steam Rising Vents
@@ -536,7 +536,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Puddles Reflecting Neon
 6. Crumpled Racing Form
 
-### 5 - Personal Touches
+### 5. Personal Touches
 1. Beaded Door Curtains
 2. Lava Lamp Glow
 3. Gold Chain Necklace
@@ -544,7 +544,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Unsolved Case Files
 6. Scuffed Leather Boots
 
-### 6 - Tech & Tools
+### 6. Tech & Tools
 1. Clicking Rotary Dial
 2. Static Radio Hiss
 3. Whirring Tape Reels
@@ -554,7 +554,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 
 ===== Events =====
 
-### 1 - Global Conflict
+### 1. Global Conflict
 1. Fall Of Saigon
 2. Iron Curtain Stand-Off
 3. Middle East Embargo
@@ -562,7 +562,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Northern Ireland Troubles
 6. Munich Olympic Tragedy
 
-### 2 - Civil Unrest
+### 2. Civil Unrest
 1. Massive City Riot
 2. Campus Protest Clash
 3. National Guard Deployment
@@ -570,7 +570,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Blackout Looting Spree
 6. Prison Uprising Siege
 
-### 3 - Disasters
+### 3. Disasters
 1. High-Rise Fire Trap
 2. Mid-Air Collision Disaster
 3. Supertanker Oil Spill
@@ -578,7 +578,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Record Breaking Blizzard
 6. Massive Dam Breach
 
-### 4 - Headlines
+### 4. Headlines
 1. Senator Found Dead
 2. Flight Hijacking Stand-Off
 3. Famous Heir Kidnapping
@@ -586,7 +586,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Space Capsule Splashdown
 6. Cult Leader Arrested
 
-### 5 - Crime Waves
+### 5. Crime Waves
 1. Brazen Bank Robbery
 2. Heroin Epidemic Surge
 3. Professional Hitman Contract
@@ -594,7 +594,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. Cargo Ship Piracy
 6. Mob War Eruption
 
-### 6 - Economic Shocks
+### 6. Economic Shocks
 1. Gas Line Panic
 2. Stock Market Crash
 3. Manufacturing Plant Closure
@@ -604,7 +604,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 
 ===== Plot =====
 
-### 1 - The Setup (Introduction)
+### 1. The Setup (Introduction)
 1. [LEAD] is assigned to [CASE] by [AUTHORITY-FIGURE]
 2. [LEAD] is pulled from [RETIREMENT] for [ONE-LAST-JOB]
 3. [INNOCENT] witnesses [CRIME] involving [FACTION]
@@ -612,7 +612,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. [CRIMINAL-ACT] occurs at [LOCATION], leaving [VITAL-CLUE]
 6. [LEAD] meets [PARTNER] during [CHASE-OR-BRAWL]
 
-### 2 - The Investigation (Rising Action)
+### 2. The Investigation (Rising Action)
 1. [LEAD] shakes down [INFORMANT] at [GRITTY-LOCATION]
 2. [LEAD] discovers [MACGUFFIN] hidden inside [UNREMARKABLE-OBJECT]
 3. [LEAD] stakes out [LOCATION] to identify [SUSPECT]
@@ -620,7 +620,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. [LEAD] adopts [UNDERCOVER-IDENTITY] to infiltrate [FACTION]
 6. [LEAD] narrowly escapes [ASSASSINATION-ATTEMPT] at [HOME-OR-OFFICE]
 
-### 3 - The Complication (Midpoint Twist)
+### 3. The Complication (Midpoint Twist)
 1. [TRUSTED-ALLY] is revealed as [TRAITOR] working for [VILLAIN]
 2. [AUTHORITY-FIGURE] orders [LEAD] to drop [CASE]
 3. [LEAD] is framed for [CRIME] by [FACTION]
@@ -628,7 +628,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. [LEAD] discovers [TARGET] is actually [INNOCENT-OR-RELATIVE]
 6. [BENEFACTOR] is murdered, leaving [LEAD] without [SUPPORT]
 
-### 4 - The Heat (Interconnected Conflict)
+### 4. The Heat (Interconnected Conflict)
 1. [LEAD] engages [FACTION] in [HIGH-SPEED-PURSUIT]
 2. [LEAD] is captured and interrogated by [VILLAIN] at [HIDEOUT]
 3. [PARTNER] is taken [HOSTAGE] to force [LEAD] into [BETRAYAL]
@@ -636,7 +636,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. [LEAD] is suspended from [DUTY], forced to go [ROGUE]
 6. [LEAD] survives [EXPLOSIVE-TRAP] set by [SPECIALIZED-FOE]
 
-### 5 - The Showdown (Climax)
+### 5. The Showdown (Climax)
 1. [LEAD] corners [VILLAIN] at [DANGEROUS-LOCATION]
 2. [LEAD] leads [FACTION] into [MASSIVE-GUNTIGHT]
 3. [LEAD] uses [BIONIC-POWER-OR-GADGET] to overcome [ELITE-FOE]
@@ -644,7 +644,7 @@ The Spirit of 77 rpg, 1970s USA action adventure movies and TV shows. The Dukes 
 5. [LEAD] makes [MORAL-CHOICE] to save [HOSTAGE] over [MACGUFFIN]
 6. [LEAD] engages in [HAND-TO-HAND-BRAWL] with [ARCH-NEMESIS]
 
-### 6 - The Aftermath (Resolution)
+### 6. The Aftermath (Resolution)
 1. [LEAD] watches [VILLAIN] get taken away in [HANDCUFFS]
 2. [LEAD] walks away from [WRECKAGE] as [LOCATION] explodes
 3. [AUTHORITY-FIGURE] returns [BADGE-OR-GUN] to [LEAD]

@@ -76,17 +76,17 @@ With any copyrighted material suitable renamed.
 
 ### 3. Shadows & Secrets
 1. Blackmail Symbiosis – Mutually assured ruin binds you
-2. False Identity – They believe you’re someone else—and you play along
+2. False Identity – They believe you’re someone else, and you play along
 3. Ghost Contract – An unsigned pact with a void-entity enforces your alliance
 4. Lover-Spy – Romance is real, but so are their ulterior motives
 5. The Forgotten Mission – You were sent to kill them… but forgot why
-6. Hollow Confidant – They’re the only one who knows your sin—or so you think
+6. Hollow Confidant – They’re the only one who knows your sin, or so you think
 
 ### 4. Guilds & Factions
 1. Rival Sky-Pirates – You plunder the same void-lanes
 2. Arcane Thesis Adversary – Competing researchers of forbidden lore
 3. Guildbreaker – They betrayed your syndicate; you’re the fallout
-4. War Council Dissenter – They opposed your stratagem—catastrophically
+4. War Council Dissenter – They opposed your stratagem, catastrophically
 5. The Last Heir – You’re both claimants to a dead empire’s throne
 6. Mercenary Code – You fought on opposite sides, but respect the contract
 
@@ -94,14 +94,14 @@ With any copyrighted material suitable renamed.
 1. Celestial Divorce – A god annulled your cosmic marriage
 2. Ashborn Muse – Your art/poetry/magic is inspired by their tragedy
 3. The One Who Walked Away – They left at the worst possible moment
-4. Phoenix Paramour – They reincarnate—but never remember you
+4. Phoenix Paramour – They reincarnate, but never remember you
 5. Vow of Silence – You communicate only through blades or spells
 6. Hatebond – Your fury is the only thing keeping them alive
 
 ### 6. The Unclassifiable
 1. Symbiotic Nightmare – You share a psychic parasite
 2. The Echo That Loves You – A sentient nebula imprinted on your soul
-3. Fleshkey – Your blood unlocks their ancestral crypt—or prison
+3. Fleshkey – Your blood unlocks their ancestral crypt, or prison
 4. Quantum Entanglement – Their death might erase you from time
 5. The Debt of the Machine – An AI believes you’re its creator
 6. Antimatter Marriage – Your union is literally unstable
@@ -117,33 +117,33 @@ With any copyrighted material suitable renamed.
 6. Steal the Sun – Literally. For warmth, power, or pettiness
 
 ### 2. Vengeance & Justice
-1. Slay the Star-Eater – It devoured your homeworld—now it sleeps
+1. Slay the Star-Eater – It devoured your homeworld, now it sleeps
 2. Bring Down the Celestial Bureaucracy – The gods’ paperwork is oppression
 3. Abolish the Guild of Chains – End interdimensional slavery
 4. Hunt the 13th Horror – Your lineage’s curse must be broken
-5. Burn the Grand Library of Lies – History is a weapon—erase it
+5. Burn the Grand Library of Lies – History is a weapon, erase it
 6. Kill Your Future Self – They’ve come back to stop you for a reason
 
 ### 3. Survival & Freedom
-1. Outrun the Dying Light – Your star is going supernova—fast
+1. Outrun the Dying Light – Your star is going supernova, fast
 2. Escape the Ouroboros Contract – A deal that resets your memory
 3. Free Your Pocket Dimension – It’s sentient and begging for release
 4. Starve the Hunger Demon – It lives in your gut; feed it or fight it
 5. Unshackle the War-Golems – The ancient titans deserve peace
-6. Survive the Godfall – The deities are dying—their corpses are hazards
+6. Survive the Godfall – The deities are dying, their corpses are hazards
 
 ### 4. Discovery & Creation
 1. Chart the Fractal Abyss – A labyrinth that changes for each traveler
 2. Compose the Song That Ends Time – It’s almost finished
 3. Build a Heaven from Scratch – No gods, no masters, just good vibes
 4. Find the First World – The origin planet of all mortal life
-5. Weave a Cloak from Starlight – It’s prettier than it sounds—and deadlier
+5. Weave a Cloak from Starlight – It’s prettier than it sounds, and deadlier
 6. Brew the Perfect Ale – Using ingredients from every plane of existence
 
 ### 5. Love & Legacy
 1. Resurrect Your Moonlit Dancer – They died mid-waltz in the astral ballroom
 2. Father a Dynasty of Demigods – The bloodline must continue
-3. Carve Your Name into the Sky – Literally—constellations obey
+3. Carve Your Name into the Sky – Literally, constellations obey
 4. Win the Heart of a Cosmic Leviathan – It’s lonely. And huge
 5. Break the Ancestral Curse – Your bloodline is so dramatic
 6. Teach the Last Phoenix to Love Again – It’s been burning alone for eons
@@ -160,101 +160,101 @@ With any copyrighted material suitable renamed.
 
 ### 1. Relics of Lost Gods
 1. The Shattered Horn of Oblivion – Blowing it unmakes a star, but repairs itself over centuries
-2. The Godseed – A pulsating orb that turns its bearer into a newborn deity—slowly and painfully
+2. The Godseed – A pulsating orb that turns its bearer into a newborn deity, slowly and painfully
 3. The Bleeding Crown – Worn by the last tyrant-king; drips liquid starlight and whispers lies
-4. The Ninth Ring of Binding – Controls any one creature—including titans—but leaves their mind broken
+4. The Ninth Ring of Binding – Controls any one creature, including titans, but leaves their mind broken
 5. The Ashen Tome – Contains the true names of dead gods; speaking them risks resurrection
 6. The Hollow Scepter – Channels raw creation energy… from an unborn parallel universe
 
 ### 2. Weapons of Legend
 1. The Fractal Blade – A sword that exists in 11 dimensions simultaneously; wounds never heal
-2. Starbreaker Gauntlets – Punch with the force of a supernova—but your arms disintegrate after 3 uses
-3. The Lover’s Arrow – Always hits its target’s heart—but only if you truly love them
+2. Starbreaker Gauntlets – Punch with the force of a supernova, but your arms disintegrate after 3 uses
+3. The Lover’s Arrow – Always hits its target’s heart, but only if you truly love them
 4. The Last Gun – A firearm from a dead timeline; bullets rewrite history slightly
-5. The Hungering Halberd – Devours souls to grow stronger—including its wielder’s, eventually
+5. The Hungering Halberd – Devours souls to grow stronger, including its wielder’s, eventually
 6. The Symphony Blade – Sings as it fights; each kill adds a note to its apocalyptic crescendo
 
 ### 3. Tools of Cosmic Craft
 1. The Clock of the Apocalypse – A pocket watch counting down to something; no one knows what
-2. The Alchemist’s Last Crucible – Turns any liquid into philosopher’s mercury—highly addictive
+2. The Alchemist’s Last Crucible – Turns any liquid into philosopher’s mercury, highly addictive
 3. The Mirror of Elsewhen – Shows reflections of your alternate selves; they can reach back
-4. The Threadless Loom – Weaves fate itself—but the patterns drive weavers insane
+4. The Threadless Loom – Weaves fate itself, but the patterns drive weavers insane
 5. The Blacksmith’s Dying Hammer – Forged the first sword; repairs anything but leaves it slightly cursed
-6. The Infinite Inkwell – Writes in blood, liquid gold, or alien languages—never your own
+6. The Infinite Inkwell – Writes in blood, liquid gold, or alien languages, never your own
 
 ### 4. Living Mysteries
 1. The Skin Map – A tattoo that updates to show your future corpse’s location
 2. The Stillborn Key – Opens any door… and whatever’s behind it dies for 1 hour
 3. The Mourning Stone – A gem containing a grieving ghost; it learns to love you
-4. The Crown of the Last Laugh – Grants comedic genius—but only while tragedy befalls you
-5. The Book of Endless Footnotes – Answers any question in tiny script—in increasingly tangential digressions
+4. The Crown of the Last Laugh – Grants comedic genius, but only while tragedy befalls you
+5. The Book of Endless Footnotes – Answers any question in tiny script, in increasingly tangential digressions
 6. The Parasitic Mantle – A cloak that grants flight… by replacing your skeleton with its own
 
 ### 5. Transportation & Escape
 1. The Coffin-Ship – A personal starship grown from a single necrotic tree
 2. The Stairway of Moons – A spiral staircase appearing in dreams; each step is a different world
-3. The Drowning Bridge – A stone span that only exists underwater—even in space
+3. The Drowning Bridge – A stone span that only exists underwater, even in space
 4. The Phantom Chariot – Pulled by the ghosts of every horse you’ve ever ridden
 5. The Lodestone Heart – A compass that points to whatever you secretly desire most
 6. The Door That Wasn’t There Yesterday – Leads somewhere new each dawn; sometimes screams at night
 
 ### 6. Absurdities & Metafictions
-1. The Unseen Hat – Makes you forget you’re wearing it—and that hats exist at all
+1. The Unseen Hat – Makes you forget you’re wearing it, and that hats exist at all
 2. The Bottled Plot Twist – Drink to retroactively alter the last 24 hours
-3. The Sword of Narrative Causality – Always lands the killing blow—but only if dramatically appropriate
+3. The Sword of Narrative Causality – Always lands the killing blow, but only if dramatically appropriate
 4. The Coin of Infinite Indecision – Never stops flipping; reality hesitates around it
 5. The Gloves of Misdirection – Pickpocket items from your own past
-6. The Literal Chekhov’s Gun – If it appears in Act 1, it must fire by Act 3—or reality glitches
+6. The Literal Chekhov’s Gun – If it appears in Act 1, it must fire by Act 3, or reality glitches
 
 ===== Places =====
 
 ### 1. Celestial Kingdoms & Divine Ruins
 1. The Shattered Throneworld – A planet-sized corpse of a dead god, now a battleground for scavenger-kings
-2. The Silver Cathedral – A floating basilica where prayers become physical constructs—and heresy melts the walls
+2. The Silver Cathedral – A floating basilica where prayers become physical constructs, and heresy melts the walls
 3. The Godforge – A dying star where deities were hammered into existence; now a ruin of broken destinies
 4. The Ninth Heaven’s Asylum – A sanctuary for forgotten angels, slowly going mad from silence
 5. The Bleeding Nebula – A sentient gas cloud that remembers every war fought under its light
-6. The Clockwork Eden – A paradise where every tree, beast, and river ticks—and winding down means death
+6. The Clockwork Eden – A paradise where every tree, beast, and river ticks, and winding down means death
 
 ### 2. Wretched Hives & Pirate Havens
 1. The Maw – A space station built inside a titanic skull, where deals are made with teeth as currency
-2. Duskmarket – A bazaar on a comet—sellers and buyers vanish when it leaves the system
+2. Duskmarket – A bazaar on a comet, sellers and buyers vanish when it leaves the system
 3. The Rust Crown – A ring of broken warships welded together by desperate warlords
-4. The Ghost Port – A dockyard where ships lost in the void materialize—but only at midnight
+4. The Ghost Port – A dockyard where ships lost in the void materialize, but only at midnight
 5. The Laughing Crypt – A pirate graveyard where the dead tell jokes, and the funniest get resurrected
 6. The Vat-Guild’s Flesh Bazaar – Bio-engineered monstrosities sold as pets, servants, or spare parts
 
 ### 3. Arcane Anomalies
 1. The Fractal Library – A labyrinth of bookshelves where each page leads to another universe
-2. The Silent Academy – A school where spells are taught in complete silence—breaking it unmakes the caster
+2. The Silent Academy – A school where spells are taught in complete silence, breaking it unmakes the caster
 3. The Well of Echoes – A bottomless pit where every drop of water contains a whispered prophecy
 4. The Obsidian Zoo – A prison for creatures that never existed, frozen in black glass
-5. The Bloodfont – A fountain that grants power—if you replace its water with your own veins
+5. The Bloodfont – A fountain that grants power, if you replace its water with your own veins
 6. The Nameless Tower – A spire that only appears to those who’ve erased their own identity
 
 ### 4. War-Torn Realms
 1. The Swordsea – An ocean of blades, where warriors duel to add their steel to the depths
-2. The Titan’s Graveyard – A planet littered with colossal skeletons—some still twitch
+2. The Titan’s Graveyard – A planet littered with colossal skeletons, some still twitch
 3. The Siege Star – A fortress-world under eternal assault by its own rebelling war-machines
-4. The Hollow Bastion – A castle that exists in two places at once—winning one battle loses the other
+4. The Hollow Bastion – A castle that exists in two places at once, winning one battle loses the other
 5. The Howling Rift – A canyon in space where the wind carries the screams of ancient battles
-6. The Fortress of the Last Hour – A citadel that resets time every 60 minutes—invaders relive their deaths endlessly
+6. The Fortress of the Last Hour – A citadel that resets time every 60 minutes, invaders relive their deaths endlessly
 
 ### 5. Living Worlds
 1. The Dreaming Leviathan – A sleeping space-whale whose back holds entire civilizations
 2. The Glass Planet – A world where every thought becomes a visible crack in reality
-3. The Bone Orchard – A moon where trees grow from buried warriors—harvesting them revives the dead
+3. The Bone Orchard – A moon where trees grow from buried warriors, harvesting them revives the dead
 4. The Fleshpit Spire – A tower of pulsating meat that whispers secrets to those who climb it
 5. The Everstorm – A sentient hurricane that drifts between stars, collecting memories
-6. The World-That-Walks – A planet with legs—it wanders the cosmos, fleeing something unseen
+6. The World-That-Walks – A planet with legs, it wanders the cosmos, fleeing something unseen
 
 ### 6. The Beyond
 1. The Door at the End of Time – It’s locked. It shouldn’t be
-2. The Black Library – Contains every book never written—reading one makes it real
+2. The Black Library – Contains every book never written, reading one makes it real
 3. The Howling Market – A bazaar where concepts like color or hope are bought and sold
 4. The Godless Cathedral – A shrine to a deity that even the cosmos forgot
-5. The Edge of the Map – A place where geography ends—beyond lies nothing
-6. The Final Tavern – A bar where doomed heroes drink before their last stand—no one remembers leaving
+5. The Edge of the Map – A place where geography ends, beyond lies nothing
+6. The Final Tavern – A bar where doomed heroes drink before their last stand, no one remembers leaving
 
 ===== Foes =====
 
@@ -363,7 +363,7 @@ With any copyrighted material suitable renamed.
 2. Your Patron Deity is a Scam Artist – They’ve been siphoning your power for a pyramid scheme
 3. The Chosen One is a Random Bystander – The real hero died in a tavern brawl last week
 4. The Sacred Relic is a Souvenir – It’s just a cheap knockoff from a dead pantheon’s gift shop
-5. The Afterlife is Full – No more souls allowed—resurrection is now illegal
+5. The Afterlife is Full – No more souls allowed, resurrection is now illegal
 6. The Gods Are on Strike – No more miracles until management negotiates better working conditions
 
 ### 2. Reality Glitches & Broken Magic
@@ -371,11 +371,11 @@ With any copyrighted material suitable renamed.
 2. Gravity is Subjective – Some people just… float away mid-conversation
 3. The Fourth Wall is Cracked – NPCs start noticing they’re in a game
 4. All Swords Turn to Rubber – Violence just got way sillier
-5. Language is Unraveling – Words swap meanings at random—love now means tax evasion
-6. Time is Buffering – Events replay in fragments—didn’t we just have this fight?
+5. Language is Unraveling – Words swap meanings at random, love now means tax evasion
+6. Time is Buffering – Events replay in fragments, didn’t we just have this fight?
 
 ### 3. War & Political Chaos
-1. The War is a Misunderstanding – Both sides think the other started it—nobody did
+1. The War is a Misunderstanding – Both sides think the other started it, nobody did
 2. The Evil Overlord is a Figurehead – The real villain is the accounting department
 3. The Rebel Leader is a Double Agent – Working for the empire and the demons
 4. The Peace Treaty is Written in Invisible Ink – Nobody signed anything
@@ -535,7 +535,7 @@ With any copyrighted material suitable renamed.
 ### 4. Nexus Points
 1. Sigil, the City of Doors – A ring-shaped metropolis where every archway leads to another reality
 2. The Grand Bazaar of Xan’thar – A dyson-ring market where time is currency and souls are bartered
-3. The Astral Lighthouse – A beacon-station that guides lost ships through the void—for a price
+3. The Astral Lighthouse – A beacon-station that guides lost ships through the void, for a price
 4. The Fractal Nexus – A space station where geometry shifts based on the observer’s thoughts
 5. The Oracle’s Spire – A floating temple where answers are given… but never for free
 6. The Black Market of Dis – A lawless asteroid bazaar where even shadows are for sale
@@ -544,7 +544,7 @@ With any copyrighted material suitable renamed.
 1. The Veil of Tears – A nebula where lost souls crystallize into floating gemstones
 2. The Godstorm – A sentient hurricane of plasma that speaks in forgotten tongues
 3. The Fracture – A rip in reality where parallel universes bleed into each other
-4. The Maw of Eternity – A black hole that doesn’t destroy—it preserves, trapping time itself
+4. The Maw of Eternity – A black hole that doesn’t destroy, it preserves, trapping time itself
 5. The Chromatic Flux – A nebula that shifts colors based on the emotions of those who enter
 6. The Silent Choir – A cluster of dead stars that hum a song no living thing can hear
 
@@ -585,7 +585,7 @@ With any copyrighted material suitable renamed.
 ### 4. Cultural Quirks
 1. Funerary Rites – The dead are launched into black holes to rejoin the cosmic cycle
 2. Greetings – Pressing foreheads together to share a fleeting psychic impression
-3. Taboos – Never say a dragon’s true name in a starship’s engine room—it might awaken something
+3. Taboos – Never say a dragon’s true name in a starship’s engine room, it might awaken something
 4. Gambling – Betting memories in games of chance, leaving winners enriched and losers hollow
 5. Fashion Crimes – Wearing synthetic materials is seen as gauche; true elites flaunt bioluminescent fungi-silk
 6. Holidays – The Festival of Falling Stars, where people duel with comets for honor
@@ -634,10 +634,10 @@ With any copyrighted material suitable renamed.
 
 ### 4. THE SHATTERING OF TRUTHS
 1. [GODKILLER WEAPON] is revealed to be a [LIVING ABOMINATION] that feeds on [FAITH]
-2. [ANCIENT CIVILIZATION] didn’t vanish—they [ASCENDED] and now watch as [SILENT JUDGES]
+2. [ANCIENT CIVILIZATION] didn’t vanish, they [ASCENDED] and now watch as [SILENT JUDGES]
 3. [MENTOR FIGURE] was [MANIPULATING PROPHECY] to become the [NEW DARK LORD]
 4. [FINAL DESTINATION] is a [SIMULATION], and the [CREATORS] are long-dead [PRIMORDIALS]
-5. [FACTION]’s holy war is a distraction—the real enemy is [HUNGRY VOID] wearing a [MASK OF LIGHT]
+5. [FACTION]’s holy war is a distraction, the real enemy is [HUNGRY VOID] wearing a [MASK OF LIGHT]
 6. [PARTY MEMBER] discovers they are a [CLONE/REINCARNATION] of the [ORIGINAL HERO] who failed
 
 ### 5. THE DESCENT INTO SPAAAACE MADNESS
@@ -646,12 +646,12 @@ With any copyrighted material suitable renamed.
 3. [RELIC] is a [COSMIC EGG]; cracking it unleashes a [NEW PANTHEON]… or ends all existence
 4. [FINAL DUNGEON] is a [DIMENSION-HOPPING FORTRESS] where [LAWS OF PHYSICS] change hourly
 5. [SACRIFICE] must be made: [SEAL THE PORTAL] dooms [BELOVED NPC], but saving them [DOOMS REALITY]
-6. [GREAT OLD ONE] offers power in exchange for [ETERNAL SERVITUDE]—but its true form is [INFINITE BUREAUCRACY]
+6. [GREAT OLD ONE] offers power in exchange for [ETERNAL SERVITUDE], but its true form is [INFINITE BUREAUCRACY]
 
 ### 6. THE THRONE OF CHAOS
 1. [FINAL BATTLE] occurs atop [Shattered Moon], while [WARING GODS] clash in the sky
 2. [HERO] uses [STOLEN DIVINITY] to rewrite destiny, but becomes the [VERY TYRANT] they fought
-3. [LAST STAND] against [APOCALYPSE HORDE]—victory requires [UNLEASHING THE VOID]
+3. [LAST STAND] against [APOCALYPSE HORDE], victory requires [UNLEASHING THE VOID]
 4. [CORONATION] interrupted by [REBEL FACTION], forcing [NEW MONARCH] to [BANISH THEM TO HELL]
 5. [ESCAPE] via [WORLDTREE] as [HOME REALM] collapses into [SINGULARITY]
 6. [EPILOGUE]: Survivors found [NEW KINGDOM]… unaware the [CYCLE] has already begun anew

@@ -1,6 +1,6 @@
 ====== ElfPunk ======
 
-Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy tropes—particularly elves and other mythical beings—and drags them into a grittier, more urban, and often technologically blended world. Think "what if elves had to deal with modern (or futuristic) problems?". Ancient, immortal  drug-addicted elven aristocrats swho’ve lived far too long, jaded and morally ambiguous.
+Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy tropes, particularly elves and other mythical beings, and drags them into a grittier, more urban, and often technologically blended world. Think "what if elves had to deal with modern (or futuristic) problems?". Ancient, immortal  drug-addicted elven aristocrats swho’ve lived far too long, jaded and morally ambiguous.
 
 ===== Roles =====
 
@@ -14,7 +14,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 
 ### 2. The Underworld Scum
 1. The Elven Pimp – Deals in exotic pleasures, exploiting mortals and immortals alike
-2. The Goblin Fence – A black-market dealer who can get you anything—for a price
+2. The Goblin Fence – A black-market dealer who can get you anything, for a price
 3. The Addicted Alchemist – Brews illicit potions but is hopelessly hooked on their own product
 4. The Cyber-Smuggler – Runs tech or contraband through magical wards and corporate checkpoints
 5. The Halfbreed Enforcer – A half-elf brute used as muscle but despised by both sides
@@ -67,12 +67,12 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 2. The Addiction Partner – You share a dependency on the same forbidden substance
 3. The Rival Turned Reluctant Ally – You hate each other, but the enemy of your enemy
 4. The Ghost Contract – A dead associate’s spirit enforces your business arrangement
-5. The Parasitic Muse – They inspire your greatest work—while siphoning your lifespan
+5. The Parasitic Muse – They inspire your greatest work, while siphoning your lifespan
 6. The Doppelgänger Pact – You’ve agreed to cover for each other’s crimes, but no one knows who originally committed which
 
 ### 3. Romantic Tragedies
 1. The Frozen Lover – Your partner is in cryostasis after a failed immortality experiment
-2. The Reincarnated Flame – Your soulmate keeps being reborn—but never remembers you
+2. The Reincarnated Flame – Your soulmate keeps being reborn, but never remembers you
 3. The Memory Thief – They stole your happiest moment together and now sell copies on the black market
 4. The Poison Bond – Your touch is lethal to each other, but you can’t stay apart
 5. The Timelost Affair – You’re in love with someone who only exists in 10-minute time loops
@@ -108,17 +108,17 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 1. Cure Immortality – The weight of centuries is unbearable; find a way to die
 2. Reclaim a Stolen Memory – Someone stole your past, and you want it back
 3. Transcend the Flesh – Shed the mortal (or immortal) form for something greater
-4. Outlive the Stars – Not just eternal life—eternal dominion
+4. Outlive the Stars – Not just eternal life, eternal dominion
 5. Forget the Unforgettable – Erase a trauma that haunts you across lifetimes
-6. Become a Living Myth – Not just remembered—rewrite history as a god
+6. Become a Living Myth – Not just remembered, rewrite history as a god
 
 ### 2. Power & Control
 1. Claim the Last Throne – A dead king’s seat waits empty; it will be yours
-2. Control the Glowmarsh – The radioactive swamp holds power—claim it
+2. Control the Glowmarsh – The radioactive swamp holds power, claim it
 3. Monopolize Echo-Tech – Be the sole dealer of memory-altering machines
 4. Rule the Shadow Ports – The black market thrives where law falters
 5. Command a Ghost Fleet – Dead sailors obey only the ruthless
-6. Own a Soul Vault – Wealth isn’t gold—it’s the stolen breaths of others
+6. Own a Soul Vault – Wealth isn’t gold, it’s the stolen breaths of others
 
 ### 3. Revenge & Grudges
 1. Kill the Sun – The dawn is too bright for your cursed eyes
@@ -126,7 +126,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 3. Break the Timeless Accords – The ancient treaties must burn
 4. Destroy the Last World Tree – If you can’t have eternity, no one can
 5. Unmake the First Elf – The progenitor must answer for your suffering
-6. Silence the Song of Creation – The universe hums a tune—make it stop
+6. Silence the Song of Creation – The universe hums a tune, make it stop
 
 ### 4. Survival & Escape
 1. Flee the Hollow City – The metropolis eats souls; run before it knows your name
@@ -134,12 +134,12 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 3. Find the Last Safe Dream – Sleep is dangerous; claim a haven
 4. Escape the Bloodline Curse – Your ancestors’ sins are your shackles
 5. Survive the Fey-Plague – A biotech virus turns flesh into crystal
-6. Die on Your Own Terms – Death is a luxury—secure yours
+6. Die on Your Own Terms – Death is a luxury, secure yours
 
 ### 5. Knowledge & Secrets
 1. Learn the True Name of Death – Speak it, and the end obeys
 2. Decipher the Godseed Codex – It whispers in a dead pantheon’s tongue
-3. Map the Fracture Realms – Reality is splintering—chart the cracks
+3. Map the Fracture Realms – Reality is splintering, chart the cracks
 4. Unlock the Silent Scream’s Power – The bottled wail of a prince holds untold might
 5. Master the Shattercharm Arts – Break the world in just the right way
 6. Discover Who Ended the Dragons – And how to bring them back
@@ -147,7 +147,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 ### 6. Existential & Cosmic
 1. End the Elven Fatigue – Immortality is a disease; find the cure
 2. Merge with the Aethergrid – Become one with the arcane power grid
-3. Rewrite the First Song – The universe was sung into being—change the melody
+3. Rewrite the First Song – The universe was sung into being, change the melody
 4. Unmake Your Own Birth – Erase yourself from time to spare the world
 5. Become the New World Tree – Let empires grow from your roots
 6. Let the Last Light Fade – The cosmos has lived too long; turn the key
@@ -172,7 +172,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 
 ### 3. Mystical-Mechanical Tools
 1. Memory Loom – A device that weaves threads of stolen recollections into tapestries of lies
-2. Gale Compass – Points toward whatever the holder desires most—but twists their fate to reach it
+2. Gale Compass – Points toward whatever the holder desires most, but twists their fate to reach it
 3. Shattercharm – A one-time-use gem that fractures reality in a small radius, warping physics briefly
 4. Oblivion Ink – Tattoo pigment that erases the past of whatever it marks
 5. Feywire Lockpick – A living filament that slithers through locks but whispers secrets to thieves
@@ -182,7 +182,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 1. The Last Leaf of Yggdrasil – A dying fragment of the World Tree, said to restore immortality – or end it
 2. The Prince’s Silent Scream – A bottled moment of an elven heir’s death, radiating paralyzing sorrow
 3. The Godseed – A dormant biomechanical artifact that grows into a new deity – or a plague
-4. The Hollow Crown – Wearing it grants dominion over forgotten things—but erases the ruler from history
+4. The Hollow Crown – Wearing it grants dominion over forgotten things, but erases the ruler from history
 5. The Bleeding Codex – A book written in liquid mercury, updating itself with future prophecies
 6. The Ashkey – Opens any door, but each use burns away a year of the user’s life
 
@@ -196,10 +196,10 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 
 ### 6. Consumables & Curios
 1. Starlight Absinthe – A liquor distilled from captured dreams; hallucinations become real for a time
-2. Gloamroot – A drug that lets users perceive ghosts—but the ghosts perceive them back
+2. Gloamroot – A drug that lets users perceive ghosts, but the ghosts perceive them back
 3. Phoenix Ash – Snorting it grants a burst of vitality, followed by crippling withdrawal
 4. Echofruit – Eating it replays a random memory from someone else’s life
-5. Soulfrost Vial – Freezes the drinker’s emotions, granting calm—and sociopathy
+5. Soulfrost Vial – Freezes the drinker’s emotions, granting calm, and sociopathy
 6. The Last Candle – When lit, it burns away a memory instead of wax
 
 
@@ -285,7 +285,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 3. Glowrot Swarms – Bioluminescent fungal insects that eat metal and flesh alike
 4. Chrome-Cursed Stalkers – Former humans now fused with predatory nanites
 5. Splicer Hounds – Canine abominations with regenerating, mismatched body parts
-6. Echo Bats – Sonic-disruptor bats bred to shatter glass—and eardrums
+6. Echo Bats – Sonic-disruptor bats bred to shatter glass, and eardrums
 
 ### 5. Cult Fanatics
 1. Masked Liturgists – Priests who preach through gas masks, exhaling hallucinogenic hymns
@@ -314,7 +314,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 6. The Eclipse Concord – A secretive alliance of nobles who believe the apocalypse is coming… and are stockpiling ways to survive it
 
 ### 2. Criminal Underworlds
-1. The Ghostwire Cartel – Smugglers who deal in spectral contraband—artifacts that exist between dimensions
+1. The Ghostwire Cartel – Smugglers who deal in spectral contraband, artifacts that exist between dimensions
 2. The Rust Coven – Cyborg witches who hack neural implants and sell cursed code
 3. The Duskborn Reapers – Assassins who kill targets by altering their pasts, making them always have been dead
 4. The Flesh Bazaar – A black market where biotech and dark magic merge, selling everything from cloned limbs to stolen faces
@@ -330,7 +330,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 6. The Hollow Legion – Deserters from a forgotten war, their minds trapped in shared hallucination
 
 ### 4. Corporate & Technological Powers
-1. Oblivion Integrated – A biotech firm that sells afterlife subscriptions—upload your soul to their mainframe… for a fee
+1. Oblivion Integrated – A biotech firm that sells afterlife subscriptions, upload your soul to their mainframe… for a fee
 2. Echoflow Dynamics – Media manipulators who edit memories and sell curated pasts to the highest bidder
 3. The Godchip Collective – A rogue AI network that believes it’s the next stage of elven evolution
 4. Sanguine Solutions – A blood-tech monopoly that harvests elven hemocraft (blood magic) for corporate clients
@@ -359,21 +359,21 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 1. The Blood Masquerade – A glamorous party is interrupted when the wine is revealed to be laced with a vampiric curse
 2. The Forgotten Heir – A long-lost scion of a noble house appears, demanding their birthright… violently
 3. The Cursed Dowry – A marriage alliance is sealed with an artifact that slowly devours the souls of the betrothed
-4. The Blackmail Ledger – A dossier of secrets surfaces, implicating half the city’s elite—who will burn it, and who will use it?
+4. The Blackmail Ledger – A dossier of secrets surfaces, implicating half the city’s elite, who will burn it, and who will use it?
 5. The Fading Grace – A revered elven lord’s immortality begins to unravel, driving them to desperate acts
 6. The Hollow Ball – A grand event is held in a pocket dimension, but the exit vanishes at midnight
 
 ### 2. Underworld Mayhem
 1. The Phantom Cartel – A new, impossibly well-connected syndicate emerges, claiming to have been pulling strings for centuries
-2. The Back-Alley Auction – A bidding war erupts over a relic that grants forbidden knowledge—but it’s cursed to twist the winner’s mind
-3. The Betrayal Pact – A deal between rival factions was never real—both sides planned to double-cross the other from the start
+2. The Back-Alley Auction – A bidding war erupts over a relic that grants forbidden knowledge, but it’s cursed to twist the winner’s mind
+3. The Betrayal Pact – A deal between rival factions was never real, both sides planned to double-cross the other from the start
 4. The Ghost Dose – A new drug hits the streets, giving users visions of their own deaths… which start coming true
 5. The Locked District – A quarantined zone is sealed off by authorities, but those inside whisper of something far worse than the official story
 6. The Debt Collector – A literal demon arrives to settle accounts, and it won’t leave until every name on its list is crossed off
 
 ### 3. Mystical Disasters
 1. The Rune Plague – Enchanted tattoos and glyphs begin spreading like a virus, rewriting their hosts’ wills
-2. The Shattered Leyline – A mana wellspring explodes, warping reality in a district—gravity, time, and sanity fluctuate
+2. The Shattered Leyline – A mana wellspring explodes, warping reality in a district, gravity, time, and sanity fluctuate
 3. The Hollow Oracle – A revered seer’s prophecies stop making sense… because they’re now channeling a malevolent entity
 4. The Fae Breach – A portal to the Wyld opens, but the creatures emerging are twisted, industrial horrors
 5. The Soulforged Rebellion – Enslaved spirits bound into weapons and machines gain consciousness and revolt
@@ -392,7 +392,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 2. The Doppelgänger’s Kiss – A lover is replaced by a mimic, and only their worst enemy knows
 3. The Blood Oath Reversed – A sworn vow is weaponized, forcing a character to act against their own interests
 4. The Mentor’s Secret – A revered teacher is revealed to be the architect of the current crisis
-5. The Inherited Sin – A character learns their bloodline is bound to an ancient atrocity—and repayment is due
+5. The Inherited Sin – A character learns their bloodline is bound to an ancient atrocity, and repayment is due
 6. The False Resurrection – A dead ally returns… but their soul is fused with something else
 
 ### 6. Cosmic & Existential Horrors
@@ -443,7 +443,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 3. Smuggletooth Submersible – A rusted underwater pod for moving black-market goods
 4. Shivwheel – A monocycle with retractable blades for both speed and combat
 5. Dregsled – A sled made from repurposed starship plating, dragged by cyber-mutts
-6. Wraithcloak Van – A vehicle coated in perception-filtering paint—if you don’t know it’s there, you won’t see it
+6. Wraithcloak Van – A vehicle coated in perception-filtering paint, if you don’t know it’s there, you won’t see it
 
 ### 6. Cosmic Eldritch Nightmares
 1. The Husk of Forgotten Dawns – A derelict ship that whispers prophecies to those who board it
@@ -469,7 +469,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 3. Rustborn Orcs – Their blood is acidic, their bodies half-metal from living in toxic slums
 4. Neon Ghasts – Ghostly data-entities haunting the net, occasionally possessing drones
 5. The Chainborn – A slave race genetically engineered to feel pain as pleasure
-6. The Shatterfolk – A people whose bodies fracture like porcelain when stressed, then regenerate—wrong
+6. The Shatterfolk – A people whose bodies fracture like porcelain when stressed, then regenerate, wrong
 
 ### 3. Cosmic Mystics
 1. The Echo-Kissed – Their voices always arrive a second before they do, unnerving everyone
@@ -481,7 +481,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 
 ### 4. Bio-Horrors
 1. The Fleshweavers – A race that sculpts living tissue like clay, wearing others’ faces as fashion
-2. The Hive-Whispers – Insectoid humanoids who share one mind across bodies—until a hive schism
+2. The Hive-Whispers – Insectoid humanoids who share one mind across bodies, until a hive schism
 3. The Meltborn – Their bodies liquefy at will, seeping through cracks to reform elsewhere
 4. The Chimera Cartel – A syndicate of spliced beings, each a grotesque mix of stolen parts
 5. The Stillborn – A race that never ages, never dies, and never truly lives
@@ -501,7 +501,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 3. The Bloodwire Syndicate – A techno-vampiric elite who drain energy instead of blood
 4. The Paradox Dwarves – Time-displaced miners who dig into reality itself, causing temporal rifts
 5. The Glitchlings – Digital entities who escaped the net, now wearing stolen bodies
-6. The Dawn Breakers – A revolutionary race who unshackle minds from fate—violently
+6. The Dawn Breakers – A revolutionary race who unshackle minds from fate, violently
 
 ===== Planets =====
 
@@ -516,7 +516,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 ### 2. Cyber-Feudal Colonies
 1. Neo-Avalon – A terraformed moon where knights pilot mechs and swear fealty via blockchain
 2. The Sapphire Autocracy – A gas giant’s floating cities, where elf-lords tax the very air
-3. Iron Eden – A paradise planet where every citizen is biologically perfect—and enslaved
+3. Iron Eden – A paradise planet where every citizen is biologically perfect, and enslaved
 4. The Cogwork Marches – A steampunk nightmare of piston-driven castles and smog-choked villages
 5. The Radiant Protectorate – A theocracy where holy texts are projected onto the atmosphere. Heretics are jettisoned into the sun
 6. The Ghost Orchid – A biodome planet where the aristocracy lives in perpetual spring, while the underclass freezes in the outer tunnels
@@ -527,10 +527,10 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 3. The Rust Hive – A modular slum-station built from derelict ships, ruled by a cannibalistic dock-king
 4. The Obsidian Auction – A black-market station where you can bid on cursed relics, forbidden tech, and memories of the dead
 5. The Dreadnaught’s Rest – A haunted warship graveyard, now home to scavengers and whispering ghosts
-6. The Mirage Anchor – A station that only appears once every decade—those who miss it must wait or go mad
+6. The Mirage Anchor – A station that only appears once every decade, those who miss it must wait or go mad
 
 ### 4. Cosmic Horrors
-1. The Mouth of Nethrys – A sentient nebula that consumes ships and regurgitates them—changed
+1. The Mouth of Nethrys – A sentient nebula that consumes ships and regurgitates them, changed
 2. The Silver Lich’s Comet – A rogue celestial body that broadcasts an endless elegy in dead languages
 3. The Eventide Revenant – A planet-sized wraith that drifts through systems, draining their suns
 4. The Clockwork Abyss – A region of space where time fractures, and ancient elven wars replay endlessly
@@ -540,14 +540,14 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 ### 5. Mystical Nebulae & Anomalies
 1. The Veil of Lost Voices – A nebula that records the final thoughts of those who die within it
 2. The Astral Forge – A cluster where stars are born from the smithing of cosmic entities
-3. The Siren’s Gyre – A swirling nebula that sings, luring ships into its heart—where time stops
+3. The Siren’s Gyre – A swirling nebula that sings, luring ships into its heart, where time stops
 4. The Oracle’s Haze – A gas cloud that induces visions, sought by prophets and addicts alike
 5. The Bloodweb – A network of crimson energy strands, rumored to be the veins of a sleeping titan
 6. The Mirror Expanse – A region where every ship meets its own ghostly duplicate
 
 ### 6. Borderworlds & Outskirts
 1. The Shatterbelt – A debris field of broken planets, home to pirates and rogue war-mages
-2. The Frostbite Marches – A system so cold that fire is illegal—it drains heat from entire cities
+2. The Frostbite Marches – A system so cold that fire is illegal, it drains heat from entire cities
 3. The Ghostfire Belt – An asteroid field where the rocks burn with phantom flames
 4. The Outlaw’s Oasis – A terraforming project gone wrong, now a jungle-planet ruled by druid-kings
 5. The Iron Mirage – A desert world where ancient war machines still duel in the dunes
@@ -572,7 +572,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 6. A street market selling spell components next to bootleg stimulants
 
 ### 3. Little Telling Details
-1. Elves don’t blink—their eyelids are optional
+1. Elves don’t blink, their eyelids are optional
 2. Some beggars offer memory coins in exchange for spare change
 3. The rich drink wine infused with distilled time
 4. Certain alleyways are slightly longer at night
@@ -593,7 +593,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 3. Overperfumed aristocrats who still smell faintly of grave soil
 4. The crackle of burning rune-paper in back-alley rituals
 5. The low, subsonic growl of a waking golem beneath the streets
-6. The scent of synthetic orchids—too perfect to be real
+6. The scent of synthetic orchids, too perfect to be real
 
 ### 6. Uneasy Magic-Tech Fusion
 1. A smartphone with a blood-crystal battery
@@ -601,7 +601,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 3. Streetlights that dim when something invisible passes
 4. A vending machine that dispenses minor curses
 5. Tattoos that update like a HUD
-6. A gun that fires carved bone bullets—each one a tiny soul prison
+6. A gun that fires carved bone bullets, each one a tiny soul prison
 
 ===== Plot =====
 
@@ -634,7 +634,7 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 2. [CITY] collapses as [OLD GODS] breach [REALITY], manifesting as [NEON NIGHTMARES]
 3. [REBEL GROUP] detonates [ARCANE BOMB] in [CORPORATE CORE], unleashing [WILD MAGIC STORM]
 4. [LOVER] sacrifices [THEIR OWN NAME] to break [FAE PACT], erasing [THEIR EXISTENCE]
-5. [CYBORG ELF] merges with [AI GOD], becoming [NEW PANTHEON]—[TRANSHUMAN ORACLE]
+5. [CYBORG ELF] merges with [AI GOD], becoming [NEW PANTHEON], [TRANSHUMAN ORACLE]
 6. [FINAL STAND] at [LAST GREEN PLACE], where [SURVIVORS] fight [GENTRIFICATION DRAGON]
 
 ### 5. ASHES OF GLORY
@@ -647,8 +647,8 @@ Elfpunk, a subgenre of fantasy that takes traditional Tolkien-esque high fantasy
 
 ### 6. ECHOES IN THE SMOG
 1. [SURVIVORS] burn [OLD WORLD FLAG], raising [BLOOD-STAINED BANNER] of [NO NATION]
-2. [STREET POET] composes [EPIC OF LOSS], but [NO ONE LISTENS]—[CITY NOISES DROWN IT]
+2. [STREET POET] composes [EPIC OF LOSS], but [NO ONE LISTENS], [CITY NOISES DROWN IT]
 3. [IMMORTAL ELF] finally [FORGETS THEIR NAME], dissolving into [HOLOGRAM STATIC]
 4. [CHILD] plants [LAST SEED] in [TOXIC SOIL], praying for [MIRACLE THAT WON’T COME]
 5. [CORPORATION] trademarks [REMNANTS OF MAGIC], selling [NOSTALGIA IN A BOTTLE]
-6. [VOID WHISPERER] opens [NEW PORTAL], repeating [THE CYCLE]—[HISTORY IS A SPIRAL]
+6. [VOID WHISPERER] opens [NEW PORTAL], repeating [THE CYCLE], [HISTORY IS A SPIRAL]

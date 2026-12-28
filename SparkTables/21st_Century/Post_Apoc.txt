@@ -66,7 +66,7 @@ Post Apocalypse, "Mad Max", "Apocalypse World" RPG, Fallout video game. "A Canti
 1. Former Enforcer – Left a warlord’s service… or escaped
 2. Turncoat – Switched sides in a faction war; someone wants revenge
 3. Oathbound – Swore a life-debt to someone dangerous
-4. The One Who Got Away – A target/spy you let live—now they’re back
+4. The One Who Got Away – A target/spy you let live, now they’re back
 5. Mutual Blackmail – Each knows a secret that could ruin the other
 6. Broken Truce – You once had peace, but someone broke it
 
@@ -157,14 +157,14 @@ Post Apocalypse, "Mad Max", "Apocalypse World" RPG, Fallout video game. "A Canti
 ### 1. Weapons of Legend
 1. A rusted plasma rifle with three remaining shots
 2. A serrated chainsaw sword fueled by bloodlust
-3. A sniper rifle with one bullet—engraved with a name
+3. A sniper rifle with one bullet, engraved with a name
 4. A tribal war club embedded with radioactive shards
 5. A pre-war grenade that may or may not detonate
 6. A scorpion-tailed whip made from a mutated creature’s spine
 
 ### 2. Tools & Tech
 1. A geiger-counter that also picks up ghostly whispers
-2. A broken fusion core that could power a town—or explode
+2. A broken fusion core that could power a town, or explode
 3. A holographic map projector missing its final coordinates
 4. A jury-rigged robot companion with erratic loyalty
 5. A bio-locked medical kit containing a single dose of immortality serum
@@ -176,7 +176,7 @@ Post Apocalypse, "Mad Max", "Apocalypse World" RPG, Fallout video game. "A Canti
 3. A vial of glowing blood said to grant visions of the future
 4. A mummified saint’s hand that points toward hidden riches
 5. A deck of tarot cards that predicts deaths with eerie accuracy
-6. A music box that plays a song no one remembers—yet everyone knows
+6. A music box that plays a song no one remembers, yet everyone knows
 
 ### 4. Treasures of the Old World
 1. A gold wedding ring fused to a skeletal finger
@@ -187,10 +187,10 @@ Post Apocalypse, "Mad Max", "Apocalypse World" RPG, Fallout video game. "A Canti
 6. A crate of unopened pre-war cigarettes – currency in some places
 
 ### 5. Cursed & Dangerous
-1. A radioactive idol that grants strength—but melts flesh
+1. A radioactive idol that grants strength, but melts flesh
 2. A glass syringe filled with a sentient black liquid
 3. A haunted gas mask that shows the wearer how they’ll die
-4. A rusted key that fits no lock—yet doors open for it
+4. A rusted key that fits no lock, yet doors open for it
 5. A severed cyborg head that whispers military codes
 6. A bound journal whose words rearrange themselves at night
 
@@ -224,7 +224,7 @@ Post Apocalypse, "Mad Max", "Apocalypse World" RPG, Fallout video game. "A Canti
 1. A concrete pillbox with a single rusted machine gun
 2. A prison turned warlord’s palace, bones on the fences
 3. A missile silo with a cult living in the launch tube
-4. A bank vault sealed for decades—until today
+4. A bank vault sealed for decades, until today
 5. A scrapyard fortress with walls made of crushed cars
 6. A lighthouse broadcasting eerie signals over the wastes
 
@@ -232,7 +232,7 @@ Post Apocalypse, "Mad Max", "Apocalypse World" RPG, Fallout video game. "A Canti
 1. A subway tunnel where something still moves in the dark
 2. A collapsed hospital, its basement full of sealed biohazards
 3. A radio tower broadcasting a dead man’s voice on loop
-4. A library where books are burned for warmth—or secrets
+4. A library where books are burned for warmth, or secrets
 5. A drive-in theater now a graveyard of rusted cars
 6. A bunker full of cryo-pods, one just opened…
 
@@ -497,7 +497,7 @@ Post Apocalypse, "Mad Max", "Apocalypse World" RPG, Fallout video game. "A Canti
 ### 6. Grand Wasteland Plots
 1. The Dying Titan – A warlord on life support seeks an heir, sparking a bloody succession crisis
 2. The Poisoned Oasis – A fresh water source is discovered… but it’s a trap by a bioweapon cult
-3. The God-Machine – An ancient AI rebuilding civilization—by exterminating unfit humans
+3. The God-Machine – An ancient AI rebuilding civilization, by exterminating unfit humans
 4. The Circus of Blood – A traveling gladiator cult demands tribute in fighters or slaves
 5. The Skyfire Event – A satellite is about to crashing, and factions race to control the impact site
 6. The Prophet’s Last Lie – A messiah’s deathbed confession could shatter the biggest faith
@@ -522,7 +522,7 @@ Post Apocalypse, "Mad Max", "Apocalypse World" RPG, Fallout video game. "A Canti
 
 ### 3. Creepy Little Details
 1. Radio Static Psalms – A broken broadcast that whispers names of the dead at 3 AM
-2. Graffiti of the Vanished – THEY TOOK SARAH scrawled everywhere—no one remembers Sarah
+2. Graffiti of the Vanished – THEY TOOK SARAH scrawled everywhere, no one remembers Sarah
 3. The Coughing Well – A poisoned water source that emits wet, breathy echoes
 4. Roadside Shrines – Piles of dolls with their eyes burned out, marking massacre sites
 5. The Silent Crowd – A cluster of mannequins arranged like they’re watching you
@@ -568,34 +568,34 @@ Post Apocalypse, "Mad Max", "Apocalypse World" RPG, Fallout video game. "A Canti
 3. The Engine Revolt – Sentient vehicles turned on their masters; now they rule as mechanized warlords
 4. The Corpse Harvest – A necro-fuel refinery needs bones, sparking mass grave raids
 5. The Glass Desert Campaign – Raiders on sand-gliders battle dune-tank convoys over a shattered solar array
-6. The Mutant Purge – Pure-strain humans hunt the altered—but the mutants are winning
+6. The Mutant Purge – Pure-strain humans hunt the altered, but the mutants are winning
 
 ### 3. Disasters & Ruin
 1. The Blood Hail – A storm rained coagulated blood clots for three days. Now things grow in the puddles
 2. The Screaming Mine – A collapsed bunker emits endless wails. Some say it’s a trapped AI
 3. The Great Asphalt Flood – A dam of tar broke, drowning valleys in black sludge
 4. The Dying Sun – The sky dimmed 10% last year. No one knows why
-5. The Radioactive Jazz – A signal that turns living flesh into brittle crystal—but it’s catchy
+5. The Radioactive Jazz – A signal that turns living flesh into brittle crystal, but it’s catchy
 6. The Gravity Rift – A town now floats 50 feet in the air, held by unseen forces
 
 ### 4. Omens & Prophecies
 1. The Clockwork Saint – A brass automaton walks the wastes, preaching the exact date of the next apocalypse
 2. The Birth of the New Flesh – A cult’s bio-god is gestating under a ruined hospital
 3. The Returning Sky-Tyrant – A pre-war orbital weapon’s last transmission: Reinitializing
-4. The Prophet’s Last Math – A madman’s equations predict an unavoidable extinction event—in 7 days
+4. The Prophet’s Last Math – A madman’s equations predict an unavoidable extinction event, in 7 days
 5. The Labyrinth Manifests – A shifting maze of rubble appears overnight, with something at its center
 6. The Children of Static – Kids born after the collapse speak in radio noise. They’re starting to obey it
 
 ### 5. Power Struggles
 1. The Last Election – A city-state’s voting machines tally ballots for a dead president. The loser declared war
-2. The Water Baron’s Coup – A desalination-plant tyrant was overthrown—now the pipes run with blood
+2. The Water Baron’s Coup – A desalination-plant tyrant was overthrown, now the pipes run with blood
 3. The Cyber-Messiah’s Schism – Followers split over whether to upload their savior into a tank or a mainframe
 4. The Mutiny of the Ghost Fleet – A flotilla of nuclear submarines resurfaced… with no living crew
 5. The Data-Priest Betrayal – Archivists burned the last library after learning something about the old world
 6. The Cannibal King’s Dilemma – His people ate all the enemies; now they’re starving for new meat
 
 ### 6. The New World
-1. The First New Tree – A single oak grew in the deadlands. Pilgrims flock to it—some never leave
+1. The First New Tree – A single oak grew in the deadlands. Pilgrims flock to it, some never leave
 2. The Sky Whale Migration – Gigantic bio-zeppelins drift overhead, dropping strange spores
 3. The Silent Child – A girl who never ages is found unharmed in a rad-zone. She draws future-events
 4. The Concrete Bloom – Buildings start growing coral-like extensions overnight

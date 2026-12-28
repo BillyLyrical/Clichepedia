@@ -107,7 +107,7 @@ The Motheship RPG, and some 24xx, workingclass space horror
 ### 1. Survival
 1. Escape the Ship – It’s dying, and so are you
 2. Find the Cure – The infection is spreading
-3. Stockpile Resources – Food, ammo, oxygen—hoard it all
+3. Stockpile Resources – Food, ammo, oxygen, hoard it all
 4. Kill the Stowaway – It’s not human, and it’s hunting you
 5. Override the AI – Before it vents the crew
 6. Outlast the Others – Only one survivor gets picked up
@@ -515,7 +515,7 @@ The Motheship RPG, and some 24xx, workingclass space horror
 ### 2. Derelict Stations
 1. Terminus-7 – A supply hub where the AI still processes orders… for corpses
 2. The Silent Market – Trading post frozen in time, vendors standing motionless at their stalls
-3. The Bone Yard – Scrapyard where ships are dismantled by autonomous drones—including crew
+3. The Bone Yard – Scrapyard where ships are dismantled by autonomous drones, including crew
 4. The Red Shift – Research station where time moves differently on each deck
 5. The Hollow Pillar – A station built around something buried deep in its core
 6. The Last Broadcast – Comms hub endlessly repeating a final, panicked message
@@ -525,7 +525,7 @@ The Motheship RPG, and some 24xx, workingclass space horror
 2. The Iron Pact Foundry – Factory world where workers are legally classified as machinery
 3. The White Room – A penal colony where inmates float in sensory deprivation for years
 4. The Profit Margin – A gas giant where the atmosphere is mined for exotic fuels… and screams
-5. The Loyalty Testing Grounds – Employees are sent here to prove their devotion—few return
+5. The Loyalty Testing Grounds – Employees are sent here to prove their devotion, few return
 6. The Black Ice Vault – A frozen archive of corporate sins, sealed behind unbreakable code
 
 ### 4. Cosmic Horrors
@@ -538,7 +538,7 @@ The Motheship RPG, and some 24xx, workingclass space horror
 
 ### 5. Worker Revolts
 1. The Red Bastion – A rebel stronghold bombed into glass, ghosts still manning the barricades
-2. The Strike’s End – A mining asteroid where the company massacred union leaders—their last stand is on loop in security feeds
+2. The Strike’s End – A mining asteroid where the company massacred union leaders, their last stand is on loop in security feeds
 3. The Free Orbit Commune – A drifting fleet of liberated ships, now picked clean by scavengers
 4. The Broken Contract – A planet where labor laws were erased mid-revolution, leaving the rebels trapped in legal limbo
 5. The Ghost Shift – A factory moon where the night shift is still working, despite being dead
@@ -600,7 +600,7 @@ The Motheship RPG, and some 24xx, workingclass space horror
 3. Pressure Blisters – Swelling inward on airlock doors
 4. Navigation Ghosts – Phantom stars that only appear on your scopes
 5. EVA Suit Stains – Like something pressed against the faceplate from outside
-6. The Quiet – Not just silence—anti-sound that swallows screams
+6. The Quiet – Not just silence, anti-sound that swallows screams
 
 ===== Plot =====
 
@@ -642,7 +642,7 @@ The Motheship RPG, and some 24xx, workingclass space horror
 3. [CREW MEMBER] stays behind to hold off [THREAT], [HEROIC DEATH]
 4. [TRAPDOOR/VAULT] leads to [ESCAPE ROUTE], but [ONE LAST DANGER]
 5. [CREW] must [OUTRUN/OUTSMART] [THREAT] before [TIMER RUNS OUT]
-6. [FINAL OBSTACLE] blocks escape—[SOLUTION] requires [SACRIFICE/TRICKERY]
+6. [FINAL OBSTACLE] blocks escape, [SOLUTION] requires [SACRIFICE/TRICKERY]
 
 ### 6. The Aftermath
 1. [SOLE SURVIVOR] drifts in [ESCAPE POD], [PTSD/INFECTION] setting in

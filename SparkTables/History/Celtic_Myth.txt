@@ -357,7 +357,7 @@ Ancient Celtic, Irish and British Myth and Folk-Lore, and Slaine comic, gurps ce
 ### 1. Blood & Betrayal
 1. The Oath Turns Back – A sworn bond now compels you to betray your kin
 2. A Hidden Parentage – Your enemy is your father/mother/sibling
-3. The Blood Debt is Called – A life you owe must be paid now—in yours or another’s
+3. The Blood Debt is Called – A life you owe must be paid now, in yours or another’s
 4. The Feast of Knives – A peaceful gathering becomes a massacre
 5. The False Champion – The hero you worship is a liar; the villain was right
 6. The Geis Triggered – You unknowingly violated a taboo, and the curse awakens
@@ -373,9 +373,9 @@ Ancient Celtic, Irish and British Myth and Folk-Lore, and Slaine comic, gurps ce
 ### 3. Power Shifts & Upheaval
 1. The King is a Puppet – The ruler is controlled by a druid, demon, or child
 2. The Sacred Object is a Fake – The relic you fought for is a decoy; the real one is lost/gone/cursed
-3. The Land Rejects Its Leader – Crops wither, rivers sour—the earth itself denies the king’s right
+3. The Land Rejects Its Leader – Crops wither, rivers sour, the earth itself denies the king’s right
 4. The Usurper’s Claim is Just – The tyrant you oppose has a legitimate right to rule
-5. The Warrior’s Frenzy Spreads – The warp-spasm isn’t confined to one person—it’s contagious
+5. The Warrior’s Frenzy Spreads – The warp-spasm isn’t confined to one person, it’s contagious
 6. The Druids Are Divided – The wise ones no longer agree, and their schism breeds chaos
 
 ### 4. Personal Doom & Revelation
@@ -388,7 +388,7 @@ Ancient Celtic, Irish and British Myth and Folk-Lore, and Slaine comic, gurps ce
 
 ### 5. War & Chaos
 1. The Cattle Raid Was a Ruse – The stolen herd was a distraction; the real target was you
-2. The Battle is a Ritual – The fighting isn’t about land or honor—it’s feeding something ancient
+2. The Battle is a Ritual – The fighting isn’t about land or honor, it’s feeding something ancient
 3. The Mercenaries Switch Sides – Gold was never their true payment
 4. The Wicker Man Burns Too Soon – The sacrificial effigy ignites early, and the omen is dire
 5. The Invaders Are Refugees – The enemy army is fleeing something worse
@@ -396,7 +396,7 @@ Ancient Celtic, Irish and British Myth and Folk-Lore, and Slaine comic, gurps ce
 
 ### 6. Cosmic & Mythic Twists
 1. The Gods Are Bored – The deities are toying with mortals for sport
-2. The Cycle Repeats – This all happened before, and will again—you’re the echo
+2. The Cycle Repeats – This all happened before, and will again, you’re the echo
 3. The Hero is the Villain – The legend you emulate was a monster in truth
 4. The Otherworld is Dying – The Sidhe realms are crumbling, and their doom spills into yours
 5. The Sun Stalls – The day won’t end… or the night won’t lift
@@ -418,7 +418,7 @@ Ancient Celtic, Irish and British Myth and Folk-Lore, and Slaine comic, gurps ce
 3. The Wicker Chariot – A mobile pyre for suicidal warriors, burning as it charges
 4. The Screaming Axle – Its wheels shriek like tortured souls when rolling into battle
 5. The Phantom Charioteer – An empty chariot that rides itself, collecting the slain
-6. The Bard’s Carriage – A lavish wagon where songs sung within become reality—for good or ill
+6. The Bard’s Carriage – A lavish wagon where songs sung within become reality, for good or ill
 
 ### 3. Legendary Steeds
 1. The Enbarr of the Waves – Manannán’s horse that runs across sea and land alike
@@ -426,7 +426,7 @@ Ancient Celtic, Irish and British Myth and Folk-Lore, and Slaine comic, gurps ce
 3. The Night-Mane Stallion – Its coat is the sky at midnight, its hooves strike sparks like stars
 4. The Skinless Horse – A flayed, undead steed that rides through nightmares
 5. The Bog-Haunt – A peat-stained pony that drowns those who dismount
-6. The Stag of Seven Tines – A giant, antlered mount sacred to druids—only the worthy may ride
+6. The Stag of Seven Tines – A giant, antlered mount sacred to druids, only the worthy may ride
 
 ### 4. Monstrous Mounts
 1. The Dire Cú Sidhe – A war-hound the size of a bear, loyal only to those who feed it flesh
@@ -549,7 +549,7 @@ Ancient Celtic, Irish and British Myth and Folk-Lore, and Slaine comic, gurps ce
 2. Bird Tongue – Understand the speech of crows, but they lie often
 3. Dream of the Red Hand – A vision shows your death – but not how to avoid it
 4. Stone Weeping – A menhir sheds tears before disaster
-5. Threefold Vision – See the past, present, and future of a place—but scrambled
+5. Threefold Vision – See the past, present, and future of a place, but scrambled
 6. The Omen Beast – A white stag appears, leading you to glory or doom
 
 ===== Vibes =====

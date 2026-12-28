@@ -1,5 +1,9 @@
 ====== Strategies ======
 
+Schemes and ruses for intrigue, battle and the long game.
+
+===== TABLE =====
+
 ### 1. Bureaucratic Warfare
 1. Lost Imperial Decrees - Misdirect enemies with fake documents stamped with real seals
 2. Paperwork Avalanche - Bury rivals under endless petitions and audits

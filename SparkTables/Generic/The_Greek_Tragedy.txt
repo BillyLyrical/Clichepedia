@@ -1,5 +1,9 @@
 ====== The Greek Tragedy ======
 
+The structure of Athenian tragedy in six movements.
+
+===== TABLE =====
+
 ### 1. PROLOGOS
 1. [CHORUS] reveals the [CURSED LEGACY] of [PROTAGONIST]’s [FAMILY LINE]
 2. [ORACLE] warns [HERO] of [FUTURE DOOM] tied to [IRREVERSIBLE CHOICE]

@@ -68,7 +68,7 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 3. The Informant – They feed you tips, but their loyalty is for sale
 4. The Ex-Mentor – They taught you everything… before they turned bad
 5. The Ambitious Rookie – They idolize you, but you’re no hero
-6. The Washed-Up Hero – They had your job once—now they’re a warning
+6. The Washed-Up Hero – They had your job once, now they’re a warning
 
 ### 3. Love & Obsession
 1. The Ex-Lover – They know too much and hate you for it
@@ -81,7 +81,7 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 ### 4. Shared Trauma
 1. The Fellow Survivor – Only they understand what you went through
 2. The Victim You Failed – They blame you for their suffering
-3. The Avenger – You both want the same killer—but differently
+3. The Avenger – You both want the same killer, but differently
 4. The Witness – They saw the truth, and now they’re marked
 5. The Guilty Party – You hurt them, and they won’t forget
 6. The Replacement – They took the place of someone you lost
@@ -98,7 +98,7 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 1. The True Believer – They fight for justice, no matter the cost
 2. The Sellout – They took the money; you didn’t
 3. The Fanatic – Their methods are too extreme, even for you
-4. The Defector – They switched sides—but can they be trusted?
+4. The Defector – They switched sides, but can they be trusted?
 5. The Martyr – They died for the cause, and you carry their legacy
 6. The False Prophet – They preach justice but serve themselves
 
@@ -109,7 +109,7 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 2. The System Failed – The law won’t act, so you will
 3. A Debt of Blood – You owe the dead vengeance
 4. Clean Up the City – No matter how dirty your hands get
-5. Destroy the Corrupt – Not arrest, not expose—erase
+5. Destroy the Corrupt – Not arrest, not expose, erase
 6. Make Them Afraid – Fear is the only language they understand
 
 ### 2. Power & Control
@@ -258,13 +258,13 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 1. The Dirty Detective – Plants evidence, takes bribes, and knows your face
 2. SWAT Team Leader (Off-the-Books) – Runs unofficial raids for the highest bidder
 3. The Vice Cop Who Enjoys It – Busts heads first, asks questions never
-4. The Rookie with a Hero Complex – Eager to prove themselves—by any means
+4. The Rookie with a Hero Complex – Eager to prove themselves, by any means
 5. The Internal Affairs Snitch – Digging into your past, not the corrupt cops
 6. The Retired Cop Turned Vigilante – They think you’re the problem
 
 ### 2. Organized Crime
 1. The Enforcer with a Baseball Bat – Leaves kneecaps shattered, not witnesses
-2. The Smuggler Who Knows Every Port – Moves anything, anywhere—for a price
+2. The Smuggler Who Knows Every Port – Moves anything, anywhere, for a price
 3. The Arsonist-for-Hire – Specializes in accidents
 4. The Cartel’s Sicario – Cold, professional, and utterly without remorse
 5. The Gang Lieutenant (Climbing the Ladder) – Will betray their boss to take over
@@ -272,7 +272,7 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 
 ### 3. Street-Level Threats
 1. The Junkie with Nothing to Lose – Armed, desperate, and twitchy
-2. The Carjacker (Ex-Military) – Knows how to disable a vehicle—and its driver
+2. The Carjacker (Ex-Military) – Knows how to disable a vehicle, and its driver
 3. The Underground Fight Champion – Fights dirty and never loses
 4. The Biker Gang Sergeant-at-Arms – Loyal to the patch, not the law
 5. The Graffiti Artist Who Sees Everything – Tags hide surveillance notes
@@ -283,11 +283,11 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 2. The Industrial Saboteur – Breaks more than just machines
 3. The Executive’s Personal Bodyguard – Silent, observant, and very loyal
 4. The Blackmailing HR Rep – Ruins lives with paperwork, not violence
-5. The Clean-Up Crew – Disposes of bodies—and loose ends
+5. The Clean-Up Crew – Disposes of bodies, and loose ends
 6. The Lobbyist with Thugs on Payroll – Politics by other means
 
 ### 5. Freelance Trouble
-1. The Bounty Hunter (Skips Due Process) – Brings targets in—or just their heads
+1. The Bounty Hunter (Skips Due Process) – Brings targets in, or just their heads
 2. The Forger with a Grudge – Made your fake ID… now they’re selling you out
 3. The Hitman Who Leaves a Signature – Each kill has a message
 4. The Survivalist Prepper – Stockpiled guns, ammo, and paranoia
@@ -360,7 +360,7 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 3. Your Mentor Ordered the Hit – They wanted you out of the way
 4. The Victim Wasn’t Innocent – They deserved it… but who decided that?
 5. Your Ally’s a Mole – They’ve been reporting everything to your foes
-6. The Client Set You Up – This was never about justice—just revenge
+6. The Client Set You Up – This was never about justice, just revenge
 
 ### 2. Hidden Identities
 1. The Vigilante Is Your Sibling – They’ve been fighting beside you in secret
@@ -447,7 +447,7 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 ### 6. High-Status Symbols
 1. The Mayor’s Limo (Bugged by Spies) – Every conversation is recorded
 2. The Crime Lord’s Vintage Rolls-Royce – Classic, untouchable, and armored
-3. The CEO’s Helicopter (No Flight Plan Filed) – Skips traffic—and oversight
+3. The CEO’s Helicopter (No Flight Plan Filed) – Skips traffic, and oversight
 4. The Diplomatic Vehicle (Immunity Plates) – Used for smuggling, not diplomacy
 5. The Celebrity Tour Bus (With a Panic Room) – Fame attracts enemies
 6. The Private Subway Car – For those who own the transit system
@@ -464,7 +464,7 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 
 ### 2. Street Philosophies
 1. The Razor’s Edge Code – Hurt only those who choose the life; civilians are off-limits
-2. No Kings, No Chains – Outlaw bikers who reject all authority—even gang hierarchies
+2. No Kings, No Chains – Outlaw bikers who reject all authority, even gang hierarchies
 3. The Broken Window Theory – Let the city rot until the system collapses
 4. Eyes Open, Mouth Shut – The homeless network’s rule: see everything, say nothing
 5. The Debt Economy – Everything is a favor owed, from bullets to bandaids
@@ -474,12 +474,12 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 1. The Ghost Project – Hackers erasing digital footprints for fugitives
 2. The Asylum Collective – Mad artists exposing corruption through grotesque displays
 3. The Silent Strike – Labor unions that sabotage instead of protest
-4. The Blackout Brigade – Cutting power to hide crimes—or reveal truths
+4. The Blackout Brigade – Cutting power to hide crimes, or reveal truths
 5. The Mirror Men – Vigilantes who impersonate corrupt officials to ruin them
 6. The Last Responders – EMTs who save criminals… for a price
 
 ### 4. Fashion as Rebellion
-1. Ruin-Chic – Ripped suits, bloodstained silk—wealth pretending to be desperate
+1. Ruin-Chic – Ripped suits, bloodstained silk, wealth pretending to be desperate
 2. Gas Mask Couture – Post-industrial hazmat gear as streetwear
 3. Graffiti Camo – Clothing that blends into tagged walls
 4. The Chains of Office – Corrupt elites wearing literal gold shackles
@@ -565,7 +565,7 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 ### 2. Crime Waves & Scandals
 1. The Mass Prison Break – Every cell in Ironhold Penitentiary opens at once
 2. The Blue Betrayal – A leaked list exposes 50+ dirty cops
-3. The Casino Heist Massacre – Robbers escape, leaving 30 dead—mostly civilians
+3. The Casino Heist Massacre – Robbers escape, leaving 30 dead, mostly civilians
 4. The Serial Killer Copycats – Three unrelated killers start mimicking old murders
 5. The Drug Lab Explosion – A meth factory detonates, raining toxic cash
 6. The Gangland Truce Collapse – All-out war erupts after a decade of peace
@@ -584,7 +584,7 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 3. The Biker Blockade – Clubs barricade highways, demanding immunity
 4. The Vigilante Purge – Masked hunters start killing each other
 5. The Church Siege – A cult takes hostages during Sunday service
-6. The Neighborhood War – Two blocks declare independence—and start fighting
+6. The Neighborhood War – Two blocks declare independence, and start fighting
 
 ### 5. Mysteries & Anomalies
 1. The Vanished Precinct – An entire police station disappears overnight
@@ -598,7 +598,7 @@ Low-Level 4 Colour Comics Batman/Watchmen Super Hero style crime fighting RPG. T
 1. The Bank Run Panic – Citizens storm vaults after currency devalues overnight
 2. The Pension Fund Theft – Retirees’ savings vanish; CEO flees the country
 3. The Black Market Boom – Groceries cost 10x more than illegal guns
-4. The Factory Mass Layoff – 5,000 jobs lost—and the suicides begin
+4. The Factory Mass Layoff – 5,000 jobs lost, and the suicides begin
 5. The Gas Crisis – Stations run dry; armored convoys control reserves
 6. The Cryptocurrency Crash – A digital fortune disappears… along with its investors
 

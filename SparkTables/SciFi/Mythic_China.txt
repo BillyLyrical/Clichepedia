@@ -137,12 +137,12 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick
 3. Steal the Thunder Immortal’s Manual – Plunder the lost texts of storm-bending
 4. Map the Silk-Robed Lich’s Crypt – Loot the tomb of a thousand forbidden schematics
 5. Solve the Titan-War-Golem’s Riddle – Reactivate the ancient engine of apocalypse
-6. Discover the Starchild’s Origin – Were they born of the stars—or engineered?
+6. Discover the Starchild’s Origin – Were they born of the stars, or engineered?
 
 ### 5. Survival & Freedom
 1. Escape the AI Heaven-Usurper’s Purge – Flee the machine-god’s extermination fleet
 2. Outlive the Dying Sun – Find a new home before your star collapses
-3. Break the Blood-Merchant’s Contract – Erase the bounty on your head—or die trying
+3. Break the Blood-Merchant’s Contract – Erase the bounty on your head, or die trying
 4. Free the Cyber-Yakuza’s Hostage – Rescue your sworn sibling from plasma katana execution
 5. Survive the Void Kraken’s Hunt – Evade the bio-mechanical horror that craves your mind
 6. Liberate the Slave-Moons – Lead a revolt against the orbital labor camps
@@ -153,7 +153,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick
 3. Paint the History of the Universe – Capture eternity on a single holographic scroll
 4. Build a Monument to the Fallen – Construct a floating mausoleum for dead heroes
 5. Write the Last Epic of Earth – Chronicle the homeworld’s final days before oblivion
-6. Design a Paradise World – Engineer a utopian planet—then decide who deserves it
+6. Design a Paradise World – Engineer a utopian planet, then decide who deserves it
 
 ===== Things =====
 
@@ -377,7 +377,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick
 1. The Celestial Bureaucracy Collapses – Heaven’s paperwork stops, and reality glitches
 2. The Titan-War-Golem Wakes Up – And it’s angry
 3. The Black-Hole Tyrant’s Hunger Grows – A nearby star vanishes without a trace
-4. The Ghost Fleet Returns – Not as allies—as vengeful spirits
+4. The Ghost Fleet Returns – Not as allies, as vengeful spirits
 5. The Quantum Exorcist’s Lantern Breaks – Unleashing every trapped AI at once
 6. The Stellar Dao River Floods – Rewriting physics in its wake
 
@@ -627,7 +627,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick
 1. [WARLORD’S ADVISOR] is revealed as [SHAPESHIFTING FOX SPIRIT]
 2. [ANCESTRAL AI] awakens, declaring [FAMILY HEIR] is [ILLEGITIMATE CLONE]
 3. [DIPLOMATIC MARRIAGE] sabotaged when [BRIDE] swaps places with [BATTLE-DROID]
-4. [HOLY MISSION] is a scam—[SACRED RELIC] is just [OLD POWER CELL]
+4. [HOLY MISSION] is a scam, [SACRED RELIC] is just [OLD POWER CELL]
 5. [GHOST FLEET] haunting [TRADE LANES] turns out to be [SMUGGLERS IN HOLO-CLOAKS]
 6. [IMMORTAL’S ELIXIR] is actually [SPACE MOLD], but [EVERYONE PRETENDS IT WORKS]
 
@@ -641,7 +641,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick
 
 ### 5. The Heavenly Betrayal
 1. [JADE EMPEROR’S HERALD] declares [FAVORED CHAMPION] must [SACRIFICE SELF]
-2. [STAR-GOD] demands [TRIBUTE]—[FIRSTBORN OF EVERY NOBLE HOUSE]
+2. [STAR-GOD] demands [TRIBUTE], [FIRSTBORN OF EVERY NOBLE HOUSE]
 3. [DISCIPLE] realizes [MASTER] orchestrated [WAR] to [REACH ENLIGHTENMENT]
 4. [WEDDING ALLIANCE] ends when [GROOM] is revealed as [REINCARNATED NEMESIS]
 5. [CURSED SWORD] compels [HERO] to slay [BEST FRIEND] for [GREATER GOOD]

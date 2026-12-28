@@ -307,7 +307,7 @@ Weird War One
 ### 1. The Great Powers
 1. The Iron Entente – A Franco-British alliance using clockwork soldiers and steam diplomacy
 2. The Black Reich – Germany’s occult corps, led by a cabal of blood-mage officers
-3. The Hollow Tsardom – Russia’s aristocracy is already dead—they just haven’t stopped ruling
+3. The Hollow Tsardom – Russia’s aristocracy is already dead, they just haven’t stopped ruling
 4. The Sunless Empire – Austria-Hungary’s war effort is fueled by vampiric nobility
 5. The Bleeding Sultanate – The Ottomans wield cursed relics and corpse-fueled artillery
 6. The Electric Republic – America’s volunteers are test subjects for Tesla’s living weapons
@@ -334,7 +334,7 @@ Weird War One
 3. The Phosphor Raiders – Specialists in incendiary terror attacks
 4. The Clockwork Legion – Cyborg veterans sold to the highest bidder
 5. The Bloody Orchestra – A battalion that fights in perfect, murderous sync
-6. The Pale Hussars – Cavalry that rides albino horses—some say they’re ghosts
+6. The Pale Hussars – Cavalry that rides albino horses, some say they’re ghosts
 
 ### 5. The Supernatural Front
 1. The Trench Wraiths – A battalion that died in 1914 but still holds the line
@@ -382,7 +382,7 @@ Weird War One
 1. You’re the Experiment – The squad is a test group for occult/psych warfare
 2. Your Memories Are Implants – None of you are who you think you are
 3. The Recruits Are Replacements – New soldiers are clones, revenants, or husks
-4. You’re the Enemy Uniform – Friendly fire incidents weren’t accidents—you’ve been wearing the wrong colors
+4. You’re the Enemy Uniform – Friendly fire incidents weren’t accidents, you’ve been wearing the wrong colors
 5. The Translator is Lying – The enemy’s surrender demands were actually warnings
 6. Your Names Are Curses – Learning a soldier’s true name lets the enemy control them
 
@@ -396,7 +396,7 @@ Weird War One
 
 ### 6. The Final Horror
 1. Victory is Worse – Winning triggers the apocalypse
-2. The General is a Puppet – Literally—strings and all
+2. The General is a Puppet – Literally, strings and all
 3. The War is a Distraction – The real threat is emerging elsewhere
 4. You Were Meant to Lose – Your sacrifice fuels the enemy’s true weapon
 5. There is No Front Line – The entire world is trenches now
@@ -459,7 +459,7 @@ Weird War One
 2. The Ash Collectives – Anarchists who worship the cleansing power of total destruction
 3. The Bone Socialists – Advocate redistributing the dead as public resources – fertilizer, fuel, fortifications
 4. The Silent Monarchy – A royal family that communicates only through shared nightmares
-5. The Machine Electorate – Voting is conducted by bullet count—whoever you shoot is your ballot
+5. The Machine Electorate – Voting is conducted by bullet count, whoever you shoot is your ballot
 6. The Gas-Lit Enlightenment – Philosopher-generals who wage war via hallucinogenic diplomacy
 
 ### 2. Philosophies of War & Survival
@@ -488,11 +488,11 @@ Weird War One
 
 ### 5. Secret Plots & Schemes
 1. The Cemetery Census – A clandestine effort to count and catalog the dead… before they rise
-2. The Silent Mutiny – An entire battalion has stopped obeying orders—but won’t explain why
+2. The Silent Mutiny – An entire battalion has stopped obeying orders, but won’t explain why
 3. The Bone Exchange – A black market trading skeletal remains for ammunition
 4. The Moonlight Requisition – Midnight raids to steal enemy uniforms… off living soldiers
 5. The Voice Theft Initiative – Recording dying soldiers’ last words to recreate their voices
-6. The Grand Surrender – A plot to lose the war on purpose—to something worse than the enemy
+6. The Grand Surrender – A plot to lose the war on purpose, to something worse than the enemy
 
 ### 6. Social Phenomena & Mass Delusions
 1. The Trench Language – A new dialect emerging where verbs are gunshots and nouns are screams
@@ -514,7 +514,7 @@ Weird War One
 
 ### 2. Sounds & Audio
 1. The Humming Wire – Barbed strands that vibrate with distant battle noises
-2. Phantom Gramophones – Music drifting from abandoned bunkers—no source found
+2. Phantom Gramophones – Music drifting from abandoned bunkers, no source found
 3. The Coughing Guns – Artillery that wheezes between shots like dying men
 4. Whispering Helmets – Empty headgear that murmurs its former wearer’s last words
 5. The Laughing Gas – Chlorine clouds that emit childlike giggles
@@ -526,7 +526,7 @@ Weird War One
 3. Copper Fog – The metallic tang of blood lingering after a charge
 4. Rotting Bandages – Medic kits reeking of gangrene and ammonia
 5. Ghostly Pipe Smoke – Tobacco scent with no visible source
-6. The Scentless Dead – Fallen soldiers who emit no odor—unnaturally
+6. The Scentless Dead – Fallen soldiers who emit no odor, unnaturally
 
 ### 4. Visual Details
 1. Fingerprint Bullets – Cartridges etched with the names of their makers
@@ -556,9 +556,9 @@ Weird War One
 
 ### 1. Catastrophic Battles
 1. The Siege of Bleeding Verdun – The trenches now weep blood, and the fortifications whisper
-2. The Somme Silence – After a massive artillery barrage, the battlefield fell eerily quiet—no birds, no wind, just the distant sound of ticking
+2. The Somme Silence – After a massive artillery barrage, the battlefield fell eerily quiet, no birds, no wind, just the distant sound of ticking
 3. The Charge of the Hollow Men – An entire battalion of faceless soldiers marched into No Man’s Land and vanished
-4. The Gas That Didn’t Kill – A new chemical weapon leaves victims alive but changed—their skin translucent, their voices harmonizing in an unknown tongue
+4. The Gas That Didn’t Kill – A new chemical weapon leaves victims alive but changed, their skin translucent, their voices harmonizing in an unknown tongue
 5. The Night the Guns Spoke – Artillery fired on its own, shelling both sides indiscriminately
 6. The Battle of the Frozen Scream – A sudden blizzard froze soldiers mid-action, their faces locked in silent howls
 
@@ -568,11 +568,11 @@ Weird War One
 3. The Wire Storm – Barbed wire unspooled itself into the sky, raining down like jagged hail
 4. The Blood Flood – A sudden deluge of crimson liquid filled the trenches, drowning men where they stood
 5. The Great Retreat of the Dead – Corpses from mass graves stood up and walked backward toward their homelands
-6. The Screaming Sky – A noise like a million dying men echoes from the clouds—some say it’s the voice of God
+6. The Screaming Sky – A noise like a million dying men echoes from the clouds, some say it’s the voice of God
 
 ### 3. Political Upheavals
 1. The Silent Coup – High command was found hanged in their bunkers, all at the same moment, with no signs of struggle
-2. The Paper Mutiny – An entire division laid down their arms and began writing letters—to people who died years ago
+2. The Paper Mutiny – An entire division laid down their arms and began writing letters, to people who died years ago
 3. The False Armistice – A ceasefire was declared, but no one told the dead
 4. The Black Parliament – A shadowy council of officers, all wearing gas masks, now dictates strategy from an unknown location
 5. The Soldier’s Currency – Troops have started trading in teeth, bullets, and memories instead of money
@@ -583,23 +583,23 @@ Weird War One
 2. The Clockwork Resurrection – Fallen soldiers are being repaired with gears and steam, then sent back to the front
 3. The Bone Radio – A wireless set that only broadcasts the voices of the missing
 4. The Living Gas – A sentient chemical weapon that chooses its victims
-5. The Mirror Conscription – Recruits are pulled from reflective surfaces—but they don’t always match their originals
+5. The Mirror Conscription – Recruits are pulled from reflective surfaces, but they don’t always match their originals
 6. The Blood Engine – A tank prototype that runs on transfusions from its crew
 
 ### 5. Global Anomalies
 1. The Vanishing Front – A 20-mile stretch of trenches disappeared overnight, leaving only smooth earth
 2. The Iron Rain – Nails, shell fragments, and shrapnel fell from the sky for three days straight
-3. The Silent Sea – The ocean bordering the warzone has gone completely still—no waves, no wind, no sound
+3. The Silent Sea – The ocean bordering the warzone has gone completely still, no waves, no wind, no sound
 4. The Reversed Graves – Coffins are surfacing from the earth, lids sealed from the inside
 5. The Whispering Statues – Monuments in capital cities now murmur battle reports in real time
-6. The Clockwork Winter – The cold isn’t natural—gears and cogs frost over like living things
+6. The Clockwork Winter – The cold isn’t natural, gears and cogs frost over like living things
 
 ### 6. The War’s Twisted Legacy
 1. The Eternal Front – The fighting hasn’t stopped, even though both sides ran out of living soldiers years ago
 2. The Children’s Crusade – A battalion of child soldiers, all born the day the war began, now march toward the front
 3. The Last Broadcast – A radio station plays nothing but the same final message from a doomed unit, on an endless loop
 4. The Museum of Living War – A traveling exhibit where battle reenactors are the original soldiers, preserved in glass cases
-5. The New Plague – A disease that doesn’t kill—it just makes victims recite war poetry in unison
+5. The New Plague – A disease that doesn’t kill, it just makes victims recite war poetry in unison
 6. The Final Order – A single command, issued to all sides simultaneously: Dig Deeper
 
 ===== Plot =====
@@ -621,7 +621,7 @@ Weird War One
 6. [MESSENGER DOG] returns with [HUMAN TONGUE] in its jaws, leading to [CURSED DUGOUT]
 
 ### 3. THE FRONT BREAKS
-1. [GAS ATTACK] releases [GREEN MIST] that doesn’t kill—it [TWISTS FLESH INTO NEW SHAPES]
+1. [GAS ATTACK] releases [GREEN MIST] that doesn’t kill, it [TWISTS FLESH INTO NEW SHAPES]
 2. [MACHINE GUNNER] realizes their [GUN] is firing [BLOOD] instead of bullets, targeting [THEIR OWN SIDE]
 3. [STORM TROOPER] charges into [ENEMY TRENCH], only to find [CORPSES WEARING THEIR OWN FACES]
 4. [TANK CREW] drives over [UNEARTHLY CRATER], awakening [BURIED COLOSSUS]

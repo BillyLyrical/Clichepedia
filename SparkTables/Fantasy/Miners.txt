@@ -100,7 +100,7 @@ The Miners, Wild Catters, Dwarves etc that live and work underground
 3. The Third Shadow – A doppelganger follows you both underground
 4. Vein Whisperer – The mountain speaks through one of you… but which?
 5. Salt-Blood Pact – Mixed blood in a brine pool; now feel each other’s pain
-6. The Door – Found a gate neither of you can reopen—or forget
+6. The Door – Found a gate neither of you can reopen, or forget
 
 ===== Needs =====
 
@@ -295,7 +295,7 @@ The Miners, Wild Catters, Dwarves etc that live and work underground
 6. The Third Shadow – A creature that only appears when three light sources overlap
 
 ### 6. Swarms & Environmental Hazards
-1. Cave-Borer Wasps – Insects that drill into rock—and skulls—to nest
+1. Cave-Borer Wasps – Insects that drill into rock, and skulls, to nest
 2. The Black Soot – A crawling, ashen mold that suffocates the unwary
 3. Rust Mites – Tiny parasites that reduce gear to dust in minutes
 4. Falling Teeth – Stalactites that detach like calcite fangs
@@ -568,7 +568,7 @@ The Miners, Wild Catters, Dwarves etc that live and work underground
 3. Hollowbone – Lightweight mineralized remains of deep creatures, carved into tools
 4. Gutter Brass – Salvaged from ancient machinery, always slightly greasy
 5. Embercloth – Woven from heat-resistant fibers, glowing faintly when near magma
-6. Whisperstone – Porous rock that muffles sound—used in prisons and secret meeting rooms
+6. Whisperstone – Porous rock that muffles sound, used in prisons and secret meeting rooms
 
 ### 3. Sounds & Smells of the Underground
 1. The Distant Drip – Water hitting stone, always just out of rhythm
@@ -606,48 +606,48 @@ The Miners, Wild Catters, Dwarves etc that live and work underground
 
 ### 1. The Descent
 1. [CREW] signs on with a [COMPANY/CLAN] to mine the legendary [VEIN/DEPOSIT]
-2. [OLD PROSPECTOR] warns of “[THE LAST TEAM] that went down—never came back.”
+2. [OLD PROSPECTOR] warns of “[THE LAST TEAM] that went down, never came back.”
 3. [TUNNEL] collapses, forcing the crew to take the [UNCHARTED SHAFT]
-4. [GEAR MALFUNCTIONS]—[LIGHTS/LIFTLINES] fail, leaving them in near-darkness
+4. [GEAR MALFUNCTIONS], [LIGHTS/LIFTLINES] fail, leaving them in near-darkness
 5. [STRANGE MARKINGS] are found carved into the walls, older than [KNOWN CIVILIZATION]
-6. [FIRST CASUALTY]—someone falls into a [HIDDEN CREVASSE], their screams fading into silence
+6. [FIRST CASUALTY], someone falls into a [HIDDEN CREVASSE], their screams fading into silence
 
 ### 2. The Dark Reveals Its Secrets
-1. [CREW] discovers an [ABANDONED SETTLEMENT] deep underground—recently abandoned
+1. [CREW] discovers an [ABANDONED SETTLEMENT] deep underground, recently abandoned
 2. [TOOL/RELIC] is found, still warm, as if just dropped by [INVISIBLE HANDS]
 3. [SOMETHING WHISPERS] in the tunnels, mimicking [LOVED ONES’ VOICES]
-4. [MINER] goes missing—their [LANTERN] is found still lit, but no sign of them
+4. [MINER] goes missing, their [LANTERN] is found still lit, but no sign of them
 5. [NATURAL CAVE] opens into a [VAST CHAMBER], filled with [GLOWING CRYSTALS/BONES]
-6. [CREW] realizes they’re not alone—something is [FOLLOWING/DIGGING TOWARD THEM]
+6. [CREW] realizes they’re not alone, something is [FOLLOWING/DIGGING TOWARD THEM]
 
 ### 3. The Madness Sets In
 1. [FOOD/WATER] starts tasting like [ASH/BLOOD], but no one else admits it
 2. [CREWMATE] insists they’ve been down here [LONGER THAN POSSIBLE]
 3. [SHADOWS] move on their own, forming shapes of [FACELESS FIGURES]
-4. [TUNNELS SHIFT] overnight—the map no longer matches the [ACTUAL PATH]
+4. [TUNNELS SHIFT] overnight, the map no longer matches the [ACTUAL PATH]
 5. [FIGHT BREAKS OUT] over [LAST LIGHT/RATIONS], leaving [BLOODSTAINS] on the walls
 6. [ONE CREWMATE] starts digging at the walls, muttering “[ALMOST FREE].”
 
 ### 4. The Heart of the Depths
 1. [CREW] stumbles into a [LOST CITY/VAULT], built by [FORGOTTEN RACE]
-2. [PRIZE] is found—[GOLD/ORE/ARTIFACT]—but touching it causes [HORRIFIC VISION]
+2. [PRIZE] is found, [GOLD/ORE/ARTIFACT], but touching it causes [HORRIFIC VISION]
 3. [ANCIENT MACHINERY] hums to life, revealing a [DOOR/VEIN] that shouldn’t exist
-4. [SACRIFICE] is demanded—the walls [BLEED/WRITHE] until one of them [OFFERS THEMSELVES]
-5. [CREWMATE] is changed—their eyes now [GLOWING/BLACK], their voice [ECHOING]
-6. [THE DIGGER] is revealed—a [BEING/ENTITY] that has been [MINING FLESH INSTEAD OF STONE]
+4. [SACRIFICE] is demanded, the walls [BLEED/WRITHE] until one of them [OFFERS THEMSELVES]
+5. [CREWMATE] is changed, their eyes now [GLOWING/BLACK], their voice [ECHOING]
+6. [THE DIGGER] is revealed, a [BEING/ENTITY] that has been [MINING FLESH INSTEAD OF STONE]
 
 ### 5. The Desperate Climb
-1. [TUNNELS COLLAPSE] behind them—the only way is [DEEPER/UP]
+1. [TUNNELS COLLAPSE] behind them, the only way is [DEEPER/UP]
 2. [LAST CHARGES] are set to blast open an [EXIT], but the [FUSE IS DAMAGED]
-3. [SURVIVORS] are separated—some [FALL/LAG BEHIND], screaming for help
+3. [SURVIVORS] are separated, some [FALL/LAG BEHIND], screaming for help
 4. [CREATURE] pursues, its [DRILL-LIMBS/ROCK-TEETH] scraping against stone
-5. [FINAL STAND]—one stays behind to [HOLD THE DOOR/BUY TIME], knowing they won’t make it
-6. [SUNLIGHT]—the remaining few burst into the open air, but [SOMETHING FOLLOWED THEM OUT]
+5. [FINAL STAND], one stays behind to [HOLD THE DOOR/BUY TIME], knowing they won’t make it
+6. [SUNLIGHT], the remaining few burst into the open air, but [SOMETHING FOLLOWED THEM OUT]
 
 ### 6. The Aftermath
-1. [SURVIVORS] are [QUESTIONED/DISBELIEVED]—no proof of what happened below
+1. [SURVIVORS] are [QUESTIONED/DISBELIEVED], no proof of what happened below
 2. [COMPANY] seals the [SHAFT/MINE], calling it a “[TRAGIC ACCIDENT].”
 3. [ONE SURVIVOR] returns at night, drawn back to the [ENTRANCE], hearing [WHISPERS]
-4. [NEW CREW] is hired within weeks—[FRESH BLOOD] needed for [NEW DIG].”
-5. [DRILLING RESUMES] elsewhere—reports of [STRANGE SOUNDS] in other mines
-6. [EPILOGUE]: A [CHILD] picks up a [ROCK]—it’s warm, and pulsing
+4. [NEW CREW] is hired within weeks, [FRESH BLOOD] needed for [NEW DIG].”
+5. [DRILLING RESUMES] elsewhere, reports of [STRANGE SOUNDS] in other mines
+6. [EPILOGUE]: A [CHILD] picks up a [ROCK], it’s warm, and pulsing

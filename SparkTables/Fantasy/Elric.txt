@@ -79,15 +79,15 @@ The Elric of Melniboné saga by Michael Moorcock
 6. The One Who Got Away (their absence is your torment)
 
 ### 4. Sorcerous Pacts
-1. Demon’s Bargain (your soul for power—terms unclear)
-2. Apprentice’s Oath (they hunger for your knowledge—and your doom)
+1. Demon’s Bargain (your soul for power, terms unclear)
+2. Apprentice’s Oath (they hunger for your knowledge, and your doom)
 3. Ancient Rival Mage (centuries of grudges, neither can die)
 4. Bound Elemental (serves you, but whispers rebellion)
 5. God’s Unwilling Champion (chosen against your will)
 6. The Forgotten Pact (a debt comes due at the worst time)
 
 ### 5. Servitude & Slavery
-1. Loyal Bodyguard (would die for you—but questions your worth)
+1. Loyal Bodyguard (would die for you, but questions your worth)
 2. Enslaved Beastman (hates you, obeys out of cursed magic)
 3. Spy in Your Court (plays loyal, sells secrets)
 4. The Debt-Bound Assassin (kills for you until their price is paid)
@@ -167,13 +167,13 @@ The Elric of Melniboné saga by Michael Moorcock
 2. Melnibonéan Dreamstone (gateway to lost realms)
 3. The Clockwork Heart (keeps a dead king alive)
 4. Brazier of Eternal Embers (scrys into other worlds)
-5. The Shattered Mask (wearing it reveals hidden truths—and madness)
+5. The Shattered Mask (wearing it reveals hidden truths, and madness)
 6. The Cipher of the Old Ones (deciphers cosmic secrets, if you survive)
 
 ### 3. Treasures & Decadent Luxuries
 1. The Ruby Throne’s Last Gem (holds the soul of an emperor)
 2. Golden Lotus of Xanyaw (blooms in blood)
-3. Ivory Dice of Fate (roll them to alter destiny—once)
+3. Ivory Dice of Fate (roll them to alter destiny, once)
 4. The Wine of the Damned (grants visions of the past, at a cost)
 5. The Black Pearl of Dhoz-Kam (whispers lies)
 6. The Mirror of a Thousand Sighs (shows what you’ve lost)
@@ -191,7 +191,7 @@ The Elric of Melniboné saga by Michael Moorcock
 2. The Last Egg of the Phoenix (hatches only in fire)
 3. The Eye of Arioch (sees through time, but is watching you)
 4. The Book of the Black Sun (forbidden apocalypse text)
-5. The Dagger of Balance (kills gods—but which side wields it?)
+5. The Dagger of Balance (kills gods, but which side wields it?)
 6. The Hollow Crown (worn by the ruler of a dead empire)
 
 ### 6. Haunting & Mysterious Props
@@ -558,7 +558,7 @@ The Elric of Melniboné saga by Michael Moorcock
 1. Black Jade (cold, veined with crimson, hums when touched)
 2. Witch-Iron (forged in dying stars, heavy with curses)
 3. Bone Porcelain (smooth, etched with screaming faces)
-4. Hollow Gold (glistens but weighs nothing—stolen from dead gods)
+4. Hollow Gold (glistens but weighs nothing, stolen from dead gods)
 5. Eldritch Silk (shimmers unnaturally, repels dust and time)
 6. Fossilized Tears (amber holding the sorrow of ancient kings)
 
@@ -645,7 +645,7 @@ The Elric of Melniboné saga by Michael Moorcock
 6. [TANELORN] falls, proving [NO ESCAPE FROM FATE]
 
 ### 6. The Final Sacrifice
-1. [ELRIC] learns he must kill [THE LAST MELNIBONÉAN]—[HIMSELF]
+1. [ELRIC] learns he must kill [THE LAST MELNIBONÉAN], [HIMSELF]
 2. [ELRIC] returns to [IMRRYRIAN RUINS], facing [FINAL FOE]
 3. [STORMBRINGER] betrays [ELRIC], devouring [HIS SOUL]
 4. [ELRIC] dies laughing as [THE MULTIVERSE SHUDDERS]

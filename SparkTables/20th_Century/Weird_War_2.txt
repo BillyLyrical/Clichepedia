@@ -492,7 +492,7 @@ Weird War 2
 3. Pacifism as Heresy – Refusing to fight gets you worse than death
 4. The Last Battalion Theory – If we all die, we still win
 5. War as Art – Battles staged for unseen audiences
-6. The Eternal Front – This war never ends—by design
+6. The Eternal Front – This war never ends, by design
 
 ### 6. Cultural Insanities
 1. The Blood Flag Movement – Soldiers believe their banner drinks
@@ -642,7 +642,7 @@ Weird War 2
 3. [SACRED RELIC] is stolen by [NAZI CULTISTS], triggering [PLAGUE OF NIGHTMARES]
 4. [NUCLEAR TEST SITE] opens [RIFT], revealing [TRUE FORM OF THE WAR’S ARCHITECTS]
 5. [LAST BATTALION] fights [NOT-NAZIS], creatures wearing [HUMAN SKINS LIKE UNIFORMS]
-6. [SURVIVORS] learn [THE WAR WAS NEVER ABOUT COUNTRIES—IT WAS A HARVEST]
+6. [SURVIVORS] learn [THE WAR WAS NEVER ABOUT COUNTRIES, IT WAS A HARVEST]
 
 ### 6. AFTERMATH OF THE UNKNOWN
 1. [VICTORIOUS GENERAL] signs [CEASEFIRE], unaware [HIS SIGNATURE IS A SUMMONING CIRCLE]

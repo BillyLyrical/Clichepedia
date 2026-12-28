@@ -84,7 +84,7 @@
 3. Clone Sibling – A genetic duplicate with a totally different agenda
 4. Robot Child – You built them, but what are they becoming?
 5. Lost Heir – To a throne that no longer exists – or does it?
-6. Zeppelin Captain Father/Mother – Left you with a skyborne legacy—and enemies
+6. Zeppelin Captain Father/Mother – Left you with a skyborne legacy, and enemies
 
 ### 5. Mentors & Proteges
 1. Aging Explorer – Passes the torch – and the cursed artifact
@@ -150,7 +150,7 @@
 3. Unite the Solar System – End the colonial wars before they consume us all
 4. Revive a Dead World – Terraform Mars, Venus, or what’s left of Earth
 5. Expose the Fake Utopia – The perfect society has a dark heart
-6. Become a Legend – Not for glory—to inspire hope in the darkness
+6. Become a Legend – Not for glory, to inspire hope in the darkness
 
 ===== Things =====
 
@@ -166,17 +166,17 @@
 1. Mechanical Limb Augment – A clockwork arm with hidden tools or weapons
 2. Psychic Dampener Helmet – Blocks mind-readers – and some voices in your head
 3. Holographic Map Projector – Displays terrain, secrets, and things best left hidden
-4. Universal Translator Orb – Deciphers languages—even the non-human ones
+4. Universal Translator Orb – Deciphers languages, even the non-human ones
 5. Bio-Electric Stimulant – A syringe that grants superhuman reflexes – for 5 minutes
 6. Pocket Dimension Satchel – Bigger on the inside. – What’s that rustling sound?
 
 ### 3. MacGuffins & Forbidden Objects
 1. The God Core – A miniature star powering an ancient machine
 2. The Obsidian Codex – Contains the true names of cosmic entities
-3. The Chrono-Cube – Rewinds time locally—but each use corrupts reality
+3. The Chrono-Cube – Rewinds time locally, but each use corrupts reality
 4. The Last Martian Seed – Grows into something that shouldn’t exist on Earth
 5. The Mechanical Heart – A perpetual-motion engine that whispers to its owner
-6. The Black Pharaoh’s Mask – Wear it to see the future—and go mad
+6. The Black Pharaoh’s Mask – Wear it to see the future, and go mad
 
 ### 4. Personal Props & Curios
 1. A Smoldering Cigar Case – Always has one left, even when it should be empty
@@ -199,7 +199,7 @@
 2. The Bone Compass – Points to what you most fear, not north
 3. The Glass Brain – Contains the memories of a dead genius. – Or something wearing their face
 4. The Eclipse Mirror – Shows reflections of other versions of you
-5. The Blood Typewriter – Writes stories that come true—in blood
+5. The Blood Typewriter – Writes stories that come true, in blood
 6. The Infinite Bullet – A single round that never runs out… but changes targets
 
 ===== Places =====
@@ -515,7 +515,7 @@
 ### 2. Sinister Space Stations
 1. The Iron Crown – A Nazi orbital fortress with a planet-killer cannon
 2. Tesla’s Folly – A derelict station still crackling with lethal energy storms
-3. The Pleasure Wheel – A decadent rotating casino where fortunes—and lives—are lost
+3. The Pleasure Wheel – A decadent rotating casino where fortunes, and lives, are lost
 4. The Gulag Star – Soviet labor-prison where dissidents volunteer for bio-experiments
 5. The Clockwork Vatican – A mechanical monastery where robot priests worship a dead god
 6. The Chimera Depot – Black-market hub where body-modification goes too far
@@ -526,7 +526,7 @@
 3. The Siren’s Throat – A gravitational anomaly that sings… and drags ships in
 4. The Frozen Lightning – Petrified energy formations from a dead universe
 5. The Ghost Roads – Ethereal pathways only visible under certain cosmic alignments
-6. The Oracle’s Haze – A sentient nebula that whispers prophecies—for a price
+6. The Oracle’s Haze – A sentient nebula that whispers prophecies, for a price
 
 ### 4. Lost Colonies & Doomed Outposts
 1. New Babylon – A once-grand Martian colony now ruled by cultists
@@ -607,7 +607,7 @@
 ### 1. THE CALL TO HIGH-ADVENTURE
 1. [DASHING ACE PILOT] is recruited by a [MYSTERIOUS SOCIETY] to stop [MAD SCIENTIST’S DEATH RAY]
 2. [INTREPID REPORTER] stumbles upon a [NAZI SPY RING] smuggling [ALIEN ARTIFACTS] in a [ZEPPELIN]
-3. [INVENTOR’S DAUGHTER] discovers her father’s [ATOMIC ROCKET BLUEPRINTS] are missing—and so is he
+3. [INVENTOR’S DAUGHTER] discovers her father’s [ATOMIC ROCKET BLUEPRINTS] are missing, and so is he
 4. [TWO-FISTED ARCHAEOLOGIST] unearths a [LOST ATLANTEAN CITY] beneath the [SAHARA/SOUTH POLE]
 5. [ROBOT REVOLT] begins when [FACTORY WORKERS] are replaced by [MECHANICAL MEN]
 6. [STRANGE RADIO SIGNAL] leads to a [SECRET MOON BASE] run by [VENUSIAN INVADERS]
@@ -633,21 +633,21 @@
 2. [HERO’S LOVE INTEREST] is kidnapped and strapped to a [DOOMSDAY DEVICE]
 3. [HERO IS CAPTURED] and thrown into a [TESLA-COILED PRISON], set for execution at dawn
 4. [ROBOT ARMY] marches on [WASHINGTON/BERLIN], crushing all resistance
-5. [ALIEN FLEET] arrives, demanding Earth’s surrender—or annihilation
+5. [ALIEN FLEET] arrives, demanding Earth’s surrender, or annihilation
 6. [TWIST] The hero’s [ALLY] was the [TRUE MASTERMIND] all along
 
 ### 5. THE TWO-FISTED COMEBACK
 1. [HERO BREAKS FREE] using nothing but a [PAPERCLIP, CHEWING GUM, AND SHEER GRIT]
-2. [SECRET WEAPON]—a [PROTOTYPE ANTI-GRAVITY BELT]—is activated in the nick of time
+2. [SECRET WEAPON], a [PROTOTYPE ANTI-GRAVITY BELT], is activated in the nick of time
 3. [RAG-TAG REBELLION] of [SCIENTISTS, GANGSTERS, AND CIRCUS PERFORMERS] rises up
 4. [LOVE INTEREST] turns the tables, [KICKING VILLAIN INTO HIS OWN DEATH RAY]
 5. [FINAL AIRSHIP BATTLE] atop a [SKYSCRAPER], with [SWORDS, RAY GUNS, AND CHANDELIER SWINGS]
-6. [HERO’S LAST STAND]—holding off [AN ARMY OF ROBOTS] with nothing but a [WRENCH AND A PRAYER]
+6. [HERO’S LAST STAND], holding off [AN ARMY OF ROBOTS] with nothing but a [WRENCH AND A PRAYER]
 
 ### 6. TRIUMPH & THE NEXT ADVENTURE
 1. [VILLAIN’S LAIR EXPLODES] as the hero escapes with [GIRL/BLUEPRINTS/TREASURE]
 2. [WORLD IS SAVED], but the [PRESIDENT/EMPEROR] warns: “This isn’t over…”
-3. [HERO RECEIVES A MEDAL]—then immediately gets a [NEW MISSION FROM A SHADOWY FIGURE]
+3. [HERO RECEIVES A MEDAL], then immediately gets a [NEW MISSION FROM A SHADOWY FIGURE]
 4. [LOVE INTEREST] reveals she’s actually a [SPY/ALIEN/ROBOT], but swears loyalty
 5. [SECRET SOCIETY] offers the hero a [LIFETIME MEMBERSHIP] and a [SHINY NEW ROCKETSHIP]
 6. [POST-CREDITS] A [MYSTERIOUS RADIO TRANSMISSION] hints at [INVADERS FROM BEYOND PLUTO]

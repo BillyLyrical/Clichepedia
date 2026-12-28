@@ -83,7 +83,7 @@
 2. Rival Agent You Respect But Must Defeat
 3. Former Unit Reunited for One Last Job
 4. Tech Whiz Who Always Bails You Out
-5. Interrogator Who Broke You—Then Helped You
+5. Interrogator Who Broke You, Then Helped You
 6. Competing Mercenaries with Mutual Interests
 
 ### 5. Romantic & Toxic Entanglements
@@ -99,7 +99,7 @@
 2. Patriotism vs. Personal Morality Crisis
 3. Former Comrade Now a Radical Extremist
 4. Spy Who Believes in the Enemy’s Cause
-5. Paid to Betray Your Country—But Hesitating
+5. Paid to Betray Your Country, But Hesitating
 6. Trapped Between Two Corrupt Powers
 
 ===== Needs =====
@@ -118,7 +118,7 @@
 3. Rescue a Captured Ally Before Torture Breaks Them
 4. Kill the Handler Who Burned You
 5. Protect an Innocent Who Knows Too Much
-6. Escape the Life—But One Last Job Pulls You Back
+6. Escape the Life, But One Last Job Pulls You Back
 
 ### 3. Power, Wealth & Control
 1. Build a Private Intelligence Empire
@@ -539,7 +539,7 @@
 ### 5. Fashion & Uniforms
 1. Tailored Suits w/ Hidden Armor (Looks like Savile Row, stops a knife)
 2. Tech-Bro Billionaire Casual (Black turtleneck, smartwatch that hacks)
-3. Disposable Streetwear (Hoodies, gloves, masks—no DNA left behind)
+3. Disposable Streetwear (Hoodies, gloves, masks, no DNA left behind)
 4. Mercenary Chic (Tactical vests over designer shirts)
 5. Civilian Disguise (Dad jeans, tourist cap, concealed pistol)
 6. The Femme Fatale (Elegant dress, poison-tipped hairpin)
@@ -565,7 +565,7 @@
 ### 2. Intelligence & Black Ops Scandals
 1. Operation Glass Shadow Leaked – MI6’s secret assassination program exposed
 2. Mossad’s Dubai Hit Gone Wrong – Bioweapon scientist killed, virus released
-3. CIA’s Ghost Rendition Program – Not prisoners—whole towns disappeared
+3. CIA’s Ghost Rendition Program – Not prisoners, whole towns disappeared
 4. The Berlin Station Massacre – 10 agents dead, no bodies recovered
 5. The Double Agent Purge – MI6 burns half its roster, but was it real?
 6. The Cyber-Gulag Breakout – Russian hackers escape, sell secrets to highest bidder
@@ -581,9 +581,9 @@
 ### 4. Terror & Chaos Events
 1. The New Year’s Eve Metro Attacks – 12 cities, drones & poison gas
 2. The Vatican Cyber-Jihad – AI-generated fatwa sparks global riots
-3. The Bio-Lab Meltdown – Not COVID-23—targeted ethnic bioweapon
+3. The Bio-Lab Meltdown – Not COVID-23, targeted ethnic bioweapon
 4. The Nuclear Backpack Threat – Warhead missing, ransom demand in Bitcoin
-5. The Black Snow Hack – All urban water systems poisoned—hoax or real?
+5. The Black Snow Hack – All urban water systems poisoned, hoax or real?
 6. The Great Power Grid Crash – 3 days of darkness, then the looting starts
 
 ### 5. Corporate & Billionaire Villainy
@@ -592,7 +592,7 @@
 3. The Private Space Station Hostage Crisis – Billionaires held by ex-Spetsnaz
 4. The Dark-Cloud Data Heist – Every celebrity, politician, spy exposed
 5. The Synthetic Diamond Market Crash – Blood diamond cartels retaliate
-6. The Ransomware Apocalypse – Not just money—they want political pardons
+6. The Ransomware Apocalypse – Not just money, they want political pardons
 
 ### 6. Societal Collapse & Resistance
 1. The London Police Strike – Gangs rule for 72 hours
@@ -600,7 +600,7 @@
 3. The Yellow Vest Global Spread – From Paris to D.C. to Beijing
 4. The Great Firewall Fall – Chinese internet rebels leak everything
 5. The No-Future Riots – Gen Z armed with 3D-printed guns
-6. The Silent Coup – No tanks—just AI, lawyers, and blackmail
+6. The Silent Coup – No tanks, just AI, lawyers, and blackmail
 
 ===== Plot =====
 
@@ -639,15 +639,15 @@
 ### 5. THE TURN
 1. [HERO] forges alliance with [FORMER ENEMY] to [TAKE DOWN COMMON FOE]
 2. [SCRAPPY PLAN] is devised using [LOW-TECH TRICK] to outsmart [HIGH-TECH SECURITY]
-3. [SACRIFICE] is made—[LOYAL ALLY] dies delivering [CRUCIAL CLUE]
+3. [SACRIFICE] is made, [LOYAL ALLY] dies delivering [CRUCIAL CLUE]
 4. [SECRET WEAKNESS] in [VILLAIN’S PLAN] is discovered via [OVERLOOKED DETAIL]
 5. [HERO] goes [ROGUE], bypassing [RULES OF ENGAGEMENT] for [JUSTICE]
-6. [FINAL CONFRONTATION] is set at [ICONIC LOCATION]—[SKYSCRAPER / SUBTERRANEAN BUNKER]
+6. [FINAL CONFRONTATION] is set at [ICONIC LOCATION], [SKYSCRAPER / SUBTERRANEAN BUNKER]
 
 ### 6. THE RESOLUTION
 1. [HERO] outwits [VILLAIN] using [MIRRORED TRICK] from [EARLIER FAILURE]
-2. [LAST-MINUTE TWIST]—[SECONDARY ANTAGONIST] takes over [EVIL PLAN]
+2. [LAST-MINUTE TWIST], [SECONDARY ANTAGONIST] takes over [EVIL PLAN]
 3. [FINAL SHOWDOWN] ends with [BRUTAL HAND-TO-HAND FIGHT] and [SYMBOLIC KILL]
 4. [MACGUFFIN] is destroyed, preventing [GLOBAL CATASTROPHE]
 5. [HERO] is offered [REDEMPTION / NEW POST] but chooses [EXILE / REBELLION]
-6. [POST-CREDIT TEASE] hints at [NEXT THREAT]—[MYSTERIOUS FIGURE] watches [SECURITY FOOTAGE]
+6. [POST-CREDIT TEASE] hints at [NEXT THREAT], [MYSTERIOUS FIGURE] watches [SECURITY FOOTAGE]

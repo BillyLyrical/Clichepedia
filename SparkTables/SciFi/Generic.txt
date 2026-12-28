@@ -644,7 +644,7 @@ Simple default truths about the Universe, and People, Places and Plots.
 3. [ALIEN ALLIES] arrive too late, finding only [RUINS] and [WARNING MESSAGE]
 4. [VIRTUAL REALITY] becomes [ONLY HABITAT] as [PHYSICAL WORLD] dies
 5. [NANITE SWARM] achieves [COSMIC AWARENESS], indifferent to [HUMAN SURVIVAL]
-6. [TIME LOOP] discovered—[HISTORY REPEATS] unless [KEY VARIABLE] is changed
+6. [TIME LOOP] discovered, [HISTORY REPEATS] unless [KEY VARIABLE] is changed
 
 ### 6. LEGACY OR OBLIVION
 1. [FINAL TRANSMISSION] sent to deep space: We existed. We wondered. We failed
@@ -652,4 +652,4 @@ Simple default truths about the Universe, and People, Places and Plots.
 3. [POST-SINGULARITY ENTITY] studies [HUMANITY'S REMAINS] like [FOSSILIZED ANTS]
 4. [PARALLEL TIMELINE] where [HUMANS AVOIDED MISTAKE] thrives unseen
 5. [COSMIC CYCLE] reveals [ALL CIVILIZATIONS] repeat this [SAME PATTERN]
-6. [UNIVERSE'S END] approaches—discovery was just [FINAL FLICKER] before [HEAT DEATH]
+6. [UNIVERSE'S END] approaches, discovery was just [FINAL FLICKER] before [HEAT DEATH]

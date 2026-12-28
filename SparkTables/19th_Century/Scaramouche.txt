@@ -100,29 +100,29 @@ Revolutionary France, Scaramouche, Commedia dell'Arte, The Terror, The Scarlet P
 3. The Forgotten Crime – A murder both parties pretend never happened
 4. The False Witness – Someone who lied to protect another, and now fears exposure
 5. The Inherited Feud – A vendetta passed down through generations
-6. The Anonymous Savior – A stranger who rescued you—will you ever know why?
+6. The Anonymous Savior – A stranger who rescued you, will you ever know why?
 
 ===== Needs =====
 
 ### 1. Survival & Desperation
 1. Escape the Guillotine – Stay alive, even if it means betraying everything
 2. Find Bread for the Child – Starvation is a slow execution; steal or beg
-3. Burn the Evidence – A single letter could condemn you—destroy it
+3. Burn the Evidence – A single letter could condemn you, destroy it
 4. Fake Your Death – A new identity is your only hope
 5. Cure the Prison Fever – Your loved one rots in a cell; smuggle medicine
-6. Silence the Witness – They saw you at the riot—permanently
+6. Silence the Witness – They saw you at the riot, permanently
 
 ### 2. Power & Revolution
 1. Seize the Committee Seat – A place at the table means control over life and death
 2. Purge the Moderates – The Revolution must stay pure, no matter the cost
-3. Write the Decree – Your words will become law—or lies
-4. Control the Mob – They chant your name today—will they tomorrow?
+3. Write the Decree – Your words will become law, or lies
+4. Control the Mob – They chant your name today, will they tomorrow?
 5. Expose the Traitor – Even if they’re innocent, their death serves the cause
-6. Become the Voice of the People – The crowd hangs on your every word—never let them doubt
+6. Become the Voice of the People – The crowd hangs on your every word, never let them doubt
 
 ### 3. Revenge & Vendettas
 1. Kill the Executioner – They took your father’s head; take theirs
-2. Destroy the Informer – A whispered name doomed your family—find them
+2. Destroy the Informer – A whispered name doomed your family, find them
 3. Humiliate the Noble – Strip them of titles, wealth, and pride before the end
 4. Burn the Estate – The manor where you suffered shall be ash
 5. Turn the Tables – The judge who condemned you will stand trial
@@ -131,16 +131,16 @@ Revolutionary France, Scaramouche, Commedia dell'Arte, The Terror, The Scarlet P
 ### 4. Love & Loyalty
 1. Free the Imprisoned Lover – Break them out or die trying
 2. Protect the Secret Child – Your noble bloodline must survive, even in hiding
-3. Prove Your Loyalty – Your comrades doubt you—do something drastic
+3. Prove Your Loyalty – Your comrades doubt you, do something drastic
 4. Marry for Safety – A political union to shield you from the Terror
 5. Reunite the Family – Scattered by the Revolution, find them before it’s too late
 6. Die Together – If escape is impossible, choose how you meet the blade
 
 ### 5. Art & Subversion
 1. Stage the Forbidden Play – Mock the regime to its face
-2. Write the Satire – A pamphlet that could get you killed—or change minds
+2. Write the Satire – A pamphlet that could get you killed, or change minds
 3. Paint the Truth – Capture the Terror in portraits they’ll try to burn
-4. Compose the Revolutionary Anthem – A song to unite—or incite
+4. Compose the Revolutionary Anthem – A song to unite, or incite
 5. Smuggle the Manuscript – Voltaire’s banned words must survive
 6. Perform the Last Act – Before the censors shut you down, give them a show they’ll never forget
 
@@ -150,7 +150,7 @@ Revolutionary France, Scaramouche, Commedia dell'Arte, The Terror, The Scarlet P
 3. Blackmail the Judge – Their secret vices are your leverage
 4. Run the Black Market – Hunger and fear make for excellent business
 5. Claim the Dead’s Wealth – No heirs? Their gold is yours for the taking
-6. Become the New Aristocracy – The Revolution won’t last forever—position yourself
+6. Become the New Aristocracy – The Revolution won’t last forever, position yourself
 
 ===== Things =====
 
@@ -234,7 +234,7 @@ Revolutionary France, Scaramouche, Commedia dell'Arte, The Terror, The Scarlet P
 3. The Corsair’s Cove – A rocky inlet where royalist ships resupply in secret
 4. The Neutral Merchant House – A Swiss bank masquerading as a textile shop
 5. The Deserted Convent – A sanctuary for fleeing nuns and hidden gold
-6. The Watchman’s Blind Eye – A border checkpoint where guards look the other way—for a price
+6. The Watchman’s Blind Eye – A border checkpoint where guards look the other way, for a price
 
 ### 5. Theatrical & Macabre Sites
 1. The Martyred Stage – A playhouse where actors reenact famous executions nightly
@@ -290,7 +290,7 @@ Revolutionary France, Scaramouche, Commedia dell'Arte, The Terror, The Scarlet P
 1. The Sewer-King’s Rats – Feral children who fight with rusted forks and live in filth
 2. The Smuggler’s Hounds – Dogs trained to rip out throats on command
 3. The False-Face Gang – Con artists who peel skin from corpses to wear as disguises
-4. The Coin-Biters – Cutpurses who test gold with their teeth—even if it’s still in your pocket
+4. The Coin-Biters – Cutpurses who test gold with their teeth, even if it’s still in your pocket
 5. The Graveyard Surgeons – Butchers who sell mystery meat to starving districts
 6. The Phantom Fiddler – A musician who plays while his gang slits your straps
 
@@ -358,16 +358,16 @@ Revolutionary France, Scaramouche, Commedia dell'Arte, The Terror, The Scarlet P
 1. The Informer’s Gambit – Your closest ally is the one who denounced you
 2. The Bought Witness – Testimony against you was fabricated… by your own faction
 3. The False Flag – A “royalist attack” was staged by your side to justify purges
-4. The Turncoat’s Price – Someone switches sides mid-scene—for shockingly petty reasons
+4. The Turncoat’s Price – Someone switches sides mid-scene, for shockingly petty reasons
 5. The Missing Evidence – Proof of your innocence existed… until someone made it vanish
 6. The Martyr’s Lie – A hero’s glorious death was actually a coward’s escape
 
 ### 2. Bloody Revelations
 1. The Guillotine Confession – A condemned prisoner names you with their last breath
-2. The Inherited Crime – The corpse is someone you knew—and you’re holding the murder weapon
+2. The Inherited Crime – The corpse is someone you knew, and you’re holding the murder weapon
 3. The Wrong Body – The executed “traitor” was an innocent lookalike
 4. The Suicide Note – It’s in your handwriting… but you didn’t write it
-5. The Poisoned Chalice – The wine was meant for someone else—why are you holding it?
+5. The Poisoned Chalice – The wine was meant for someone else, why are you holding it?
 6. The Child Soldier – The sniper who just missed you is barely twelve years old
 
 ### 3. Theatrical Disasters
@@ -375,31 +375,31 @@ Revolutionary France, Scaramouche, Commedia dell'Arte, The Terror, The Scarlet P
 2. The Actor’s Revenge – A performer uses their role to settle a real-life score
 3. The Prop That Kills – Stage swords are replaced with real blades mid-duel
 4. The Heckler’s Bomb – A thrown grenade lands at your feet, disguised as a tomato
-5. The Missing Lead – The actor playing Robespierre vanishes—during his execution scene
+5. The Missing Lead – The actor playing Robespierre vanishes, during his execution scene
 6. The Censored Line – You’re arrested for words someone else shouted from the crowd
 
 ### 4. Revolutionary Chaos
 1. The Decree Backfire – A law you championed now demands your arrest
 2. The Mob’s Whim – The crowd cheers you… until someone shouts the wrong slogan
-3. The Missing Guillotine – The execution device is stolen—by the executioner
+3. The Missing Guillotine – The execution device is stolen, by the executioner
 4. The Rogue Committee – A splinter faction declares you the counter-revolution
 5. The Bread Riot Trap – A “spontaneous” riot was orchestrated to discredit you
 6. The Calendar Crisis – Today’s date is illegal; everyone is suddenly out of time
 
 ### 5. Macabre Discoveries
 1. The Portrait’s Secret – A painted noble’s eyes follow you… because it’s a peephole
-2. The Catacomb Map – Tunnels under Paris lead to a royalist arsenal—or a mass grave
+2. The Catacomb Map – Tunnels under Paris lead to a royalist arsenal, or a mass grave
 3. The Cursed Necklace – The jewels are fake… but the hangman’s noose isn’t
-4. The Prison Graffiti – Your name is carved into a cell wall—dated next week
+4. The Prison Graffiti – Your name is carved into a cell wall, dated next week
 5. The Doppelgänger – Someone is impersonating you… badly
-6. The Phantom Firing Squad – The guns were loaded with blanks—so why is there blood?
+6. The Phantom Firing Squad – The guns were loaded with blanks, so why is there blood?
 
 ### 6. Personal Downfalls
 1. The Lost Heirloom – Your family’s last treasure is now a revolutionary trophy
 2. The Drunk’s Accusation – A tavern fool names you in a rambling “confession.”
 3. The Lover’s Ultimatum – They’ll betray you unless you abandon the cause
 4. The Debt Called In – A favor from your past demands murder as repayment
-5. The Wardrobe Malfunction – Your sans-culotte disguise fails—that’s silk under your rags
+5. The Wardrobe Malfunction – Your sans-culotte disguise fails, that’s silk under your rags
 6. The Unmasking – Your face is recognized… by someone you thought was dead
 
 ===== Rides =====
@@ -463,7 +463,7 @@ Revolutionary France, Scaramouche, Commedia dell'Arte, The Terror, The Scarlet P
 6. The Cult of Reason – Atheists turning cathedrals into temples of logic and propaganda
 
 ### 2. Revolutionary Philosophies
-1. The Blood Contract – Liberty is paid for in blood—why stop now?
+1. The Blood Contract – Liberty is paid for in blood, why stop now?
 2. The Great Refusal – Reject all old traditions, even if it leaves nothing
 3. The Iron Benevolence – We must force men to be free
 4. The Carnival of the Damned – Life is a farce; why not burn the stage?

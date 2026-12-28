@@ -510,19 +510,19 @@ Fritz Leiber's Sword and Sorcery Fantasy Stories
 3. The Crow’s Debt – Speak to the dead, but they always answer
 4. The Lover’s Brand – Burn a name into your skin; they feel your pain
 5. The Hollow Tongue – Speak lies that become true… at a cost
-6. The Last Breath – Trap a dying man’s final gasp to revive him—once
+6. The Last Breath – Trap a dying man’s final gasp to revive him, once
 
 ### 2. Combat Sorcery
 1. The Sword’s Hunger – Blade drinks blood to grow sharper
 2. The Bone Shield – Summon a barrier of screaming skulls
 3. The Flesh Pact – Wounds transfer to a willing (or unwilling) ally
-4. The Phantom Arrow – Fired once, it never misses—but seeks any target
+4. The Phantom Arrow – Fired once, it never misses, but seeks any target
 5. The Iron Curse – Armor fuses to flesh; removal is fatal
 6. The Duelist’s Blink – Teleport behind an enemy… but leave your shadow behind
 
 ### 3. Dark Artifacts
 1. The Bleeding Crown – Grants kingship, but the land’s suffering becomes yours
-2. The Coin of Misfortune – Flip it to decide fate—tails always brings ruin
+2. The Coin of Misfortune – Flip it to decide fate, tails always brings ruin
 3. The Mirror of Stolen Faces – Wear another’s visage… until they wear yours
 4. The Candle of Lost Hours – Burn it to relive memories… but they change
 5. The Bottled Lament – Open it to unleash a sorrow that paralyzes
@@ -538,11 +538,11 @@ Fritz Leiber's Sword and Sorcery Fantasy Stories
 
 ### 5. Geas & Oaths
 1. The Oath of Salt – Break it, and your tears dissolve your flesh
-2. The Silent Vow – Sworn secrecy—speak the truth, and your voice is lost
+2. The Silent Vow – Sworn secrecy, speak the truth, and your voice is lost
 3. The Bloodmark – A promise carved in skin; breaking it flays the liar
 4. The Debt of Bones – Repay favors in literal body parts
 5. The Name-Bond – Speak a name three times to own them… or be owned
-6. The Chain of Command – Obey orders or suffer agony—yours or another’s
+6. The Chain of Command – Obey orders or suffer agony, yours or another’s
 
 ### 6. Eldritch & Reality-Bending
 1. The Forgotten Word – Speak it to unravel a law of nature… temporarily
@@ -550,7 +550,7 @@ Fritz Leiber's Sword and Sorcery Fantasy Stories
 3. The Door That Wasn’t – Appears in dreams; enter it to lose your reflection
 4. The Weightless Sin – A crime with no memory or consequence… for you
 5. The Echo Pact – Your shadow gains sentience… and resentment
-6. The Final Page – Write a name in this book to rewrite their fate—once
+6. The Final Page – Write a name in this book to rewrite their fate, once
 
 ===== Vibes =====
 

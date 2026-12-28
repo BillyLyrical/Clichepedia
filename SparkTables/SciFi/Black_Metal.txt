@@ -59,30 +59,30 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 
 ### 1. Blood Oaths & Cursed Bonds
 1. You killed my clan, now I ride with you to hell
-2. We dueled under a dying star—neither won, now we share a curse
-3. Bound by a necrotic rune—if one dies, the other rots
+2. We dueled under a dying star, neither won, now we share a curse
+3. Bound by a necrotic rune, if one dies, the other rots
 4. We drank from the same cursed mead; our fates are intertwined
 5. You spared me in battle; now I owe you a life-debt
 6. We were lovers in a past life, but now only hatred remains
 
 ### 2. Cosmic Vendettas
 1. Your ancestor betrayed mine at the Gates of Hel
-2. You stole the last shard of the Black Sun—I will reclaim it
+2. You stole the last shard of the Black Sun, I will reclaim it
 3. Our war machines crippled each other; now we hunt for repairs and revenge
 4. You left me drifting in the void; I crawled back… changed
-5. We were rivals in the Arena of the Damned—now we meet again
+5. We were rivals in the Arena of the Damned, now we meet again
 6. You serve the god that destroyed my homeworld
 
 ### 3. Dark Alliances
 1. We are the last survivors of a dead warband
 2. Bound by a contract signed in demon blood
-3. We share a haunted starship—it whispers to us both
+3. We share a haunted starship, it whispers to us both
 4. You carry a piece of my soul in your weapon
 5. We were both branded by the same dark cult
-6. Our fates were woven together by the Norns—for good or ill
+6. Our fates were woven together by the Norns, for good or ill
 
 ### 4. Gothic Entanglements
-1. You were my knight—until I exiled you for treason
+1. You were my knight, until I exiled you for treason
 2. We were betrothed before the apocalypse tore our houses apart
 3. I am the ghost of your murdered sibling
 4. You rule the world I once burned to ash
@@ -90,16 +90,16 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 6. You were my executioner… yet here I stand
 
 ### 5. Occult Secrets
-1. We deciphered the same cursed rune—now it hunts us
+1. We deciphered the same cursed rune, now it hunts us
 2. You possess the other half of the map to the Void Lich’s tomb
 3. We were test subjects of the same eldritch experiment
-4. I know your true name—and you know mine
+4. I know your true name, and you know mine
 5. We stole a god’s heart and split it between us
 6. Our dreams are the same… and they are not ours
 
 ### 6. Infernal Bargains
-1. We sold our souls to the same demon—only one can be freed
-2. You took my place in Hel—now I owe you everything
+1. We sold our souls to the same demon, only one can be freed
+2. You took my place in Hel, now I owe you everything
 3. We are bound by a prophecy: one must kill the other at Ragnarok
 4. You carry my sin, and I carry yours
 5. We died together… but only I came back
@@ -118,7 +118,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 ### 2. Cosmic Power
 1. Claim the throne of a dead star-god
 2. Wield the Black Sun as my weapon
-3. Become a living black hole—devour all who opposed me
+3. Become a living black hole, devour all who opposed me
 4. Unlock the forbidden rune that unmakes reality
 5. Bind a demon prince into my armor
 6. Turn my flesh into an unkillable nightmare
@@ -126,7 +126,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 ### 3. Dark Revelations
 1. Learn the true name of the Void That Hungers
 2. Decipher the last prophecy before Ragnarok
-3. Find out who—or what—wrote my fate
+3. Find out who, or what, wrote my fate
 4. Uncover the secret that shattered Yggdrasil
 5. Speak to the corpse of the first god
 6. Discover why the stars are screaming
@@ -135,7 +135,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 1. Conquer a dying world before it crumbles
 2. Turn this derelict dreadnought into my kingdom
 3. Escape the eternal hunt of the Draugr Fleet
-4. Outlive the apocalypse—be the last one standing
+4. Outlive the apocalypse, be the last one standing
 5. Break the curse that chains me to this doomed era
 6. Build an army from the ashes of the fallen
 
@@ -144,14 +144,14 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 2. Redeem my bloodline before the last star dies
 3. Free my soul from the hell I bargained into
 4. Kill enough to balance the scales of my sins
-5. Let the galaxy remember my name—as savior or monster
+5. Let the galaxy remember my name, as savior or monster
 6. Become a legend so great, even time won’t forget me
 
 ### 6. Cosmic Destruction
-1. Trigger the apocalypse—on my terms
+1. Trigger the apocalypse, on my terms
 2. Unmake the gods who think themselves eternal
 3. Drown the galaxy in the blood of tyrants
-4. Break the chains of fate—let chaos reign
+4. Break the chains of fate, let chaos reign
 5. Turn the World-Serpent’s corpse into my warship
 6. Silence the screaming universe… forever
 
@@ -163,14 +163,14 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 3. The Blackstar Railgun – Fires shards of a dead god’s bones
 4. Mournblade – A sword that remembers every kill… and whispers them to you
 5. Hel’s Teeth – A set of knuckle-dusters carved from a demon’s fangs
-6. The Apocalypse Trigger – A pistol with one bullet—fated to kill a world
+6. The Apocalypse Trigger – A pistol with one bullet, fated to kill a world
 
 ### 2. Relics of the Old Gods
 1. The Lidless Eye of Odin – Sees through lies, time, and flesh
 2. Yggdrasil’s Last Seed – Plant it to grow a fortress… or a catastrophe
 3. The Bloodied Veil of Frigg – Wear it to walk between realms – but something follows
 4. Surtur’s Ember – A blackened shard that burns without light
-5. The Norn’s Tapestry – A scroll that rewrites fate—once
+5. The Norn’s Tapestry – A scroll that rewrites fate, once
 6. The Hollow Crown – Whoever wears it rules… but forgets who they were
 
 ### 3. Warped Technology
@@ -194,7 +194,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 2. The Skald’s Dagger – Stabbing someone forces them to speak only in poetry
 3. The Bleeding Throne – Sit upon it to rule, but it drinks your memories
 4. The Chain of Fenris – Binds anything… but tightens eternally
-5. The Ghostfire Lantern – Illuminates the unseen—including things that hunt you
+5. The Ghostfire Lantern – Illuminates the unseen, including things that hunt you
 6. The Maw of Nidhogg – A pouch that devours anything… but digests slowly
 
 ### 6. Apocalyptic MacGuffins
@@ -245,7 +245,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 3. The Chainfire Wastes – A desert where the sand is made of rusted weapons
 4. The Stormgod’s Crucible – A lightning-wracked forge where war is crafted
 5. The Titan Graveyard – Colossal skeletons half-buried in a dead world
-6. The Howling Void – A sector of space where war never stopped—only silenced
+6. The Howling Void – A sector of space where war never stopped, only silenced
 
 ### 6. Apocalyptic Vistas
 1. The Last Star – A dying sun, its light fading as gods fight over it
@@ -358,11 +358,11 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 ===== Twists =====
 
 ### 1. Cosmic Dooms
-1. The Black Sun Awakens – It was never a star—it’s an eye. And it’s looking at you
+1. The Black Sun Awakens – It was never a star, it’s an eye. And it’s looking at you
 2. Yggdrasil’s Roots Snap – Reality fractures; gravity reverses in random zones
 3. The Void Answers Back – Every spell, shout, or signal is echoed… by something hungry
 4. The Dead Stop Dying – No one stays dead. They just come back… wrong
-5. The Stars Go Out – One by one, the lights vanish. Who—or what—is doing it?
+5. The Stars Go Out – One by one, the lights vanish. Who, or what, is doing it?
 6. The God You Killed Returns – And it remembers everything
 
 ### 2. Blood Betrayals
@@ -553,7 +553,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 3. The Hollow Star – A dead sun with a labyrinthine station built inside its corpse
 4. Ashwind Expanse – A nebula of toxic dust, hiding forgotten war-tombs
 5. The Last Broadcast – A station endlessly repeating its final, panicked message
-6. Doomsday Bazaar – A lawless trading hub where everything has a price—and a curse
+6. Doomsday Bazaar – A lawless trading hub where everything has a price, and a curse
 
 ===== Vibes =====
 
@@ -562,7 +562,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 2. Echoes of the Damned – Distant, distorted screams heard in the vacuum, like a dying radio transmission
 3. Blood Runes – Glowing crimson inscriptions that burn the skin of the unworthy
 4. Necrotic Chrome – A metal that reflects only the faces of the dead
-5. The Black Sun – A dying star that pulses like a funeral drum, casting no light—only shadow
+5. The Black Sun – A dying star that pulses like a funeral drum, casting no light, only shadow
 6. Horned Silhouettes – Every figure, no matter how noble, casts a spiked shadow
 
 ### 2. Norse/Scandinavian Folk-Lore
@@ -578,7 +578,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 2. Blackened Stained Glass – Windows depicting martyrs whose eyes follow you
 3. Hymn-Scribed Skin – Holy texts tattooed on living parchment – volunteers only
 4. The Weeping Choir – A chorus of ghostly voices that harmonize with dying breaths
-5. Cathedral Gargoyles – They don’t just watch—they judge
+5. Cathedral Gargoyles – They don’t just watch, they judge
 6. Ashen Incense – Smoke that carries the scent of forgotten graves
 
 ### 4. Cartoon Heavy Metal
@@ -587,7 +587,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 3. Neon War Paint – Glows brighter with each enemy slain
 4. Thunder-Flex – The act of posing so hard it creates a shockwave
 5. Disco Inferno Armor – Flames that pulse to the beat of your theme song
-6. The Power Stance – Standing with legs wide, arms crossed, and chin high—grants +1 intimidation
+6. The Power Stance – Standing with legs wide, arms crossed, and chin high, grants +1 intimidation
 
 ### 5. Materials of the Apocalypse
 1. Radiation Glass – A green, pulsating crystal that melts flesh but powers machines

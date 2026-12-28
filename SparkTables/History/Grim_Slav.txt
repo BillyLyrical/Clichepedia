@@ -5,152 +5,152 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 ===== Roles =====
 
 ### 1. The Broken Faith
-1. The Ex-Confessor — Knows the sins of half the village; now mute after speaking too much truth.
-2. The Cursed Monk — Prays to a saint who abandoned him; his prayers manifest as minor, painful miracles.
-3. The Last Bell-Ringer — Rings the church bell every dawn, though the church is rubble and the town is gone.
-4. The Heretic’s Child — Born during a holy fire; smells of ash and honey, never speaks, but weeps when priests pass.
-5. The Relic Peddler — Sells “miracle” bones from mass graves; knows which ones actually whisper at night.
-6. The Godless Midwife — Delivers babies in silence; none ever cry at birth in her care.
+1. The Ex-Confessor, Knows the sins of half the village; now mute after speaking too much truth.
+2. The Cursed Monk, Prays to a saint who abandoned him; his prayers manifest as minor, painful miracles.
+3. The Last Bell-Ringer, Rings the church bell every dawn, though the church is rubble and the town is gone.
+4. The Heretic’s Child, Born during a holy fire; smells of ash and honey, never speaks, but weeps when priests pass.
+5. The Relic Peddler, Sells “miracle” bones from mass graves; knows which ones actually whisper at night.
+6. The Godless Midwife, Delivers babies in silence; none ever cry at birth in her care.
 
 ### 2. The Worn Blade
-1. The Veteran of Three Wars — Carries a rusted sword that won’t cut meat, but still makes nobles flinch.
-2. The Village Watch — Wears a cracked helm and carries a spear with no point; patrols because someone must.
-3. The Duelist of No Honor — Fights for coin, never for glory; always loses, but always collects.
-4. The Axe-Bearer — Once a woodsman; now swings his tool at shadows, convinced the forest is hunting him.
-5. The Disarmed Knight — His armor is pawned, his crest buried; still walks like he owns the road.
-6. The Blade That Won’t Rust — A single knife passed down through generations; each owner dies by it.
+1. The Veteran of Three Wars, Carries a rusted sword that won’t cut meat, but still makes nobles flinch.
+2. The Village Watch, Wears a cracked helm and carries a spear with no point; patrols because someone must.
+3. The Duelist of No Honor, Fights for coin, never for glory; always loses, but always collects.
+4. The Axe-Bearer, Once a woodsman; now swings his tool at shadows, convinced the forest is hunting him.
+5. The Disarmed Knight, His armor is pawned, his crest buried; still walks like he owns the road.
+6. The Blade That Won’t Rust, A single knife passed down through generations; each owner dies by it.
 
 ### 3. The Hollow Hearth
-1. The Widow Who Bakes Bread — Makes loaves with salt from her husband’s grave; those who eat them remember their dead.
-2. The Drunkard Historian — Knows every land deed, bloodline, and betrayal in three counties; drunk to forget them all.
-3. The Silent Child of the Plague — Grew up alone in a quarantined house; now speaks only in counting rhymes.
-4. The Keeper of the Cold Pantry — Guards a root cellar that never empties… but the food inside is always rotten.
-5. The Matchmaker of the Mourned — Arranges marriages between widows and widowers… who all vanish by spring.
-6. The House That Breathes — Not haunted. Just old. The floorboards sigh when someone lies inside it.
+1. The Widow Who Bakes Bread, Makes loaves with salt from her husband’s grave; those who eat them remember their dead.
+2. The Drunkard Historian, Knows every land deed, bloodline, and betrayal in three counties; drunk to forget them all.
+3. The Silent Child of the Plague, Grew up alone in a quarantined house; now speaks only in counting rhymes.
+4. The Keeper of the Cold Pantry, Guards a root cellar that never empties… but the food inside is always rotten.
+5. The Matchmaker of the Mourned, Arranges marriages between widows and widowers… who all vanish by spring.
+6. The House That Breathes, Not haunted. Just old. The floorboards sigh when someone lies inside it.
 
 ### 4. The Whispering Wild
-1. The Moss-Eyed Herder — Tends sheep that graze on grave-moss; their wool grows cold and never sheds.
-2. The Bog-Speaker — Talks to the reeds; they answer in drowned voices. No one knows if she’s mad or blessed.
-3. The Root-Witch — Grafts her fingers into trees to hear the land’s memories; her nails are bark now.
-4. The Wolf-Tongue — Raised by wolves, understands them. They follow her. She wishes they’d eat her.
-5. The Lantern-Drifter — Carries a dim oil lamp that only lights when near something that’s been buried too long.
-6. The Last Forest Guard — Still patrols a forest that died 20 years ago. The trees are just charcoal skeletons. He still salutes them.
+1. The Moss-Eyed Herder, Tends sheep that graze on grave-moss; their wool grows cold and never sheds.
+2. The Bog-Speaker, Talks to the reeds; they answer in drowned voices. No one knows if she’s mad or blessed.
+3. The Root-Witch, Grafts her fingers into trees to hear the land’s memories; her nails are bark now.
+4. The Wolf-Tongue, Raised by wolves, understands them. They follow her. She wishes they’d eat her.
+5. The Lantern-Drifter, Carries a dim oil lamp that only lights when near something that’s been buried too long.
+6. The Last Forest Guard, Still patrols a forest that died 20 years ago. The trees are just charcoal skeletons. He still salutes them.
 
 ### 5. The Iron Bargain
-1. The Debt-Struck Smith — Forged a blade for a lord who never paid; now his own shadow refuses to leave his side.
-2. The Coin-Taker — Accepts payment in teeth, bones, or memories; never spends, only hoards.
-3. The Oath-Bound Courier — Swore to deliver a letter… but the recipient died. He still walks the road, letter in hand.
-4. The Salt Merchant — Trades salt for silence; those who buy it forget their own names after three days.
-5. The Broker of Broken Vows — Sells second chances… for a year of your remaining life.
-6. The Chain-Seller — Sells shackles that don’t fit anyone… until they do. Then the wearer never removes them.
+1. The Debt-Struck Smith, Forged a blade for a lord who never paid; now his own shadow refuses to leave his side.
+2. The Coin-Taker, Accepts payment in teeth, bones, or memories; never spends, only hoards.
+3. The Oath-Bound Courier, Swore to deliver a letter… but the recipient died. He still walks the road, letter in hand.
+4. The Salt Merchant, Trades salt for silence; those who buy it forget their own names after three days.
+5. The Broker of Broken Vows, Sells second chances… for a year of your remaining life.
+6. The Chain-Seller, Sells shackles that don’t fit anyone… until they do. Then the wearer never removes them.
 
 ### 6. The Ashen Mind
-1. The Dream-Eater — Sleeps for weeks, wakes screaming; those who hear his dreams wake up with new phobias.
-2. The Memory Thief — Steals moments from others’ pasts to fill his own hollow recollections.
-3. The One Who Was Never Born — Has no birth record, no parents, no shadow. No one remembers him… except him.
-4. The Clock-Talker — Believes time is a living thing that whispers lies; he corrects it by breaking watches.
-5. The Echo-Scribe — Writes down what people say… then the words appear in the mouths of strangers the next day.
-6. The Man Who Forgot His Name — Carries a scrap of parchment with six names. He tries one each dawn. None stick.
+1. The Dream-Eater, Sleeps for weeks, wakes screaming; those who hear his dreams wake up with new phobias.
+2. The Memory Thief, Steals moments from others’ pasts to fill his own hollow recollections.
+3. The One Who Was Never Born, Has no birth record, no parents, no shadow. No one remembers him… except him.
+4. The Clock-Talker, Believes time is a living thing that whispers lies; he corrects it by breaking watches.
+5. The Echo-Scribe, Writes down what people say… then the words appear in the mouths of strangers the next day.
+6. The Man Who Forgot His Name, Carries a scrap of parchment with six names. He tries one each dawn. None stick.
 
 ===== Ties =====
 
 ### 1. Blood That Binds
-1. Sibling Who Shared a Grave-Dream — You both saw the same coffin in sleep; now one of you must lie in it by year’s end.
-2. Parent Who Buried You First — Grieved your death during a plague that spared you; still treats you as a ghost.
-3. Cousin of the Cursed Line — Every seventh child in their family vanishes. They are the sixth. They look at you too often.
-4. The Twin No One Remembers — Officially, you were born alone. But they live in the attic, and call you brother.
-5. Grandmother’s Last Teeth — She willed them to you. When buried under your pillow, they whisper warnings in Old Tongue.
-6. The Child With Your Face — Born to your sister. You’ve never been with anyone. The priest won’t baptize it.
+1. Sibling Who Shared a Grave-Dream, You both saw the same coffin in sleep; now one of you must lie in it by year’s end.
+2. Parent Who Buried You First, Grieved your death during a plague that spared you; still treats you as a ghost.
+3. Cousin of the Cursed Line, Every seventh child in their family vanishes. They are the sixth. They look at you too often.
+4. The Twin No One Remembers, Officially, you were born alone. But they live in the attic, and call you brother.
+5. Grandmother’s Last Teeth, She willed them to you. When buried under your pillow, they whisper warnings in Old Tongue.
+6. The Child With Your Face, Born to your sister. You’ve never been with anyone. The priest won’t baptize it.
 
 ### 2. Oaths Without Honor
-1. Sworn to Guard a Ruin — You vowed to protect an abandoned church. No one remembers who made you swear it.
-2. Bound to a Nameless Debt — You work for a master whose face you’ve never seen. Payment is silence.
-3. The Promise to Return — You said you’d come back in spring. It’s been ten winters. They’re still waiting.
-4. Keeper of a Forgotten Flag — You carry a tattered banner from a war no one admits happened.
-5. Oath-Brother to a Corpse — Swore loyalty to a soldier who died mid-vow. You carry his jawbone on a string.
-6. Bound by a Lie — You falsely claimed kinship to inherit land. Now real heirs are coming.
+1. Sworn to Guard a Ruin, You vowed to protect an abandoned church. No one remembers who made you swear it.
+2. Bound to a Nameless Debt, You work for a master whose face you’ve never seen. Payment is silence.
+3. The Promise to Return, You said you’d come back in spring. It’s been ten winters. They’re still waiting.
+4. Keeper of a Forgotten Flag, You carry a tattered banner from a war no one admits happened.
+5. Oath-Brother to a Corpse, Swore loyalty to a soldier who died mid-vow. You carry his jawbone on a string.
+6. Bound by a Lie, You falsely claimed kinship to inherit land. Now real heirs are coming.
 
 ### 3. Love That Lingers
-1. The Lover Who Died Laughing — Choked on wine during your wedding toast. You still set a place for them at dinner.
-2. The Widow Who Waits for You — Believes you died in battle. You didn’t. But returning would kill her.
-3. The One Who Knows Your True Name — In a world of aliases, they speak it only once a year—on your birthday.
-4. Married to a Statue — Your betrothed turned to stone during a storm. You bring them soup every night.
-5. The Poet Who Wrote Your Death — Published a ballad about your end. It ends next Tuesday.
-6. First Kiss, Final Curse — You kissed someone under the old oak. They haven’t spoken since. Their teeth fell out.
+1. The Lover Who Died Laughing, Choked on wine during your wedding toast. You still set a place for them at dinner.
+2. The Widow Who Waits for You, Believes you died in battle. You didn’t. But returning would kill her.
+3. The One Who Knows Your True Name, In a world of aliases, they speak it only once a year, on your birthday.
+4. Married to a Statue, Your betrothed turned to stone during a storm. You bring them soup every night.
+5. The Poet Who Wrote Your Death, Published a ballad about your end. It ends next Tuesday.
+6. First Kiss, Final Curse, You kissed someone under the old oak. They haven’t spoken since. Their teeth fell out.
 
 ### 4. Fear That Feeds
-1. The Neighbor Who Watches Your Door — Never speaks. Leaves dead birds on your step when you travel.
-2. Childhood Bully, Now Beggar — Follows your village. You feed them, but they weep each time you do.
-3. The Priest Who Knows Your Sin — You stole relics as a youth. He smiles every time you confess.
-4. The Man Who Shares Your Shadow — Walks just behind you in sunlight. Not always there. Never when you turn.
-5. The Debt Collector’s Daughter — Her father vanished after chasing you. She brings you flowers. Says nothing.
-6. The Witness to Your Crime — Saw you bury the body. Now lives in your barn. Calls you “uncle.”
+1. The Neighbor Who Watches Your Door, Never speaks. Leaves dead birds on your step when you travel.
+2. Childhood Bully, Now Beggar, Follows your village. You feed them, but they weep each time you do.
+3. The Priest Who Knows Your Sin, You stole relics as a youth. He smiles every time you confess.
+4. The Man Who Shares Your Shadow, Walks just behind you in sunlight. Not always there. Never when you turn.
+5. The Debt Collector’s Daughter, Her father vanished after chasing you. She brings you flowers. Says nothing.
+6. The Witness to Your Crime, Saw you bury the body. Now lives in your barn. Calls you “uncle.”
 
 ### 5. Work That Wears
-1. Fellow Gravedigger — Dug the same pit for seven years. Nothing’s ever buried there. Yet it’s full.
-2. The Partner in Smuggling — Crosses the border with salt, letters, bones. Trusts you. You’ve already sold them.
-3. Apprentice to the Same Master — Both learning forbidden carpentry. One of you will be nailed into the next coffin.
-4. Co-Guard on the Night Watch — Rotate shifts with someone who doesn’t blink. Or breathe. Maybe never did.
-5. The Brewer Who Uses Your Tears — Pays well. Says sorrow makes the mead last longer. You’re running out of grief.
-6. Shared Tenancy in a Haunted Field — Split the harvest. You get wheat. They get the things that grow at midnight.
+1. Fellow Gravedigger, Dug the same pit for seven years. Nothing’s ever buried there. Yet it’s full.
+2. The Partner in Smuggling, Crosses the border with salt, letters, bones. Trusts you. You’ve already sold them.
+3. Apprentice to the Same Master, Both learning forbidden carpentry. One of you will be nailed into the next coffin.
+4. Co-Guard on the Night Watch, Rotate shifts with someone who doesn’t blink. Or breathe. Maybe never did.
+5. The Brewer Who Uses Your Tears, Pays well. Says sorrow makes the mead last longer. You’re running out of grief.
+6. Shared Tenancy in a Haunted Field, Split the harvest. You get wheat. They get the things that grow at midnight.
 
 ### 6. Things That Shouldn’t Be
-1. The Reflection That Speaks First — In still water, it warns you. Always lies. But you listen anyway.
-2. Spirit in the Oven — Lives in your hearth. Only speaks when baking bread. Claims to be your unborn sibling.
-3. The Doll With Your Birthmark — Found in the river. Moves when unwatched. Smells like your mother’s shroud.
-4. Your Double in the Marsh — Looks like you. Does everything a day late. Started waving yesterday.
-5. The Dog That Won’t Die — Buried six times. Returns thinner, quieter, closer to your bed.
-6. The Letter from Your Future Self — Arrived yesterday. Blank. But it smells like smoke and regret.
+1. The Reflection That Speaks First, In still water, it warns you. Always lies. But you listen anyway.
+2. Spirit in the Oven, Lives in your hearth. Only speaks when baking bread. Claims to be your unborn sibling.
+3. The Doll With Your Birthmark, Found in the river. Moves when unwatched. Smells like your mother’s shroud.
+4. Your Double in the Marsh, Looks like you. Does everything a day late. Started waving yesterday.
+5. The Dog That Won’t Die, Buried six times. Returns thinner, quieter, closer to your bed.
+6. The Letter from Your Future Self, Arrived yesterday. Blank. But it smells like smoke and regret.
 
 ===== Needs =====
 
 ### 1. The Burden of the Dead
-1. Find the Name of the Unmarked Grave — Your father’s body was never identified. The village records burned. You’ll dig every unmarked mound until you find his boot.
-2. Deliver the Last Letter — It was meant for a sister who died before you left. You’ve carried it for twelve years. You won’t open it. Not yet.
-3. Bury the Bones of the Forgotten War — No one remembers the battle. Just the field where the crows gather. You carry the bones in a sack. They whisper.
-4. Return the Crib to the Widow — Took it when her child died. Now you can’t sleep without it. She hasn’t slept since.
-5. Light the Candle for the Silent — Every night, for thirty years, you lit one candle for each person who died without a prayer. The wax never melts.
-6. Find the One Who Forgot to Mourn — Someone in town never wept for the plague dead. You know who. You’re waiting for them to break.
+1. Find the Name of the Unmarked Grave, Your father’s body was never identified. The village records burned. You’ll dig every unmarked mound until you find his boot.
+2. Deliver the Last Letter, It was meant for a sister who died before you left. You’ve carried it for twelve years. You won’t open it. Not yet.
+3. Bury the Bones of the Forgotten War, No one remembers the battle. Just the field where the crows gather. You carry the bones in a sack. They whisper.
+4. Return the Crib to the Widow, Took it when her child died. Now you can’t sleep without it. She hasn’t slept since.
+5. Light the Candle for the Silent, Every night, for thirty years, you lit one candle for each person who died without a prayer. The wax never melts.
+6. Find the One Who Forgot to Mourn, Someone in town never wept for the plague dead. You know who. You’re waiting for them to break.
 
 ### 2. The Weight of the Living
-1. Keep the Village From Starving — You stole grain last winter. You’ll steal again. But this time, the lord’s men are watching.
-2. Protect the Child Who Shouldn’t Exist — Born with no shadow. The priest says it’s a demon. You say it’s yours.
-3. Teach the Orphan to Read — So they don’t sign their name on a death warrant like you did.
-4. Find a Wife Who Won’t Leave — You’ve outlived three. Each died the same way: smiling, cold, with salt on their lips.
-5. Feed the Dog That Follows You — It’s been with you since the fire. Doesn’t eat. Just watches. You feed it anyway.
-6. Make One Person Believe in You — Not your deeds. Not your name. Just you. Before the fever takes you.
+1. Keep the Village From Starving, You stole grain last winter. You’ll steal again. But this time, the lord’s men are watching.
+2. Protect the Child Who Shouldn’t Exist, Born with no shadow. The priest says it’s a demon. You say it’s yours.
+3. Teach the Orphan to Read, So they don’t sign their name on a death warrant like you did.
+4. Find a Wife Who Won’t Leave, You’ve outlived three. Each died the same way: smiling, cold, with salt on their lips.
+5. Feed the Dog That Follows You, It’s been with you since the fire. Doesn’t eat. Just watches. You feed it anyway.
+6. Make One Person Believe in You, Not your deeds. Not your name. Just you. Before the fever takes you.
 
 ### 3. The Hunger of the Past
-1. Recover the Family Icon — A painted saint, stolen by the priest. You know where he hides it. You just need the courage to take it back.
-2. Find the Song Your Mother Sang — No one remembers it. You hum fragments. It makes the rats run.
-3. Return the Knife That Killed Your Brother — You gave it to him. He used it on himself. You want it back to bury with him.
-4. Burn the Letter That Saved You — It told you to flee. Your whole village died because you listened. You need to see it turn to ash.
-5. Speak the Name of the First Witch — Your grandmother whispered it before she turned to ash. You’ve forgotten it. But the wind remembers.
-6. Rebuild the House You Burned — You set it on fire to hide the body. Now you dream in its floorboards. You must rebuild it… exactly as it was.
+1. Recover the Family Icon, A painted saint, stolen by the priest. You know where he hides it. You just need the courage to take it back.
+2. Find the Song Your Mother Sang, No one remembers it. You hum fragments. It makes the rats run.
+3. Return the Knife That Killed Your Brother, You gave it to him. He used it on himself. You want it back to bury with him.
+4. Burn the Letter That Saved You, It told you to flee. Your whole village died because you listened. You need to see it turn to ash.
+5. Speak the Name of the First Witch, Your grandmother whispered it before she turned to ash. You’ve forgotten it. But the wind remembers.
+6. Rebuild the House You Burned, You set it on fire to hide the body. Now you dream in its floorboards. You must rebuild it… exactly as it was.
 
 ### 4. The Need to Be Seen
-1. Be Remembered When You’re Gone — You’ve carved your name into ten trees. None of them grow leaves anymore.
-2. Get the Priest to Bless You — Not for salvation. Just so someone with authority says your name wasn’t wasted.
-3. Have Someone Say Your Name Without Fear — You’ve been called “the one who came back” for so long, no one remembers what you were called before.
-4. Be Acknowledged in the Town Record — Your birth was never logged. You want to be the first name in the next ledger.
-5. See Your Face in a Mirror Without Flinching — You haven’t looked in one since the accident.
-6. Be Called “Father” by Someone Who Isn’t Afraid — You’ve raised three children. Two are dead. One runs every night.
+1. Be Remembered When You’re Gone, You’ve carved your name into ten trees. None of them grow leaves anymore.
+2. Get the Priest to Bless You, Not for salvation. Just so someone with authority says your name wasn’t wasted.
+3. Have Someone Say Your Name Without Fear, You’ve been called “the one who came back” for so long, no one remembers what you were called before.
+4. Be Acknowledged in the Town Record, Your birth was never logged. You want to be the first name in the next ledger.
+5. See Your Face in a Mirror Without Flinching, You haven’t looked in one since the accident.
+6. Be Called “Father” by Someone Who Isn’t Afraid, You’ve raised three children. Two are dead. One runs every night.
 
 ### 5. The Quiet Revenge
-1. Let the Corrupt Official Die of Natural Causes — You won’t lift a hand. But you’ll make sure his bread is salted with your grief.
-2. Steal the Thief’s Favorite Boots — They’re worn thin. He walks barefoot now. You leave them at his door each winter solstice.
-3. Let the Abuser’s Son Inherit His Cursed Land — You didn’t kill him. You just let his son find the bones under the floor.
-4. Make the Widow Who Betrayed You Live Longer Than Her Husband — She’s 82. You’ve been feeding her poisoned honey since she was 24.
-5. Let the Priest Go Mad on His Own — You didn’t curse him. You just stopped confessing. Now he talks to the statues.
-6. Outlive the Man Who Ruined You — You’re 67. He’s 42. You have three more years. You’ll count them.
+1. Let the Corrupt Official Die of Natural Causes, You won’t lift a hand. But you’ll make sure his bread is salted with your grief.
+2. Steal the Thief’s Favorite Boots, They’re worn thin. He walks barefoot now. You leave them at his door each winter solstice.
+3. Let the Abuser’s Son Inherit His Cursed Land, You didn’t kill him. You just let his son find the bones under the floor.
+4. Make the Widow Who Betrayed You Live Longer Than Her Husband, She’s 82. You’ve been feeding her poisoned honey since she was 24.
+5. Let the Priest Go Mad on His Own, You didn’t curse him. You just stopped confessing. Now he talks to the statues.
+6. Outlive the Man Who Ruined You, You’re 67. He’s 42. You have three more years. You’ll count them.
 
 ### 6. The Compulsion to Continue
-1. Walk the Same Road Every Day — It leads nowhere. But if you stop, the silence comes.
-2. Light the Lamp in the Ruined Tower — No one remembers why it was lit. You do. You won’t say.
-3. Collect One Stone From Every Place You’ve Buried Someone — You have 117. They rattle in your coat.
-4. Write One Line in the Book Every Morning — It’s blank. You write: I am still here.
-5. Never Sleep Without a Knife Under Your Pillow — Even when you’re too tired to hold it.
-6. Speak to the Wind Every Evening — It used to answer. Now it doesn’t. But you still speak. Because if you stop… you’ll forget how to breathe.
+1. Walk the Same Road Every Day, It leads nowhere. But if you stop, the silence comes.
+2. Light the Lamp in the Ruined Tower, No one remembers why it was lit. You do. You won’t say.
+3. Collect One Stone From Every Place You’ve Buried Someone, You have 117. They rattle in your coat.
+4. Write One Line in the Book Every Morning, It’s blank. You write: I am still here.
+5. Never Sleep Without a Knife Under Your Pillow, Even when you’re too tired to hold it.
+6. Speak to the Wind Every Evening, It used to answer. Now it doesn’t. But you still speak. Because if you stop… you’ll forget how to breathe.
 
 ===== Things =====
 
@@ -158,7 +158,7 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 1. A tarnished silver icon that weeps black oil when touched by sinners.
 2. A bone rosary that tightens around the wearer’s wrist during lies.
 3. A rusted pilgrim’s flask that fills with blood when prayers go unanswered.
-4. A saint’s finger bone wrapped in moldy velvet—grants fever-vision of the dead.
+4. A saint’s finger bone wrapped in moldy velvet, grants fever-vision of the dead.
 5. A cracked church bell fragment that hums before violence occurs nearby.
 6. A moth-eaten priest’s stole that whispers heresies in Old Church Slavonic.
 
@@ -168,11 +168,11 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 3. A cooper’s adze with a haft wrapped in braided widow’s hair.
 4. A shepherd’s crook tipped with a crow’s skull that caws at predators.
 5. A flax-comb whose teeth snag only on the hair of unfaithful spouses.
-6. A blacksmith’s tongs that never cool—even hours from the forge.
+6. A blacksmith’s tongs that never cool, even hours from the forge.
 
 ### 3. Macabre Trinkets
 1. A dried wolf’s tongue that grants fleeting understanding of animal speech.
-2. A child’s milk tooth sealed in beeswax—brings dreams of forgotten villages.
+2. A child’s milk tooth sealed in beeswax, brings dreams of forgotten villages.
 3. A vial of grave-mist collected during a plague year; numbs pain but clouds memory.
 4. A knucklebone dice that always rolls the number of days until your death.
 5. A lock of hair from a drowned bride; tangles itself when danger approaches.
@@ -180,7 +180,7 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 
 ### 4. Worn Weapons
 1. A peasant’s war-scythe with a blade forged from a fallen meteorite shard.
-2. A broken cavalry saber hilt wrapped in prayer strips—never dulls.
+2. A broken cavalry saber hilt wrapped in prayer strips, never dulls.
 3. A spiked mace head salvaged from a Tatar warlord; radiates cold in moonlight.
 4. A hunting knife with a birch handle carved with protective folk runes.
 5. A rust-pitted spearhead that sings faintly when pointed at traitors.
@@ -189,75 +189,75 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 ### 5. Forgotten Documents
 1. A land deed written on human skin, naming the bearer as heir to a cursed marsh.
 2. A smuggled heretical pamphlet whose ink shifts under candlelight.
-3. A tax ledger listing the dead as “still owing”—signed in blood.
+3. A tax ledger listing the dead as “still owing”, signed in blood.
 4. A love letter in cipher, sealed with wax bearing an unknown noble crest.
 5. A monk’s journal describing a gate to the underworld beneath a ruined mill.
 6. A border patrol map with phantom villages that appear only during snowfall.
 
 ### 6. Humble Treasures
-1. A pouch of “lucky” copper kopeks—each bears a different saint’s defaced face.
+1. A pouch of “lucky” copper kopeks, each bears a different saint’s defaced face.
 2. A honeycomb sealed in wax, harvested from a hive inside a saint’s ribcage.
-3. A length of linen woven with strands of a martyr’s hair—resists all flame.
+3. A length of linen woven with strands of a martyr’s hair, resists all flame.
 4. A lump of amber containing a frozen tear; glows when held by the grieving.
-5. A clay bowl that refills with lukewarm broth once per day—if shared with a stranger.
+5. A clay bowl that refills with lukewarm broth once per day, if shared with a stranger.
 6. A wooden loom shuttle that never snags thread, carved from gallows oak.
 
 ===== Places =====
 
 ### 1. Haunted Dwellings
-1. A log cabin half-sunk in peat, where the hearth never cools—and the shadows move when you blink.
+1. A log cabin half-sunk in peat, where the hearth never cools, and the shadows move when you blink.
 2. A priest’s cell beneath a collapsed chapel, walls lined with scratched confessions in blood and ash.
 3. A widow’s hut built atop her husband’s grave; its floorboards creak his name in winter wind.
-4. A derelict bathhouse where steam still rises from a sealed underground spring—no one dares enter after dusk.
+4. A derelict bathhouse where steam still rises from a sealed underground spring, no one dares enter after dusk.
 5. A barn with no door, its rafters strung with dried garlic, iron nails, and children’s shoes.
 6. A miller’s house where the waterwheel turns even when the river is frozen solid.
 
 ### 2. Forgotten Sanctuaries
 1. A moss-choked wayside shrine, its saint’s face worn smooth by generations of desperate palms.
-2. A hollowed-out oak, its trunk hollowed into a prayer nook—inside, the air smells of burnt rosemary and regret.
+2. A hollowed-out oak, its trunk hollowed into a prayer nook, inside, the air smells of burnt rosemary and regret.
 3. A forgotten hermit’s cave behind a waterfall, its entrance guarded by a stone raven that never blinks.
 4. A ruined lighthouse on a salt-bleached cliff, its lantern still lit by unseen hands every midnight.
 5. A frozen monastery chapel, its icons weeping ice crystals that taste of old tears.
-6. A burial mound crowned with seven crooked crosses—each one marks a suicide who refused the last rites.
+6. A burial mound crowned with seven crooked crosses, each one marks a suicide who refused the last rites.
 
 ### 3. Rustic Strongholds
-1. A fortified granary ringed by thorn fences and booby-trapped pits—owned by a paranoid grain lord who eats only what he hoards.
+1. A fortified granary ringed by thorn fences and booby-trapped pits, owned by a paranoid grain lord who eats only what he hoards.
 2. A watchtower built from the bones of executed rebels, its stairs spiraling upward like a spine.
 3. A stonework keep with no roof, its walls carved with protective sigils now half-eroded by rain and time.
 4. A peasant’s fortified homestead: walls of stacked scythes, gates lashed with chains from a drowned monastery.
-5. A fortified wellhouse, its bucket replaced by a cage—those who draw water must leave something behind.
+5. A fortified wellhouse, its bucket replaced by a cage, those who draw water must leave something behind.
 6. A timber palisade built around a single ancient linden tree, said to root itself deeper each time a lie is spoken nearby.
 
 ### 4. Shadowed Crossroads
-1. A bridge of rotting planks over a ravine where voices echo from below—but no one ever fell.
+1. A bridge of rotting planks over a ravine where voices echo from below, but no one ever fell.
 2. A three-way fork in the forest where all paths lead to the same abandoned tavern, though travelers swear they took different routes.
-3. A market square where the bell tower tolls only for the dead—and no one remembers when it last rang for the living.
+3. A market square where the bell tower tolls only for the dead, and no one remembers when it last rang for the living.
 4. A ferry landing where the boatman never speaks, and his oars are carved from the same wood as coffins.
-5. A crossroads marked by a gallows tree—each limb holds a different season’s corpse, rotting in perfect, silent rotation.
+5. A crossroads marked by a gallows tree, each limb holds a different season’s corpse, rotting in perfect, silent rotation.
 6. A frozen ford where the water runs backward at dawn; those who cross it forget their own names.
 
 ### 5. Cursed Workplaces
-1. A tannery where the hides never smell of decay—only of fresh snow and distant lullabies.
+1. A tannery where the hides never smell of decay, only of fresh snow and distant lullabies.
 2. A blacksmith’s forge with no chimney; smoke rises straight up into the sky, forming shapes of screaming faces.
-3. A mill that grinds grain into fine black powder—those who eat it dream of the same woman, weeping in a language no one knows.
+3. A mill that grinds grain into fine black powder, those who eat it dream of the same woman, weeping in a language no one knows.
 4. A distillery where the spirits burn blue and leave scars shaped like crow feathers on the drinker’s tongue.
-5. A seamstress’s cottage where every needle leaves a drop of blood on the cloth—and every stitch sewn unravels in dreams.
+5. A seamstress’s cottage where every needle leaves a drop of blood on the cloth, and every stitch sewn unravels in dreams.
 6. A salt-works where the crystals grow in the shape of hands, always pointing toward the nearest grave.
 
 ### 6. Whispering Ruins
-1. A half-collapsed granary where the rats speak in the voices of lost children—and they remember your name.
+1. A half-collapsed granary where the rats speak in the voices of lost children, and they remember your name.
 2. A ruined bathhouse with a single tile still warm; sit on it, and you hear the last thoughts of those who died there.
 3. A collapsed synagogue, its Torah scroll now a nest for starlings that sing in perfect, mournful Hebrew.
-4. A tower of broken pottery shards, each shard showing a different face—none of them yours, until you stare too long.
+4. A tower of broken pottery shards, each shard showing a different face, none of them yours, until you stare too long.
 5. A flooded cellar where the water reflects not your image, but the version of you that chose to stay.
-6. A crumbling watchtower with no stairs—yet footprints lead up… and down… and never stop.
+6. A crumbling watchtower with no stairs, yet footprints lead up… and down… and never stop.
 
 ===== Foes =====
 
 ### 1. Peasant Enforcers
 1. The Fence-Mender – A man who repairs village palisades with bones instead of wood; kills quietly, then drags the dead to “strengthen the wall.”
 2. The Threshing Guard – A hulking fieldhand with a flail wrapped in barbed wire; patrols the grain stores with hollow eyes and cracked lips.
-3. The Gleaner – A gaunt woman in patched shawls who follows armies, collecting not grain but ears—wears them on a cord around her neck like beads.
+3. The Gleaner – A gaunt woman in patched shawls who follows armies, collecting not grain but ears, wears them on a cord around her neck like beads.
 4. The Hearth-Keeper – A mute elder who burns intruders alive in the communal oven, believing fire purifies trespassers for the next world.
 5. The Scythe Brother – Twin peasants who move in eerie unison, one wielding a scythe, the other a sack of stolen teeth used as wards.
 6. The Brine-Warden – A pickler of cabbages and corpses alike; fights with a cleaver and a bucket of fermented brine that blinds and burns.
@@ -268,7 +268,7 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 3. The Hollow Drummer – Once beat signals for a vanished regiment; now carries his drum filled with broken teeth and uses it to lure stragglers.
 4. The Salt-Back – A fugitive with salt-crusted skin from fleeing across frozen marshes; his touch numbs flesh, his breath smells of rotting leather.
 5. The Nameless Sapper – Dug trenches under siege walls; now digs graves for coin, and sometimes fills them before the victim is dead.
-6. The Frost-Eared – Lost both ears to frostbite; wears them sewn into his cap. Hears whispers no one else can—and obeys them.
+6. The Frost-Eared – Lost both ears to frostbite; wears them sewn into his cap. Hears whispers no one else can, and obeys them.
 
 ### 3. Zealots & Watchmen
 1. The Icon-Bearer – Carries a heavy iron saint-icon on his back; beats dissenters with its chain, claiming the icon “tells him where to strike.”
@@ -282,7 +282,7 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 1. The Toll Man – Stands at a broken bridge demanding payment in teeth, hair, or memory (“Tell me your mother’s name. Now forget it.”).
 2. The Fur-Lined – Wraps his victims’ pelts around himself mid-kill; speaks in growls and half-remembered lullabies.
 3. The Nailfather – Leads a gang of orphans who fight with hammer and coffin nails. Claims he’s building a “house of the faithful.”
-4. The Silent Cartman – Drives a wagon with no wheels, pulled by dogs. Never attacks first—but always appears behind you when you’re weak.
+4. The Silent Cartman – Drives a wagon with no wheels, pulled by dogs. Never attacks first, but always appears behind you when you’re weak.
 5. The Bog-Rider – Ambushes travelers near swamps; rises from muck fully clothed, dry, and smelling of incense.
 6. The Coin-Swallower – Takes tribute in coins, which he bites and eats. Spits poisoned change back at those who short him.
 
@@ -291,12 +291,12 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 2. The Crow-Collar – A mercenary whose armor is studded with crow skulls; claims each holds the soul of a man who broke a contract.
 3. The Gate Mute – A hulking sentinel at a ruined checkpoint; communicates only by slamming his axe haft. Won’t let anyone pass without a gift.
 4. The Tar-Speaking – A scout whose lips are sealed with tar; writes threats on birch bark and sticks them to victims’ chests.
-5. The Double Sentinel – Two identical guards who finish each other’s actions. One dies, the other becomes catatonic—until replaced.
+5. The Double Sentinel – Two identical guards who finish each other’s actions. One dies, the other becomes catatonic, until replaced.
 6. The Lantern-Hound – A tracker who leads patrols with a caged lantern containing a live, shrieking child’s voice.
 
 ### 6. Folkish Threats (Grounded, Not Magical)
 1. The Nest-Maker – A hermit who builds shelters from bones and rags; defends his territory with snares made of braided sinew.
-2. The Milk Thief – Steals livestock not for meat, but milk—drinks it warm, straight from the animal. Attacks anyone who guards the barn.
+2. The Milk Thief – Steals livestock not for meat, but milk, drinks it warm, straight from the animal. Attacks anyone who guards the barn.
 3. The Lullaby Man – Wanders villages at night singing distorted folk songs; children follow him willingly. They return… changed. Quiet.
 4. The Root-Digger – Excavates old graves for medicinal herbs; fights with a sharpened spade and a pouch of powdered bone thrown into eyes.
 5. The Fire-Widow – Her family burned in a pogrom; she sets controlled blazes to “cleanse” places she deems impure. Always watches the flames.
@@ -355,50 +355,50 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 ===== Twists =====
 
 ### 1. The Lie Beneath the Land
-1. The village elder who “sacrificed” the plague-child? It was his own daughter—and she’s still alive, buried under the church floor, whispering through the floorboards.
-2. The cursed forest that kills trespassers? It doesn’t kill them—it remembers them, and replants them as twisted trees with their faces.
-3. The holy relic that cures the wasting sickness? It’s made from the skin of the first heretic—and each cure steals a year from the healer’s life.
+1. The village elder who “sacrificed” the plague-child? It was his own daughter, and she’s still alive, buried under the church floor, whispering through the floorboards.
+2. The cursed forest that kills trespassers? It doesn’t kill them, it remembers them, and replants them as twisted trees with their faces.
+3. The holy relic that cures the wasting sickness? It’s made from the skin of the first heretic, and each cure steals a year from the healer’s life.
 4. The abandoned monastery’s “miraculous spring”? It’s the weeping eye of a buried god, and drinking it makes you dream in the language of the dead.
 5. The king’s “lost heir”? He never existed. The crown prince was a wax effigy, animated by a witch’s oath, and the real prince was eaten by wolves at birth.
-6. The plague that wiped out the border town? It wasn’t disease—it was a slow, sentient mold that learned to mimic human speech… and now it wants a throne.
+6. The plague that wiped out the border town? It wasn’t disease, it was a slow, sentient mold that learned to mimic human speech… and now it wants a throne.
 
 ### 2. The Betrayal That Wasn’t
-1. The traitor who sold the fortress plans? He was framed—the real traitor is the town’s mute blacksmith, who speaks only through the rust on his tools.
-2. The noble who “betrayed” the rebellion? He’s been feeding them false intel for years—his family was slaughtered by the crown, and he’s the only one left who remembers why.
+1. The traitor who sold the fortress plans? He was framed, the real traitor is the town’s mute blacksmith, who speaks only through the rust on his tools.
+2. The noble who “betrayed” the rebellion? He’s been feeding them false intel for years, his family was slaughtered by the crown, and he’s the only one left who remembers why.
 3. The priest who denounced the heretic? He’s the heretic’s twin brother, swapped at birth by a midwife who feared prophecy.
-4. The mercenary who stabbed the general? He didn’t kill him—he saved him. The general was already dead; the body was a puppet controlled by a spirit in the sword.
+4. The mercenary who stabbed the general? He didn’t kill him, he saved him. The general was already dead; the body was a puppet controlled by a spirit in the sword.
 5. The wife who poisoned her husband? She didn’t. The poison was in the salt cellar… and the salt was blessed by the church last week.
-6. The spy who sent the warning? He didn’t send it. The letter was written by the dead—written in blood that still drips from the parchment every midnight.
+6. The spy who sent the warning? He didn’t send it. The letter was written by the dead, written in blood that still drips from the parchment every midnight.
 
 ### 3. The Truth in the Ruin
-1. The “haunted” castle? It’s not haunted—it’s alive. Built from the bones of a fallen titan, it breathes when the moon is new—and it’s hungry again.
-2. The ruined abbey’s scripture? It’s not scripture—it’s a contract. Signed in blood by the bishop… with the Devil’s left hand.
-3. The village that vanished overnight? They didn’t vanish—they changed. They traded their names for silence, and now they’re the shadows under the trees.
-4. The ancient war-machine buried beneath the mill? It’s not a weapon—it’s a prison. And the thing inside is begging to be let out… in the voice of your mother.
-5. The “cursed” well that kills livestock? It doesn’t kill—it translates. Drink from it, and you’ll understand every animal’s last thought before death.
+1. The “haunted” castle? It’s not haunted, it’s alive. Built from the bones of a fallen titan, it breathes when the moon is new, and it’s hungry again.
+2. The ruined abbey’s scripture? It’s not scripture, it’s a contract. Signed in blood by the bishop… with the Devil’s left hand.
+3. The village that vanished overnight? They didn’t vanish, they changed. They traded their names for silence, and now they’re the shadows under the trees.
+4. The ancient war-machine buried beneath the mill? It’s not a weapon, it’s a prison. And the thing inside is begging to be let out… in the voice of your mother.
+5. The “cursed” well that kills livestock? It doesn’t kill, it translates. Drink from it, and you’ll understand every animal’s last thought before death.
 6. The mural in the cathedral showing saints defeating demons? The demons are wearing the faces of the current bishops. The saints? They’re the peasants who burned them.
 
 ### 4. The Gift That Curses
-1. The orphan who inherited the family’s “luck”? It’s not luck—it’s borrowed time. Every good fortune steals a day from someone else’s life.
-2. The amulet that lets you speak the dead? It doesn’t let you speak to them—it lets them speak through you. And they’re tired of being silent.
+1. The orphan who inherited the family’s “luck”? It’s not luck, it’s borrowed time. Every good fortune steals a day from someone else’s life.
+2. The amulet that lets you speak the dead? It doesn’t let you speak to them, it lets them speak through you. And they’re tired of being silent.
 3. The map that leads to hidden gold? It’s drawn in the veins of a dead cartographer. Follow it, and your own blood will begin to map your death.
-4. The knife that never dulls? It doesn’t cut flesh—it cuts fate. Every kill unravels a strand of your destiny. You’re already dead. You just don’t know it yet.
-5. The book that writes your future? It’s not predicting—it’s editing. You’re not reading it. It’s reading you.
+4. The knife that never dulls? It doesn’t cut flesh, it cuts fate. Every kill unravels a strand of your destiny. You’re already dead. You just don’t know it yet.
+5. The book that writes your future? It’s not predicting, it’s editing. You’re not reading it. It’s reading you.
 6. The child born with silver eyes? They don’t see magic. They see time. And what they see is that you’re going to kill them tomorrow.
 
 ### 5. The Saint Who Wasn’t
 1. The patron saint of the town? She was a witch executed for healing plague victims with maggots. The church canonized her to stop the riots.
 2. The holy icon that weeps oil? The oil is the melted fat of the last bishop’s concubines, burned alive for “impurity.”
-3. The monk who walks on water? He doesn’t walk on water—he walks on bodies. The lake is full of drowned heretics, and he’s the last one who remembers their names.
-4. The relic that cures blindness? It’s the eyeball of a prophet who saw too much—and now it’s hungry to see again.
+3. The monk who walks on water? He doesn’t walk on water, he walks on bodies. The lake is full of drowned heretics, and he’s the last one who remembers their names.
+4. The relic that cures blindness? It’s the eyeball of a prophet who saw too much, and now it’s hungry to see again.
 5. The miracle of the floating candles? They float because they’re lit by the last breaths of the executed. Each flame is a soul refusing to leave.
-6. The saint’s bones that glow in moonlight? They’re not saintly. They belong to the first king who outlawed magic—and they’re slowly growing back into flesh.
+6. The saint’s bones that glow in moonlight? They’re not saintly. They belong to the first king who outlawed magic, and they’re slowly growing back into flesh.
 
 ### 6. The End That Wasn’t
 1. The war that ended last winter? It never ended. The enemy just stopped fighting because they realized you were the invaders.
-2. The king’s deathbed confession? He didn’t die. He swapped bodies with his jester—and now the jester rules while the king rots in a cellar, whispering to rats.
+2. The king’s deathbed confession? He didn’t die. He swapped bodies with his jester, and now the jester rules while the king rots in a cellar, whispering to rats.
 3. The prophecy of the “End of Days”? It’s not about destruction. It’s about recognition. When everyone finally remembers what they’ve done, the world will forget them.
-4. The dragon slain at the mountain’s peak? It wasn’t a dragon. It was a woman who swallowed a god’s name—and now her bones hum with its voice.
+4. The dragon slain at the mountain’s peak? It wasn’t a dragon. It was a woman who swallowed a god’s name, and now her bones hum with its voice.
 5. The plague’s last victim? They weren’t dying. They were becoming. The plague is evolution. The survivors are not human anymore.
 6. The final battle you’ve been preparing for? It’s already over. You won. The enemy surrendered. And now you’re the ones who must live with the silence.
 
@@ -447,7 +447,7 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 ### 6. Improvised & Desperate Transports
 1. The Sack-Sled – a burlap sled pulled by chained beggars; the riders sit atop sacks of stolen grain, and the beggars whisper curses to keep moving.
 2. The Oarless Skiff – a canoe with no oars, steered by a blind boy who points with his tongue; it moves toward whatever the river wants to carry.
-3. The Ladder-Coach – a platform on wheels, lifted by twelve men on ropes; it’s not a vehicle—it’s a slow, screaming execution.
+3. The Ladder-Coach – a platform on wheels, lifted by twelve men on ropes; it’s not a vehicle, it’s a slow, screaming execution.
 4. The Crow-Carriage – a wooden cart suspended by ropes from a flock of crows; the birds are bound with human hair, and they grow weaker with every mile.
 5. The Bone-Sled of the Drowned – a sled made of ribs and vertebrae, dragged by a man who drowned ten years ago… and still pulls because he forgot how to stop.
 6. The Candle-Wagon – a cart lit by a hundred dripping tallow candles; the wax is made from the fat of executed heretics, and it burns brightest when lies are spoken.
@@ -505,101 +505,101 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 ===== Vibes =====
 
 ### 1. COLD
-1. Frost blooms inside windowpanes like cracked lace — no fire burns hot enough to melt it.
+1. Frost blooms inside windowpanes like cracked lace, no fire burns hot enough to melt it.
 2. Breath hangs as grey ghosts in the barnyard, long after the last cow has been milked.
 3. Iron door handles suck the flesh from fingers if touched bare-handed after sundown.
-4. Snow never fully melts in the courtyard — just recedes, leaving behind black, greasy slush.
+4. Snow never fully melts in the courtyard, just recedes, leaving behind black, greasy slush.
 5. A child’s mittens are stuffed with dried rye husks. They smell like death and bread.
-6. The well’s rope is frayed from decades of pulling buckets — and the bucket never quite reaches the water anymore.
+6. The well’s rope is frayed from decades of pulling buckets, and the bucket never quite reaches the water anymore.
 
 ### 2. RUST
-1. A priest’s chalice is made from a rusted helmet — the saint’s face still snarls from the cup’s rim.
+1. A priest’s chalice is made from a rusted helmet, the saint’s face still snarls from the cup’s rim.
 2. Horses wear iron blinkers engraved with forgotten runes that bleed rust onto their cheeks.
-3. The blacksmith’s hammer has been welded shut by corrosion — he uses it anyway.
+3. The blacksmith’s hammer has been welded shut by corrosion, he uses it anyway.
 4. Roofs are layered with rusted tin shingles, each one bent upward like a dying fish’s fin.
-5. A noble’s sword is sheathed in a scabbard of peeling leather and rusted chainmail — it hasn’t been drawn in 30 years.
-6. The village bell is a collapsed kettle, hung from a crooked beam — it rings only when the wind howls wrong.
+5. A noble’s sword is sheathed in a scabbard of peeling leather and rusted chainmail, it hasn’t been drawn in 30 years.
+6. The village bell is a collapsed kettle, hung from a crooked beam, it rings only when the wind howls wrong.
 
 ### 3. SMELL
 1. The air tastes of burnt lard, wet wool, and the faint metallic tang of old blood under the floorboards.
-2. A baker’s oven smells of charred rye and something sweet — like rotting apples left in a coffin.
-3. The monastery’s incense is ground bone and dried willow bark — it makes you weep without knowing why.
-4. The tavern’s hearth burns dried cow dung and old socks — no one admits whose they are.
+2. A baker’s oven smells of charred rye and something sweet, like rotting apples left in a coffin.
+3. The monastery’s incense is ground bone and dried willow bark, it makes you weep without knowing why.
+4. The tavern’s hearth burns dried cow dung and old socks, no one admits whose they are.
 5. Rain on the cobblestones releases the scent of fermented cabbage and forgotten graves.
-6. The miller’s daughter carries a pouch of crushed poppy seeds — she says it hides the smell of her hands.
+6. The miller’s daughter carries a pouch of crushed poppy seeds, she says it hides the smell of her hands.
 
 ### 4. HANDS
-1. The shoemaker’s left hand has no fingers — only knuckles wrapped in waxed thread. He stitches with his teeth.
-2. The old woman who mends nets has nails grown long and black — she claims they’re not hers.
-3. A monk’s right hand is bound in a leather gauntlet lined with chicken feathers — he says God prefers the touch of birds.
+1. The shoemaker’s left hand has no fingers, only knuckles wrapped in waxed thread. He stitches with his teeth.
+2. The old woman who mends nets has nails grown long and black, she claims they’re not hers.
+3. A monk’s right hand is bound in a leather gauntlet lined with chicken feathers, he says God prefers the touch of birds.
 4. The stable boy’s palms are permanently stained blue from pressing indigo into horsehide.
-5. The priest’s fingers are swollen and split — he blesses with a single thumb, the rest are too numb to move.
-6. A child’s small hands are stitched shut at the knuckles — “so the spirits don’t crawl out,” her mother whispers.
+5. The priest’s fingers are swollen and split, he blesses with a single thumb, the rest are too numb to move.
+6. A child’s small hands are stitched shut at the knuckles, “so the spirits don’t crawl out,” her mother whispers.
 
 ### 5. LIGHT
-1. Candles are made of rendered animal fat and human hair — they smoke black and never flicker.
-2. The moon casts no shadow here — only a pale, cold smear across the snow.
-3. Lanterns are filled with phosphorescent beetle husks — they glow green, then die when you blink.
+1. Candles are made of rendered animal fat and human hair, they smoke black and never flicker.
+2. The moon casts no shadow here, only a pale, cold smear across the snow.
+3. Lanterns are filled with phosphorescent beetle husks, they glow green, then die when you blink.
 4. A church window shows a saint holding a lantern… but the flame inside is a child’s eye.
-5. At midnight, the embers in hearths glow with faces — not human, not animal. Just watching.
-6. The harvest moon rises red — and for three nights, all mirrors show you with someone else’s eyes.
+5. At midnight, the embers in hearths glow with faces, not human, not animal. Just watching.
+6. The harvest moon rises red, and for three nights, all mirrors show you with someone else’s eyes.
 
 ### 6. WHISPER
-1. The wind carries voices from the forest — not in any language, but in the rhythm of a mother humming a lullaby.
-2. Every door in the village creaks in the same three-note pattern — no one remembers who installed it.
-3. The miller’s daughter hums backward — and when she does, the rats stop eating the grain.
-4. A priest’s confession booth has no walls — just a hole in the ground. You kneel and whisper into the dark.
-5. The village dog barks only when someone lies — but no one dares ask what it hears.
-6. At dusk, the wind knocks on the same window in the abandoned manor — three times. Always three. No one answers.
+1. The wind carries voices from the forest, not in any language, but in the rhythm of a mother humming a lullaby.
+2. Every door in the village creaks in the same three-note pattern, no one remembers who installed it.
+3. The miller’s daughter hums backward, and when she does, the rats stop eating the grain.
+4. A priest’s confession booth has no walls, just a hole in the ground. You kneel and whisper into the dark.
+5. The village dog barks only when someone lies, but no one dares ask what it hears.
+6. At dusk, the wind knocks on the same window in the abandoned manor, three times. Always three. No one answers.
 
 ===== Events =====
 
 ### 1. PLAGUES & PESTILENCE
-1. “Black Cough” sweeps river towns—victims bleed from eyes before dawn.
+1. “Black Cough” sweeps river towns, victims bleed from eyes before dawn.
 2. Livestock rot overnight; carcasses sprout mold that hums at dusk.
-3. Quarantine walls raised around the capital—outsiders shot on sight.
+3. Quarantine walls raised around the capital, outsiders shot on sight.
 4. Holy wells dry up; priests claim God’s throat is choked with sin.
 5. “Worm-fever” turns peasants’ dreams into waking deliriums of buried saints.
-6. Corpses twitch in mass graves—townsfolk nail them down with iron spikes.
+6. Corpses twitch in mass graves, townsfolk nail them down with iron spikes.
 
 ### 2. WAR & INVASION
-1. Tatar riders burn the northern marches—only smoke and salt remain.
+1. Tatar riders burn the northern marches, only smoke and salt remain.
 2. Three rival boyars declare war over a single barrel of salted herring.
-3. Mercenary company sells the same border fort to two dukes—collects twice.
+3. Mercenary company sells the same border fort to two dukes, collects twice.
 4. River fleet scuttled by “drowned men” dragging chains from the depths.
-5. Siege engines malfunction—catapults hurl priests instead of stones.
+5. Siege engines malfunction, catapults hurl priests instead of stones.
 6. Armies vanish in the marshes; only rusted armor surfaces each spring thaw.
 
 ### 3. FAMINE & SCARCITY
-1. Rye crop fails—bread baked with ground bone and bitter bark.
+1. Rye crop fails, bread baked with ground bone and bitter bark.
 2. Last beekeeper hanged for “hoarding sweetness”; hives swarm his grave.
 3. Wells taste of blood; children trade teeth for clean snow.
-4. Forests yield only blackened nuts—squirrels gnaw their own tails off.
+4. Forests yield only blackened nuts, squirrels gnaw their own tails off.
 5. Salt tax sparks bread riots; bakers’ ovens used to burn tax collectors.
-6. Winter comes early—families sleep in ovens to share body heat.
+6. Winter comes early, families sleep in ovens to share body heat.
 
 ### 4. HERESY & OMENS
-1. Blind prophet claims the moon is a dead god’s eye—gouges out his own.
+1. Blind prophet claims the moon is a dead god’s eye, gouges out his own.
 2. Icon weeps tar; villagers drink it for visions (go mad by Pentecost).
-3. Wolves speak in dead priests’ voices—demand tithes of marrow.
+3. Wolves speak in dead priests’ voices, demand tithes of marrow.
 4. Starving nuns birth stillborn saints with crow feathers for hair.
 5. Church bells ring unstruck; sound carries whispers of drowned villages.
-6. “Hunger saints” march barefoot—stigmata leak vinegar, not blood.
+6. “Hunger saints” march barefoot, stigmata leak vinegar, not blood.
 
 ### 5. NATURAL CALAMITIES
-1. River runs thick as blood for three days—fish grow human teeth.
+1. River runs thick as blood for three days, fish grow human teeth.
 2. Earthquake splits monastery; reveals pagan altar beneath the chapel.
-3. Eternal fog chokes valleys—shadows move when no one’s looking.
+3. Eternal fog chokes valleys, shadows move when no one’s looking.
 4. Hailstones the size of skulls crush livestock; inscribed with Cyrillic runes.
-5. Forest fire reveals petrified army frozen mid-battle—stone swords still sharp.
+5. Forest fire reveals petrified army frozen mid-battle, stone swords still sharp.
 6. Lake freezes solid in July; ice holds drowned souls in silent tableau.
 
 ### 6. POLITICAL TREACHERY
-1. Grand Duke’s heir found bricked alive in wine cellar—clutching a turnip.
+1. Grand Duke’s heir found bricked alive in wine cellar, clutching a turnip.
 2. Tax rolls burned; scribes blame “ink-devils” that crawl from parchment.
-3. Ambassador poisoned by his own shadow—corpse won’t stop smiling.
+3. Ambassador poisoned by his own shadow, corpse won’t stop smiling.
 4. Cossack hetman crowned with a wreath of live vipers (they refuse to bite).
-5. Entire town conscripted to build a road to nowhere—vanish after first mile.
+5. Entire town conscripted to build a road to nowhere, vanish after first mile.
 6. Dowager Tsarina weds a scarecrow; crowns it co-ruler “to spite the crows.”
 
 ===== Plot =====
@@ -607,17 +607,17 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 ### 1. THE CALL (Inciting Incident / Disruption)
 1. [PEASANT] discovers [ANCESTRAL TOOL] glowing with frost in [FROZEN FIELD] at dawn.
 2. [VILLAGE] wakes to find all dogs hung from the church eaves, mouths stuffed with [SEED TYPE].
-3. [CHARACTER] dreams their own death—[RELATIVE] confirms they died that night too.
+3. [CHARACTER] dreams their own death, [RELATIVE] confirms they died that night too.
 4. [PRIEST] vanishes; left behind: a sermon written in [CHARACTER]’s handwriting.
-5. [OFFICIAL] demands [VILLAGE] surrender one child—or pay in salt for a year.
+5. [OFFICIAL] demands [VILLAGE] surrender one child, or pay in salt for a year.
 6. [CHARACTER] inherits [ABANDONED FARM], but must first bury the previous owner’s tongue.
 
 ### 2. THE RELUCTANCE (Refusal / Denial / Cost of Action)
 1. [CHARACTER] burns [SYMBOL OF DUTY] to keep warm, then hears it scream in the flames.
 2. [CHARACTER] consults [WITCH], who demands [FIRST MEMORY] as payment.
 3. [CHARACTER] draws straws with siblings; shortest straw must walk into [FOREST] alone.
-4. [CHARACTER] refuses quest—next morning, their shadow is gone, replaced by a chained goat.
-5. [CHARACTER] sells [FAMILY HEIRLOOM] to avoid journey—buyer turns to clay by sundown.
+4. [CHARACTER] refuses quest, next morning, their shadow is gone, replaced by a chained goat.
+5. [CHARACTER] sells [FAMILY HEIRLOOM] to avoid journey, buyer turns to clay by sundown.
 6. [CHARACTER] tries to flee but finds every road ends at their own front door.
 
 ### 3. THE DESCENT (Journey Into Darkness / Threshold Crossed)
@@ -625,7 +625,7 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 2. [CHARACTER] enters [ABANDONED CITY] where time moves backward each hour.
 3. [CHARACTER] is swallowed by [HOLLOW TREE]; emerges speaking a dead language.
 4. [CHARACTER] trades voice to [CROW-CHIEFTAIN] for safe passage through [MARSH].
-5. [CHARACTER] walks through [BURNING VILLAGE] untouched—flames bow as they pass.
+5. [CHARACTER] walks through [BURNING VILLAGE] untouched, flames bow as they pass.
 6. [CHARACTER] wears [EXECUTED CRIMINAL]’s coat to pass checkpoints; it begins to bleed.
 
 ### 4. THE BARGAIN (Alliance, Trial, or Pact with the Unnatural)
@@ -633,23 +633,23 @@ A Roleplaying Game of Grim Mundane Generic Eastern European, Polish, Russian, Tu
 2. [CHARACTER] marries [DROWNED PERSON] to inherit their house and silence the knocking.
 3. [CHARACTER] wins duel against [DEMON] by arguing over proper sauerkraut fermentation.
 4. [CHARACTER] adopts [ORPHAN] who never casts a shadow or drinks water.
-5. [CHARACTER] signs contract in bread dough—eaten by a rat that speaks their fate.
+5. [CHARACTER] signs contract in bread dough, eaten by a rat that speaks their fate.
 6. [CHARACTER] agrees to guard [FORBIDDEN WELL] in exchange for forgetting their name.
 
 ### 5. THE BETRAYAL (Collapse, Loss, Revelation)
 1. [TRUSTED COMPANION] steals [RELIC], claiming it “belongs to the soil, not the soul.”
-2. [CHARACTER] learns they were born to die in [SPECIFIC PLACE]—on this very day.
-3. [CHARACTER]’s prayers answered—but the miracle kills everyone they love.
+2. [CHARACTER] learns they were born to die in [SPECIFIC PLACE], on this very day.
+3. [CHARACTER]’s prayers answered, but the miracle kills everyone they love.
 4. [CHARACTER] discovers their village was abandoned decades ago; they’re all ghosts.
-5. [CHARACTER] kills [ENEMY], only to wear their face—and slowly become them.
+5. [CHARACTER] kills [ENEMY], only to wear their face, and slowly become them.
 6. [CHARACTER] opens [CHEST], finding letters proving they were adopted from a war orphanage.
 
-### 6. THE RETURN (Resolution — Hollow, Grim, or Cyclic)
-1. [CHARACTER] returns home to find [VILLAGE] rebuilt—but everyone has the same face.
-2. [CHARACTER] places [ARTIFACT] in [CHURCH ALTAR], stopping the plague—then vanishes.
+### 6. THE RETURN (Resolution, Hollow, Grim, or Cyclic)
+1. [CHARACTER] returns home to find [VILLAGE] rebuilt, but everyone has the same face.
+2. [CHARACTER] places [ARTIFACT] in [CHURCH ALTAR], stopping the plague, then vanishes.
 3. [CHARACTER] becomes [TOWN CRIER], repeating the same warning no one understands.
 4. [CHARACTER] plants [KEY ITEM] in garden; grows into a tree bearing iron fruit.
-5. [CHARACTER] sits on throne, wearing [ALLIED RULER]’s skin as cloak—snow begins to fall.
-6. [CHARACTER] tells their story to a child—who finishes it word-for-word before they begin.
+5. [CHARACTER] sits on throne, wearing [ALLIED RULER]’s skin as cloak, snow begins to fall.
+6. [CHARACTER] tells their story to a child, who finishes it word-for-word before they begin.
 
 

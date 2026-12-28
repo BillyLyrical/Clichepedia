@@ -520,7 +520,7 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 2. Seven-Year Servitude – Serve a faerie lord for seven years in exchange for a boon
 3. The Hollow Gift – A wish is granted, but something precious is hollowed out in return
 4. The Ever-Dancing – Cursed to dance without rest until someone takes your place
-5. The Beast’s Skin – Wear an animal pelt to become that beast—but forget how to remove it
+5. The Beast’s Skin – Wear an animal pelt to become that beast, but forget how to remove it
 6. The Unfinished Tale – You cannot die until your story reaches its proper end
 
 ### 3. Holy & Grail Magic
@@ -536,7 +536,7 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 2. Blood Sigil – Write in your own blood to command another’s will
 3. The Hollowing – Remove a victim’s heart, leaving them alive but empty
 4. Mirror Walk – Step through reflections, but something may follow you back
-5. The Night Hag’s Kiss – Steal years of life with a touch—aging the victim
+5. The Night Hag’s Kiss – Steal years of life with a touch, aging the victim
 6. The Forge of Shadows – Create a perfect weapon, but it thirsts for your soul
 
 ### 5. Nature & Druidic Magic
@@ -544,7 +544,7 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 2. Stone Sleep – Turn to living stone until the seasons change
 3. The Hunter’s Mark – A cursed quarry cannot hide from you
 4. Wolfsbane Pact – Gain a wolf’s senses, but the moon calls you to hunt
-5. The Oak’s Memory – Ask a tree what it has witnessed—if you dare listen
+5. The Oak’s Memory – Ask a tree what it has witnessed, if you dare listen
 6. The Last Harvest – Blight a field to fuel your magic, starving a village
 
 ### 6. Prophecy & Fate Magic
@@ -552,7 +552,7 @@ Le Morte d'Arthur, Orlando Furioso, Orlando Innamorato, Sir Gawain and the Green
 2. The Weaving – See the threads of fate, but tugging them alters destiny
 3. The Unanswered Riddle – Pose a question that, if unanswered, steals a year of life
 4. The Kingmaker’s Word – Speak a name, and destiny bends to make them ruler
-5. The Omen Beast – An animal appears to herald your death—but when?
+5. The Omen Beast – An animal appears to herald your death, but when?
 6. The Twisted Geas – A vow that fulfills itself in the worst possible way
 
 ===== Vibes =====

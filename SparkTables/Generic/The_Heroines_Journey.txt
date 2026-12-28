@@ -1,5 +1,9 @@
 ====== The Heroines Journey ======
 
+The heroine's journey from separation to restoration.
+
+===== TABLE =====
+
 ### 1. The Separation
 1. [HEROINE] rejects [CALL TO ADVENTURE], clinging to [FAMILIAR COMFORT]
 2. [HEROINE] is pressured by [OUTSIDE FORCE] to leave [HOME] for [UNKNOWN WORLD]

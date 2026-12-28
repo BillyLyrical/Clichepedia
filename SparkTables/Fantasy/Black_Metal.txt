@@ -58,102 +58,102 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 ===== Ties =====
 
 ### 1. Blood Oaths & Cursed Pacts
-1. You wear the skull of my brother—I will reclaim it or die trying
+1. You wear the skull of my brother, I will reclaim it or die trying
 2. We drank from the same cursed mead; now our fates are entwined
-3. I carved a blood rune into your flesh—you are bound to my vengeance
+3. I carved a blood rune into your flesh, you are bound to my vengeance
 4. You spared me in battle; now I owe you a death
-5. We are the last of a slaughtered warband—our doom is shared
-6. You carry a shard of my shattered soul—if you die, I fade
+5. We are the last of a slaughtered warband, our doom is shared
+6. You carry a shard of my shattered soul, if you die, I fade
 
 ### 2. Feuds & Vendettas
-1. Your ancestor betrayed my clan—now your line must burn
+1. Your ancestor betrayed my clan, now your line must burn
 2. You stole my rightful kill; I will take something dear to you
-3. We dueled to a draw—next time, one of us won’t rise
+3. We dueled to a draw, next time, one of us won’t rise
 4. You mocked my gods; I will break you before them
-5. You left me for dead in the snow—now I return as your executioner
-6. Our fathers warred in Hel’s name—we continue their carnage
+5. You left me for dead in the snow, now I return as your executioner
+6. Our fathers warred in Hel’s name, we continue their carnage
 
 ### 3. Dark Loyalties
-1. I serve the same black god—but you are my rival in faith
+1. I serve the same black god, but you are my rival in faith
 2. We are both thralls to the same undead jarl
-3. You carry my warlock’s curse—if you stray, I must kill you
-4. We are bound by a necromancer’s geas—neither can rest until the task is done
+3. You carry my warlock’s curse, if you stray, I must kill you
+4. We are bound by a necromancer’s geas, neither can rest until the task is done
 5. You are my shield-sibling, but our lord demands one of us die
-6. We drank from the Well of Fate—our destinies are mirrors
+6. We drank from the Well of Fate, our destinies are mirrors
 
 ### 4. Haunting Shadows
-1. I see your dead lover in my dreams—they whisper your doom
-2. You remind me of the one I failed to save—I will not fail again
-3. We died together in a past life—and the Norns laugh as we meet again
+1. I see your dead lover in my dreams, they whisper your doom
+2. You remind me of the one I failed to save, I will not fail again
+3. We died together in a past life, and the Norns laugh as we meet again
 4. Your voice is the same as the draugr who haunts my nights
 5. I bear the scar you gave me in a battle neither of us remembers
-6. You are the spitting image of my executioner—do you deserve their fate?
+6. You are the spitting image of my executioner, do you deserve their fate?
 
 ### 5. Feral Kinships
-1. We hunted the same beast—now its spirit hunts us both
-2. You howl like my lost wolf-brother—I will protect or devour you
-3. We feasted on the same corpse under the blood moon—we are pack now
-4. I spared you from the troll’s cookpot—you owe me a life
-5. We wear pelts from the same demon-wolf—its growl lingers in our ears
-6. You bear the same brand as me—we are marked by the same slaver
+1. We hunted the same beast, now its spirit hunts us both
+2. You howl like my lost wolf-brother, I will protect or devour you
+3. We feasted on the same corpse under the blood moon, we are pack now
+4. I spared you from the troll’s cookpot, you owe me a life
+5. We wear pelts from the same demon-wolf, its growl lingers in our ears
+6. You bear the same brand as me, we are marked by the same slaver
 
 ### 6. Doomed Loves
-1. I loved you before the curse took your mind—I will free or kill you
-2. You are my widow(er)—yet here we stand, both breathing
-3. We swore a marriage-oath under the hanged god’s tree—now it strangles us
-4. You are my sibling’s killer—why do I still crave your touch?
-5. Our child was taken by the frost giants—I will hate you until we find them
-6. You died in my arms—yet here you stand. What foul magic is this?
+1. I loved you before the curse took your mind, I will free or kill you
+2. You are my widow(er), yet here we stand, both breathing
+3. We swore a marriage-oath under the hanged god’s tree, now it strangles us
+4. You are my sibling’s killer, why do I still crave your touch?
+5. Our child was taken by the frost giants, I will hate you until we find them
+6. You died in my arms, yet here you stand. What foul magic is this?
 
 ===== Needs =====
 
 ### 1. Blood & Vengeance
-1. Kill the jarl who exiled me—then salt his hall with his bloodline
-2. Find the raider who stole my name—and carve it back from his ribs
-3. Hunt the witch who cursed my kin—and feed her eyes to her own familiar
-4. Slay the beast that ate my shadow—or become a creature of the dark
-5. Avenge my fallen warband—then join them in Valhalla
-6. Destroy the holy site where I was forsaken—let the gods watch it burn
+1. Kill the jarl who exiled me, then salt his hall with his bloodline
+2. Find the raider who stole my name, and carve it back from his ribs
+3. Hunt the witch who cursed my kin, and feed her eyes to her own familiar
+4. Slay the beast that ate my shadow, or become a creature of the dark
+5. Avenge my fallen warband, then join them in Valhalla
+6. Destroy the holy site where I was forsaken, let the gods watch it burn
 
 ### 2. Power & Dominion
-1. Claim a throne of black ice—and let the unworthy freeze at its steps
-2. Bind a demon into my sword—then carve my legend into the living
-3. Become the new Draugr-King—and raise my court from ancient barrows
-4. Learn the last forbidden rune—even if it unmakes the world
-5. Tame a Jötunn’s heart—and wear it as a crown
-6. Build a fortress from the bones of my enemies—and rule atop their screams
+1. Claim a throne of black ice, and let the unworthy freeze at its steps
+2. Bind a demon into my sword, then carve my legend into the living
+3. Become the new Draugr-King, and raise my court from ancient barrows
+4. Learn the last forbidden rune, even if it unmakes the world
+5. Tame a Jötunn’s heart, and wear it as a crown
+6. Build a fortress from the bones of my enemies, and rule atop their screams
 
 ### 3. Ruin & Damnation
-1. Unleash the beast buried beneath the world—let it feast on the sun
-2. Corrupt the sacred mead—and watch the gods choke on it
-3. Break the last chain holding Fenrir—and laugh as the sky splits
-4. Drown the realm in the blood of the innocent—until the rivers run black
-5. Extinguish the last fire—so only the cold remains
-6. Become the herald of Ragnarök—and sing the doom-song as it comes
+1. Unleash the beast buried beneath the world, let it feast on the sun
+2. Corrupt the sacred mead, and watch the gods choke on it
+3. Break the last chain holding Fenrir, and laugh as the sky splits
+4. Drown the realm in the blood of the innocent, until the rivers run black
+5. Extinguish the last fire, so only the cold remains
+6. Become the herald of Ragnarök, and sing the doom-song as it comes
 
 ### 4. Redemption & Absolution
-1. Kill the monster I became—before it finishes consuming me
-2. Free my family’s souls from Hel’s grip—even if I must take their place
-3. Undo the curse I cast in anger—even if it kills me
-4. Atone for the village I burned—by protecting one that still stands
-5. Return the stolen god-idol—before its wrath drowns the coast
-6. Die with honor—so my shame is forgotten
+1. Kill the monster I became, before it finishes consuming me
+2. Free my family’s souls from Hel’s grip, even if I must take their place
+3. Undo the curse I cast in anger, even if it kills me
+4. Atone for the village I burned, by protecting one that still stands
+5. Return the stolen god-idol, before its wrath drowns the coast
+6. Die with honor, so my shame is forgotten
 
 ### 5. Freedom & Escape
-1. Cut the threads the Norns wove for me—I refuse my destined death
-2. Escape the underworld—and drag a piece of it back with me
+1. Cut the threads the Norns wove for me, I refuse my destined death
+2. Escape the underworld, and drag a piece of it back with me
 3. Outrun the doom prophesied in my bones
-4. Break the geas that binds me—even if it unravels my soul
-5. Flee the cult that raised me—and salt the earth behind me
-6. Cheat death one more time—just to spite it
+4. Break the geas that binds me, even if it unravels my soul
+5. Flee the cult that raised me, and salt the earth behind me
+6. Cheat death one more time, just to spite it
 
 ### 6. Legacy & Immortality
-1. Carve my name into the World Tree—so even gods remember me
-2. Compose a saga so mighty—that skalds sing it until the stars die
-3. Die in a battle so glorious—that my corpse fights on
-4. Become a god—or a demon—but never fade
-5. Father a line of kings—or monsters—so my blood outlives the sun
-6. Leave a ruin so vast—that no one dares speak my name
+1. Carve my name into the World Tree, so even gods remember me
+2. Compose a saga so mighty, that skalds sing it until the stars die
+3. Die in a battle so glorious, that my corpse fights on
+4. Become a god, or a demon, but never fade
+5. Father a line of kings, or monsters, so my blood outlives the sun
+6. Leave a ruin so vast, that no one dares speak my name
 
 ===== Things =====
 
@@ -161,31 +161,31 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 1. Frostbite Fang – A dagger carved from a dead Jötunn’s tooth, freezing blood on contact
 2. Gorehymn – A battle-axe that screams the last words of everyone it kills
 3. Hel’s Ribcage – A flail made from a necromancer’s spine, dripping phantom blood
-4. Thunderstrike Brand – A sword that calls down lightning—but only when the wielder is near death
+4. Thunderstrike Brand – A sword that calls down lightning, but only when the wielder is near death
 5. The Blackened Nail – A spear forged from a fallen star, impaling shadows to walls
 6. Widow’s Wail – A sickle that harvests souls, leaving the body alive but hollow
 
 ### 2. Cursed Relics
 1. The Bleeding Crown – Worn by kings who hear the whispers of their murdered predecessors
 2. Skull of the First Betrayer – Speaks lies that come true if believed
-3. The Chain of Thorns – Binds two souls together—one must die for the other to live
+3. The Chain of Thorns – Binds two souls together, one must die for the other to live
 4. Marrow Lamp – A lantern fueled by bones; the longer it burns, the more it craves
-5. The Dusk Mirror – Shows the viewer how they will die—but never when
+5. The Dusk Mirror – Shows the viewer how they will die, but never when
 6. Husk Amulet – Swallows the wearer’s voice, replacing it with a dead poet’s verses
 
 ### 3. Tools of the Damned
-1. Runecarver’s Knife – Etches spells into flesh—but the wounds never heal
+1. Runecarver’s Knife – Etches spells into flesh, but the wounds never heal
 2. The Witch-Queen’s Distaff – Spins hair into cursed rope that strangles the weaver’s enemies
-3. Black Anvil of the Duergar – Forges weapons that never dull—but each one thirsts for its maker’s blood
-4. Bone Flute of the Forgotten – Summons the dead to dance—until dawn breaks their bones
+3. Black Anvil of the Duergar – Forges weapons that never dull, but each one thirsts for its maker’s blood
+4. Bone Flute of the Forgotten – Summons the dead to dance, until dawn breaks their bones
 5. The Gallows-Key – Opens any lock, but the next door it unlocks will lead to your execution
-6. The Shattered Oathstone – When held, compels all who swore on it to fulfill their promises—or die
+6. The Shattered Oathstone – When held, compels all who swore on it to fulfill their promises, or die
 
 ### 4. MacGuffins of Apocalypse
 1. The Last Verse of the Doom-Edda – Whoever speaks it aloud begins Ragnarök
-2. Fenrir’s Fetter – A broken chain that, if reforged, could bind the Devourer—or unleash him
+2. Fenrir’s Fetter – A broken chain that, if reforged, could bind the Devourer, or unleash him
 3. The Ash-Heart – The still-beating core of a dead fire giant; if reignited, it could melt the world
-4. The Blind God’s Eye – A gem that shows the true form of all things—usually driving viewers mad
+4. The Blind God’s Eye – A gem that shows the true form of all things, usually driving viewers mad
 5. The Drowned Bell – When rung, summons a ghost-ship crewed by those you’ve betrayed
 6. The Blood-Husk – An empty suit of armor that wears its wielders like a second skin
 
@@ -199,10 +199,10 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 
 ### 6. Grim Props & Oddities
 1. A Jar of Winter’s Breath – Open it, and the air freezes for a mile
-2. The Knife That Forgets – Stabs leave no wound—until the victim suddenly bleeds out hours later
-3. The Black Mead – A drink that grants visions of the apocalypse—if it doesn’t kill you first
+2. The Knife That Forgets – Stabs leave no wound, until the victim suddenly bleeds out hours later
+3. The Black Mead – A drink that grants visions of the apocalypse, if it doesn’t kill you first
 4. The Noose That Fits All Necks – When placed around someone’s throat, they feel the hangman’s drop
-5. The Bone Dice of Fate – Roll them—they always land on the worst possible outcome
+5. The Bone Dice of Fate – Roll them, they always land on the worst possible outcome
 6. The Unburnt Page – A scrap of parchment that cannot be destroyed; it bears your true name in runes of ash
 
 ===== Places =====
@@ -216,12 +216,12 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 6. The Howling Barrow – A burial mound that wails with the voices of the restless dead
 
 ### 2. Ruins & Forgotten Hellscapes
-1. The Shattered Godforge – A ruin where divine weapons were once made—now a nest for cursed smiths
+1. The Shattered Godforge – A ruin where divine weapons were once made, now a nest for cursed smiths
 2. The Dusk Maw – A canyon where the sun never rises, filled with the bones of lost armies
 3. The Wailing Sepulcher – A catacomb where the dead refuse silence, endlessly screaming
 4. The Ashen Pantheon – A temple complex to dead gods, now home to fire-warped cultists
 5. The Blood Steppes – A tundra where the snow is permanently stained from an ancient massacre
-6. The Hollow Monolith – A rune-carved pillar that eats sound—and sometimes, people
+6. The Hollow Monolith – A rune-carved pillar that eats sound, and sometimes, people
 
 ### 3. Hideouts of the Outcast
 1. The Gallows Grotto – A cave behind a hanging tree, where outlaws whisper to the noosed dead
@@ -233,11 +233,11 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 
 ### 4. Sacred & Profane Sites
 1. The Altar of the Black Sun – A sacrificial stone that drinks blood and casts no shadow
-2. The Mute Temple – A shrine where all who enter lose their voice—some forever
+2. The Mute Temple – A shrine where all who enter lose their voice, some forever
 3. The Storm Nave – A roofless cathedral where lightning strikes in place of hymns
 4. The Bone Orchard – A field of petrified warriors, grown like trees from buried dead
-5. The Dreadfont – A spring that grants visions of death to those who drink—if they survive
-6. The Oathbreaker’s Pyre – A cursed bonfire where broken vows are burned away—along with the liar
+5. The Dreadfont – A spring that grants visions of death to those who drink, if they survive
+6. The Oathbreaker’s Pyre – A cursed bonfire where broken vows are burned away, along with the liar
 
 ### 5. Ships & Mobile Hellscapes
 1. The Naglfar’s Shadow – A ghostly longship crewed by those who drowned in betrayal
@@ -251,7 +251,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 1. The Screaming Bridge – A span of fused bones that shrieks when crossed
 2. The God’s Guillotine – A colossal blade hanging in midair, waiting for a worthy neck
 3. The Bleeding Oak – A tree that weeps blood, its roots wrapped around a buried titan’s heart
-4. The Maw of the Void – A cave that leads not underground—but into the abyss between stars
+4. The Maw of the Void – A cave that leads not underground, but into the abyss between stars
 5. The Skin Fields – A stretch of tundra where the wind peels flesh from bone
 6. The Silent Crow Court – A circle of stone thrones where ravens gather to judge the dead
 
@@ -335,7 +335,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 1. The Raven’s Teeth – Silent killers who leave a single black feather in their victims’ mouths
 2. The Dusk Serpents – Poisoners who trade in secrets and slow, agonizing deaths
 3. The Chainless – Rebel slaves who hunt their former masters with hooked blades
-4. The Gilded Maw – A thieves’ guild that only steals from the wealthy—and eats the evidence
+4. The Gilded Maw – A thieves’ guild that only steals from the wealthy, and eats the evidence
 5. The Whisperfolk – A network of spies who speak through the lips of corpses
 6. The Shattered Mask – A brotherhood of faceless assassins who wear broken mirrors as helms
 
@@ -360,14 +360,14 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 ### 1. Blood Betrayals
 1. The Chosen Sacrifice – A trusted ally reveals they must kill you to fulfill a prophecy
 2. The Poisoned Feast – A celebratory meal is laced with a slow-acting, hallucinogenic venom
-3. The Doppelgänger’s Gambit – Someone in the group has been replaced by a mimic—but who?
+3. The Doppelgänger’s Gambit – Someone in the group has been replaced by a mimic, but who?
 4. The Price of Victory – Winning the battle means a dark god now claims your souls as payment
 5. The Turncoat’s Banner – Your faction’s symbol is now a mark of death; former allies hunt you
 6. The Blood Oath Reversed – A sworn bond now compels you to kill the one you pledged to protect
 
 ### 2. Cosmic Disruptions
 1. The Bleeding Sun – Daylight now burns flesh; survival means living in eternal night
-2. The Unraveling Tongue – Language decays—words spoken aloud twist into lies or curses
+2. The Unraveling Tongue – Language decays, words spoken aloud twist into lies or curses
 3. The Shattered Veil – The dead walk freely, but so do the things that prey on them
 4. The Hungry Stars – Constructions shift; navigation is impossible, and the sky watches
 5. The Doom-Chime – A bell tolls in the distance. Those who hear it die in exactly one day
@@ -375,16 +375,16 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 
 ### 3. Monstrous Revelations
 1. The Beast Within – One party member begins transforming into something… else
-2. The Curse of Knowing – You now see the true forms of others—and they see yours
+2. The Curse of Knowing – You now see the true forms of others, and they see yours
 3. The Flesh Debt – Your wounds heal, but only by stealing flesh from the living
 4. The Echoing Hunger – A voice in your head demands blood. Refusing it hurts. Obeying it changes you
 5. The Rotting Gift – You’ve been blessed with immortality… but your body keeps decaying
-6. The Shadow’s Claim – Your shadow has its own will—and it’s trying to replace you
+6. The Shadow’s Claim – Your shadow has its own will, and it’s trying to replace you
 
 ### 4. Savage Shifts
 1. The Iron Frost – Metal freezes brittle; weapons shatter, armor cracks
 2. The Blood Tide – The sea turns to thick, clotting gore. Ships struggle, monsters thrive
-3. The Howling Pact – All beasts gain human speech—and they hate you
+3. The Howling Pact – All beasts gain human speech, and they hate you
 4. The Cursed Hunt – A spectral draugr now stalks the party, appearing only in reflections
 5. The Dread Mire – The ground remembers blood. Step where kin died, and it clings
 6. The Night Without End – The sun refuses to rise. Each night, new horrors emerge
@@ -393,7 +393,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 1. The Whispering Helm – Your armor/weapon whispers secrets only you can hear
 2. The Faces of the Fallen – Every stranger wears the face of someone you failed
 3. The Laughter of Gods – You hear cruel mirth in the wind. It finds your suffering funny
-4. The Hollow Name – You forget your own identity—others remember, but refuse to say it
+4. The Hollow Name – You forget your own identity, others remember, but refuse to say it
 5. The Memory Thief – Each time you kill, you inherit a fragment of your victim’s worst moment
 6. The Unseen Feast – You wake to phantom banquets. If you eat, you grow full. If you refuse, you starve
 
@@ -429,7 +429,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 3. Frostbite Steed – A skeletal mount exhaling blizzard breath, freezing tracks in its wake
 4. The Chainwolf – A monstrous wolf bound in spiked iron, ridden by executioners
 5. Thunderhoof – A goat the size of a bear, its steps shaking the earth like distant war-drums
-6. The Duskmare – A shadowy horse that only appears at twilight, vanishing at dawn—along with careless riders
+6. The Duskmare – A shadowy horse that only appears at twilight, vanishing at dawn, along with careless riders
 
 ### 4. Monstrous Mounts
 1. Trollback – A hulking, moss-covered troll trained (barely) to carry warriors into battle
@@ -493,7 +493,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 1. The Branded – Exiles marked with cursed sigils that burn in holy places
 2. The Last Seiðr – Witches who outlived their covens, now hunted for their knowledge
 3. The Iron-Poisoned – Dwarves who drank molten metal and lived, now more machine than flesh
-4. The Godless – Those who spat in the face of divinity—now reality bends away from them
+4. The Godless – Those who spat in the face of divinity, now reality bends away from them
 5. The Hollowborn – Children born without souls, filled with something else instead
 6. The Plague-Touched – Immune to disease, but carriers of a thousand poisons
 
@@ -502,7 +502,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 2. The Dusk Dvergr – Shadow-dwarves who forge weapons from forgotten memories
 3. The Huldra’s Brood – Beautiful from the front, hollow-backed and hungry from behind
 4. The Nix-kin – Water spirits with blackened fingers, dragging the greedy underwater
-5. The Barrow-Wights – Not dead, not alive—just waiting
+5. The Barrow-Wights – Not dead, not alive, just waiting
 6. The Thing in the Trees – It wears human skin poorly. It wants to learn
 
 ===== Magic =====
@@ -513,13 +513,13 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 3. Chain of the Unwilling – Bind a foe with spectral chains that tighten when they resist
 4. Plaguebearer’s Kiss – Infect a target with a disease that spreads through whispered words
 5. Rune of the Forsaken – Carve a spell into your skin; it activates when you take lethal damage
-6. The Last Breath Gambit – Die to cast a final, devastating spell—then roll to see if Death spits you back
+6. The Last Breath Gambit – Die to cast a final, devastating spell, then roll to see if Death spits you back
 
 ### 2. Curses & Dooms
 1. Hel’s Hollowing – The target’s shadow detaches and begins stalking them
 2. Nidhögg’s Gnaw – A cursed wound that spreads like rot, ignoring armor
 3. The Weight of Sins – The target is crushed under the invisible mass of their guilt
-4. Fenrir’s Leash – A foe is bound to obey one command—but twists it to cause maximum ruin
+4. Fenrir’s Leash – A foe is bound to obey one command, but twists it to cause maximum ruin
 5. The Unspoken Name – Erase a target’s name from memory; even they forget who they are
 6. Skald’s Lament – A song that forces listeners to relive their worst failure
 
@@ -533,26 +533,26 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 
 ### 4. Witchcraft & Seiðr
 1. Crow-Sight – See through the eyes of carrion birds, but they begin whispering to you
-2. The Bone Dance – Animate skeletons—but they remember how they died and seek vengeance
+2. The Bone Dance – Animate skeletons, but they remember how they died and seek vengeance
 3. Hag’s Bargain – Trade a memory for a prophecy; the more precious, the truer the vision
 4. Mist-Walk – Step between shadows, but risk emerging in the wrong world
 5. The Doom Knot – Weave a target’s fate into another’s; if one dies, so does the other
-6. Blood Divination – Read the future in spilled blood—yours or someone else’s
+6. Blood Divination – Read the future in spilled blood, yours or someone else’s
 
 ### 5. Geas & Oathbinding
 1. The Iron Vow – Swear on a weapon; breaking the oath causes it to turn against you
 2. The Chain of Honor – A magical restraint that tightens with each broken promise
 3. The Price of Passage – A spirit demands a sacrifice to let you cross a threshold
 4. The Oath-Eater’s Curse – A geas that consumes a year of your life if violated
-5. The Last Stand Pact – A dying warrior transfers their remaining strength to an ally—at the cost of their afterlife
-6. The Black Bargain – A demon enforces your oath—but interprets it in the worst way possible
+5. The Last Stand Pact – A dying warrior transfers their remaining strength to an ally, at the cost of their afterlife
+6. The Black Bargain – A demon enforces your oath, but interprets it in the worst way possible
 
 ### 6. Apocalyptic Spells
 1. The Doom-Chant – A song that weakens the barriers between realms; singing it longer risks an incursion
 2. Fenrir’s Howl – Summon a localized blizzard that freezes all caught inside
 3. The Bleeding Sun – A ritual that turns daylight toxic for a day and night
 4. Ragnarök’s Echo – Briefly unleash a fragment of the end-times – fire, flood, or famine
-5. The Hollowing Word – Speak a true name and unmake something—but the void whispers back
+5. The Hollowing Word – Speak a true name and unmake something, but the void whispers back
 6. The God’s Guillotine – A single, devastating strike that kills the caster if it fails
 
 ===== Vibes =====
@@ -568,7 +568,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 ### 2. Telling Details
 1. The Third Eye – Statues always have an extra eye, hidden under lids or in their mouths
 2. Weeping Walls – Ancient stones bleed when struck, their mortar made with salt and ash
-3. The Unfinished Meal – Every feast has one plate left untouched—for the hanged guest
+3. The Unfinished Meal – Every feast has one plate left untouched, for the hanged guest
 4. Names in the Frost – Breath on cold metal reveals the names of those it’s killed
 5. The Silent Bell – A rusted bell that only the dead can hear toll
 6. The Crow’s Debt – Leave a tooth as payment, or the birds will steal your voice instead
@@ -576,7 +576,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 ### 3. Aesthetic Touches
 1. Bleached Black – Not true black, but the void-left-behind when color is drained
 2. Rune-Scarred Flesh – Every warrior of note has spells carved where armor doesn’t cover
-3. Hollow Crowns – Kings wear circlets of nails, thorns, or broken blades—never gold
+3. Hollow Crowns – Kings wear circlets of nails, thorns, or broken blades, never gold
 4. The Last Candle – A single flame in a hall means the owner expects to die tonight
 5. Blood as Ink – All contracts are signed in wound-blood or not at all
 6. Moonflame – Torches burn blue-white, casting shadows that move just wrong
@@ -590,7 +590,7 @@ These rpgs.. Mork Borg, Sagas of the Icelanders, Labyrinth Lord, GOZR,
 6. The Drum of Doom – A war-beat only heard by those about to die in battle
 
 ### 5. Cultural Vibes
-1. The Last Drink – Before battle, warriors toast with poison—surviving means victory is assured
+1. The Last Drink – Before battle, warriors toast with poison, surviving means victory is assured
 2. The Chain of Tears – Grief is measured in iron links worn as bracelets
 3. The Naming of Blades – A weapon isn’t truly yours until it’s killed for you
 4. The Hollow Wedding – Brides wear veils of funeral shrouds; grooms bear scars instead of rings

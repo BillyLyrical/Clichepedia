@@ -1,5 +1,9 @@
 ====== Plots ======
 
+Broad story engines: quest, romance, revenge, mystery and more.
+
+===== TABLE =====
+
 ### 1. Adventure & Quest
 1. The Quest
 2. The Journey

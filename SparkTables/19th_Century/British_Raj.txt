@@ -116,7 +116,7 @@
 1. I must flee before they hang me for mutiny. – A fugitive Sepoy evades capture
 2. One more season on this plantation will kill me. – An indentured laborer plots escape
 3. If I don’t pay the moneylender, they’ll take my daughter. – A farmer faces ruin
-4. The famine took my family—now I steal to live. – A starving orphan turns thief
+4. The famine took my family, now I steal to live. – A starving orphan turns thief
 5. I must hide my true faith to survive. – A convert pretends loyalty
 6. The jungle or the gallows? I choose the jungle. – A convict flees the penal colony
 
@@ -129,7 +129,7 @@
 6. The rebellion failed, but I will make them remember. – An exiled rebel sows discord
 
 ### 4. Knowledge & Secrets
-1. The old temple hides a treasure—I must find it first. – An archaeologist races rivals
+1. The old temple hides a treasure, I must find it first. – An archaeologist races rivals
 2. What really happened in the Black Hole of Calcutta? – A historian uncovers lies
 3. The British fear our scriptures. I will preserve them. – A scribe smuggles sacred texts
 4. My spy network must uncover the next uprising. – A intelligence officer hunts traitors
@@ -138,18 +138,18 @@
 
 ### 5. Faith & Ideals
 1. God wills me to save these heathens. – A missionary’s holy duty
-2. The old gods still speak—I will make them listen. – A priest revives forbidden rites
+2. The old gods still speak, I will make them listen. – A priest revives forbidden rites
 3. My poetry will ignite the people’s spirit. – A bard writes revolutionary verses
 4. Nonviolence is the only path to freedom. – A reformer preaches peace
-5. The British brought progress—I will prove it. – An anglicized elite defends colonialism
+5. The British brought progress, I will prove it. – An anglicized elite defends colonialism
 6. The stars say a new ruler is coming. – An astrologer predicts upheaval
 
 ### 6. Love & Loyalty
 1. I will cross the Indus to find my lost love. – A soldier deserts for a forbidden romance
-2. My child works in the mill—I must free them. – A parent infiltrates a factory
+2. My child works in the mill, I must free them. – A parent infiltrates a factory
 3. He saved my life; now I serve him, even in treason. – A bodyguard faces a moral test
 4. She thinks I’m a clerk. If she learns I’m a spy… – A lover hides their true role
-5. My master is cruel, but his wife is kind—I protect her. – A servant’s quiet devotion
+5. My master is cruel, but his wife is kind, I protect her. – A servant’s quiet devotion
 6. Our marriage would end both our families. We flee tonight. – A mixed-race couple elopes
 
 ===== Things =====
@@ -522,7 +522,7 @@
 
 ### 3. Sounds & Smells
 1. The distant bark of a hunting rifle at dawn
-2. Spices frying in ghee—cardamom, cumin, turmeric
+2. Spices frying in ghee, cardamom, cumin, turmeric
 3. The rhythmic clop of a horse-drawn gharry
 4. The tinny sound of a gramophone playing God Save the Queen
 5. The buzz of flies over uncovered market meat

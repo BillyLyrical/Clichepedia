@@ -781,7 +781,7 @@ Executor • Imperial Scrivener • Sector-Lictor • Grand Arbitrator • Cance
 
 ===== Monsters =====
 
-### 1 Fey & Wilderness
+### 1. Fey & Wilderness
 
  1 Bog Hag: Ancient swamp fiend drowns wanderers; guards sunken silver, blinded by salt.
  2. Thorn Sprite: Capricious forest sprite blinds trespassers; yields healing sap, killed by iron.
@@ -790,7 +790,7 @@ Executor • Imperial Scrivener • Sector-Lictor • Grand Arbitrator • Cance
  5. Moss Drake: Forest dragon breathes rot; guards dragon-glass scales, vulnerable to silver weapons.
  6.  Will-o'-Wisp: Lost soul lures sailors into bogs; reveals buried treasures, extinguished by wind.
 
-### 2 Imperial & Bureaucratic Abominations
+### 2. Imperial & Bureaucratic Abominations
 
  1. Ledger Demon: Bureaucratic fiend reclaims blood debts; reveals imperial secrets, destroyed by truth.
  2. Ash Gargoyle: Imperial fortress guardian drops stones; hides treasury maps, shattered by hammer.
@@ -799,7 +799,7 @@ Executor • Imperial Scrivener • Sector-Lictor • Grand Arbitrator • Cance
  5. Censor Specter: Imperial ghost silences scholars; unlocks forbidden archives, dispersed by loud bells.
  6. Iron Homunculus: Alchemical soldier slays dissidents; yields rare mercury, melted by strong acid.
 
-### 3 Coastal & Maritime Terrors
+### 3. Coastal & Maritime Terrors
 
 1. Drowning Siren: Spectral ocean nymph wrecks ships; reveals sunken galleons, deafened by wax.
 2. Barnacle Ogre: Sea-troll smashes coastal docks; guards pearlescent armour, pierced through soft eye.
@@ -808,7 +808,7 @@ Executor • Imperial Scrivener • Sector-Lictor • Grand Arbitrator • Cance
 5. Coral Behemoth: Reef monster impales vessels; uncovers pearl veins, cracked by heavy blows.
 6. Brine Goblin: Scavenger imp sabotages hulls; reveals smuggled contraband, frightened by loud thunder.
 
-### 4: Sorcerous & Dark Entities
+### 4. Sorcerous & Dark Entities
 
 1. Shadow Familiar: Sorcerer's imp throttles sleepers; exposes master's grimoire, banished by mirrors.
 2. Blood Homunculus: Vampiric creature infects wounds; yields healing elixir, incinerated by white light.
@@ -817,7 +817,7 @@ Executor • Imperial Scrivener • Sector-Lictor • Grand Arbitrator • Cance
 5. Mirror Witch: Folktale hag steals faces; grants forbidden prophecies, shattered by true names.
 6. Bone Collector: Undead construct ambushes travellers; hoards enchanted rings, unravelled by holy prayer.
 
-### 5 Mountain & Subterranean Beasts
+### 5. Mountain & Subterranean Beasts
 
 1. Cave Troll: Subterranean brute devours miners; guards raw ruby veins, turned to stone by dawn.
 2. Frost Wyrm: Mountain dragon freezes villages; yields eternal flame core, killed by dragon-fire.
@@ -826,7 +826,7 @@ Executor • Imperial Scrivener • Sector-Lictor • Grand Arbitrator • Cance
 5. Rust Mite: Subterranean swarm dissolves armour; reveals iron ore veins, killed by soapy water.
 6. Obsidian Demon: Nether-born brute slaughters heralds; guards hellish forge, frozen by glacial ice.
 
-### 6 Folk & Mythic Fiends
+### 6. Folk & Mythic Fiends
 
 1. Gingerbread Hag: Enchanted cottage witch bakes children; reveals sugar-craft spellbook, burned in oven.
 2. Piper Raven: Folk spirit hypnotises crowds; uncovers hidden thief troves, silenced by silver flute.

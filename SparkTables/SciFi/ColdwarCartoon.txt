@@ -4,7 +4,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === ROLES ===
 
-1. Team Leaders
+### 1. Team Leaders
 1. Fearless Captain
 2. Boy Genius
 3. Girl Pilot
@@ -12,7 +12,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Talking Animal
 6. Cool Teacher
 
-2. Science Crew
+### 2. Science Crew
 1. Gadget Inventor
 2. Space Biologist
 3. Code Breaker
@@ -20,7 +20,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Robot Tinkerer
 6. Data Librarian
 
-3. Field Agents
+### 3. Field Agents
 1. Stealth Scout
 2. Laser Marksman
 3. Jetpack Courier
@@ -28,7 +28,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Trap Disarmer
 6. Signal Jammer
 
-4. Support Crew
+### 4. Support Crew
 1. Medic Cadet
 2. Mess Hall Cook
 3. Comms Operator
@@ -36,7 +36,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Gear Mule
 6. Morale Officer
 
-5. Mystery Figures
+### 5. Mystery Figures
 1. Amnesiac Stranger
 2. Time Traveler
 3. Hologram Ghost
@@ -44,7 +44,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Lost Explorer
 6. Dream Prophet
 
-6. Authority Figures
+### 6. Authority Figures
 1. Base Commander
 2. Suspicious Scientist
 3. Grizzled Veteran
@@ -54,7 +54,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === TIES ===
 
-1. Team Bonds
+### 1. Team Bonds
 1. Best Friends
 2. Rival Siblings
 3. Mentor–Student
@@ -62,7 +62,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Shared Secret
 6. Oath of Loyalty
 
-2. Family Ties
+### 2. Family Ties
 1. Missing Parent
 2. Twin Separated
 3. Adopted Alien
@@ -70,7 +70,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Stolen Childhood
 6. Secret Sibling
 
-3. Trust Links
+### 3. Trust Links
 1. Saved My Life
 2. Shared Prison Cell
 3. Witnessed Transformation
@@ -78,7 +78,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Survived Crash
 6. Knew Truth
 
-4. Cold War Tensions
+### 4. Cold War Tensions
 1. Spy in Team
 2. False Defector
 3. Brainwashed Ally
@@ -86,7 +86,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Loyalty Test
 6. Hidden Agenda
 
-5. Alien Connections
+### 5. Alien Connections
 1. Host Body
 2. Language Link
 3. Psi-Bond
@@ -94,7 +94,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Genetic Match
 6. Ancient Pact
 
-6. Betrayals
+### 6. Betrayals
 1. Framed Partner
 2. Leaked Plans
 3. Sabotaged Mission
@@ -104,7 +104,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === NEEDS ===
 
-1. Save Earth
+### 1. Save Earth
 1. Stop Invasion
 2. Defuse Bomb
 3. Block Signal
@@ -112,7 +112,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Destroy Mothership
 6. Warn World
 
-2. Protect Team
+### 2. Protect Team
 1. Cure Virus
 2. Free Captive
 3. Repair Base
@@ -120,7 +120,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Break Mind Control
 6. Shield from Blame
 
-3. Uncover Truth
+### 3. Uncover Truth
 1. Find Blueprint
 2. Decode Message
 3. Expose Spy
@@ -128,7 +128,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Trace Transmission
 6. Prove Innocence
 
-4. Personal Quests
+### 4. Personal Quests
 1. Find Parent
 2. Regain Memory
 3. Control Power
@@ -136,7 +136,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Earn Respect
 6. Leave Base
 
-5. Cold War Duties
+### 5. Cold War Duties
 1. Deliver Intel
 2. Steal Tech
 3. Fake Defection
@@ -144,7 +144,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Sabotage Rival
 6. Secure Asset
 
-6. Survival
+### 6. Survival
 1. Find Oxygen
 2. Recharge Suit
 3. Escape Lab
@@ -154,7 +154,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === THINGS ===
 
-1. Gadgets
+### 1. Gadgets
 1. Wrist Communicator
 2. Pocket Translator
 3. Mini Laser
@@ -162,7 +162,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Gravity Boots
 6. Scanner Goggles
 
-2. Data
+### 2. Data
 1. Encrypted Disk
 2. Star Map
 3. Alien Diary
@@ -170,7 +170,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Research Log
 6. Broadcast Tape
 
-3. Personal Items
+### 3. Personal Items
 1. Family Locket
 2. Robot Toy
 3. Lucky Helmet
@@ -178,7 +178,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. School ID
 6. Friendship Bracelet
 
-4. Power Sources
+### 4. Power Sources
 1. Crystal Battery
 2. Solar Cell
 3. Fusion Core
@@ -186,7 +186,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Anti-Matter Vial
 6. Dynamo Pack
 
-5. Keys & Passes
+### 5. Keys & Passes
 1. Base Keycard
 2. Airlock Code
 3. Robot Override
@@ -194,7 +194,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Escape Pod Key
 6. Shield Frequency
 
-6. Contraband
+### 6. Contraband
 1. Forbidden Tech
 2. Alien Artifact
 3. Smuggled Food
@@ -204,7 +204,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === PLACES ===
 
-1. Earth Bases
+### 1. Earth Bases
 1. Secret Bunker
 2. Abandoned Observatory
 3. Military Lab
@@ -212,7 +212,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Desert Outpost
 6. Mountain Hideout
 
-2. Orbit & Moon
+### 2. Orbit & Moon
 1. Space Station
 2. Lunar Base
 3. Satellite Array
@@ -220,7 +220,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Repair Dock
 6. Observation Bubble
 
-3. Alien Worlds
+### 3. Alien Worlds
 1. Crystal Caves
 2. Jungle Ruins
 3. Ice Fortress
@@ -228,7 +228,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Acid Marsh
 6. Robot City
 
-4. Hidden Zones
+### 4. Hidden Zones
 1. Underground Tunnel
 2. Storm Shelter
 3. Forest Camp
@@ -236,7 +236,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Warehouse Cache
 6. Cave Entrance
 
-5. Government Sites
+### 5. Government Sites
 1. War Room
 2. Detention Center
 3. Broadcast Tower
@@ -244,7 +244,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Vault Complex
 6. Command Bunker
 
-6. Danger Zones
+### 6. Danger Zones
 1. Radiation Field
 2. Quake Zone
 3. Laser Grid
@@ -254,7 +254,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === FOES ===
 
-1. Alien Invaders
+### 1. Alien Invaders
 1. Rubber-Suited Commander
 2. Mind-Control Drone
 3. Mutant Beast
@@ -262,7 +262,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Energy Vampire
 6. Clone Soldier
 
-2. Human Traitors
+### 2. Human Traitors
 1. Double Agent
 2. Brainwashed Soldier
 3. Greedy Scientist
@@ -270,7 +270,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. False Ally
 6. Puppet Leader
 
-3. Cold War Rivals
+### 3. Cold War Rivals
 1. Foreign Spymaster
 2. Rival Team Leader
 3. Tech Thief
@@ -278,7 +278,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Saboteur
 6. Infiltrator
 
-4. Monsters
+### 4. Monsters
 1. Swamp Creature
 2. Cave Horror
 3. Space Leech
@@ -286,7 +286,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Fog Phantom
 6. Mutant Plant
 
-5. Machines
+### 5. Machines
 1. Rogue AI
 2. Sentry Turret
 3. Repair Bot
@@ -294,7 +294,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Surveillance Orb
 6. Defense Mech
 
-6. Authorities
+### 6. Authorities
 1. Suspicious Colonel
 2. Censor Agent
 3. Security Chief
@@ -304,7 +304,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === SIDES ===
 
-1. Hero Teams
+### 1. Hero Teams
 1. Space Cadets
 2. Freedom Force
 3. Galaxy Rangers
@@ -312,7 +312,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Cosmic Kids
 6. Star Scouts
 
-2. Governments
+### 2. Governments
 1. Earth Command
 2. Global Alliance
 3. Defense Directorate
@@ -320,7 +320,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Security Bureau
 6. War Cabinet
 
-3. Alien Factions
+### 3. Alien Factions
 1. Galactic Empire
 2. Hive Collective
 3. Robot Uprising
@@ -328,7 +328,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Mutant Tribe
 6. Energy Beings
 
-4. Cold War Blocs
+### 4. Cold War Blocs
 1. Eastern Pact
 2. Western Coalition
 3. Neutral States
@@ -336,7 +336,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Tech Consortium
 6. Propaganda Front
 
-5. Underground
+### 5. Underground
 1. Rebel Cell
 2. Whistleblower League
 3. Kid Resistance
@@ -344,7 +344,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Truth Seekers
 6. Hidden Archive
 
-6. Ideals
+### 6. Ideals
 1. Peace Through Strength
 2. Knowledge is Power
 3. Kids Know Best
@@ -354,7 +354,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === TWISTS ===
 
-1. Identity Secrets
+### 1. Identity Secrets
 1. Hero is Clone
 2. Ally is Android
 3. Foe is Parent
@@ -362,7 +362,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Leader is Puppet
 6. Child is Spy
 
-2. Government Lies
+### 2. Government Lies
 1. Invasion is Fake
 2. Virus is Weapon
 3. Base is Trap
@@ -370,7 +370,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Broadcast is Brainwash
 6. War is Simulation
 
-3. Alien Truths
+### 3. Alien Truths
 1. Invaders are Refugees
 2. Planet is Prison
 3. Robot is Ancient
@@ -378,7 +378,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Signal is Distress Call
 6. Artifact is Key
 
-4. Betrayals
+### 4. Betrayals
 1. Mentor sells Tech
 2. Team leaks Plans
 3. Robot turns Hostile
@@ -386,7 +386,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Base Commander Defects
 6. Broadcast is Trap
 
-5. Cosmic Shifts
+### 5. Cosmic Shifts
 1. Time Loop Begins
 2. Reality Glitch
 3. Dimension Tears
@@ -394,7 +394,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Moon Disappears
 6. Stars Blink Out
 
-6. Moral Choices
+### 6. Moral Choices
 1. Sacrifice One to Save Many
 2. Destroy Evidence or Expose Truth
 3. Trust Foe or Obey Orders
@@ -404,7 +404,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === RIDES ===
 
-1. Ground Vehicles
+### 1. Ground Vehicles
 1. Dune Hopper
 2. Snow Crawler
 3. Jungle Jeep
@@ -412,7 +412,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Swamp Skiff
 6. Tunnel Drill
 
-2. Air Vehicles
+### 2. Air Vehicles
 1. Jetpack
 2. Hover Cycle
 3. Sky Sled
@@ -420,7 +420,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Balloon Scout
 6. Rocket Belt
 
-3. Watercraft
+### 3. Watercraft
 1. Submersible Pod
 2. Hydrofoil
 3. River Skimmer
@@ -428,7 +428,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Coral Sub
 6. Flood Rescue
 
-4. Beasts & Mounts
+### 4. Beasts & Mounts
 1. Laser Lizard
 2. Winged Ape
 3. Crystal Crab
@@ -436,7 +436,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Fog Serpent
 6. Robot Steed
 
-5. Utility Rigs
+### 5. Utility Rigs
 1. Repair Crane
 2. Cargo Mover
 3. Sensor Van
@@ -444,7 +444,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Shield Generator
 6. Comms Trailer
 
-6. Exotics
+### 6. Exotics
 1. Gravity Sled
 2. Dream Walker
 3. Time Scooter
@@ -454,7 +454,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === SPACESHIPS ===
 
-1. Scouts
+### 1. Scouts
 1. Star Dart
 2. Comet Skiff
 3. Nebula Flyer
@@ -462,7 +462,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Solar Skipper
 6. Void Glider
 
-2. Transports
+### 2. Transports
 1. Galaxy Hauler
 2. Starliner
 3. Colony Ship
@@ -470,7 +470,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Diplomat Cruiser
 6. Refugee Vessel
 
-3. Fighters
+### 3. Fighters
 1. Sky Fang
 2. Warp Stinger
 3. Nova Claw
@@ -478,7 +478,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Comet Fang
 6. Ion Hawk
 
-4. Capital Ships
+### 4. Capital Ships
 1. Peacekeeper
 2. Dreadnought
 3. Science Ark
@@ -486,7 +486,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Defense Platform
 6. Embassy Vessel
 
-5. Stealth Ships
+### 5. Stealth Ships
 1. Shadow Manta
 2. Ghost Skiff
 3. Cloak Runner
@@ -494,7 +494,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Silent Dagger
 6. Eclipse Moth
 
-6. Derelicts
+### 6. Derelicts
 1. Abandoned Freighter
 2. Wrecked Cruiser
 3. Drifting Lab
@@ -504,7 +504,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === PLANETS ===
 
-1. Earth-Likes
+### 1. Earth-Likes
 1. Forest World
 2. Ocean Planet
 3. Desert Sphere
@@ -512,7 +512,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Jungle Globe
 6. Ice World
 
-2. Strange Worlds
+### 2. Strange Worlds
 1. Crystal Planet
 2. Gas Giant
 3. Lava Moon
@@ -520,7 +520,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Mirror Earth
 6. Hollow World
 
-3. Ruined Worlds
+### 3. Ruined Worlds
 1. Dead City
 2. War Wastes
 3. Robot Graveyard
@@ -528,7 +528,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Forgotten Library
 6. Sunken Metropolis
 
-4. Alien Homeworlds
+### 4. Alien Homeworlds
 1. Hive Planet
 2. Energy World
 3. Fungal Sphere
@@ -536,7 +536,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Dream Realm
 6. Gravity Maze
 
-5. Military Zones
+### 5. Military Zones
 1. Test Planet
 2. Prison Moon
 3. Weapon Depot
@@ -544,7 +544,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. War Forge
 6. Quarantine Zone
 
-6. Mysteries
+### 6. Mysteries
 1. Vanishing Planet
 2. Time Loop World
 3. Living World
@@ -554,7 +554,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === ALIENS ===
 
-1. Humanoids
+### 1. Humanoids
 1. Blue Skinned
 2. Tall Diplomats
 3. Rubber Monster
@@ -562,7 +562,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Energy Being
 6. Clone Soldiers
 
-2. Beasts
+### 2. Beasts
 1. Crystal Spider
 2. Fog Stalker
 3. Swamp Horror
@@ -570,7 +570,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Mind Leech
 6. Gravity Worm
 
-3. Robots
+### 3. Robots
 1. Box-Head Drone
 2. Servo Limbs
 3. Hover Brain
@@ -578,7 +578,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Patrol Sphere
 6. Repair Spider
 
-4. Elders
+### 4. Elders
 1. Ancient Guardian
 2. Cosmic Oracle
 3. Star Weaver
@@ -586,7 +586,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Dream Speaker
 6. Planet Mind
 
-5. Parasites
+### 5. Parasites
 1. Mind Worm
 2. Body Snatcher
 3. Memory Leech
@@ -594,7 +594,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Emotion Siphon
 6. Dream Invader
 
-6. Outcasts
+### 6. Outcasts
 1. Mutant Refugee
 2. Exiled Prince
 3. Broken Android
@@ -604,7 +604,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === WEAPONS ===
 
-1. Energy Weapons
+### 1. Energy Weapons
 1. Wrist Laser
 2. Plasma Rifle
 3. Stun Baton
@@ -612,7 +612,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Disruptor Gun
 6. Gravity Whip
 
-2. Melee
+### 2. Melee
 1. Vibro Blade
 2. Shock Fist
 3. Energy Whip
@@ -620,7 +620,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Robot Claw
 6. Sonic Hammer
 
-3. Gadgets
+### 3. Gadgets
 1. Smoke Pellet
 2. EMP Grenade
 3. Grapple Hook
@@ -628,7 +628,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Cloaking Band
 6. Freeze Ray
 
-4. Defensive
+### 4. Defensive
 1. Force Shield
 2. Reflective Armor
 3. Energy Cloak
@@ -636,7 +636,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Bubble Suit
 6. Gravity Belt
 
-5. Alien Tech
+### 5. Alien Tech
 1. Mind Zapper
 2. Time Stutter
 3. Size Shifter
@@ -644,7 +644,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Memory Eraser
 6. Truth Lens
 
-6. Improvised
+### 6. Improvised
 1. Wrench
 2. Fire Extinguisher
 3. Lab Acid
@@ -654,7 +654,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === QUESTS ===
 
-1. Rescue Missions
+### 1. Rescue Missions
 1. Save Captives
 2. Extract Scientist
 3. Recover Pilot
@@ -662,7 +662,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Evacuate Colony
 6. Rescue Pet
 
-2. Infiltration
+### 2. Infiltration
 1. Steal Plans
 2. Hack Mainframe
 3. Plant Bug
@@ -670,7 +670,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Disable Shield
 6. Fake Broadcast
 
-3. Exploration
+### 3. Exploration
 1. Map Ruins
 2. Scan Planet
 3. Find Artifact
@@ -678,7 +678,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Chart Anomaly
 6. Sample Mutant
 
-4. Defense
+### 4. Defense
 1. Hold Base
 2. Protect VIP
 3. Shield City
@@ -686,7 +686,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Defend Ship
 6. Buy Time
 
-5. Diplomacy
+### 5. Diplomacy
 1. Negotiate Truce
 2. Exchange Prisoners
 3. Deliver Message
@@ -694,7 +694,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Unite Tribes
 6. Stop War
 
-6. Sabotage
+### 6. Sabotage
 1. Blow Reactor
 2. Crash Ship
 3. Corrupt Data
@@ -704,7 +704,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === POLITICS ===
 
-1. Cold War Tensions
+### 1. Cold War Tensions
 1. Spy vs Spy
 2. Tech Race
 3. Propaganda War
@@ -712,7 +712,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Defector Drama
 6. Arms Control
 
-2. Power Struggles
+### 2. Power Struggles
 1. General’s Coup
 2. Scientist Revolt
 3. Robot Rights
@@ -720,7 +720,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Resource War
 6. Succession Crisis
 
-3. Ideologies
+### 3. Ideologies
 1. Order vs Freedom
 2. Science vs Faith
 3. Earth First
@@ -728,7 +728,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Kids Rule
 6. Peace Through Force
 
-4. Secrets
+### 4. Secrets
 1. Hidden Agenda
 2. Classified Project
 3. Forbidden Research
@@ -736,7 +736,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Censored News
 6. Erased History
 
-5. Alliances
+### 5. Alliances
 1. Uneasy Truce
 2. Secret Pact
 3. Mutual Defense
@@ -744,7 +744,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Spy Swap
 6. Joint Mission
 
-6. Propaganda
+### 6. Propaganda
 1. Heroic Broadcast
 2. Demonize Foe
 3. Fake News
@@ -754,7 +754,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === VIBES ===
 
-1. Sound
+### 1. Sound
 1. Laser Zap
 2. Robot Whir
 3. Alarm Blare
@@ -762,7 +762,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Theme Music
 6. Distant Siren
 
-2. Light
+### 2. Light
 1. Neon Panels
 2. Flashing Console
 3. Pulsing Core
@@ -770,7 +770,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Hologram Glow
 6. Emergency Red
 
-3. Smell
+### 3. Smell
 1. Ozone Tang
 2. Hot Plastic
 3. Lab Chemicals
@@ -778,7 +778,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Synthetic Air
 6. Alien Spores
 
-4. Texture
+### 4. Texture
 1. Rubber Suit
 2. Chrome Panels
 3. Foam Rocks
@@ -786,7 +786,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Glitter Stars
 6. Cardboard Walls
 
-5. Weather
+### 5. Weather
 1. Acid Rain
 2. Neon Fog
 3. Gravity Storm
@@ -794,7 +794,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Electric Wind
 6. Floating Debris
 
-6. Details
+### 6. Details
 1. Wobbly Set
 2. Visible Wires
 3. Cheap Helmets
@@ -804,7 +804,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === EVENTS ===
 
-1. Invasions
+### 1. Invasions
 1. Mothership Arrives
 2. Ground Troops Land
 3. Mind Control Broadcast
@@ -812,7 +812,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Mutant Release
 6. Portal Opens
 
-2. Disasters
+### 2. Disasters
 1. Reactor Meltdown
 2. Base Flood
 3. Oxygen Leak
@@ -820,7 +820,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Signal Blackout
 6. Time Rift
 
-3. Political Shifts
+### 3. Political Shifts
 1. General Takes Over
 2. Peace Treaty Signed
 3. Spy Exposed
@@ -828,7 +828,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Broadcast Censored
 6. War Declared
 
-4. Mysteries
+### 4. Mysteries
 1. Signal from Void
 2. Lost Ship Returns
 3. Time Traveler Appears
@@ -836,7 +836,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Dream Plague Spreads
 6. Stars Go Dark
 
-5. Team Moments
+### 5. Team Moments
 1. New Recruit Joins
 2. Robot Gains Soul
 3. Secret Base Found
@@ -844,7 +844,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. Moral Choice Made
 6. Theme Song Plays
 
-6. Escalations
+### 6. Escalations
 1. Weapon Unleashed
 2. Planet Quarantined
 3. Alliance Breaks
@@ -854,7 +854,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 
 === PLOT ===
 
-1. Setup
+### 1. Setup
 1. [HERO] receives [MISSION] from [ALLY] at [PLACE].
 2. [HERO]’s [THING] detects strange [SIGNAL] from [PLANET].
 3. [TEAM] is assigned to [QUEST] by [AUTHORITY].
@@ -862,7 +862,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. [ALLY] gives [HERO] secret [THING] before vanishing.
 6. [HERO] finds hidden message in [DATA].
 
-2. Complication
+### 2. Complication
 1. [RIDE] is sabotaged by [FOE] en route to [PLACE].
 2. [ALLY] is revealed as [SPY] working for [SIDE].
 3. [TEAM] is framed for [CRIME] by [AUTHORITY].
@@ -870,7 +870,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. [HERO]’s [TIE] is captured by [FOES] at [PLANET].
 6. [SPACESHIP] crashes on hostile [PLANET].
 
-3. Turning Point
+### 3. Turning Point
 1. [HERO] uncovers [TWIST]: [AUTHORITY] caused [EVENT].
 2. [HERO] must choose: save [TIE] or stop [FOE].
 3. [RIDE] is destroyed, stranding team on [PLANET].
@@ -878,7 +878,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. [HERO] learns [FOE] is controlled by [THING].
 6. [TEAM] discovers true purpose of [QUEST].
 
-4. Crisis
+### 4. Crisis
 1. [HERO] is captured and brainwashed by [SIDE].
 2. [ALLY] sacrifices self to destroy [WEAPON].
 3. [TIE] is mutated by [ALIEN] tech.
@@ -886,7 +886,7 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. [TEAM]’s base is infiltrated by [FOES].
 6. [HERO]’s [THING] reveals horrifying [TRUTH].
 
-5. Climax
+### 5. Climax
 1. [HERO] races [FOE] through [PLACE] to reach [THING].
 2. [HERO] crashes [SPACESHIP] into [FOE]’s [PLANET].
 3. [HERO] confronts [ALLY] in [PLACE] over [TWIST].
@@ -894,13 +894,13 @@ A Saturday Morning Sci-Fi RPG, Think bold colors, rubber-suited aliens, laser za
 5. [HERO] sacrifices [RIDE] to save [TIE].
 6. [HERO] broadcasts truth via [THING], defying [AUTHORITY].
 
-6. Aftermath
-1. [HERO] is hailed as hero—but [AUTHORITY] watches.
+### 6. Aftermath
+1. [HERO] is hailed as hero, but [AUTHORITY] watches.
 2. [TEAM] rebuilds [PLACE] with help from [ALIEN].
 3. [HERO] keeps [THING] hidden from [SIDE].
-4. [HERO] becomes legend—but peace feels fragile.
+4. [HERO] becomes legend, but peace feels fragile.
 5. [RIDE] is memorialized in [PLACE] with plaque.
-6. [HERO] passes [MISSION] to new [RECRUIT]—credits roll.
+6. [HERO] passes [MISSION] to new [RECRUIT], credits roll.
 
 
 

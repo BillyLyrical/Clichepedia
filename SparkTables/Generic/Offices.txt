@@ -583,13 +583,13 @@ Generic Modern Offices
 2. [LAYOFF LIST] is accidentally sent company-wide, revealing [PROTAGONIST]’s name.
 3. [EMPLOYEE] quits dramatically during [ALL-HANDS MEETING], accusing [LEADERSHIP] of [ETHICAL FAILURE].
 4. [ROMANTIC CONFESSION] happens in [ELEVATOR], witnessed by [ENTIRE TEAM].
-5. [SECRET PROJECT] is unveiled—[PROTAGONIST] realizes it violates [PERSONAL VALUES].
+5. [SECRET PROJECT] is unveiled, [PROTAGONIST] realizes it violates [PERSONAL VALUES].
 6. [OFFICE PARTY] spirals out of control, leading to [IRREPARABLE CONFLICT] between [KEY CHARACTERS].
 
 ### 5. CRISIS – Everything Falls Apart
 1. [PROTAGONIST] is framed for [DATA LEAK] and suspended pending [INTERNAL INVESTIGATION].
 2. [TRUSTED MENTOR] sides with [MANAGEMENT], abandoning [PROTAGONIST] in [CRITICAL MOMENT].
-3. [CLIENT WALKS AWAY], costing [COMPANY] millions—and [PROTAGONIST]’s job.
+3. [CLIENT WALKS AWAY], costing [COMPANY] millions, and [PROTAGONIST]’s job.
 4. [EVIDENCE] surfaces that [ALLY] has been [WORKING FOR COMPETITOR] all along.
 5. [OFFICE LOCKDOWN] occurs due to [SECURITY BREACH], trapping [KEY PLAYERS] together.
 6. [FINAL WARNING] is issued: fix [CATASTROPHIC MISTAKE] by [5 PM] or [ENTIRE TEAM] is fired.
@@ -598,9 +598,9 @@ Generic Modern Offices
 1. [PROTAGONIST] exposes [CORRUPTION] in [BOARD MEETING], leading to [LEADERSHIP CHANGE].
 2. [EMPLOYEE] chooses [PERSONAL INTEGRITY] over [PROMOTION], walking away from [COMPANY].
 3. [FORMER RIVALS] co-found a [NEW VENTURE], leaving [OLD OFFICE] behind.
-4. [TEAM] rallies to rebuild [REPUTATION], earning [CLIENT]’s trust—and [BONUS].
+4. [TEAM] rallies to rebuild [REPUTATION], earning [CLIENT]’s trust, and [BONUS].
 5. [QUIET HERO] is finally recognized during [AWARDS CEREMONY] for [UNSUNG SACRIFICE].
-6. [OFFICE] is shuttered—but [CORE GROUP] vows to stay connected, meeting at [LOCAL CAFE] every [FRIDAY].
+6. [OFFICE] is shuttered, but [CORE GROUP] vows to stay connected, meeting at [LOCAL CAFE] every [FRIDAY].
 
 
 

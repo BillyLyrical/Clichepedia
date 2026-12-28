@@ -83,7 +83,7 @@ Miami Vice, GTA Vice City, CSI: Miami, Hurricances, Corruption, CIA & Cuban exil
 2. Bartender & Regular – Knows all the secrets, serves all the drinks
 3. Musician & Gang Patron – A rapper backed by cartel money
 4. Stripper & Dangerous Client – She knows too much; he wants silence
-5. Fence & Thief – One steals, the other sells—no receipts
+5. Fence & Thief – One steals, the other sells, no receipts
 6. Bodyguard & VIP – Loyalty bought with cash… and fear
 
 ### 5. Power Struggles & Politics
@@ -115,7 +115,7 @@ Miami Vice, GTA Vice City, CSI: Miami, Hurricances, Corruption, CIA & Cuban exil
 ### 2. Revenge & Justice
 1. Avenge a Loved One’s Murder – Hunt down the killer, no matter the cost
 2. Bring Down a Corrupt Cop – They ruined your life; now you ruin theirs
-3. Settle a Betrayal – A former partner double-crossed you—payback is due
+3. Settle a Betrayal – A former partner double-crossed you, payback is due
 4. Destroy a Rival Gang – Wipe them off the map for past disrespect
 5. Expose the Truth – A journalist digging up buried crimes
 6. Punish the Snitch – Someone talked; now they must suffer
@@ -138,7 +138,7 @@ Miami Vice, GTA Vice City, CSI: Miami, Hurricances, Corruption, CIA & Cuban exil
 
 ### 5. Love & Loyalty
 1. Win Back a Lost Love – Even if it means burning bridges
-2. Prove Your Loyalty – The boss is testing you—pass or die
+2. Prove Your Loyalty – The boss is testing you, pass or die
 3. Save a Friend from Themselves – They’re in too deep; pull them out
 4. Protect Your Crew – Betrayal is everywhere; keep them close
 5. Marry Into Power – A strategic romance for status
@@ -284,7 +284,7 @@ Miami Vice, GTA Vice City, CSI: Miami, Hurricances, Corruption, CIA & Cuban exil
 3. Jamaican Posse Gunman – Quick trigger, quicker escape
 4. Black Market Surgeon – Patches up wounded criminals… for a cut
 5. Arms Dealer at the Flea Market – Sells untraceable guns from a food truck
-6. Freelance Torturer – Works for cartels, gangs, or cops—whoever pays
+6. Freelance Torturer – Works for cartels, gangs, or cops, whoever pays
 
 ### 5. Criminal Entrepreneurs
 1. Human Trafficker – Moves people like cargo, disposable if necessary
@@ -323,7 +323,7 @@ Miami Vice, GTA Vice City, CSI: Miami, Hurricances, Corruption, CIA & Cuban exil
 ### 3. Corrupt Institutions
 1. The Miami-Dade RICO 12 – Cops who secretly run protection rackets
 2. The Everglades Sheriff Clan – Multi-generational law enforcement corruption
-3. The Port Authority Customs Consultants – Get anything through inspection—for a price
+3. The Port Authority Customs Consultants – Get anything through inspection, for a price
 4. The 1980s Cocaine Court Judges – Still influencing cases from retirement homes
 5. The Latin Builders Association – Construction fronts for money laundering
 6. The Cruise Line Mafia – Floating casinos and human smuggling
@@ -539,7 +539,7 @@ Miami Vice, GTA Vice City, CSI: Miami, Hurricances, Corruption, CIA & Cuban exil
 ### 5. Tactile Details
 1. Warm Gunmetal Fresh from a Shootout – Thrown in the glovebox
 2. Gritty Sand in Car Floorboards – From that midnight beach meet
-3. Sticky Residue on a Briefcase Handle – Not honey, not blood—why risk checking?
+3. Sticky Residue on a Briefcase Handle – Not honey, not blood, why risk checking?
 4. Warped Wood from Humidity – Doors that won’t close right in safehouses
 5. Cold Stainless Steel Butterflies – Nose candy accessories
 6. Crumbling Stucco Under Fingernails – Scaling a getaway wall
@@ -567,7 +567,7 @@ Miami Vice, GTA Vice City, CSI: Miami, Hurricances, Corruption, CIA & Cuban exil
 2. The Miami River Chemical Spill – Turns out it wasn’t just chemicals…
 3. The South Beach Sinkhole – Swallows a hotel, reveals underground tunnels
 4. The Everglades Wildfire – Burns out a major meth lab, spreads toxic smoke
-5. The Cruise Ship Outbreak – Not norovirus—a designer drug gone wrong
+5. The Cruise Ship Outbreak – Not norovirus, a designer drug gone wrong
 6. The Bayfront Park Explosion – Gas leak? Or a cartel message?
 
 ### 3. Political Scandals & Power Shifts

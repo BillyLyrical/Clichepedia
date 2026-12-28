@@ -4,7 +4,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 
 ===== Roles =====
 
-### 1: The Outcasts
+### 1. The Outcasts
 1. Pox-Scarred Highwayman
 2. Exiled Hedge Wizard
 3. Dishonoured Sellsword
@@ -12,7 +12,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Cursed Lycanthrope Mercenary
 6. Banishment-Seeking Monk
 
-### 2: The Urban Scum
+### 2. The Urban Scum
 1. Rats-Alley Cutpurse
 2. Corrupt Town Watchman
 3. Chimney-Sweep Spy
@@ -20,7 +20,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Guild-Rejected Alchemist
 6. Sewer-Crawl Scavenger
 
-### 3: The Sylvan Weird
+### 3. The Sylvan Weird
 1. Changeling Grifter
 2. Wood-Witch Herbalist
 3. Poacher of Kings-Deer
@@ -28,7 +28,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Lost Village Idiot
 6. Moss-Covered Stone Sentinel
 
-### 4: The Fallen Gentry
+### 4. The Fallen Gentry
 1. Disinherited Young Squire
 2. Gambling Debt Knight
 3. Ruined Merchant Prince
@@ -36,7 +36,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Bastard Royal Hunter
 6. Fallen Abbess Rogue
 
-### 5: The Folk Horrors
+### 5. The Folk Horrors
 1. Grave-Robbing Resurrectionist
 2. Scarecrow-Masked Zealot
 3. Black-Dog Ghost Hunter
@@ -44,7 +44,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Plague-Doctor Extortionist
 6. Sin-Eating Wanderer
 
-### 6: The Crafty Professionals
+### 6. The Crafty Professionals
 1. Iron-Fisted Blacksmith
 2. Silver-Tongued Minstrel
 3. Rat-Catcher Assassin
@@ -54,7 +54,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 
 ===== Ties =====
 
-### 1: Blood and Kin
+### 1. Blood and Kin
 1. Estranged Bastard Sibling
 2. Venal Prodigal Son
 3. Vengeful Widow Mother
@@ -62,7 +62,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Secret Royal Lineage
 6. Inherited Blood Feud
 
-### 2: Criminal Entanglements
+### 2. Criminal Entanglements
 1. Unpaid Smuggling Debt
 2. Botched Heist Partner
 3. Underworld Kingpin Leverage
@@ -70,7 +70,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Shared Prison Sentence
 6. Double-Cross Survivor
 
-### 3: The Occult and Cursed
+### 3. The Occult and Cursed
 1. Shared Witches Curse
 2. Bound by Blood-Oath
 3. Pact with Same Devil
@@ -78,7 +78,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Forbidden Ritual Survivor
 6. Stolen Fey Treasure
 
-### 4: War and Service
+### 4. War and Service
 1. Deserted Regiment Comrades
 2. Mercenary Unit Survivor
 3. Squire to Fallen Knight
@@ -86,7 +86,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Battlefield Life Debt
 6. Stolen Military Orders
 
-### 5: Love and Betrayal
+### 5. Love and Betrayal
 1. Star-Crossed Peasant Lovers
 2. Jilted Altar Escapist
 3. Unrequited Bardic Obsession
@@ -94,7 +94,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Arranged Marriage Fugitive
 6. Tragic Poisoning Accident
 
-### 6: Trade and Toil
+### 6. Trade and Toil
 1. Apprentice to Mad Master
 2. Guild-Hall Rivalry
 3. Disputed Land Deed
@@ -104,7 +104,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 
 ===== Needs =====
 
-### 1: Wealth and Greed
+### 1. Wealth and Greed
 1. Pay Off Blood-Debt
 2. Buy Freedom Papers
 3. Reclaim Stolen Family Heirloom
@@ -112,7 +112,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Acquire Merchant Guild Licence
 6. Bribe Local Magistrate
 
-### 2: Status and Power
+### 2. Status and Power
 1. Usurp Dishonest Lord
 2. Restore Family Name
 3. Earn Knighthood Title
@@ -120,7 +120,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Force Royal Pardon
 6. Rule Gutter-Thief Syndicate
 
-### 3: Revenge and Justice
+### 3. Revenge and Justice
 1. Kill Betraying Partner
 2. Burn Rival Workshop
 3. Expose Corrupt Bishop
@@ -128,7 +128,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Track Down Bounty
 6. Dethrone Tyrant King
 
-### 4: Survival and Refuge
+### 4. Survival and Refuge
 1. Break Witches Curse
 2. Find Plague Cure
 3. Escape City Walls
@@ -136,7 +136,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Hide Secret Identity
 6. Purge Ghostly Possession
 
-### 5: Knowledge and Mystery
+### 5. Knowledge and Mystery
 1. Steal Forbidden Grimoire
 2. Discover Fey Gateway
 3. Learn Master Working-Secret
@@ -144,7 +144,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Decipher Ancient Map
 6. Prove Folk Legend
 
-### 6: Chaos and Vice
+### 6. Chaos and Vice
 1. Start Peasant Riot
 2. Rob Royal Treasury
 3. Sabotage Grand Tournament
@@ -154,7 +154,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 
 ===== Things =====
 
-### 1: Brutal Implements
+### 1. Brutal Implements
 1. Rusty Meat Cleaver
 2. Notched Wood-Axe
 3. Iron-Tipped Poaching Spear
@@ -162,7 +162,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Barbed Pitchfork
 6. Executioner's Heavy Sword
 
-### 2: Scoundrel's Kit
+### 2. Scoundrel's Kit
 1. Soot-Blackened Lantern
 2. Skeleton-Key Set
 3. Vial of Sleeping-Draught
@@ -170,7 +170,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Bag of Marbles
 6. False-Bottomed Crate
 
-### 3: Folk-Lore Relics
+### 3. Folk-Lore Relics
 1. Cursed Silver Shilling
 2. Dried Mandrake Root
 3. Hollowed Bone Flute
@@ -178,7 +178,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Stained executioner’s Hood
 6. Witch-Sight Pebble
 
-### 4: Stolen Valuables
+### 4. Stolen Valuables
 1. Royal Seal Ring
 2. Jeweled Prayer Book
 3. Tax-Collector’s Ledger
@@ -186,7 +186,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Silk-Wrapped Rapier
 6. Gold-Threaded Tapestry
 
-### 5: Alchemical Oddities
+### 5. Alchemical Oddities
 1. Pot of Greek-Fire
 2. Corrosive Acid Flask
 3. Smokebomb Clay Pot
@@ -194,7 +194,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Concentrated Lye Soap
 6. Phosphorescent Fungus Jar
 
-### 6: Plot MacGuffins
+### 6. Plot MacGuffins
 1. The King’s Will
 2. Ancient Map Shard
 3. Poison-Dipped Arrow
@@ -204,7 +204,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 
 ===== Places =====
 
-### 1: Urban Filth
+### 1. Urban Filth
 1. Collapsed Tenement Block
 2. Rat-Infested Tannery
 3. Clogged Great Sewer
@@ -212,7 +212,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Condemned Plague House
 6. Illegal Fighting Pit
 
-### 2: Fortified Power
+### 2. Fortified Power
 1. Crumbling Motte-and-Bailey
 2. Tax-Collector’s Toll-Gate
 3. Garrisoned Watch-Tower
@@ -220,7 +220,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Corrupt Sheriff’s Dungeon
 6. Burned-Out Outpost
 
-### 3: The Sylvan Shadows
+### 3. The Sylvan Shadows
 1. Hollowed Ancient Oak
 2. Overgrown Druid Circle
 3. Poacher’s Woodland Lean-to
@@ -228,7 +228,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Abandoned Charcoal-Burner’s Hut
 6. Hidden Limestone Cave
 
-### 4: Trade and Vice
+### 4. Trade and Vice
 1. Riverside Smuggler’s Wharf
 2. The King’s Highway
 3. Boisterous Coaching Inn
@@ -236,7 +236,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Derelict Grain Mill
 6. Crooked Dice-Den
 
-### 5: The Sacred and Profane
+### 5. The Sacred and Profane
 1. Desecrated Village Graveyard
 2. Leper-Colony Ruins
 3. Hilltop Gibbet-Tree
@@ -244,7 +244,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Wayside Shrine Alcove
 6. Hermit’s Cliffside Cell
 
-### 6: Strongholds of Outcasts
+### 6. Strongholds of Outcasts
 1. Mountain Bandit-Fort
 2. Flooded Iron Mine
 3. Old-Growth Briar Labyrinth
@@ -254,7 +254,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 
 ===== Foes =====
 
-### 1: The Law and Order
+### 1. The Law and Order
 1. Iron-Clad Town Guard
 2. Mounted Road Warden
 3. Crossbow-Armed Roof Sniper
@@ -262,7 +262,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Bloodhound Tracking Pack
 6. Corrupt Bailiff Thugs
 
-### 2: Low-Life Scum
+### 2. Low-Life Scum
 1. Brick-Wielding Dock Brawler
 2. Hidden Dagger Assassin
 3. Kidnapping Press-Gang
@@ -270,7 +270,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Drunken Deserter Soldier
 6. Blind Beggar Spy
 
-### 3: Folklore Terrors
+### 3. Folklore Terrors
 1. Lumbering Mud Golem
 2. Long-Limbed Chimney Hag
 3. Vicious Red-Cap Goblin
@@ -278,7 +278,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Man-Sized Feral Rat
 6. Shadow-Stalking Black Shuck
 
-### 4: Rural Threats
+### 4. Rural Threats
 1. Pitchfork Peasant Mob
 2. Rabid Sheep-Dog Pack
 3. Sickle-Wielding Cultist
@@ -286,7 +286,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Swamp-Dwelling Leech-Gatherer
 6. Angry Apiarist Swarm
 
-### 5: The Undead
+### 5. The Undead
 1. Shambling Gibbet-Corpse
 2. Headless Hessian Rider
 3. Crypt-Dwelling Grave Wight
@@ -294,7 +294,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Rusted-Armour Skeleton
 6. Pale Sin-Eater Revenant
 
-### 6: Elite Enforcers
+### 6. Elite Enforcers
 1. Full-Plate Black Knight
 2. Masked Inquisitor Squad
 3. Fey-Touched Elven Ranger
@@ -304,7 +304,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 
 ===== Sides =====
 
-### 1: The Crown and Court
+### 1. The Crown and Court
 1. The Mad King's Regency
 2. The Disinherited Prince's Rebellion
 3. The Royal Tax-Collectors Guild
@@ -312,7 +312,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. The Queen-Mother's Poisoners
 6. The Iron-Order Royal Guard
 
-### 2: The Holy Orthodoxy
+### 2. The Holy Orthodoxy
 1. The Grand Inquisitor's Purge
 2. The Mendicant Friar Brotherhood
 3. The Wealthy Merchant-Abbots
@@ -320,7 +320,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. The Secret Vatican Archivists
 6. The Militant Crusader Knights
 
-### 3: The Merchant Guilds
+### 3. The Merchant Guilds
 1. The Hanseatic Gold-Lenders
 2. The Black-Market Smugglers Union
 3. The Master-Alchemists Syndicate
@@ -328,7 +328,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. The Iron-Monger Weapon-Smiths
 6. The Silk-Road Cartel
 
-### 4: The Rural Peasantry
+### 4. The Rural Peasantry
 1. The Green-Wood Outlaw Band
 2. The Millers-Secret-Society
 3. The Poachers-League of Sherwood
@@ -336,7 +336,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. The Dispossessed Serf-Army
 6. The Village-Elders Moot
 
-### 5: The Foreign Invaders
+### 5. The Foreign Invaders
 1. The Norse Longboat Raiders
 2. The Steppe Horse-Lord Khans
 3. The Spanish-Inquisition Missionaries
@@ -344,7 +344,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. The Ottoman-styled Corsairs
 6. The Gaelic Highland Clans
 
-### 6: The Hidden Realms
+### 6. The Hidden Realms
 1. The Unseelie Fey Court
 2. The Under-Mountain Dwarf Cartel
 3. The Rat-King’s Sewer Empire
@@ -354,7 +354,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 
 ===== Twists =====
 
-### 1: Identity and Blood
+### 1. Identity and Blood
 1. Target is your Sibling
 2. The King is Dead
 3. You are the Heir
@@ -362,7 +362,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Ally is the Antagonist
 6. Parent is the Villain
 
-### 2: Betrayals and Lies
+### 2. Betrayals and Lies
 1. The Contract is Forged
 2. Partner Sold You Out
 3. Employer cannot Pay
@@ -370,7 +370,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Gold is actually Lead
 6. The Witness was Blind
 
-### 3: The Supernatural Turn
+### 3. The Supernatural Turn
 1. The Victim is Cursed
 2. MacGuffin is Sentient
 3. It was a Dream
@@ -378,7 +378,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. The Location is Moving
 6. Time has looped back
 
-### 4: Shifts in Power
+### 4. Shifts in Power
 1. The Guard are Rebels
 2. The Victim is Criminal
 3. Enemy is now Ally
@@ -386,7 +386,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Factions have swapped sides
 6. The Law is Illegal
 
-### 5: Hidden Motives
+### 5. Hidden Motives
 1. Assassination was a Suicide
 2. The Theft was Charity
 3. The War is Fake
@@ -394,7 +394,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. The Cure is Poison
 6. The Map leads Home
 
-### 6: Environmental Shocks
+### 6. Environmental Shocks
 1. The Bridge is Out
 2. The City is Quarantined
 3. The Forest is Burning
@@ -404,7 +404,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 
 ===== Rides =====
 
-### 1: Beasts of Burden
+### 1. Beasts of Burden
 1. Limping Sway-Backed Nag
 2. Stubborn Mountain Mule
 3. Draft-Horse Work Team
@@ -412,7 +412,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Belligerent Pack Donkey
 6. Misty-Eyed Old Mare
 
-### 2: Noble Steeds
+### 2. Noble Steeds
 1. Barded War-Destrier
 2. Swift Elven Palfrey
 3. High-Strung Racing Stallion
@@ -420,7 +420,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Gilded Parade Courser
 6. Coal-Black Midnight Racker
 
-### 3: Criminal Transport
+### 3. Criminal Transport
 1. Hidden-Compartment Hay-Wagon
 2. Stolen Royal Stagecoach
 3. Leaden-Heavy Ore-Cart
@@ -428,7 +428,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Black-Curtained Mourning Coach
 6. Converted Laundry Van
 
-### 4: River and Coastal
+### 4. River and Coastal
 1. Flat-Bottomed Canal Barge
 2. Tattered-Sail Fishing Smack
 3. Swift Smuggler’s Rowboat
@@ -436,7 +436,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Rotting Timber Raft
 6. Single-Mast Coastal Sloop
 
-### 5: The Deep Water
+### 5. The Deep Water
 1. High-Sided Merchant Galleon
 2. Rievving Viking Longship
 3. Ghostly Driftwood Hulk
@@ -444,7 +444,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Fast-Decked Privateer Schooner
 6. Barnacle-Crusted Whale-Boat
 
-### 6: Folk-Lore Rides
+### 6. Folk-Lore Rides
 1. Cursed Headless Stallion
 2. Giant Trained War-Boar
 3. Flightless Scavenger Gryphon
@@ -454,7 +454,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 
 ===== Folk =====
 
-### 1: The Highborn
+### 1. The Highborn
 1. Inbred Lineage Aristocrat
 2. Land-Rich Absentee Lord
 3. Court-Appointed Knight Bachelor
@@ -462,7 +462,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Dueling-Scarred Young Noble
 6. Exiled Foreign Royalty
 
-### 2: The Urban Middle
+### 2. The Urban Middle
 1. Gluttonous Guild Master
 2. Pince-Nez Wearing Clerk
 3. Wealthy Burgher Merchant
@@ -470,7 +470,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Apprentice Journeyman Mason
 6. Literate University Scholar
 
-### 3: The Common Folk
+### 3. The Common Folk
 1. Mud-Caked Tenant Farmer
 2. Illiterate Village Serf
 3. Indentured Domestic Servant
@@ -478,7 +478,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Free-Holding Yeoman Peasant
 6. Migrant Seasonal Harvester
 
-### 4: The Elder Races
+### 4. The Elder Races
 1. Grubby Gold-Obsessed Dwarf
 2. Arrogant Sylvan Elf
 3. Toad-Like Marsh Goblin
@@ -486,7 +486,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Mischievous House Brownie
 6. Iron-Hating Fey Exile
 
-### 5: The Traveling Peoples
+### 5. The Traveling Peoples
 1. Fortune-Telling Romany Nomad
 2. Vagabond Circus Performer
 3. Displaced War Refugee
@@ -494,7 +494,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Wandering Tinker Clan
 6. Pilgrim Zealot Band
 
-### 6: The Clerical Caste
+### 6. The Clerical Caste
 1. Lowly Parish Priest
 2. Silent Tonsured Monk
 3. Pompous Cathedral Bishop
@@ -504,7 +504,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 
 ===== Magic =====
 
-### 1: Petty Cantrips
+### 1. Petty Cantrips
 1. Curdle Fresh Milk
 2. Snuff All Candles
 3. Project Ghostly Whisper
@@ -512,7 +512,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Cause Sudden Itch
 6. Unlock Simple Bolt
 
-### 2: Violent Sorcery
+### 2. Violent Sorcery
 1. Boil Blood Stream
 2. Call Lightning Strike
 3. Shatter Stone Wall
@@ -520,7 +520,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Wither Sword-Arm Muscle
 6. Blind with Fog
 
-### 3: Malignant Curses
+### 3. Malignant Curses
 1. Unending Silver-Tongued Lying
 2. Rotting Limb Gangrene
 3. Attract All Vermin
@@ -528,7 +528,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Shadow-Self Assassin
 6. Barren Earth Footsteps
 
-### 4: Holy Blessings
+### 4. Holy Blessings
 1. Mend Broken Bone
 2. Ward Against Evil
 3. True-Sight Veil Lifting
@@ -536,7 +536,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Strength of Ten
 6. Instant Sobriety Touch
 
-### 5: The Dread Geas
+### 5. The Dread Geas
 1. Never Sleep Indoors
 2. Slay Thy Kin
 3. Speak Only Truth
@@ -544,7 +544,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Silence for Decade
 6. Eat Only Carrion
 
-### 6: Eldritch Artifacts
+### 6. Eldritch Artifacts
 1. Mirror of Souls
 2. Talking Severed Head
 3. Infinite Porridge Pot
@@ -554,7 +554,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 
 ===== Vibes =====
 
-### 1: The Texture of Decay
+### 1. The Texture of Decay
 1. Peeling Cracked Varnish
 2. Damp Mildewed Tapestry
 3. Pitted Rusted Iron
@@ -562,7 +562,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Flaking Sun-Bleached Bone
 6. Slippery Moss-Covered Cobblestones
 
-### 2: Olfactory Notes
+### 2. Olfactory Notes
 1. Acrid Coal Smoke
 2. Stagnant Open Sewers
 3. Sweet Rotting Apples
@@ -570,7 +570,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Wet Wool and Dog
 6. Sharp Vinegary Ale
 
-### 3: Material Wealth
+### 3. Material Wealth
 1. Beaten Dull Lead
 2. Heavy Wax Seals
 3. Greasy Animal Tallow
@@ -578,7 +578,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Cold Smooth Marble
 6. Tarnished Filigree Silver
 
-### 4: Grim Details
+### 4. Grim Details
 1. Swarming Black Flies
 2. Cawing Carrion Crows
 3. Rope-Burned Gallows Neck
@@ -586,7 +586,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Mud-Splattered Silk Hem
 6. Jagged Glass Shards
 
-### 5: The Rural Weird
+### 5. The Rural Weird
 1. Twisted Hawthorne Hedgerows
 2. Woven Straw Effigies
 3. Deep Sunken Lanes
@@ -594,7 +594,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. Bloody Harvest Moon
 6. Whistling Wind Chimneys
 
-### 6: Urban Grime
+### 6. Urban Grime
 1. Soot-Caked Brickwork
 2. Flickering Whale-Oil Lamps
 3. Spilled Gutter Slop
@@ -604,7 +604,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 
 ===== Plot =====
 
-### 1: The Set-up (The Hook)
+### 1. The Set-up (The Hook)
 1. [PROTAGONIST] owes [DEBT] to [CRIME-LORD]
 2. [PROTAGONIST] steals [MACGUFFIN] from [HIGHBORN]
 3. [FACTION] hires [PROTAGONIST] for [HEIST]
@@ -612,7 +612,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. [PROTAGONIST] is framed for [CRIME]
 6. [PROTAGONIST] seeks [CURE] for [CURSE]
 
-### 2: The Escalation (The Heat)
+### 2. The Escalation (The Heat)
 1. [FOE] ambushes [PROTAGONIST] at [LOCATION]
 2. [PROTAGONIST] bribes [OFFICIAL] for [INFORMATION]
 3. [TRUSTED-ALLY] demands [FAVOUR] from [PROTAGONIST]
@@ -620,7 +620,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. [BOUNTY-HUNTER] tracks [PROTAGONIST] to [HIDEOUT]
 6. [PROTAGONIST] extorts [BURGER] for [RESOURCES]
 
-### 3: The Complication (The Twist)
+### 3. The Complication (The Twist)
 1. [MACGUFFIN] is revealed as [TWIST]
 2. [PROTAGONIST] is double-crossed by [TRUSTED-ALLY]
 3. [FACTION] changes [GOAL] mid-operation
@@ -628,7 +628,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. [PROTAGONIST] loses [MACGUFFIN] to [FOE]
 6. [LOCATION] is compromised by [ENVIRONMENT-SHOCK]
 
-### 4: The Low Point (The Gutter)
+### 4. The Low Point (The Gutter)
 1. [PROTAGONIST] is imprisoned in [STRONGHOLD]
 2. [BOND] is killed by [FOE]
 3. [PROTAGONIST] is abandoned by [FACTION]
@@ -636,7 +636,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. [PROTAGONIST] loses all [WEALTH]
 6. [FOE] seizes control of [LOCATION]
 
-### 5: The Retribution (The Payback)
+### 5. The Retribution (The Payback)
 1. [PROTAGONIST] recruits [OUTCASTS] for [REVENGE]
 2. [PROTAGONIST] infiltrates [STRONGHOLD] using [TOOL]
 3. [PROTAGONIST] assassinates [FOE] during [EVENT]
@@ -644,7 +644,7 @@ The Grand Theft Auto video game franchise set in a cliched classic Fantasy setti
 5. [PROTAGONIST] recovers [MACGUFFIN] from [VAULT]
 6. [PROTAGONIST] duels [RIVAL] at [GALLOWS-HILL]
 
-### 6: The Resolution (The Aftermath)
+### 6. The Resolution (The Aftermath)
 1. [PROTAGONIST] achieves [STATUS] but loses [BOND]
 2. [PROTAGONIST] flees [CITY] with [WEALTH]
 3. [PROTAGONIST] clears [NAME] via [BLACKMAIL]

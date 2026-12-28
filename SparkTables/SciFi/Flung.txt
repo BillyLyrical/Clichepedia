@@ -119,7 +119,7 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 3. Hack the Godmind – Hijack the AI ruling civilization
 4. Unite the Factions – End a war; make them see reason
 5. Become Immortal – Through tech, genes, or dark bargains
-6. Own Your Debt – Buy out your indenture—or enslave your creditors
+6. Own Your Debt – Buy out your indenture, or enslave your creditors
 
 ### 3. Knowledge & Secrets
 1. Decode the Artifact – It whispers in dead languages
@@ -165,11 +165,11 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 
 ### 2. Tools & Tech
 1. Omni-Gel – Self-repairing nanotech paste – also edible in emergencies
-2. Ghost Key – Opens any lock—but leaves behind eerie data traces
+2. Ghost Key – Opens any lock, but leaves behind eerie data traces
 3. Memory Spike – Extracts and stores neural imprints – illegal in most sectors
 4. Gravity Boots – Walk on hulls, ceilings, or floating debris
 5. Pocket Reactor – Mini-fusion core – unstable, but powers a city block
-6. The Manual – A physical book titled How to Fix Anything—it’s never wrong
+6. The Manual – A physical book titled How to Fix Anything, it’s never wrong
 
 ### 3. Mysterious Objects
 1. The Black Egg – Warm to the touch, whispers in radio static
@@ -357,7 +357,7 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 
 ### 1. Betrayal & Deception
 1. Trust the Machine: An AI or ship’s system secretly alters a critical mission parameter
-2. The Mole: A crewmate is leaking info to a rival faction—but who?
+2. The Mole: A crewmate is leaking info to a rival faction, but who?
 3. False Flag: An attack blamed on your crew was actually staged by your allies
 4. The Forgotten Deal: A character’s past agreement resurfaces, forcing them to betray someone
 5. Doppelgänger: A duplicate (clone, hologram, shapeshifter) replaces a key NPC
@@ -367,16 +367,16 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 1. Critical Overload: The ship’s core/reactor/FTL drive fails catastrophically mid-jump
 2. Hacked Reality: A simulation glitch makes the crew question what’s real
 3. Nanite Plague: Self-replicating machines corrupt tech (or people) aboard
-4. Gravity Flux: Artificial gravity fails—or reverses unpredictably
+4. Gravity Flux: Artificial gravity fails, or reverses unpredictably
 5. The Forgotten Protocol: An old system activates, enforcing lethal corporate/imperial law
 6. Data Ghost: A dead crewmate’s neural backup hijacks comms
 
 ### 3. Cosmic Weirdness
-1. The Silence: All FTL comms go dead—something is blocking signals galaxy-wide
+1. The Silence: All FTL comms go dead, something is blocking signals galaxy-wide
 2. Time Skip: The crew blacks out, waking up days/years later with no memory
 3. Gravity’s Memory: A planet remembers events that haven’t happened yet
 4. The Echo: Every action the crew takes has already been done by them
-5. Quantum Fugue: Two versions of the same person exist—and both are real
+5. Quantum Fugue: Two versions of the same person exist, and both are real
 6. The Dyson Whisper: A megastructure broadcasts an untranslatable song
 
 ### 4. Social & Political Chaos
@@ -391,17 +391,17 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 1. The Face in the Glass: A character sees their own corpse floating in space
 2. The Hunger: A crewmate develops an addiction to an alien substance
 3. The Loop: One character relives the same 10 minutes repeatedly
-4. The Other Me: A character meets a parallel-universe version of themselves—who’s happier
+4. The Other Me: A character meets a parallel-universe version of themselves, who’s happier
 5. The Price of Power: Using a tech/psionic ability erases a memory each time
 6. The Unheard Plea: Only one crewmember can hear a distant, desperate transmission
 
 ### 6. High-Stakes Emergencies
 1. The Collision Course: An unstoppable object (ship/asteroid/entity) is hours from impact
-2. The Cure: The crew carries the only vaccine—and everyone wants it
-3. The Fuse: A bomb/self-destruct sequence is triggered—but where?
+2. The Cure: The crew carries the only vaccine, and everyone wants it
+3. The Fuse: A bomb/self-destruct sequence is triggered, but where?
 4. The Airlock: Someone is floating outside without a suit. Who saves them?
 5. The Last Light: The ship’s power is failing, and the backup is sabotaged
-6. The Hostage: A crewmate is taken—but the captor is more afraid than they are
+6. The Hostage: A crewmate is taken, but the captor is more afraid than they are
 
 ===== Ships =====
 
@@ -411,7 +411,7 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 3. Barge Rat: A modular cargo hauler with detachable pods – some might be inhabited
 4. The Postal Runner: A tiny, armored courier ship with a legal right to bypass blockades
 5. Gutbucket: A salvage tug with magnetic grapplers and a crew of cynical robots
-6. The Drip Pan: A leaky fuel tanker—cheap to rent, but one spark from disaster
+6. The Drip Pan: A leaky fuel tanker, cheap to rent, but one spark from disaster
 
 ### 2. Military Surplus
 1. Widowmaker: A decommissioned bomber with its payload bay welded shut – or is it?
@@ -424,23 +424,23 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 ### 3. Luxury & Excess
 1. The Gilded Coffin: A sleek yacht with life-support systems that fail if aesthetics are compromised
 2. Party Barge: A mobile nightclub with zero-g dance spheres and a drug synthesizer
-3. The CEO’s Folly: A gold-plated shuttle with no survival gear—because death is bad for branding
+3. The CEO’s Folly: A gold-plated shuttle with no survival gear, because death is bad for branding
 4. Neon Ghost: A celebrity’s abandoned racing pinnace, still broadcasting their final message
 5. The Diplomat’s Shield: An embassy ship with perfect manners… and perfect blackmail files
-6. The Artisan’s Dirge: A ship where every component is handcrafted—including the faulty warp core
+6. The Artisan’s Dirge: A ship where every component is handcrafted, including the faulty warp core
 
 ### 4. Experimental & Unstable
 1. The Skin Ship: A biomechanical vessel that requires periodic feeding
-2. Quantum Loiterer: Appears in two places at once—but which one is real?
+2. Quantum Loiterer: Appears in two places at once, but which one is real?
 3. The Knife Fold: A ship that travels by slicing holes in spacetime – and leaves scars
 4. The Dream Engine: Only functions if a crewmember is asleep and dreaming
 5. The Godseed: A derelict believed to contain a nascent deity in its reactor
-6. The Reverse Clock: Arrives before it departs—repairs are impossible
+6. The Reverse Clock: Arrives before it departs, repairs are impossible
 
 ### 5. Living & Organic
 1. The Coral Rider: A sentient, photosynthetic skiff that grows over time
 2. Hollow Leviathan: A dead spaceborne creature hollowed out as a transport
-3. Nerve Stallion: A biomechanical mount that bonds psychically—and hurts to disobey
+3. Nerve Stallion: A biomechanical mount that bonds psychically, and hurts to disobey
 4. The Symbiote: A ship that grafts onto its pilot, replacing their limbs with controls
 5. Hive Skiff: A chitinous craft that spawns repair drones – and sometimes new pilots
 6. The Eclipse Manta: A living stealth ship that drinks electromagnetic waves
@@ -451,7 +451,7 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 3. The Million-Year Bolt: A pre-FTL colony ship still crawling toward its dead star
 4. The Debtor’s Pyre: A bank-owned ship that self-destructs if payments lapse
 5. The Mirror Barge: Every reflective surface shows a different timeline
-6. The Captain’s Shadow: A ship that mimics its last owner’s personality—badly
+6. The Captain’s Shadow: A ship that mimics its last owner’s personality, badly
 
 ===== Folk =====
 
@@ -460,21 +460,21 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 2. The Iron Pact: A clan-based society where every adult must forge their own starship
 3. The Thriftmongers: A race that considers not wasting resources a sacred duty
 4. The Debt-Born: Individuals are decanted already owing years of labor to their lineage
-5. The Patchwork: A people who integrate cybernetics as rites of passage—even if they don’t need them
+5. The Patchwork: A people who integrate cybernetics as rites of passage, even if they don’t need them
 6. The Silent Cartel: A species that communicates solely through contracts and fine print
 
 ### 2. The Mystics
 1. The Glass Dancers: Beings of crystalline flesh who read fate in refractive patterns
 2. The Hollow Choir: A hive-mind that sings its dead into the fabric of spacetime
 3. The Weightless Ones: A culture that considers physical bodies temporary anchors
-4. The Lantern Bearers: Their bioluminescent markings change with emotional states—and prophecies
+4. The Lantern Bearers: Their bioluminescent markings change with emotional states, and prophecies
 5. The Stillness: A species that moves only once per local year, but with perfect precision
 6. The Forgotten Name: A people who erase their identities to commune with cosmic voids
 
 ### 3. The Warriors
 1. The Shattered Clans: Exiled warriors who duel to reclaim shards of their homeworld’s core
 2. The Bloodclock: A species that measures lifespan in battles fought, not years lived
-3. The Unyielding Clay: A bioengineered slave race that rebelled—and now chooses masters
+3. The Unyielding Clay: A bioengineered slave race that rebelled, and now chooses masters
 4. The Ghost Regiment: Soldiers who refuse to acknowledge their planet’s annihilation
 5. The Iron Pilgrims: Warlords who seek worthy foes to convert to their cause
 6. The Last Banner: A mercenary company that is also a hereditary species
@@ -482,17 +482,17 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 ### 4. The Weird
 1. The Reverse Colony: A hive-mind that implants itself into other species’ societies
 2. The Quantum Drifters: Beings who exist in multiple timelines but share one memory pool
-3. The Dust Scholars: A race that stores knowledge in nanite storms—breathing is learning
+3. The Dust Scholars: A race that stores knowledge in nanite storms, breathing is learning
 4. The Event Horizon Cult: A species that lives on the edge of black holes… metaphorically and literally
 5. The Fugue Folk: Their consciousness flickers between dimensions at random
 6. The Architects of Silence: They build megastructures to honor a god that forbids speech
 
 ### 5. The Outcasts
-1. The Plague-Blessed: Immune to all disease—but carriers of a thousand dormant pathogens
+1. The Plague-Blessed: Immune to all disease, but carriers of a thousand dormant pathogens
 2. The Exile Stars: A people whose home system was erased from all charts
 3. The Debtors: A species genetically bound to repay an ancient, unpayable loan
 4. The Skin Thieves: A dying race that grafts other species’ flesh to prolong their lives
-5. The Ghost Fuel: Beings harvested as starship fuel—some still whisper in the engines
+5. The Ghost Fuel: Beings harvested as starship fuel, some still whisper in the engines
 6. The Unwritten: A people systematically deleted from historical records
 
 ### 6. The Aristocrats
@@ -511,11 +511,11 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 3. The Debtor’s Sphere: A hollow planet where inhabitants work to pay off ancestral loans
 4. The Glass Wastes: A battlefield vitrified by ancient orbital lasers, still hot to the touch
 5. The Last Broadcast: A world where every structure is a transmitter repeating final messages
-6. The Cannibal Planet: A colony that ate itself—now repopulated by descendants who don’t know why they crave its soil
+6. The Cannibal Planet: A colony that ate itself, now repopulated by descendants who don’t know why they crave its soil
 
 ### 2. Living Worlds
 1. The Flesh Steppe: A planet-sized organism that grows structures in response to thoughts
-2. The Symbiote Reef: A gas giant’s floating ecosystem that bonds with visitors—permanently
+2. The Symbiote Reef: A gas giant’s floating ecosystem that bonds with visitors, permanently
 3. The Memory Ocean: A liquid that stores the experiences of those who touch it… and sometimes plays them back
 4. The Bone Orchard: A forest of calcified trees that grow from buried skeletons
 5. The Godseed: A planet cracked open to reveal a throbbing, embryonic mega-structure inside
@@ -524,23 +524,23 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 ### 3. Stations & Megastructures
 1. The Iron Bazaar: A stolen orbital ring now home to a thousand black markets
 2. The Funeral Dock: A shipyard that only builds vessels for the dead
-3. The Hourglass: A station where time moves faster on one side—used for prisons or luxury
+3. The Hourglass: A station where time moves faster on one side, used for prisons or luxury
 4. The Gilded Cage: A pleasure habitat where the rich live under constant surveillance
 5. The Last Will: A derelict station that executes the final requests of the deceased
-6. The Fractal Spire: A tower that loops inward infinitely—getting to the top is easy; leaving is not
+6. The Fractal Spire: A tower that loops inward infinitely, getting to the top is easy; leaving is not
 
 ### 4. Cosmic Phenomena
-1. The Silent Storm: A nebula that absorbs all sound—and sometimes voices from the past
+1. The Silent Storm: A nebula that absorbs all sound, and sometimes voices from the past
 2. The God’s Ribbon: A glowing plasma filament that sings in gravitational waves
 3. The Event Horizon Market: A trading post balanced on the edge of a black hole
-4. The Quantum Reef: A nebula where physics is optional—and ships exit changed
+4. The Quantum Reef: A nebula where physics is optional, and ships exit changed
 5. The Blood Halo: A red nebula that grows denser near violence
 6. The Mirror Veil: A dust cloud that shows reflections of ships that aren’t there
 
 ### 5. Frontier Outposts
 1. The Rust Circus: A mobile colony built inside a decaying orbital carnival
 2. The Last Chance: A fuel stop run by a AI that thinks it’s a 20th-century diner
-3. The Barter Pit: A crater city where money is forbidden—everything is trade or theft
+3. The Barter Pit: A crater city where money is forbidden, everything is trade or theft
 4. The Ghost Port: A station where half the residents are holograms… but which half?
 5. The Jury-Rig: A cobbled-together habitat held in place by prayers and thrusters
 6. The Skinner’s Orbit: A moon where the only law is you keep what you skin
@@ -549,7 +549,7 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 1. The Cathedral Comet: A frozen temple hurtling through space, its pews filled with skeletons in prayer
 2. The Drowning Star: A dying sun worshipped by a cult that believes it dreams reality
 3. The Prison of Saints: A planet where martyrs are buried alive to power a forcefield
-4. The Oracle’s Maw: A cave system that whispers truths—and eats those who lie inside it
+4. The Oracle’s Maw: A cave system that whispers truths, and eats those who lie inside it
 5. The Unfinished Heaven: A paradise world abandoned mid-construction by its godlike architects
 6. The Guilt Well: A space station where gravity increases with moral culpability
 
@@ -557,16 +557,16 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 
 ### 1. Materials & Scraps
 1. Reactor Glass: Blackened, pockmarked slag from old fusion cores, often used as makeshift armor or currency
-2. Void-Seal Tape: Cheap nanite-infused adhesive that self-mends under vacuum—until it doesn’t
+2. Void-Seal Tape: Cheap nanite-infused adhesive that self-mends under vacuum, until it doesn’t
 3. Hullbone: Lightweight alloy grown from genetically modified coral, still warm to the touch
-4. Static Silk: Fabric woven from moth larvae fed on electrical currents—shimmers faintly in the dark
+4. Static Silk: Fabric woven from moth larvae fed on electrical currents, shimmers faintly in the dark
 5. Screamer Metal: A living alloy that vibrates at ultrasonic frequencies when stressed
 6. Corpse Plastic: Recycled organic polymers, still faintly smelling of formaldehyde
 
 ### 2. Sounds & Smells
 1. The Clicking: Every ship over 50 years old develops a unique, unexplained rhythm in its pipes
 2. Stale War Air: The recycled stench of sweat, gun oil, and ozone that lingers in veteran mercenary bars
-3. The Hum: A subsonic drone from failing gravity plates—some crews find it soothing
+3. The Hum: A subsonic drone from failing gravity plates, some crews find it soothing
 4. Rust Rain: On stations with poor shielding, oxidized flakes drift like snow when ships dock
 5. Neon Rot: The tang of overcharged signifiers burning out in dive-bar districts
 6. The Greeting Scent: Custom pheromone mists sprayed in airlocks to put visitors at ease – or dominance
@@ -574,9 +574,9 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 ### 3. Little Telling Details
 1. The Handprint: A single blast door on the station is smeared with a permanent, glowing palm print
 2. Captain’s Stain: Every commander’s chair has a dark spot where generations of nervous hands gripped it
-3. The Last Meal: Abandoned settlements always have one table set with rotting food—a tradition or warning?
+3. The Last Meal: Abandoned settlements always have one table set with rotting food, a tradition or warning?
 4. Patchwork Honor: Veterans wear armor with mismatched plates, each from a different fallen comrade
-5. The Locked Drawer: Every ship has one—no one admits what’s inside, but everyone knows you don’t open it
+5. The Locked Drawer: Every ship has one, no one admits what’s inside, but everyone knows you don’t open it
 6. The False Window: A screen displaying a fake Earth sunset, cracked from where someone punched it
 
 ### 4. Aesthetic & Fashion
@@ -585,10 +585,10 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 3. Pardon Tags: Small metal beads braided into hair, each representing a crime forgiven – or committed
 4. Dust Veils: Respirator scarves worn planet-side, now a fashion statement even in clean air
 5. Thrift-Clock: A wrist display counting down to when your gear will statistically fail
-6. The Uniform Lie: People who fake corporate insignia to blend in—badly
+6. The Uniform Lie: People who fake corporate insignia to blend in, badly
 
 ### 5. Food & Vice
-1. Engineer’s Butter: A greasy, conductive paste used to fix wiring—also edible in a pinch
+1. Engineer’s Butter: A greasy, conductive paste used to fix wiring, also edible in a pinch
 2. The Last Bottle: A single vintage alcohol no one drinks because it’s for the end
 3. Vat-King Feast: A luxury dish grown from celebrity stem cells – the richer they were, the pricier the cut
 4. Static Spice: A mineral that crackles on the tongue, popular with cyborgs for the feedback
@@ -597,7 +597,7 @@ and the classic RPG Traveller, A mix of Mundane SF and high concept SciFi.
 
 ### 6. Cultural Tics
 1. The Naming Stain: Spilling your blood on a ship’s hull grants you partial ownership
-2. Silent Profit: Never say thank you for a deal—gratitude implies debt
+2. Silent Profit: Never say thank you for a deal, gratitude implies debt
 3. The Ghost Shift: Stations reserve one work shift for the dead, leaving tools out overnight
 4. Breathe First: Before negotiations, both parties must inhale the same air from a shared filter
 5. The Empty Seat: Every crew keeps one chair vacant for the universe’s choice

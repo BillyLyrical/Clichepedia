@@ -1,5 +1,9 @@
 ====== Urban Places ======
 
+City settings: streets, commerce, nightlife and decay.
+
+===== TABLE =====
+
 ### 1. Streets & Transit
 1. Neon-Soaked Alleyway
 2. Crowded Subway Platform

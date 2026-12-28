@@ -297,7 +297,7 @@ The Real 2010s, The Second decade of the 21st Century
 ### 6. Opportunists & Wild Cards
 1. Backstabbing informant (wired, but lying)
 2. Prison escapee (shank, adrenaline, no plan)
-3. Craigslist scammer (meets in person—ambush)
+3. Craigslist scammer (meets in person, ambush)
 4. Rogue Uber driver (car trunk, no witnesses)
 5. Psychotic ex (tracking app, kitchen knife)
 6. Jury-rigged trap setter (shotgun tripwires, bear traps)
@@ -306,11 +306,11 @@ The Real 2010s, The Second decade of the 21st Century
 
 ### 1. Street Gangs & Urban Factions
 1. Gentrification Resistance Crew (anti-landlord arson, graffiti tags)
-2. Rideshare Mafia (Uber/Lyft drivers running side hustles—theft, surveillance)
+2. Rideshare Mafia (Uber/Lyft drivers running side hustles, theft, surveillance)
 3. Bodega Cartel (black-market vapes, untaxed cigarettes, stolen goods)
 4. Homeless Coalition (organized squatters, tunnel networks)
 5. Bike Messenger Syndicate (drug drops, surveillance avoidance)
-6. Graffiti Task Force (city contractors paid to cover tags—some are moles)
+6. Graffiti Task Force (city contractors paid to cover tags, some are moles)
 
 ### 2. Organized Crime & Syndicates
 1. Crypto Launderers (Bitcoin mixers, fake mining ops)
@@ -374,7 +374,7 @@ The Real 2010s, The Second decade of the 21st Century
 1. The Cash Is Counterfeit – That briefcase full of hundreds? All fake
 2. The Bitcoin Wallet Is Empty – The private key leads to nothing
 3. The Company Was a Front – The startup was just laundering money
-4. The Inheritance Was a Debt – You didn’t get money—you inherited a blood oath
+4. The Inheritance Was a Debt – You didn’t get money, you inherited a blood oath
 5. The Deal Was a Setup – The handoff was never going to happen
 6. The Charity Was a Scam – Donations went straight to a warlord
 

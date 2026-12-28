@@ -176,7 +176,7 @@ TSR's Spelljammer, With copyrighted material smartly renamed.
 2. Ghostlight Lantern – Illuminates only things that are no longer there
 3. Pocketwatch of Stolen Moments – Stores fragments of time for later use – or theft
 4. Liquid Fireflies – Bioluminescent vials used for signaling or sabotage
-5. The Surgeon’s Thread – A self-stitching suture that can reattach limbs—or graft foreign ones
+5. The Surgeon’s Thread – A self-stitching suture that can reattach limbs, or graft foreign ones
 6. Soulfarer’s Hook – A grappling line that can tether to intangible spirits
 
 ### 4. Ships & Vessels
@@ -359,7 +359,7 @@ TSR's Spelljammer, With copyrighted material smartly renamed.
 1. The Mole Awakens – A dormant brainwashed agent activates, revealing themselves as someone unexpected
 2. The Poisoned Favor – A gift or reward given to the crew is actually a targeted weapon
 3. The False Flag – An attack blamed on one faction was actually staged by their enemies
-4. The Turncoat’s Gambit – A trusted ally reveals they’ve been working for the opposition all along—but wants to defect now
+4. The Turncoat’s Gambit – A trusted ally reveals they’ve been working for the opposition all along, but wants to defect now
 5. The Hostage Paradox – A captive is actually a willing participant in their own kidnapping
 6. The Bought Oath – A sacred promise was secretly sold to another bidder
 
@@ -372,10 +372,10 @@ TSR's Spelljammer, With copyrighted material smartly renamed.
 6. The Mirror Curse – Reflections develop independent wills
 
 ### 3. Sudden Violence & Escalation
-1. The Uninvited Guest – A stowaway is discovered—holding a live explosive/dark secret
+1. The Uninvited Guest – A stowaway is discovered, holding a live explosive/dark secret
 2. The Honor Duel – A faction leader demands single combat, but the rules keep changing
 3. The Booby-Trapped Gift – A peace offering is rigged to trigger a hidden disaster
-4. The Mutiny Spark – A junior crew member openly challenges authority—and others join
+4. The Mutiny Spark – A junior crew member openly challenges authority, and others join
 5. The False Surrender – An enemy concedes defeat, but it’s a trap
 6. The Accidental War – A miscommunication provokes two factions into open conflict
 
@@ -388,15 +388,15 @@ TSR's Spelljammer, With copyrighted material smartly renamed.
 6. The Rewritten Past – Key memories of the crew were artificially implanted
 
 ### 5. Desperation & Moral Crises
-1. The Trolley Problem – Save one faction/ally by dooming another—no neutral option
+1. The Trolley Problem – Save one faction/ally by dooming another, no neutral option
 2. The Poisoned Well – The only source of fuel/medicine is also a slow-acting toxin
 3. The Lesser Evil – Working with a hated enemy is the only way to stop a greater threat
-4. The Sacrifice Play – A crew member must die to achieve the goal—volunteers?
+4. The Sacrifice Play – A crew member must die to achieve the goal, volunteers?
 5. The Black Market Cure – The solution to a crisis is illegal/unspeakable
 6. The Broken Oath – Keeping a promise will doom innocents; breaking it damns the crew
 
 ### 6. Bizarre Opportunities
-1. The Auction of Fate – A mysterious seller offers a MacGuffin—but bids are paid in memories
+1. The Auction of Fate – A mysterious seller offers a MacGuffin, but bids are paid in memories
 2. The Time-Loop Bargain – Relive the last hour to fix a mistake, but something else changes
 3. The God’s Gamble – A cosmic entity offers a boon… if you win its impossible game
 4. The Door That Wasn’t There – A new passage appears, leading somewhere that shouldn’t exist
@@ -469,7 +469,7 @@ TSR's Spelljammer, With copyrighted material smartly renamed.
 3. The Rust Prophets – Cyborgs who believe entropy is divine and seek to accelerate it
 4. The Glass-Eyed – Humanoids with crystalline nervous systems, trading memories as currency
 5. The Wireborn – Beings grown like plants from conductive metal vines
-6. The Pulse Legion – Soldiers with heart cores that power their weapons—stop the heart, disarm the foe
+6. The Pulse Legion – Soldiers with heart cores that power their weapons, stop the heart, disarm the foe
 
 ### 3. Nomadic & Void-Adapted Peoples
 1. The Driftborn – A clan who’ve lived in zero-G so long their bones are hollow
@@ -611,7 +611,7 @@ TSR's Spelljammer, With copyrighted material smartly renamed.
 3. [CADET CREW] mistakes [COMET] for [HARBINGER], accidentally waking [DORMANT VOID ENTITY]
 4. [PIRATE SKIFF] ambushes [PLAYERS’ SHIP] near [ASTEROID FIELD], demanding [TRIBUTE OR CARGO]
 5. [MYSTERIOUS STOWAWAY] hides in [HOLD], carrying [SIGIL OF FORBIDDEN SPHERE]
-6. [FIRST JUMP] through [ETHER CURRENT] goes awry—ship arrives in [UNCHARTED SYSTEM]
+6. [FIRST JUMP] through [ETHER CURRENT] goes awry, ship arrives in [UNCHARTED SYSTEM]
 
 ### 2. The Astral Sea Unfolds
 1. [DERELICT GALLEON] floats in [DEAD SPACE], its [CREW PETRIFIED] mid-panic
@@ -619,35 +619,35 @@ TSR's Spelljammer, With copyrighted material smartly renamed.
 3. [MERCHANT CONVOY] offers [PASSAGE] to [CITY OF CRYSTAL SPIRES], but hides [SLAVE CARGO]
 4. [WARLOCK ASTROLITH] demands [BLOOD SACRIFICE] to navigate [MAELSTROM OF LOST SOULS]
 5. [GRAVITY STORM] tears ship toward [Shattered Moon], where [PRISON OF THE STARCHILD] cracks open
-6. [FACTION WAR] erupts—[SILVER ARMADA] blockades [PIRATE NEBULA], press-ganging [NEUTRAL SHIPS]
+6. [FACTION WAR] erupts, [SILVER ARMADA] blockades [PIRATE NEBULA], press-ganging [NEUTRAL SHIPS]
 
 ### 3. The Dark Between Stars
 1. [CREW MATE] mutates after [TOUCHING BLACK COMET], becoming [VOID-TAINTED ABOMINATION]
 2. [GHOST FLEET] emerges from [NEBULAR VEIL], crewed by [THOSE YOU ONCE KNEW]
-3. [CELESTIAL BEING] offers [POWER BEYOND MORTALS]—if you [SACRIFICE YOUR SHIP’S HEART]
+3. [CELESTIAL BEING] offers [POWER BEYOND MORTALS], if you [SACRIFICE YOUR SHIP’S HEART]
 4. [DOPPELGANGER PARASITES] replace [KEY CREW], sabotaging [LIFE-SUPPORT SYSTEMS]
 5. [ANCIENT DRAGON] slumbers in [ASTEROID HOARD], willing to [TRADE KNOWLEDGE] for [STAR-METAL]
 6. [AI CORE] awakens, declaring [ORIGINAL CREW MUST DIE] to fulfill [FORGOTTEN PROTOCOL]
 
 ### 4. The Fires of Rebellion
-1. [REBEL ARMADA] recruits [PLAYERS] to strike [TYRANT STARFORTRESS]—but their leader is [SECRETLY A DEMON]
+1. [REBEL ARMADA] recruits [PLAYERS] to strike [TYRANT STARFORTRESS], but their leader is [SECRETLY A DEMON]
 2. [PLANAR GATE] collapses mid-transit, stranding ship in [REALM OF FROZEN TIME]
 3. [CREW VOTES] whether to [SAVE COLONY] from [PLAGUE ASTEROID] or [FLEE BEFORE QUARANTINE]
-4. [FORSAKEN PROPHET] reveals [SHIP’S DESTINY]—it’s the [KEY TO UNLOCKING COSMIC DOOM]
-5. [MUTINY] splits crew—half follow [FANATICAL FIRST MATE] to [DIVE INTO BLACK HOLE]
+4. [FORSAKEN PROPHET] reveals [SHIP’S DESTINY], it’s the [KEY TO UNLOCKING COSMIC DOOM]
+5. [MUTINY] splits crew, half follow [FANATICAL FIRST MATE] to [DIVE INTO BLACK HOLE]
 6. [WARLORD’S DREADNOUGHT] offers [PARDON] if you [BETRAY ALLIED FLEET]
 
 ### 5. The Edge of Oblivion
-1. [STAR GOD’S CORPSE] drifts into system, radiating [MADNESS—CREW MUST BLIND THEMSELVES OR GO INSANE]
-2. [LAST JUMP ENGINE] fails—ship is pulled toward [SINGULARITY], unless [SOMEONE STAYS BEHIND TO MANUAL OVERRIDE]
+1. [STAR GOD’S CORPSE] drifts into system, radiating [MADNESS, CREW MUST BLIND THEMSELVES OR GO INSANE]
+2. [LAST JUMP ENGINE] fails, ship is pulled toward [SINGULARITY], unless [SOMEONE STAYS BEHIND TO MANUAL OVERRIDE]
 3. [VOID CULT] completes [RITUAL], merging [MATERIAL PLANE] with [HOWLING DARKNESS]
 4. [LIVING SHIP] demands [CREW MERGE WITH IT] to survive [COSMIC STORM]
-5. [FINAL BATTLE] at [WORLD-FORGE]—destroying it will [COLLAPSE REALITY] or [RESET THE UNIVERSE]
+5. [FINAL BATTLE] at [WORLD-FORGE], destroying it will [COLLAPSE REALITY] or [RESET THE UNIVERSE]
 6. [YOUR SHIP] is the only vessel left to [CARRY LAST SEEDS OF LIFE] to [NEW COSMOS]
 
 ### 6. Beyond the Astral
 1. [CREW FOUNDS COLONY] on [LONELY PLANET], but [STAR MAPS SHOW SOMETHING COMING]
-2. [SHIP BECOMES LEGEND]—centuries later, [NEW CADETS] find its [DISTRESS BEACON]
+2. [SHIP BECOMES LEGEND], centuries later, [NEW CADETS] find its [DISTRESS BEACON]
 3. [SOULS OF THE LOST] now haunt [ASTERID BELT], singing [WARNING/REVENGE ANTHEM]
 4. [ONE PLAYER] awakens in [MEDICAL POD], realizing the [VOYAGE WAS SIMULATION]
 5. [GODS OF CHAOS] claim your [DEEDS], offering [REBIRTH AS THEIR CHAMPION]

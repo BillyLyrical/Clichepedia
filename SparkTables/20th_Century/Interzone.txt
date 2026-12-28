@@ -356,51 +356,51 @@ William S Burroughs Junky & Interzone, Philip K Dick, Beatniks, Charles Bukowski
 
 ### 1. Downward Spiral
 1. A character trades their last shred of dignity for a fleeting high
-2. Someone wakes up in a gutter with no memory—and a bloody knife
+2. Someone wakes up in a gutter with no memory, and a bloody knife
 3. A desperate lie spirals into an inescapable web of chaos
-4. A character burns every bridge—then realizes they’re trapped
-5. A moment of clarity arrives—right as everything falls apart
-6. A character’s vice becomes their only solace—and their doom
+4. A character burns every bridge, then realizes they’re trapped
+5. A moment of clarity arrives, right as everything falls apart
+6. A character’s vice becomes their only solace, and their doom
 
 ### 2. Freakshow Carnage
-1. A sideshow act goes gruesomely wrong—on purpose
+1. A sideshow act goes gruesomely wrong, on purpose
 2. A character wakes up with a mysterious, grotesque new feature
-3. A riot breaks out—but nobody knows who started it
+3. A riot breaks out, but nobody knows who started it
 4. A seemingly harmless dare turns into a bloodbath
 5. A character discovers their body isn’t entirely theirs anymore
 6. A fight escalates into something absurdly, horrifically poetic
 
 ### 3. Bureaucratic Hell
 1. A character is trapped in a Kafkaesque loop of paperwork and madness
-2. An authority figure offers help—for an unspeakable price
+2. An authority figure offers help, for an unspeakable price
 3. A rebellion is co-opted and sold back as entertainment
 4. A character realizes they’ve been working for the enemy all along
 5. A rehabilitation program turns out to be something much worse
-6. The system rewards betrayal—but at what cost?
+6. The system rewards betrayal, but at what cost?
 
 ### 4. Hallucinatory Descent
 1. A character can’t tell if their visions are prophecy or psychosis
-2. Time starts skipping—but only for one person
+2. Time starts skipping, but only for one person
 3. A drug, a curse, or a revelation makes the world too clear
-4. A character meets their doppelgänger—and they’re not friendly
-5. The walls start whispering—and they’re right
+4. A character meets their doppelgänger, and they’re not friendly
+5. The walls start whispering, and they’re right
 6. A character realizes they might just be someone else’s dream
 
 ### 5. Last Gasp Redemption
-1. A character gets a shot at salvation—if they betray a friend
-2. Love is offered—but it’s toxic, desperate, and fleeting
+1. A character gets a shot at salvation, if they betray a friend
+2. Love is offered, but it’s toxic, desperate, and fleeting
 3. A moment of grace is ruined by a single, stupid mistake
-4. A character tries to do good—and makes everything worse
-5. Forgiveness is dangled like a carrot—then yanked away
-6. A character’s final act of defiance changes nothing—or does it?
+4. A character tries to do good, and makes everything worse
+5. Forgiveness is dangled like a carrot, then yanked away
+6. A character’s final act of defiance changes nothing, or does it?
 
 ### 6. Carnival of the Damned
 1. A party descends into a surreal, debauched nightmare
-2. A character is crowned king/queen of the freaks—against their will
+2. A character is crowned king/queen of the freaks, against their will
 3. A seemingly innocent game reveals dark secrets
-4. A traveling show promises miracles—but delivers curses
-5. A character is forced to perform—or else
-6. The audience becomes part of the show—permanently
+4. A traveling show promises miracles, but delivers curses
+5. A character is forced to perform, or else
+6. The audience becomes part of the show, permanently
 
 ===== Rides =====
 
@@ -574,7 +574,7 @@ William S Burroughs Junky & Interzone, Philip K Dick, Beatniks, Charles Bukowski
 1. The Carousel Crash – A traveling carnival’s ride collapses mid-spin; survivors insist it accelerated before failing
 2. The Electric Geek – A sideshow performer electrocutes himself on purpose… and keeps laughing
 3. The Missing Freak – A conjoined twin vanishes from a locked trailer; their sibling won’t stop screaming
-4. The Cursed Tent Revival – A preacher’s miracle show ends with the entire congregation speaking in tongues—permanently
+4. The Cursed Tent Revival – A preacher’s miracle show ends with the entire congregation speaking in tongues, permanently
 5. The Spider Lady Incident – A tattooed woman’s arachnid sleeve starts moving under her skin
 6. The Last Freakshow – A circus burns down, but no bodies match the number of performers listed
 
@@ -600,7 +600,7 @@ William S Burroughs Junky & Interzone, Philip K Dick, Beatniks, Charles Bukowski
 3. The Night of the Black Rain – A storm leaves streets slick with oily residue; pets go missing
 4. The Silent Comet – An asteroid passes Earth, and for 24 hours, no one dreams
 5. The Phone Booth Cult – Dozens of people queue at a single payphone, each whispering the same phrase before hanging up
-6. The Last Newspaper – A final edition prints nothing but obituaries—including the reader’s own
+6. The Last Newspaper – A final edition prints nothing but obituaries, including the reader’s own
 
 ===== Plot =====
 

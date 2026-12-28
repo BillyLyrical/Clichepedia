@@ -1,5 +1,9 @@
 ====== Missions ======
 
+Types of assignment a party can be sent on.
+
+===== TABLE =====
+
 ### 1. Rescue & Recovery
 1. Save the Captive – Free a prisoner from enemies
 2. Retrieve the Lost Relic – Find a stolen artifact

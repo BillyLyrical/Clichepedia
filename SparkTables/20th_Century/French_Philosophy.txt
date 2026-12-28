@@ -4,7 +4,7 @@
 
 === ROLES ===
 
-1. Philosophers  
+### 1. Philosophers
  1. Existentialist war veteran  
  2. Structuralist chess player  
  3. Postmodern prankster  
@@ -12,7 +12,7 @@
  5. Marxist dialectician  
  6. Deconstructionist chain-smoker  
 
-2. Academics & Critics  
+### 2. Academics & Critics
  1. Sorbonne lecturer  
  2. Journal editor cynic  
  3. Thesis supervisor tyrant  
@@ -20,7 +20,7 @@
  5. Student revolutionary  
  6. Exiled thinker  
 
-3. Artists & Writers  
+### 3. Artists & Writers
  1. Absurdist playwright  
  2. Surrealist poet  
  3. Nouveau roman novelist  
@@ -28,7 +28,7 @@
  5. Jazz-loving essayist  
  6. Painter of voids  
 
-4. Activists & Outsiders  
+### 4. Activists & Outsiders
  1. May ’68 organizer  
  2. Algerian War resistor  
  3. Feminist manifesto signer  
@@ -36,7 +36,7 @@
  5. Psychoanalytic dissident  
  6. Anarchist typesetter  
 
-5. Institutional Figures  
+### 5. Institutional Figures
  1. Ministry of Culture bureaucrat  
  2. Censor with red pen  
  3. University rector traditionalist  
@@ -44,7 +44,7 @@
  5. Radio France intellectual  
  6. Literary prize judge  
 
-6. Muses & Shadows  
+### 6. Muses & Shadows
  1. Lover-ghost in margins  
  2. Secretary with stolen notes  
  3. Barmaid who listens  
@@ -54,7 +54,7 @@
 
 === TIES ===
 
-1. Intellectual Debts  
+### 1. Intellectual Debts
  1. Stole idea from mentor  
  2. Owe preface to rival  
  3. Uncredited translator  
@@ -62,7 +62,7 @@
  5. Shared concept origin  
  6. Borrowed aphorism  
 
-2. Romantic Entanglements  
+### 2. Romantic Entanglements
  1. Open marriage chaos  
  2. Secret affair with student  
  3. Triangular correspondence  
@@ -70,7 +70,7 @@
  5. Jealous spouse editor  
  6. Ex-lover as critic  
 
-3. Political Alliances  
+### 3. Political Alliances
  1. Signed manifesto together  
  2. Co-founded journal  
  3. Shared prison cell  
@@ -78,7 +78,7 @@
  5. May ’68 barricade duo  
  6. Anti-Stalinist bloc  
 
-4. Academic Rivalries  
+### 4. Academic Rivalries
  1. Chair succession feud  
  2. Journal citation war  
  3. Conference sabotage  
@@ -86,7 +86,7 @@
  5. Plagiarism accusation  
  6. Lecture hall duel  
 
-5. Mentorship & Betrayal  
+### 5. Mentorship & Betrayal
  1. Protégé turned foe  
  2. Stole master’s manuscript  
  3. Disowned by teacher  
@@ -94,7 +94,7 @@
  5. Ghostwritten breakthrough  
  6. Intellectual inheritance denied  
 
-6. Legacy Bonds  
+### 6. Legacy Bonds
  1. Keeper of archive  
  2. Executor of will  
  3. Unauthorized biographer  
@@ -104,7 +104,7 @@
 
 === NEEDS ===
 
-1. Recognition  
+### 1. Recognition
  1. Major prize win  
  2. Translation into English  
  3. Lecture at Collège  
@@ -112,7 +112,7 @@
  5. Tenure at ENS  
  6. Name in history  
 
-2. Truth  
+### 2. Truth
  1. Recover lost manuscript  
  2. Expose intellectual theft  
  3. Prove theory correct  
@@ -120,7 +120,7 @@
  5. Clarify misunderstood concept  
  6. Find original text  
 
-3. Freedom  
+### 3. Freedom
  1. Escape academic prison  
  2. Flee political exile  
  3. Quit oppressive marriage  
@@ -128,7 +128,7 @@
  5. Leave Communist Party  
  6. Write without compromise  
 
-4. Redemption  
+### 4. Redemption
  1. Apologize for Vichy past  
  2. Reconcile with protégé  
  3. Withdraw harmful essay  
@@ -136,7 +136,7 @@
  5. Support marginalized voice  
  6. Restore stolen credit  
 
-5. Clarity  
+### 5. Clarity
  1. Define key term  
  2. Resolve paradox  
  3. Finish final book  
@@ -144,7 +144,7 @@
  5. Understand own despair  
  6. Locate missing footnote  
 
-6. Survival  
+### 6. Survival
  1. Publish or perish  
  2. Afford Paris rent  
  3. Beat depression  
@@ -154,7 +154,7 @@
 
 === THINGS ===
 
-1. Writings  
+### 1. Writings
  1. Unpublished deathbed manuscript  
  2. Marginalia-covered Hegel  
  3. Burned draft pages  
@@ -162,7 +162,7 @@
  5. Censored radio transcript  
  6. Love letters in code  
 
-2. Tools of Thought  
+### 2. Tools of Thought
  1. Fountain pen leak  
  2. Pipe with ash  
  3. Café napkin notes  
@@ -170,7 +170,7 @@
  5. Cigarette-stained index cards  
  6. Pocket notebook  
 
-3. Symbols of Power  
+### 3. Symbols of Power
  1. Collège de France key  
  2. Sorbonne lectern  
  3. Literary prize medal  
@@ -178,7 +178,7 @@
  5. University seal  
  6. Radio microphone  
 
-4. Evidence  
+### 4. Evidence
  1. Plagiarism comparison sheets  
  2. Secret police file  
  3. Anonymous hate mail  
@@ -186,7 +186,7 @@
  5. Photograph of affair  
  6. Banned book copy  
 
-5. Personal Relics  
+### 5. Personal Relics
  1. War medal hidden  
  2. Suicide note fragment  
  3. Lover’s hairpin  
@@ -194,7 +194,7 @@
  5. First edition gift  
  6. Café receipt stub  
 
-6. Conceptual Artifacts  
+### 6. Conceptual Artifacts
  1. Diagram of being  
  2. Map of signifiers  
  3. Schema of dialectic  
@@ -204,7 +204,7 @@
 
 === PLACES ===
 
-1. Intellectual Hubs  
+### 1. Intellectual Hubs
  1. Café de Flore  
  2. Les Deux Magots  
  3. Collège de France  
@@ -212,7 +212,7 @@
  5. Bibliothèque Nationale  
  6. Sorbonne lecture hall  
 
-2. Publishing & Media  
+### 2. Publishing & Media
  1. Gallimard offices  
  2. Le Monde desk  
  3. Radio France studio  
@@ -220,7 +220,7 @@
  5. Tel Quel editorial room  
  6. Underground press printshop  
 
-3. Private Sanctuaries  
+### 3. Private Sanctuaries
  1. Study with view  
  2. Attic writing garret  
  3. Country house exile  
@@ -228,7 +228,7 @@
  5. Shared apartment chaos  
  6. Hospital bedside  
 
-4. Sites of Conflict  
+### 4. Sites of Conflict
  1. May ’68 barricade  
  2. Algerian protest line  
  3. University occupation  
@@ -236,7 +236,7 @@
  5. Book burning rumor  
  6. Secret police raid  
 
-5. Margins & Exile  
+### 5. Margins & Exile
  1. Tunisian university post  
  2. Swiss sanatorium  
  3. Prison library  
@@ -244,7 +244,7 @@
  5. Foreign lecture tour  
  6. Emigré salon  
 
-6. Afterlife of Ideas  
+### 6. Afterlife of Ideas
  1. Archive reading room  
  2. Memorial plaque  
  3. Grave at Montparnasse  
@@ -254,7 +254,7 @@
 
 === FOES ===
 
-1. Institutional  
+### 1. Institutional
  1. Sorbonne traditionalist  
  2. Ministry censor  
  3. Publishing gatekeeper  
@@ -262,7 +262,7 @@
  5. Academic tenure board  
  6. Radio programming chief  
 
-2. Intellectual Rivals  
+### 2. Intellectual Rivals
  1. Structuralist dogmatist  
  2. Marxist purist  
  3. Catholic philosopher  
@@ -270,7 +270,7 @@
  5. Positivist scientist  
  6. Humanist moralist  
 
-3. Political Enemies  
+### 3. Political Enemies
  1. Vichy collaborator  
  2. OAS terrorist  
  3. Stalinist enforcer  
@@ -278,7 +278,7 @@
  5. Police prefect  
  6. Far-right agitator  
 
-4. Personal Demons  
+### 4. Personal Demons
  1. Self-doubt paralysis  
  2. Addiction to absinthe  
  3. Jealousy of protégé  
@@ -286,7 +286,7 @@
  5. Writer’s block despair  
  6. Legacy anxiety  
 
-5. Betraying Allies  
+### 5. Betraying Allies
  1. Former comrade turned informer  
  2. Lover who published secrets  
  3. Student who stole ideas  
@@ -294,7 +294,7 @@
  5. Collaborator who recanted  
  6. Spouse who burned drafts  
 
-6. Ideas Themselves  
+### 6. Ideas Themselves
  1. Language limits thought  
  2. History repeats irony  
  3. Power corrupts truth  
@@ -304,7 +304,7 @@
 
 === SIDES ===
 
-1. Existentialist Circle  
+### 1. Existentialist Circle
  1. Sartre-Beauvoir salon  
  2. Camus loyalists  
  3. Phenomenology adherents  
@@ -312,7 +312,7 @@
  5. Literary existentialists  
  6. Anti-essence rebels  
 
-2. Structuralist Bloc  
+### 2. Structuralist Bloc
  1. Lévi-Strauss disciples  
  2. Lacanians  
  3. Althusserians  
@@ -320,7 +320,7 @@
  5. Anti-humanist theorists  
  6. Scientific formalists  
 
-3. Post-Structural Vanguard  
+### 3. Post-Structural Vanguard
  1. Derrideans  
  2. Foucauldians  
  3. Deleuzians  
@@ -328,7 +328,7 @@
  5. Deconstruction crews  
  6. Power/knowledge critics  
 
-4. Political Engagements  
+### 4. Political Engagements
  1. Anti-colonial intellectuals  
  2. May ’68 theorists  
  3. Feminist materialists  
@@ -336,7 +336,7 @@
  5. Anarchist poets  
  6. Situationist remnants  
 
-5. Traditionalist Opposition  
+### 5. Traditionalist Opposition
  1. Catholic Thomists  
  2. Republican humanists  
  3. Scientific positivists  
@@ -344,7 +344,7 @@
  5. Moral rationalists  
  6. National conservatives  
 
-6. Transatlantic Currents  
+### 6. Transatlantic Currents
  1. American academic adopters  
  2. German critical theorists  
  3. Latin American readers  
@@ -354,7 +354,7 @@
 
 === TWISTS ===
 
-1. Authorial Secrets  
+### 1. Authorial Secrets
  1. Famous book ghostwritten  
  2. Key concept stolen  
  3. Suicide note was draft  
@@ -362,7 +362,7 @@
  5. War crimes covered up  
  6. Identity was alias  
 
-2. Intellectual Betrayals  
+### 2. Intellectual Betrayals
  1. Mentor was informant  
  2. Protégé sold archive  
  3. Collaborator flipped politics  
@@ -370,7 +370,7 @@
  5. Translator altered meaning  
  6. Editor suppressed chapters  
 
-3. Historical Ironies  
+### 3. Historical Ironies
  1. Anti-totalitarian funded by CIA  
  2. Marxist praised capitalism  
  3. Existentialist denied freedom  
@@ -378,7 +378,7 @@
  5. Feminist text misogynist  
  6. Anti-colonialist held empire shares  
 
-4. Conceptual Collapses  
+### 4. Conceptual Collapses
  1. Theory disproved by life  
  2. Dialectic led to despair  
  3. Language failed at end  
@@ -386,7 +386,7 @@
  5. Death mocked system  
  6. Love defied reason  
 
-5. Posthumous Reckonings  
+### 5. Posthumous Reckonings
  1. Archive reveals affair  
  2. Newly found suicide note  
  3. Plagiarism proven decades later  
@@ -394,7 +394,7 @@
  5. Vichy past exposed  
  6. Ghostwriter demands credit  
 
-6. Philosophical Paradoxes  
+### 6. Philosophical Paradoxes
  1. Freedom required submission  
  2. Truth was performance  
  3. Self was illusion  
@@ -404,7 +404,7 @@
 
 === RIDES ===
 
-1. Urban Transit  
+### 1. Urban Transit
  1. Métro to Sorbonne  
  2. Bicycle with satchel  
  3. Citroën with manuscripts  
@@ -412,7 +412,7 @@
  5. Bus to exile  
  6. Scooter through protests  
 
-2. Intellectual Pilgrimages  
+### 2. Intellectual Pilgrimages
  1. Train to Heidegger  
  2. Ferry to Algeria  
  3. Car to country house  
@@ -420,7 +420,7 @@
  5. Walk to prison  
  6. Hitchhike to conference  
 
-3. Symbolic Vehicles  
+### 3. Symbolic Vehicles
  1. Publishing house delivery van  
  2. Police van arrest  
  3. Ambulance to hospital  
@@ -428,7 +428,7 @@
  5. Student van occupation  
  6. Radio van broadcast  
 
-4. Escapes  
+### 4. Escapes
  1. Night train to Switzerland  
  2. Boat to Tunisia  
  3. Stolen bicycle  
@@ -436,7 +436,7 @@
  5. Walking border crossing  
  6. False passport journey  
 
-5. Afterlife Transport  
+### 5. Afterlife Transport
  1. Archive cart  
  2. Bookmobile of ideas  
  3. Memorial tour bus  
@@ -444,7 +444,7 @@
  5. Ghost in Métro  
  6. Concept in translation  
 
-6. Failed Departures  
+### 6. Failed Departures
  1. Ticket never used  
  2. Suitcase unpacked  
  3. Car broke down  
@@ -454,7 +454,7 @@
 
 === POLITICS ===
 
-1. Cold War Alignments  
+### 1. Cold War Alignments
  1. Pro-Soviet fellow travelers  
  2. Anti-Stalin Marxists  
  3. CIA-funded intellectuals  
@@ -462,7 +462,7 @@
  5. Maoist student factions  
  6. Existentialist non-alignment  
 
-2. Colonial Reckonings  
+### 2. Colonial Reckonings
  1. Algerian War protests  
  2. Anti-torture manifestos  
  3. Settler intellectual guilt  
@@ -470,7 +470,7 @@
  5. Négritude dialogues  
  6. Empire nostalgia critiques  
 
-3. May ’68 & After  
+### 3. May ’68 & After
  1. Student-worker alliance  
  2. University occupations  
  3. Spontaneity vs party  
@@ -478,7 +478,7 @@
  5. Failed revolution  
  6. Institutional co-optation  
 
-4. Academic Power  
+### 4. Academic Power
  1. Chair appointments  
  2. Journal gatekeeping  
  3. Prize politics  
@@ -486,7 +486,7 @@
  5. Publishing monopolies  
  6. Conference cliques  
 
-5. Ideological Purity Tests  
+### 5. Ideological Purity Tests
  1. Marxist orthodoxy trials  
  2. Existentialist authenticity  
  3. Structuralist rigidity  
@@ -494,7 +494,7 @@
  5. Feminist litmus tests  
  6. Anti-humanist purges  
 
-6. Cultural Policy  
+### 6. Cultural Policy
  1. Ministry of Culture  
  2. State publishing support  
  3. Radio intellectual slots  
@@ -504,7 +504,7 @@
 
 === VIBES ===
 
-1. Existential Anguish  
+### 1. Existential Anguish
  1. Cigarette ash despair  
  2. Café solitude  
  3. Blank page terror  
@@ -512,7 +512,7 @@
  5. Absurd laughter  
  6. Freedom’s burden  
 
-2. Intellectual Intensity  
+### 2. Intellectual Intensity
  1. Blackboard covered  
  2. Heated café debate  
  3. Marginalia warfare  
@@ -520,7 +520,7 @@
  5. Typewriter fury  
  6. Conceptual breakthrough  
 
-3. Tawdry Bohemia  
+### 3. Tawdry Bohemia
  1. Wine-stained manuscript  
  2. Overcoat always damp  
  3. Shared squalid apartment  
@@ -528,7 +528,7 @@
  5. Pawned watch  
  6. Unpaid bar tab  
 
-4. Cold Formalism  
+### 4. Cold Formalism
  1. Precise sentence structure  
  2. Impenetrable footnote  
  3. Diagram of power  
@@ -536,7 +536,7 @@
  5. Symmetrical argument  
  6. Clinical detachment  
 
-5. Revolutionary Fervor  
+### 5. Revolutionary Fervor
  1. Barricade pamphlet  
  2. Megaphone manifesto  
  3. Graffiti theory  
@@ -544,7 +544,7 @@
  5. Street as text  
  6. Desire in action  
 
-6. Melancholy Legacy  
+### 6. Melancholy Legacy
  1. Dusty archive box  
  2. Misquoted on tote  
  3. Forgotten footnote  
@@ -554,7 +554,7 @@
 
 === EVENTS ===
 
-1. Intellectual Duels  
+### 1. Intellectual Duels
  1. Public lecture rebuttal  
  2. Journal polemic exchange  
  3. Café shouting match  
@@ -562,7 +562,7 @@
  5. Book review assassination  
  6. Radio debate meltdown  
 
-2. Political Engagements  
+### 2. Political Engagements
  1. Signing of manifesto  
  2. Protest arrest  
  3. Underground pamphlet drop  
@@ -570,7 +570,7 @@
  5. Exile decree  
  6. Secret meeting  
 
-3. Creative Breakthroughs  
+### 3. Creative Breakthroughs
  1. All-night writing session  
  2. Concept epiphany  
  3. First sentence struck  
@@ -578,7 +578,7 @@
  5. Translator’s eureka  
  6. Student’s insight  
 
-4. Personal Crises  
+### 4. Personal Crises
  1. Lover’s suicide  
  2. Public humiliation  
  3. Plagiarism accusation  
@@ -586,7 +586,7 @@
  5. Financial ruin  
  6. Family estrangement  
 
-5. Institutional Battles  
+### 5. Institutional Battles
  1. Tenure denial  
  2. Book banning  
  3. Prize controversy  
@@ -594,7 +594,7 @@
  5. Publishing house rejection  
  6. Radio slot canceled  
 
-6. Historical Convergences  
+### 6. Historical Convergences
  1. Liberation of Paris  
  2. Algerian War outbreak  
  3. May ’68 uprising  
@@ -604,7 +604,7 @@
 
 === PLOT ===
 
-1. THE QUESTION IS POSED  
+### 1. THE QUESTION IS POSED
  1. [HERO] inherits [THING] from [FOE] at [PLACE]  
  2. [HERO] witnesses [EVENT] involving [FOE] at [PLACE]  
  3. [HERO] is challenged by [SIDE] to defend [THING] at [PLACE]  
@@ -612,7 +612,7 @@
  5. [HERO] seeks [NEED] from [ROLE] at [PLACE]  
  6. [HERO] discovers [THING] hidden in [PLACE]  
 
-2. THE CONCEPT TAKES FORM  
+### 2. THE CONCEPT TAKES FORM
  1. [HERO] steals [THING] from [FOE] at [PLACE]  
  2. [HERO] publishes breakthrough with [SIDE] at [PLACE]  
  3. [HERO] is accused by [FOE] during [EVENT] at [PLACE]  
@@ -620,7 +620,7 @@
  5. [HERO] betrays [TIE] to protect [NEED] at [PLACE]  
  6. [HERO] receives anonymous threat at [PLACE]  
 
-3. THE DIALECTIC INTENSIFIES  
+### 3. THE DIALECTIC INTENSIFIES
  1. [HERO] loses [THING] to [FOE] during [EVENT] at [PLACE]  
  2. [HERO]’s mentor is disgraced by [FOE] at [PLACE]  
  3. [HERO] uncovers [TWIST] about [SIDE] at [PLACE]  
@@ -628,7 +628,7 @@
  5. [HERO] allies with rival [SIDE] at [PLACE]  
  6. [HERO]’s past plagiarism surfaces at [PLACE]  
 
-4. THE SYSTEM REACTS  
+### 4. THE SYSTEM REACTS
  1. [HERO] is expelled by [INSTITUTION] at [PLACE]  
  2. [HERO] destroys [THING] to protect truth at [PLACE]  
  3. [HERO] publicly recants during [EVENT] at [PLACE]  
@@ -636,7 +636,7 @@
  5. [HERO]’s [NEED] becomes obsession at [PLACE]  
  6. [HERO] betrays [SIDE] for survival at [PLACE]  
 
-5. THE RECKONING  
+### 5. THE RECKONING
  1. [HERO] confronts [FOE] with truth at [PLACE]  
  2. [HERO] redeems self by publishing lost [THING] at [PLACE]  
  3. [HERO] is hunted by [SIDE] after [EVENT] at [PLACE]  
@@ -644,7 +644,7 @@
  5. [HERO] chooses integrity over [NEED] at [PLACE]  
  6. [HERO] triggers scandal to expose [FOE] at [PLACE]  
 
-6. THE LEGACY REMAINS  
+### 6. THE LEGACY REMAINS
  1. [HERO] vanishes into exile from [PLACE]  
  2. [HERO]’s [THING] is posthumously published at [PLACE]  
  3. [HERO] is rehabilitated by new [SIDE] at [PLACE]  

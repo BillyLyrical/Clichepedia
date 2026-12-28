@@ -115,7 +115,7 @@ Rustbelt USA, Motorcycle gangs, Meth, TV.. Breaking Bad, Sons of Anarchy, Americ
 ### 2. Power & Control
 1. Take Over the Trade – Become the new kingpin of the block
 2. Settle a Blood Feud – Revenge is the only justice left
-3. Own the Cops – Bribes, blackmail, or bullets—your choice
+3. Own the Cops – Bribes, blackmail, or bullets, your choice
 4. Claim Turf – This street, this corner, this town is yours
 5. Build a Loyal Crew – Ride-or-die soldiers who won’t flip
 6. Control the Supply – Whoever owns the drugs owns the future
@@ -123,7 +123,7 @@ Rustbelt USA, Motorcycle gangs, Meth, TV.. Breaking Bad, Sons of Anarchy, Americ
 ### 3. Escape & Freedom
 1. Get Out of Town – One bus ticket to anywhere but here
 2. Fake Your Death – Disappear before the past catches up
-3. Pay Off a Debt – Mob, cartel, or loan shark—freedom isn’t free
+3. Pay Off a Debt – Mob, cartel, or loan shark, freedom isn’t free
 4. Skip Parole – Cut the ankle monitor and run
 5. Cross State Lines – Where the warrants don’t follow
 6. Start Over Clean – New name, new life, if you can make it stick
@@ -133,14 +133,14 @@ Rustbelt USA, Motorcycle gangs, Meth, TV.. Breaking Bad, Sons of Anarchy, Americ
 2. Protect Someone Innocent – A kid, a sibling, someone not yet broken
 3. Make Amends – Even if it gets you killed
 4. Prove You’re Not a Monster – Too late for forgiveness, but not for defiance
-5. Leave a Mark – Graffiti, a song, a story—something to outlast you
+5. Leave a Mark – Graffiti, a song, a story, something to outlast you
 6. Die with a Little Honor – On your feet, not choking on your own vomit
 
 ### 5. Greed & Opportunity
 1. Hit the Big Score – Rob the dying factory’s last payroll
 2. Sell Out Your Crew – For the right price, loyalty is negotiable
 3. Turn Informant – The feds promise protection – they lie
-4. Exploit the Weak – Addicts, immigrants, the desperate—easy marks
+4. Exploit the Weak – Addicts, immigrants, the desperate, easy marks
 5. Launder Dirty Money – Car wash, strip club, or church donations
 6. Win the Underground Fight – Winner takes all, losers take an ambulance
 
@@ -358,22 +358,22 @@ Rustbelt USA, Motorcycle gangs, Meth, TV.. Breaking Bad, Sons of Anarchy, Americ
 1. He Was a Rat the Whole Time – The most loyal crew member was wearing a wire
 2. The Deal Was a Setup – The buyer was undercover, the money was marked
 3. She Took the Money and the Kid – Your ex left town with your cut and your child
-4. The Cop Was Dirty—Just Not for You – He was working for a rival gang
+4. The Cop Was Dirty, Just Not for You – He was working for a rival gang
 5. The Wrong Body in the Trunk – You dumped the wrong guy, and now his crew is coming
-6. The Last Shot Was for You – Your partner saved the final bullet for themselves—or you
+6. The Last Shot Was for You – Your partner saved the final bullet for themselves, or you
 
 ### 2. Power Shifts & Violent Turns
 1. The New Boss Is Worse – The kingpin you helped take over is even more ruthless
 2. The Cartel Moved In – Local gangs are now foot soldiers for a bigger empire
 3. The Witness Survived – That dead snitch is testifying tomorrow
-4. The Cops Burned It All Down – A raid torched your stash—and your exit plan
+4. The Cops Burned It All Down – A raid torched your stash, and your exit plan
 5. The Meth Lab Blew Early – The cook was sloppy, and now half the block is gone
 6. The Biker War Just Went National – A patch-over means bigger, deadlier enemies
 
 ### 3. Secrets & Explosive Revelations
 1. The Sheriff Is Your Father – The law hunting you shares your blood
 2. The Money Was Fake – That big score? Counterfeit. Now the real owners want it back
-3. The OD Was Murder – That junkie didn’t just overdose—they were silenced
+3. The OD Was Murder – That junkie didn’t just overdose, they were silenced
 4. The Church Is a Front – The preacher launders cash for the cartel
 5. The Kid Isn’t Yours – DNA test came back, and now nothing makes sense
 6. The War Hero Was Never in Combat – His PTSD stories? Stolen valor
@@ -388,7 +388,7 @@ Rustbelt USA, Motorcycle gangs, Meth, TV.. Breaking Bad, Sons of Anarchy, Americ
 
 ### 5. Moral Quagmires & No-Win Scenarios
 1. The Hostage Knows You – It’s your cousin’s kid you just grabbed
-2. The Payout Requires a Sacrifice – To get paid, someone has to die—your call
+2. The Payout Requires a Sacrifice – To get paid, someone has to die, your call
 3. The Cure Is the Poison – The only way to detox is with a deadly substitute
 4. The Informant Is a Child – The snitch is 12 years old. What now?
 5. The Victim Was Worse Than You – The man you killed? A pedophile. Does that change things?
@@ -490,8 +490,8 @@ Rustbelt USA, Motorcycle gangs, Meth, TV.. Breaking Bad, Sons of Anarchy, Americ
 1. The One Last Score – Robbing the factory’s final payroll delivery
 2. Snitch vs. Syndicate – Ratting out the gang means no witness protection
 3. Blackmailing the Pastor – His secrets are worse than yours
-4. The New Drug in Town – Fentanyl, bath salts, or worse—who controls it?
-5. Burning the Evidence – A body, a ledger, a meth lab—fire cleanses all
+4. The New Drug in Town – Fentanyl, bath salts, or worse, who controls it?
+5. Burning the Evidence – A body, a ledger, a meth lab, fire cleanses all
 6. Escape or Die Trying – Getting out means leaving everyone behind
 
 ### 6. Media & Cultural Narratives
@@ -539,7 +539,7 @@ Rustbelt USA, Motorcycle gangs, Meth, TV.. Breaking Bad, Sons of Anarchy, Americ
 ### 5. Cultural & Social Vibes
 1. Defeated Optimism – Things might get better – they won’t
 2. Nostalgia for the 70s/80s – Back when the factories still hummed
-3. Distrust of Outsiders – Cops, reporters, do-gooders—all suspect
+3. Distrust of Outsiders – Cops, reporters, do-gooders, all suspect
 4. Cynical Humor – Laughing because the alternative is screaming
 5. Fatalistic Religion – Either God abandoned us or This is His punishment
 6. Code of Silence – Nobody talks, even when they should

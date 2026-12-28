@@ -358,14 +358,14 @@ Barbarians of Lemuria RPG
 ### 1. Blood Betrayals
 1. The Lover’s Dagger – Your closest ally was hired to kill you
 2. Poisoned Victory – The treasure you won is cursed/blessed by a rival god
-3. The Wrong Corpse – You assassinated the wrong target—now the real enemy knows
+3. The Wrong Corpse – You assassinated the wrong target, now the real enemy knows
 4. Oathbreaker’s Shadow – A blood oath you forgot resurfaces with lethal consequences
 5. The Turncoat God – Your patron deity demands a sacrifice you can’t make
 6. The Usurper’s Smile – Your trusted lieutenant is plotting your downfall
 
 ### 2. Cosmic Cruelties
 1. The Stars Are Wrong – A forgotten god wakes, warping reality around you
-2. Doppelgänger Plague – Copies of your allies (or you) appear—some hostile
+2. Doppelgänger Plague – Copies of your allies (or you) appear, some hostile
 3. The Hungry Mirror – Reflections start acting on their own
 4. Time-Slip – You relive the same brutal hour until you change fate
 5. The Name Thief – Someone steals your true name to control you
@@ -376,14 +376,14 @@ Barbarians of Lemuria RPG
 2. Cannibal Feast – The food at the banquet is human flesh
 3. The Chieftain’s Secret – The tribal leader you serve is an impostor
 4. The Ancestor’s Shame – Your lineage ties you to a hated enemy
-5. The Forgotten Massacre – You did slaughter that village—but don’t remember
+5. The Forgotten Massacre – You did slaughter that village, but don’t remember
 6. The Blood Debt – A foe spares your life, demanding an unthinkable favor
 
 ### 4. Sorcerous Catastrophes
 1. The Backfiring Spell – Your magic works… but not how you intended
 2. The Living Curse – A hex gains sentience and stalks you
 3. The Demon’s Price – Your summoned entity demands immediate payment
-4. The Necromancer’s Gift – Dead allies rise—but not on your side
+4. The Necromancer’s Gift – Dead allies rise, but not on your side
 5. The Runaway Golem – Your creation goes rogue, interpreting orders literally
 6. The Vanishing Path – Every spell you cast erases a memory
 
@@ -392,7 +392,7 @@ Barbarians of Lemuria RPG
 2. The Last Coin – Spending your final gold piece triggers a curse
 3. The Slave’s Revenge – A bound captive turns the tables at the worst moment
 4. The Guild’s Cut – A thieves’ faction claims you owe them everything
-5. The Map’s Lie – The dungeon you sought never existed—but something worse does
+5. The Map’s Lie – The dungeon you sought never existed, but something worse does
 6. The Bargain’s Fine Print – Your devil’s deal had hidden clauses
 
 ### 6. War & Chaos
@@ -400,7 +400,7 @@ Barbarians of Lemuria RPG
 2. The Mercenary Code – Your hired blades switch sides mid-battle
 3. The Siege’s Secret – The fortress you’re attacking/defending is already doomed
 4. The War God’s Whim – Battlefield deaths resurrect as undead mid-fight
-5. The Child King – A ruler’s heir is a puppet—for something else
+5. The Child King – A ruler’s heir is a puppet, for something else
 6. The Duel’s Witness – Killing your foe damns you in the eyes of a hidden power
 
 ===== Ships =====
@@ -546,10 +546,10 @@ Barbarians of Lemuria RPG
 6. Black Banquet – Eat a ghost’s memories to learn its past
 
 ### 6. Cosmic & Forbidden
-1. The Howling Gate – Open a door to the void—something always enters
+1. The Howling Gate – Open a door to the void, something always enters
 2. Star-Eater’s Kiss – Your touch unravels flesh like comet trails
 3. Geas of the Old Ones – Speak an entity’s name, and it notices you
-4. Fracture Time – Relive the last six seconds—but so do your enemies
+4. Fracture Time – Relive the last six seconds, but so do your enemies
 5. Skin of the Void – Your body becomes a living portal to madness
 6. The Last Syllable – Utter a word that unmakes a single thing forever
 
@@ -568,7 +568,7 @@ Barbarians of Lemuria RPG
 2. Scarred flesh painted with ochre war-sigils
 3. Cloak of black feathers from a carrion bird god
 4. Bone jewelry carved from a rival’s skull
-5. Belt of embalmed fingers—trophies of vengeance
+5. Belt of embalmed fingers, trophies of vengeance
 6. Mask of lacquered bark, hiding a face melted by sorcery
 
 ### 3. Architecture & Ruins
@@ -630,7 +630,7 @@ Barbarians of Lemuria RPG
 6. [ANCIENT TOMB] collapses, trapping [BARBARIAN] with [GHOULS/SPIRITS]
 
 ### 4. The Shadow of the Old Ones
-1. [BARBARIAN] learns the [SORCERER] they seek is already dead—possessed by [ELDRITCH HORROR]
+1. [BARBARIAN] learns the [SORCERER] they seek is already dead, possessed by [ELDRITCH HORROR]
 2. [LOST CITY]’s streets shift, revealing it as a [LIVING MAZE] hungering for souls
 3. [ALLY] is mutated into [ABOMINATION] after touching [FORBIDDEN IDOL]
 4. [BARBARIAN] is tempted by [VOICE IN THE DARK] offering [POWER] in exchange for [SACRIFICE]
@@ -647,7 +647,7 @@ Barbarians of Lemuria RPG
 
 ### 6. A Throne of Skulls
 1. [BARBARIAN] slays [GREAT EVIL], but the [ARTIFACT/CITY] crumbles into the sea
-2. [VICTORY] is hollow—[LOVE INTEREST] dies whispering “[YOU WERE TOO LATE].”
+2. [VICTORY] is hollow, [LOVE INTEREST] dies whispering “[YOU WERE TOO LATE].”
 3. [BARBARIAN] refuses [THRONE], vanishing into the wilderness as [LEGEND/OMEN]
 4. [NEW KING] betrays [BARBARIAN], sending assassins to claim their head
 5. [BARBARIAN] sails into the unknown, chasing rumors of [EVEN GREATER DOOM]
@@ -658,7 +658,7 @@ Barbarians of Lemuria RPG
 ### 1. The Whisper of the Wild
 1. [LONE WOLF] pauses atop a [CRUMBLING WATCHTOWER], hearing a ghostly [SONG OF LOST KINDS]
 2. [ANCIENT TREE], half-dead, blooms with [GLOWING FLOWERS] for a single night
-3. [CHILD] picks up a [SWORD] too heavy for them—and for a breath, it feels weightless
+3. [CHILD] picks up a [SWORD] too heavy for them, and for a breath, it feels weightless
 4. [EXHAUSTED SCOUT] stumbles upon a [GLADE] where time stands still, and the air smells of [LONG-GONE SPRING]
 5. [STRAY DOG] with [OLD BATTLE SCARS] licks the blood from a dying warrior’s hand
 6. [FIRST SNOW] falls on [BLOODIED BATTLEFIELD], muffling the cries of the wounded
@@ -667,36 +667,36 @@ Barbarians of Lemuria RPG
 1. [DYING KNIGHT] sees not the [BATTLEFIELD], but the [FACE OF THEIR FIRST LOVE]
 2. [OLD SOLDIER] hums a [LULLABY FROM A DEAD KINGDOM] while sharpening their blade
 3. [RUINED FRESCO] in a [FORGOTTEN SHRINE] still glows faintly, depicting [LOST GODS SMILING]
-4. [SILENT LIBRARY]—ashes of burnt books swirl like snow, revealing one [UNTOUCHED PAGE]
+4. [SILENT LIBRARY], ashes of burnt books swirl like snow, revealing one [UNTOUCHED PAGE]
 5. [BLIND BEGGAR] recognizes [HERO] by their footsteps, whispering “[YOU WALK LIKE YOUR FATHER].”
 6. [BROKEN MIRROR] reflects not the viewer, but a [MOMENT OF THEIR CHILDHOOD]
 
 ### 3. The Breath of the Divine
 1. [SUNLIGHT] breaks through [ETERNAL STORM], illuminating a single [CRUCIFIX/IDOL]
 2. [HERETIC], moments from execution, is kissed on the brow by a [MYSTICAL BUTTERFLY]
-3. [LAST PRIEST] of a [DEAD GOD] whispers a prayer—and for a heartbeat, the temple [GLOWS GOLD]
+3. [LAST PRIEST] of a [DEAD GOD] whispers a prayer, and for a heartbeat, the temple [GLOWS GOLD]
 4. [WARRIOR] drops their weapon mid-battle, stunned by the [SIGHT OF A STARLIT HERD] of [MYTHICAL BEASTS]
-5. [SORCERER]’s dying spell doesn’t destroy—it grows a [GARDEN OF CRYSTAL ROSES]
+5. [SORCERER]’s dying spell doesn’t destroy, it grows a [GARDEN OF CRYSTAL ROSES]
 6. [FEASTING HALL] falls silent as a [BARD’S SONG] makes even the [HARDEST KILLER] weep
 
 ### 4. The Shadow of Wonder
 1. [GHOST SHIP] drifts into harbor, crewed by [PHANTOMS SINGING A SEA SHANTY]
 2. [GRAVEYARD]’s statues weep [SILVER TEARS] under a full moon
 3. [WOUNDED BEAST] drags itself to a [HERMIT’S DOOR], and the hermit tends to it, humming
-4. [CHARRED LETTER] in a [DESTROYED HOUSE] survives the flames—the ink reads “[I LOVED YOU].”
+4. [CHARRED LETTER] in a [DESTROYED HOUSE] survives the flames, the ink reads “[I LOVED YOU].”
 5. [BLOODSTAINED SWORD], plunged into the earth, sprouts [WHITE IVY] by dawn
 6. [ORPHAN] offers their only [CRUST OF BREAD] to a [STARVING SOLDIER]
 
 ### 5. The Edge of Eternity
 1. [DYING DRAGON] exhales not fire, but a [CLOUD OF LIVING SPARKS] that dance until dawn
 2. [CLOCKTOWER] strikes [THIRTEEN], and for a moment, the [CITY] looks as it did [100 YEARS AGO]
-3. [WANDERER] finds a [SPRING] where the water tastes like [HOMELAND’S WINE]—but they’ll never find it again
+3. [WANDERER] finds a [SPRING] where the water tastes like [HOMELAND’S WINE], but they’ll never find it again
 4. [EXECUTIONER] lowers their axe, struck by the [CONDEMNED’S SMILE]
 5. [CHILD] builds a [TOWER OF BONES AND STONES], and the wind howls through it like a [LOST LANGUAGE]
 6. [LAST PAGE] of a [BURNED BOOK] floats into the sky, becoming a [LIVING MEMORY]
 
 ### 6. The Fading Light
-1. [OLD HERO], now forgotten, dies alone—but a [STRANGER] kneels to close their eyes
+1. [OLD HERO], now forgotten, dies alone, but a [STRANGER] kneels to close their eyes
 2. [SOLDIER] removes their helmet to feel the [LAST SUNBEAM] before the eclipse
 3. [RUINED BRIDGE] collapses, but the [FLOWERS] growing on it bloom mid-fall
 4. [SILENT MONK] places a single [WHITE STONE] on a [MASS GRAVE], completing a pattern no one will see

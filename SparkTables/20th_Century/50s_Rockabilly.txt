@@ -68,7 +68,7 @@
 3. Unrequited Flame – One loves hard, the other doesn’t care
 4. Secret Affair – Sneaking around because someone would kill them if they knew
 5. Jilted Lover – Got left behind, now they’re bitter – or vengeful
-6. Toxic Passion – Love like a grease fire—hot, messy, and destructive
+6. Toxic Passion – Love like a grease fire, hot, messy, and destructive
 
 ### 3. Rivals & Enemies
 1. Drag Strip Nemesis – Always racing, never conceding
@@ -84,7 +84,7 @@
 3. Preacher & Sinner – Trying to save their soul – or exploit their guilt
 4. Mechanic & Apprentice – Passing down engine secrets – and life lessons
 5. Band Leader & Star Player – Made them great, now they might outshine them
-6. Jailhouse Mentor – Taught them how to survive inside—and out
+6. Jailhouse Mentor – Taught them how to survive inside, and out
 
 ### 5. Business & Crime
 1. Moonshine Partners – Bootleggers who trust each other – maybe
@@ -99,7 +99,7 @@
 2. The One Who Walked Away – Left the life behind, but the past won’t let go
 3. Childhood Promise – Swore to stick together, but life got in the way
 4. Blood Oath – Made a vow that can’t be broken
-5. War Crime Secret – Did something terrible overseas—someone knows
+5. War Crime Secret – Did something terrible overseas, someone knows
 6. Family Curse – Superstition says they’re doomed… and maybe they are
 
 ===== Needs =====
@@ -137,7 +137,7 @@
 6. Go Legit – Leave the life behind… if the life lets you
 
 ### 5. Freedom & Rebellion
-1. Stick It to the Man – The cops, the mayor, the rich folks—whoever’s on top
+1. Stick It to the Man – The cops, the mayor, the rich folks, whoever’s on top
 2. Break the Rules Just Because – Authority exists to be defied
 3. Live Without Regrets – No apologies, no looking back
 4. Protect Your Turf – This town belongs to the greasers
@@ -224,7 +224,7 @@
 1. The Ghost Road – Stretch of highway where a fatal crash haunts midnight drivers
 2. Preacher Roy’s Revival Tent – Sweaty, fire-and-brimstone sermons over hot rod engines
 3. The Suicide Curve – Deadly turn where too many have wiped out – on purpose or not
-4. The Hanging Tree – Old oak where outlaws were lynched—some say they still swing
+4. The Hanging Tree – Old oak where outlaws were lynched, some say they still swing
 5. The Devil’s Crossroads – Where deals are made at midnight, no take-backs
 6. The Bone Yard Chapel – Abandoned church turned into a gang shrine
 
@@ -368,7 +368,7 @@
 3. A Rival Gang Torches the Clubhouse – Flames rise, and with them, a war
 4. Someone Pulls a Gun at the Race – What was supposed to be settled with speed ends with bullets
 5. The Moonshine Explodes – The still blows, and now the whole woods are on fire
-6. The Highway Patrol Opens Fire – No warning shots—just lead and screeching tires
+6. The Highway Patrol Opens Fire – No warning shots, just lead and screeching tires
 
 ### 3. Supernatural & Uncanny Disruptions
 1. The Ghost Car Appears – A dead racer’s ride challenges you to one last race
@@ -510,11 +510,11 @@
 3. The Light – Flickering neon signs, oil-slick rainbows, and headlights cutting through dust
 4. The Touch – Sticky vinyl seats, cold chrome, rough denim, and the heat of a running engine
 5. The Taste – Greasy burgers, warm beer, menthol cigarettes, and blood from a split lip
-6. The Vibe – Restless, rebellious, romantic, and dangerous—like a lit match near a gas tank
+6. The Vibe – Restless, rebellious, romantic, and dangerous, like a lit match near a gas tank
 
 ### 2. Telling Little Details – The Devil’s in the Dirt
 1. A Zippo with initials scratched off – Stolen, traded, or taken from a dead man
-2. Lipstick on a Lucky Strike – Someone’s girl left her mark—or someone’s pretending
+2. Lipstick on a Lucky Strike – Someone’s girl left her mark, or someone’s pretending
 3. A switchblade with a chipped tip – Used too many times, never cleaned properly
 4. A faded tattoo of a car with no wheels – Got it in prison, regrets it every day
 5. A love note folded a hundred times – Carried in a wallet so long the ink’s bleeding
@@ -558,13 +558,13 @@
 1. The Highway 99 Massacre – A bloody ambush leaves a dozen greasers dead, sparking open war
 2. The Great Drag Strip Riot – A fixed race erupts into a full-scale brawl, burning down the track
 3. The Gas Station Showdown – Two gangs fight over fuel rights, turning a pump into a fireball
-4. The Chop Shop Siege – A stolen car ring gets raided—by both cops and rivals
+4. The Chop Shop Siege – A stolen car ring gets raided, by both cops and rivals
 5. The Neon Jukebox War – Bars and diners attacked over control of music venues
 6. The Blacktop Brotherhood Split – A greaser federation fractures into warring factions
 
 ### 2. Law & Order Crackdowns
 1. The Iron Badge Purge – A new sheriff declares war on greasers, rounding them up in mass arrests
-2. The Midnight Curfew – Martial law imposed after a cop’s death—no cars after dark
+2. The Midnight Curfew – Martial law imposed after a cop’s death, no cars after dark
 3. The Speed Trap Massacre – Cops gun down a fleeing hot rodder, igniting riots
 4. The Church-Led Morality Raids – Preachers and cops smash jukeboxes and burn indecent records
 5. The State Pen Breakout – A notorious gang leader escapes, and the manhunt shuts down highways
@@ -572,11 +572,11 @@
 
 ### 3. Disasters & Catastrophes
 1. The Great Gas Shortage – Fuel prices skyrocket, turning stations into battlegrounds
-2. The Blacktop Plague – A mysterious illness spreads among greasers—or is it poison?
+2. The Blacktop Plague – A mysterious illness spreads among greasers, or is it poison?
 3. The Dust Bowl Revival – A biblical-level drought turns roads to cracked wastelands
 4. The Radioactive Highway Incident – A crashed truck leaks toxic waste, mutating the land
 5. The Bridge Collapse – A vital overpass fails during a race, killing legends
-6. The Motel Inferno – A fire traps dozens inside—was it arson or bad wiring?
+6. The Motel Inferno – A fire traps dozens inside, was it arson or bad wiring?
 
 ### 4. Cultural Upheavals
 1. The Death of Rockabilly – Corporate radio bans devil music, forcing rebels underground
@@ -587,11 +587,11 @@
 6. The Elvis Betrayal – The King joins the army, leaving greasers feeling abandoned
 
 ### 5. Supernatural & Folk Panics
-1. The Phantom Dragster – A ghost car starts challenging racers—and killing the losers
+1. The Phantom Dragster – A ghost car starts challenging racers, and killing the losers
 2. The Highway Revenant Murders – Drivers vanish along a cursed stretch of road
 3. The Blacktop Witch Trials – Lynch mobs target outsiders after livestock die mysteriously
 4. The Neon Mirage Phenomenon – A desert town appears at night, luring travelers to doom
-5. The Demon Engine Cult – A gang claims their leader’s car is possessed—and it talks
+5. The Demon Engine Cult – A gang claims their leader’s car is possessed, and it talks
 6. The Revival Tent Mass Hysteria – A preacher’s sermon causes hundreds to convulse
 
 ### 6. Economic & Political Shifts

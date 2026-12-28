@@ -334,7 +334,7 @@ TSR's Spelljammer, with all the copyrighted names filed off
 2. The Rust Hounds – Scavenger-soldiers who specialize in boarding and salvaging derelicts
 3. The Event Horizon – A black ops squad that disappears targets by ejecting them into singularities
 4. The Solar Scourge – Pyromaniac marauders who fight with plasma lances and incendiary bombs
-5. The Ghost Contract – A phantom crew that only appears in emergencies—for a steep price
+5. The Ghost Contract – A phantom crew that only appears in emergencies, for a steep price
 6. The Titan’s Toll – Mercenaries who pilot hollowed-out asteroid-fortresses as mobile bases
 
 ### 5. Rebel Alliances
@@ -550,7 +550,7 @@ TSR's Spelljammer, with all the copyrighted names filed off
 2. The Glass Storm – A region where space shatters like glass and reforms unpredictably
 3. The Gravity Maw – A zone where gravity shifts direction every few hours
 4. The Echo Wastes – A dead system where every sound repeats eternally
-5. The Folding Expanse – Space here crumples, allowing instant jumps—at a risk
+5. The Folding Expanse – Space here crumples, allowing instant jumps, at a risk
 6. The Paradox Well – A planet where cause and effect are reversed
 
 ===== Vibes =====

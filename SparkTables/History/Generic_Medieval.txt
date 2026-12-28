@@ -69,7 +69,7 @@ simple, archetypal, and rich with storytelling potential
 3. The Unrequited Poet – Sighs over a love who barely knows their name
 4. The Arranged Marriage – Duty binds them, but will affection follow?
 5. The Old Flame – A merchant returns to the village sweetheart he left behind
-6. The False Suitor – Woos for wealth, not love—but what if real feelings stir?
+6. The False Suitor – Woos for wealth, not love, but what if real feelings stir?
 
 ### 3. Bonds of Fealty and Service
 1. The Oathbound Knight – Sworn to a lord who does not deserve such loyalty
@@ -83,12 +83,12 @@ simple, archetypal, and rich with storytelling potential
 1. The Childhood Companions – Once inseparable, now divided by class or fate
 2. The Brothers-in-Arms – Fought side by side; one saved the other’s life
 3. The Rogue and the Priest – An unlikely friendship, full of mutual scolding
-4. The Mentor and Pupil – One teaches, one learns—but who truly guides whom?
+4. The Mentor and Pupil – One teaches, one learns, but who truly guides whom?
 5. The Rival Adventurers – Always competing, yet neither will admit respect
 6. The Jester’s Only Friend – The one person who doesn’t laugh at him
 
 ### 5. Bonds of Rivalry and Enmity
-1. The Jealous Rival – Covets what the other has—love, land, or glory
+1. The Jealous Rival – Covets what the other has, love, land, or glory
 2. The Betrayed Comrade – Once trusted, now a bitter foe
 3. The Feuding Neighbors – A petty quarrel over land, now generations deep
 4. The False Friend – Smiles to your face, sharpens a knife behind your back
@@ -115,7 +115,7 @@ simple, archetypal, and rich with storytelling potential
 
 ### 2. Holy and Unholy Callings
 1. To Find a Sacred Relic – A lost holy artifact could save (or doom) the land
-2. To Redeem a Sinner – A priest seeks to save a soul—even if they resist
+2. To Redeem a Sinner – A priest seeks to save a soul, even if they resist
 3. To Silence a Heretic – The Church demands it, but is their cause just?
 4. To Break a Curse – A witch’s hex must be undone before the next full moon
 5. To Spread the Faith – A missionary ventures into pagan lands
@@ -126,7 +126,7 @@ simple, archetypal, and rich with storytelling potential
 2. To Feed the Family – A poor harvest means desperate choices
 3. To Win the Harvest Fair – Pride (and a fat prize) drives fierce competition
 4. To Escape Serfdom – A peasant dreams of freedom beyond the fields
-5. To Marry for Love – A miller’s son loves a lord’s daughter—against all odds
+5. To Marry for Love – A miller’s son loves a lord’s daughter, against all odds
 6. To Prove a Rumor True – The village fool claims he saw a dragon
 
 ### 4. Rogues and Outcasts’ Schemes
@@ -141,7 +141,7 @@ simple, archetypal, and rich with storytelling potential
 1. To Become Master of the Guild – Politics, bribes, and sabotage await
 2. To Craft a Masterpiece – A blacksmith forges a sword fit for a king
 3. To Expand Trade Routes – A merchant braves bandits and storms for profit
-4. To Outwit a Competitor – A baker’s secret recipe is stolen—vengeance is kneaded
+4. To Outwit a Competitor – A baker’s secret recipe is stolen, vengeance is kneaded
 5. To Build a Great Monument – A mason’s legacy in stone
 6. To Escape Debt – Borrowed from the wrong people; now the collector comes
 
@@ -150,7 +150,7 @@ simple, archetypal, and rich with storytelling potential
 2. To Free a Trapped Spirit – A ghost begs for release from its torment
 3. To Find the Last Druid – The old ways are dying; one sage remains
 4. To Serve the Hidden Folk – The fey demand a mortal’s service
-5. To Learn Forbidden Magic – Knowledge has a price—and a curse
+5. To Learn Forbidden Magic – Knowledge has a price, and a curse
 6. To Walk the Path of the Dead – A journey to the underworld for a lost soul
 
 ===== Things =====
@@ -172,7 +172,7 @@ simple, archetypal, and rich with storytelling potential
 6. The Rusted Dagger of Regret – Wounds inflicted never heal fully
 
 ### 3. Treasures & Temptations
-1. The Crown of the Fallen King – Fits only one worthy—many have died trying
+1. The Crown of the Fallen King – Fits only one worthy, many have died trying
 2. The Silver Fox’s Coin – Always returns to its owner, no matter how spent
 3. The Brewer’s Golden Keg – Never empties, but drinkers forget the night
 4. The Lover’s Lockbox – Holds letters from a romance long dead
@@ -183,7 +183,7 @@ simple, archetypal, and rich with storytelling potential
 1. The Apothecary’s Last Vial – Cures any poison… but at a random cost
 2. The Gravedigger’s Spade – Digs through stone as easily as dirt
 3. The Cobbler’s Enchanted Last – Shoes made here never wear out
-4. The Bailiff’s Ledger – Names written inside must pay their debts—or else
+4. The Bailiff’s Ledger – Names written inside must pay their debts, or else
 5. The Miller’s Cursed Scales – Always tip in his favor
 6. The Shepherd’s Pipe – Calls lost sheep… and other, stranger things
 
@@ -283,7 +283,7 @@ simple, archetypal, and rich with storytelling potential
 1. The Cutthroat Highwayman – Leaves no witnesses
 2. The River Pirate – Preys on barges and fishing boats
 3. The Burglar’s Lookout – Whistles warnings, throws knives if pursued
-4. The Coin-Clipper – Shaves silver off coins—and throats if caught
+4. The Coin-Clipper – Shaves silver off coins, and throats if caught
 5. The False Beggar – A pickpocket in rags with a dagger up his sleeve
 6. The Kidnapper – Targets nobles’ children for ransom
 
@@ -326,7 +326,7 @@ simple, archetypal, and rich with storytelling potential
 2. The Order of the Candle – Priests who hunt witchcraft… and sometimes invent it
 3. The Hushed Choir – A secretive sect that records nobles’ confessions… for leverage
 4. The Cult of the Drowned God – Sailors who make offerings to the sea for safe passage
-5. The Penitent Chain – A fringe group that believes wealth is sin—redistributing it violently
+5. The Penitent Chain – A fringe group that believes wealth is sin, redistributing it violently
 6. The Silent Sisters – Nuns who take vows of silence… and murder
 
 ### 4. Mercenary Bands & Outlaw Armies
@@ -576,7 +576,7 @@ simple, archetypal, and rich with storytelling potential
 2. The Midnight Decree – A king outlaws all private weapons… except his guards’
 3. The Bailiff’s Betrayal – A trusted steward empties the lord’s coffers and flees
 4. The Silent Coup – Nobles replace the senile ruler with his puppet heir
-5. The Widow’s Vote – A countess inherits her husband’s seat—and his enemies
+5. The Widow’s Vote – A countess inherits her husband’s seat, and his enemies
 6. The Peasant Parliament – Serfs demand written rights; lords respond with steel
 
 ### 4. Religious Events

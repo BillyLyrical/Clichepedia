@@ -65,7 +65,7 @@
 ### 2. Crime & Loyalty
 1. Debt to the Mob – Pay up… or work it off. Permanently
 2. Partner in Crime – Your ride-or-die… but who’s betraying whom?
-3. Jailhouse Pact – Sworn loyalty to a fellow inmate—now they’re out
+3. Jailhouse Pact – Sworn loyalty to a fellow inmate, now they’re out
 4. Stolen Loot – You both want the same cursed artifact
 5. Informant – The cops (or worse) have leverage on you
 6. Failed Hit – You were supposed to kill them… but didn’t
@@ -75,7 +75,7 @@
 2. Ex Who Knows Too Much – They saw something they shouldn’t have
 3. Whispered Affair – A scandalous romance with a cultist
 4. Possessive Muse – An artist’s lover… or their inspiration?
-5. Gambler’s Heart – You bet your soul on them—and lost
+5. Gambler’s Heart – You bet your soul on them, and lost
 6. Ghost of a Lover – They died… but still visit your dreams
 
 ### 4. Knowledge & Madness
@@ -109,7 +109,7 @@
 2. Pay Off a Life Debt – Someone owns you, and you need out
 3. Take Over a Rival’s Territory – By any means necessary
 4. Find the Ultimate High – A drug, ritual, or artifact that unlocks forbidden euphoria
-5. Become Untouchable – So powerful that not even the law—or the Mythos—can reach you
+5. Become Untouchable – So powerful that not even the law, or the Mythos, can reach you
 6. Burn It All Down – Revenge against the system that ruined you
 
 ### 2. Love & Obsession
@@ -259,7 +259,7 @@
 2. Arsonist-for-Hire – Pyromaniac who leaves calling cards in burning bodies
 3. Razor Eddie – Dockyard killer who files teeth into points and collects tongues
 4. Corrupt Vice Cop – Takes bribes in cash, flesh, and blackmail. Carries a sawn-off in his trench coat
-5. The Debt Collector – Broken-nosed bruiser who doesn’t stop when you pay up—he enjoys it
+5. The Debt Collector – Broken-nosed bruiser who doesn’t stop when you pay up, he enjoys it
 6. Silk-Glove Torturer – Dapper interrogator who keeps his sleeves clean while working
 
 ### 2. Occult Hunters & Zealots
@@ -306,7 +306,7 @@
 
 ### 1. Crime Syndicates
 1. The Black Hand Brotherhood – Sicilian mobsters dabbling in blood rituals to secure their dominance
-2. The River Street Crew – Bootleggers who smuggle more than whiskey—their cargo whispers in the dark
+2. The River Street Crew – Bootleggers who smuggle more than whiskey, their cargo whispers in the dark
 3. The Gold Coin Society – A network of corrupt bankers and hitmen who balance the books with murder
 4. The Razor Kings – All-female gang specializing in silent kills and information brokering
 5. The Neon Heretics – Drug runners pushing a narcotic that grants visions of the void
@@ -325,7 +325,7 @@
 2. The Temperance Legion – Fanatical prohibition enforcers who drown sinners in holy water
 3. The Bureau of Unusual Affairs – A shadowy FBI division that covers up supernatural incidents
 4. The Chainbreaker Brotherhood – Ex-cons turned vigilantes, hunting crooked cops and mobsters alike
-5. The Gilded Badge – Police captains who sell protection—and souls—to the highest bidder
+5. The Gilded Badge – Police captains who sell protection, and souls, to the highest bidder
 6. The Silent Jury – Vigilante judges who deliver verdicts in abandoned courthouses
 
 ### 4. The Supernatural Underground
@@ -342,7 +342,7 @@
 3. The Nightglass Society – Anti-occult activists destroying relics, no matter the cost
 4. The Broken Keys – Jazz musicians using hypnotic rhythms to awaken sleeper agents
 5. The Red Veil – Sex workers and brothel madams trading secrets for protection
-6. The Hollow Ground Militia – War vets who hunt monsters—and the men who create them
+6. The Hollow Ground Militia – War vets who hunt monsters, and the men who create them
 
 ### 6. Cosmic Players
 1. The Starving Orchestra – A cult that plays music to keep an eldritch horror asleep
@@ -390,7 +390,7 @@
 1. The Judge is the Killer – The man sentencing criminals is the one who framed them
 2. The Evidence is Cursed – The murder weapon whispers to whoever holds it
 3. The Jailbreak Was Allowed – The warden wanted that monster loose in the city
-4. The Cop is the Next Victim – The detective on the case is already dead—they just don’t know it yet
+4. The Cop is the Next Victim – The detective on the case is already dead, they just don’t know it yet
 5. The Trial is a Ritual – The courtroom is a stage. The verdict will summon something
 6. The Hanged Man Walks – An executed convict returns, demanding his revenge… or his job back
 
@@ -407,7 +407,7 @@
 ### 1. Street Kings & Road Beasts
 1. The Devil’s Duesenberg – A black Model J with bulletproof glass… and something growling in the trunk
 2. Razorback Truck – Armored bootlegger rig with hidden compartments and a sawed-off turret
-3. Violet’s Vengeance – A purple Pierce-Arrow that always finds its target—alive or dead
+3. Violet’s Vengeance – A purple Pierce-Arrow that always finds its target, alive or dead
 4. The Hearse Runner – Stolen funeral coach modified for smuggling, still smells of embalming fluid
 5. The Iron Horse – A gang’s motorcycle pack, each bike welded from scrap and prison steel
 6. The Lucky 7 – A dice-decorated jalopy that never crashes… but passengers sometimes vanish
@@ -416,7 +416,7 @@
 1. The Coffin Roadster – A car built from gallows wood; the radio picks up dead men’s voices
 2. The Bleeding Packard – Its headlights flicker like a pulse, and the seats stain with old blood
 3. The Hound’s Chariot – A modified ambulance that howls when it nears a dying man
-4. The Sundown Special – A train car detached from reality—only appears at twilight
+4. The Sundown Special – A train car detached from reality, only appears at twilight
 5. The Mumbler’s Coupe – Its engine recites scripture… backward
 6. The Glass Hearse – Transparent vehicle showing the corpses inside aren’t always still
 
@@ -425,7 +425,7 @@
 2. The Gavel Wagon – A judge’s mobile courtroom, complete with a jury box and noose mount
 3. The Iron Badge – A police armored car with a mounted machine gun and a drunk captain at the wheel
 4. The Chain Gang Bus – Prison transport where the shackles are welded shut… for a reason
-5. The Revenant’s Patrol – A cop car recovered from a swamp—still drips, still runs, still hunts
+5. The Revenant’s Patrol – A cop car recovered from a swamp, still drips, still runs, still hunts
 6. The Bureau’s Phantom – An unmarked Ford that only appears at crime scenes… before the crime
 
 ### 4. High Society & Decadence
@@ -449,7 +449,7 @@
 2. The Dreamliner – A streetcar that only runs in sleep, taking riders to shared nightmares
 3. The Fractal Roadster – Its shape bends at the edges; passengers arrive before they leave
 4. The Eclipse Barge – A riverboat that sails on liquid shadow, crewed by eyeless men
-5. The Keyhole Coupe – Unlocks any door—garages, vaults, or the space between walls
+5. The Keyhole Coupe – Unlocks any door, garages, vaults, or the space between walls
 6. The God’s Chariot – A vehicle with no wheels, floating on whispered prayers
 
 ===== Politics =====
@@ -464,7 +464,7 @@
 
 ### 2. Dangerous Philosophies
 1. The Nihilism of the New – If God is dead, why not dance on the grave?
-2. Eldritch Libertarianism – True freedom means serving no laws—mortal or cosmic
+2. Eldritch Libertarianism – True freedom means serving no laws, mortal or cosmic
 3. The Blood Meritocracy – Power should belong to those willing to kill for it
 4. Post-Humanism – Humanity is obsolete; the future belongs to those who transcend
 5. The Gospel of the Gun – Violence is the purest form of truth
@@ -474,7 +474,7 @@
 1. Ashcan Aesthetics – Art movement painting with charcoal and blood on newspaper
 2. Funeral Jazz – Slow, dissonant blues played at vigils for the living
 3. The Velvet Dadaists – Avant-garde anarchists staging happenings that accidentally summon things
-4. Neon Noir – A film genre where the detective always loses—and the audience applauds
+4. Neon Noir – A film genre where the detective always loses, and the audience applauds
 5. The Black Flapper Rebellion – Women who wear onyx beads and carry razors in their garters
 6. Hollowpoint Harlem – A literary scene where poems are scrawled on bullet casings
 
@@ -558,17 +558,17 @@
 1. The Valentine’s Day Massacre – Seven mobsters gunned down… but eight bodies were found
 2. The Silk Stocking Strangler – High-society women turning up dead with their own hosiery knotted tight
 3. The Great Bank Heist – Robbers vanished without a trace… after leaving all the money behind
-4. The Phantom Arsonist – A theater burned to the ground mid-performance—no bodies recovered
+4. The Phantom Arsonist – A theater burned to the ground mid-performance, no bodies recovered
 5. The Black Dahlia Reborn – A starlet’s corpse arranged like a grotesque art piece
 6. The Missing Jury – Twelve citizens vanished after a trial… along with the defendant’s shadow
 
 ### 2. Political Upheavals
 1. The Mayor’s Confession – Livestreamed via radio, he admitted to everything… before the signal cut
-2. The Third Party Surge – A fringe candidate wins in a landslide—then declines the office
+2. The Third Party Surge – A fringe candidate wins in a landslide, then declines the office
 3. The Capitol Riot – Protesters stormed the building… but the footage shows them fleeing something
 4. The Poisoned Podium – A senator dropped dead mid-speech, foam dripping black
 5. The Missing Amendment – A clause vanished from the Constitution overnight. Who noticed?
-6. The Shadow Election – Ballots counted twice—different results each time
+6. The Shadow Election – Ballots counted twice, different results each time
 
 ### 3. Supernatural Disasters
 1. The Night the Stars Aligned – Thousands reported the same nightmare… and some never woke up
@@ -576,11 +576,11 @@
 3. The Silent Hour – Every clock stopped at 3:17 AM. Some say time itself froze
 4. The Laughing Plague – Victims giggle themselves to death, faces locked in rictus grins
 5. The Eclipse Cult – A solar event left hundreds blind… and seeing something else
-6. The Blood Moon Harvest – Crops failed nationwide—except for one field, which grew meat
+6. The Blood Moon Harvest – Crops failed nationwide, except for one field, which grew meat
 
 ### 4. Gangland Cataclysms
 1. The Whiskey War – Bootleggers fought in the streets… then something joined the fray
-2. The Don’s Last Stand – A crime lord’s mansion burned—his body was found outside the flames
+2. The Don’s Last Stand – A crime lord’s mansion burned, his body was found outside the flames
 3. The Syndicate Split – Five families became six overnight. No one admits who’s new
 4. The Underground Massacre – A speakeasy shootout left no survivors… but the band kept playing
 5. The Cursed Shipment – A truckload of liquor turned to blood by dawn
@@ -588,15 +588,15 @@
 
 ### 5. Economic Collapses
 1. The Paper Crash – Stocks plummeted after brokers began trading blank certificates
-2. The Gold Exodus – Fort Knox emptied overnight—just melted bars left behind
+2. The Gold Exodus – Fort Knox emptied overnight, just melted bars left behind
 3. The Phantom Bank – A financial institution appeared, took deposits, then never existed
 4. The Diamond Dust Scandal – Jewels turned to powder in vaults worldwide
 5. The Breadline Curse – Charity kitchens served meals that left eaters hungrier
-6. The Silent Market – Wall Street went mute—no one could speak numbers aloud
+6. The Silent Market – Wall Street went mute, no one could speak numbers aloud
 
 ### 6. Wars & Conflicts
 1. The Veteran’s Uprising – War heroes took up arms… against something they brought home
-2. The Border Skirmishes – A nameless enemy crosses nightly—leaving only shadows of the dead
+2. The Border Skirmishes – A nameless enemy crosses nightly, leaving only shadows of the dead
 3. The Newspaper War – Rival publishers incite violence through coded headlines
 4. The Asylum Revolt – Patients overthrew the staff… or were they replaced?
 5. The Dockworker’s Strike – The ships haven’t moved in months. Something’s growing in the hulls
@@ -622,7 +622,7 @@
 
 ### 3. The Abyss Gazes Back
 1. [SPEAKEASY SINGER]’s voice opens a [GATEWAY] during performance, releasing [HOUNDS OF TINDALOS]
-2. [WAR VETERAN] confesses they fought more than Germans—their platoon awoke [BURIED ONE] in trenches
+2. [WAR VETERAN] confesses they fought more than Germans, their platoon awoke [BURIED ONE] in trenches
 3. [ANTIQUE DEALER] sells a [MIRROR] that shows viewers their [FUTURE AS A CULTIST]
 4. [RIVAL GANG] is found massacred, bodies twisted into [SIGIL OF YOG-SOTHOTH]
 5. [DISTILLER] admits the special ingredient in their hooch is [POWDERED SHOGGOTH FLESH]
@@ -641,12 +641,12 @@
 2. [MAYOR] is revealed as puppet for [NYARLATHOTEP], hosting a [BLOOD-SOAKED BALL]
 3. [MOONLIT CHASE] through [CEMETERY] as [BYAKHEE] hunt the party for stolen [SILVER KEY]
 4. [FINAL STAND] at [LIGHTHOUSE] as [DROWNED ONES] crawl ashore, guided by [FALSE-FLAME BEACON]
-5. [SACRIFICE] must be made—will [INNOCENT NPC] die to close the [GATEWAY]?
+5. [SACRIFICE] must be made, will [INNOCENT NPC] die to close the [GATEWAY]?
 6. [ANCIENT SPELL] requires destroying the [CURSED RECORD] playing [YOG-SOTHOTH’S FREQUENCY]
 
 ### 6. Aftermath & Damnation
 1. [SURVIVOR] is institutionalized, babbling of [R’LYEH RISING] while orderlies smirk knowingly
-2. [SPEAKEASY] reopens, new owner plays same [UNHOLY MELODY] on piano—cycle repeats
+2. [SPEAKEASY] reopens, new owner plays same [UNHOLY MELODY] on piano, cycle repeats
 3. [ONE ARMED DETECTIVE] drinks to forget, but [SHADOW OVER INNSMOUTH] haunts their dreams
 4. [JAZZ TRUMPET] found in gutter, still oozing [PULSING BLACK TAR] when played
 5. [NEWSPAPER HEADLINE] declares Mass Hysteria as [CULT] vanishes, leaving only [HOOVEPRINTS]

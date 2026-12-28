@@ -366,7 +366,7 @@ Ancient Mayan/Aztec Mythology and Folklore
 1. This Civilization is a Reboot – The current era is the fifth iteration of the world; the past four were destroyed
 2. The True Founder Was Erased – The kingdom’s revered founder was a usurper who rewrote history
 3. The Sacred Text is a Forgery – The holy codex is a fake; the real one prophesies doom
-4. The Underworld is a Prison – Mictlan isn’t the afterlife—it’s where the old gods locked their enemies
+4. The Underworld is a Prison – Mictlan isn’t the afterlife, it’s where the old gods locked their enemies
 5. The Stars are Liars – The constellations are an illusion hiding a darker sky
 6. The First King Was a Slave – The dynasty’s origin myth hides a bloody revolt
 
@@ -381,7 +381,7 @@ Ancient Mayan/Aztec Mythology and Folklore
 ### 4. Cosmic Truths
 1. The Calendar Ends Tomorrow – The end of the world is a portal, not an apocalypse
 2. The Moon is a Egg – It’s cracking, and something is inside
-3. Time is a Loop – The hero has lived this life before—and failed each time
+3. Time is a Loop – The hero has lived this life before, and failed each time
 4. The World is a Painting – A god’s mural is reality; damage it, and the world unravels
 5. The Sun is a Prison – Huitzilopochtli trapped his enemies inside it
 6. The Stars are Watching – Celestial beings observe silently, waiting to judge
@@ -399,7 +399,7 @@ Ancient Mayan/Aztec Mythology and Folklore
 2. The Gods are Parasites – They feed on worship, not to sustain the world, but themselves
 3. Humans are the Invaders – The original inhabitants were wiped out or enslaved
 4. The Jungle is Alive – The flora and fauna are one conscious entity
-5. The Pyramids are Machines – They’re not tombs—they’re reactors for divine energy
+5. The Pyramids are Machines – They’re not tombs, they’re reactors for divine energy
 6. The Hero is the Villain – Your actions are causing the apocalypse, not preventing it
 
 ===== Ships =====
@@ -609,14 +609,14 @@ Ancient Mayan/Aztec Mythology and Folklore
 2. [OLD BLOOD MOON] whispers to [MIDWIFE] that [CHILD] will [DESTROY/SAVE] the kingdom
 3. [GODS OF RAIN & WAR] quarrel over who will [RULE THIS AGE], demanding [HUMAN SACRIFICE]
 4. [JAGUAR PRIEST] carves a [CELESTIAL DATE] into stone, marking [HERO’S FATED TRIAL]
-5. [FARMER] unearths a [CRYING OBSIDIAN MASK]—touching it invokes [ANCESTOR’S CURSE]
+5. [FARMER] unearths a [CRYING OBSIDIAN MASK], touching it invokes [ANCESTOR’S CURSE]
 6. [FALLING STAR] lands in [CENOTE], revealing a [DOOR TO XIBALBA (Underworld)]
 
 ### 2. The Call to the Underworld
 1. [USURPER KING] steals [HERO’S FAMILY RELIC (drum/jade necklace)], sparking [QUEST]
 2. [POCHTECA (merchant)] brings news of [DROUGHT/INVASION], needing [HERO’S SKILLS]
 3. [VENOMOUS SNAKE (Quetzalcoatl’s shadow)] offers [POWER] if [HERO] swallows its [SECRET NAME]
-4. [BALLGAME CHALLENGE]—loser’s skull becomes [TZOMPANTLI (skull rack) offering]
+4. [BALLGAME CHALLENGE], loser’s skull becomes [TZOMPANTLI (skull rack) offering]
 5. [SHAMAN] sends [HERO] to steal [FIRE/SACRED MAIZE] from [TZITZIMIME (star demons)]
 6. [LOVER’S SOUL] is trapped in [MIKTLAN (Land of the Dead)] after [FORBIDDEN RITUAL]
 

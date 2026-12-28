@@ -73,7 +73,7 @@ Arab myth and folklore 1001 nights sheherazade, Aladdin, Sinbad, GURPS Arabian N
 ### 3. Debt & Obligation
 1. Life Debt to a Thief – They saved you; now they call in the favor
 2. A Wish Unfulfilled – The jinni demands payment your way
-3. The Merchant’s Mark – You owe more than gold—your name is collateral
+3. The Merchant’s Mark – You owe more than gold, your name is collateral
 4. The Scholar You Swore to Protect – Their knowledge could burn the world
 5. Oath to a Dead Parent – Vengeance? A buried treasure? A silenced song?
 6. The Camel You Ate in Starvation – Its owner will collect
@@ -175,7 +175,7 @@ Arab myth and folklore 1001 nights sheherazade, Aladdin, Sinbad, GURPS Arabian N
 2. The Copper Key to Nowhere – Fits no lock, yet opens doors between worlds when pressed to air
 3. The Sultan’s Lost Chess Set – Each piece is a miniature golem; playing a game alters fate
 4. The Book of the Last Word – Whoever’s name is written last in it dies when the book is closed
-5. The Mask of a Thousand Faces – Wear it to become someone else—but someone is always wearing you
+5. The Mask of a Thousand Faces – Wear it to become someone else, but someone is always wearing you
 6. The Lamp Without a Djinn – It’s empty… or is the djinn just hiding?
 
 ### 4. Curios & Oddities
@@ -457,7 +457,7 @@ Arab myth and folklore 1001 nights sheherazade, Aladdin, Sinbad, GURPS Arabian N
 ### 1. The Privileged Elite
 1. Caliphs & Sultans – God’s shadow on earth, wrapped in silk and secrets
 2. Viziers & Grand Advisors – The real power behind thrones – and daggers
-3. Merchant Princes – Their caravans carry more than spice—they trade in souls
+3. Merchant Princes – Their caravans carry more than spice, they trade in souls
 4. Sacred Scholars – Keepers of divine law, astronomy, and forbidden texts
 5. Highborn Poets – Words can elevate kings or topple dynasties
 6. Celestial-blooded – Claim descent from angels, djinn, or stars
@@ -507,7 +507,7 @@ Arab myth and folklore 1001 nights sheherazade, Aladdin, Sinbad, GURPS Arabian N
 ### 1. Djinn-Bound Magic
 1. Breath of the Ifrit – Exhale a scorching wind (3x/day), but thirst grows unbearable
 2. Marid’s Bargain – Summon a tidal wave in the desert… but owe a favor to the sea
-3. Chain of Solomon – Temporarily bind a djinn to truth—if you speak its full name
+3. Chain of Solomon – Temporarily bind a djinn to truth, if you speak its full name
 4. The Third Wish’s Curse – Your next wish must be used to undo your first two
 5. Lantern of the Lost – A ghost-flame guides you to treasure… and its owner’s corpse
 6. Whispering Ring – Lets you hear djinn gossip… but they hear you too
@@ -526,7 +526,7 @@ Arab myth and folklore 1001 nights sheherazade, Aladdin, Sinbad, GURPS Arabian N
 3. The Sufi’s Whirl – Spin into a trance to glimpse tomorrow… but lose a memory
 4. Mirage of Paradise – Conjure an oasis for a day; sinners see only sand
 5. Call of the Muezzin – Your voice compels truth at dawn… but you cannot lie at dusk
-6. The Forbidden Name – Speak God’s secret name to undo magic—once in a lifetime
+6. The Forbidden Name – Speak God’s secret name to undo magic, once in a lifetime
 
 ### 4. Sorcery & Forbidden Arts
 1. Black Ink of the Kufic Script – Write a name to control them… if you burn the original

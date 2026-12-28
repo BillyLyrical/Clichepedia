@@ -523,7 +523,7 @@ L. Ron Hubbard SF stories
 ### 3. Space Stations & Megastructures
 1. The Iron Cathedral – A fortress-station ruled by a fanatical machine cult
 2. The Ghost Dock – Abandoned shipyard haunted by phantom engineers
-3. The Celestial Bazaar – A sprawling trade hub where anything can be bought—for a price
+3. The Celestial Bazaar – A sprawling trade hub where anything can be bought, for a price
 4. The Last Watch – A derelict defense station still firing on invaders long dead
 5. The Ouroboros Ring – A self-repairing station that consumes its own waste
 6. The Prison of a Thousand Suns – A maximum-security jail built inside a dying star
@@ -539,7 +539,7 @@ L. Ron Hubbard SF stories
 ### 5. Colonized Worlds
 1. New Eden’s Fall – A utopia collapsing under hidden A.I. control
 2. The Iron Prosperity – A cyberpunk dystopia ruled by corporate warlords
-3. The Last Free Port – A neutral world where every faction has a stake—and a knife ready
+3. The Last Free Port – A neutral world where every faction has a stake, and a knife ready
 4. The Radiant Spire – A city-planet where the elite live atop towers, the poor in the toxic depths
 5. The Forgotten Colony – A lost Earth outpost now mutated by alien bio-tech
 6. The Ghost Fleet Anchorage – A planet where derelict ships are repurposed into a floating slum
@@ -575,7 +575,7 @@ L. Ron Hubbard SF stories
 2. The Whisper Tapes – Audio recordings that can only be played once before dissolving
 3. Facial Scars That Glow in the Dark – Marks of a warrior caste or a curse?
 4. The Last Cigars of Earth – Smoked by spacers as a sacrament, not for pleasure
-5. Blood Contracts – Signed in ink mixed with the signer’s DNA—break it, and you burn
+5. Blood Contracts – Signed in ink mixed with the signer’s DNA, break it, and you burn
 6. The Clock That Counts Down to Nothing – Nobody knows what happens when it hits zero
 
 ### 4. Cultural Vibes
@@ -618,10 +618,10 @@ L. Ron Hubbard SF stories
 3. [THE GALACTIC INQUISITION] brands them [HERETICS] for [USING FORBIDDEN TECH]
 4. [ALIEN ALLY] sacrifices themselves to [SEAL THE DIMENSIONAL BREACH]
 5. [THE HERO] is tortured with [TRUTH SERUM], but [THEIR PAIN MAKES THEM STRONGER]
-6. [ANCIENT SUPERCOMPUTER] offers [OMNISCIENCE]—at the cost of [YOUR FREE WILL]
+6. [ANCIENT SUPERCOMPUTER] offers [OMNISCIENCE], at the cost of [YOUR FREE WILL]
 
 ### 3. THE ENEMY REVEALED
-1. [SUPREME OVERLORD] unveils [THE FINAL SOLUTION]—[ERASE ALL EMOTION]
+1. [SUPREME OVERLORD] unveils [THE FINAL SOLUTION], [ERASE ALL EMOTION]
 2. [CULT OF THE MACHINE] worships [LOGIC] and seeks to [EXTERMINATE INTUITION]
 3. [HIVE-MIND COLLECTIVE] invades, offering [PEACE THROUGH LOBOTOMY]
 4. [TRAITOR] is revealed to be [BRAINWASHED BY PSIONIC HIVE SPORES]
@@ -632,15 +632,15 @@ L. Ron Hubbard SF stories
 1. [HERO] unlocks [TELEKINESIS] by [PURGING ALL DOUBT]
 2. [CREW] stages [A MUTINY], but the hero [WINDS THEIR MINDS WITH SHEER CHARISMA]
 3. [LOST CIVILIZATION’S TECH] responds only to [PURE UNAFRAID THOUGHT]
-4. [VILLAIN’S PSYCHIC ATTACK] backfires—[THE HERO FEELS NO FEAR]
+4. [VILLAIN’S PSYCHIC ATTACK] backfires, [THE HERO FEELS NO FEAR]
 5. [THE HERO] realizes [LOVE IS THE 4TH-DIMENSIONAL FORCE] that [POWERS THE UNIVERSE]
 6. [DEAD ALLY] communicates via [SUBSPACE ECHO], guiding them to [THE WEAK POINT]
 
 ### 5. THE FINAL SHOWDOWN
 1. [HERO] faces [THE OVERLORD] in [A DUEL OF MIND-BULLETS]
 2. [FLEET OF OUTLAW SHIPS] arrives last-minute, inspired by [THE HERO’S RADIO SPEECH]
-3. [DOOMSDAY WEAPON] is activated—but the hero [TURNS IT INTO A LOVE-BEAM]
-4. [VILLAIN] begs for mercy, offering [SHARED RULE OF THE GALAXY]—[HERO LAUGHS]
+3. [DOOMSDAY WEAPON] is activated, but the hero [TURNS IT INTO A LOVE-BEAM]
+4. [VILLAIN] begs for mercy, offering [SHARED RULE OF THE GALAXY], [HERO LAUGHS]
 5. [THE HERO] sacrifices [THEIR PHYSICAL FORM] to [BECOME PURE ENERGY]
 6. [GALACTIC COUNCIL] kneels, declaring humanity [THE NEW GUARDIANS OF ORDER]
 

@@ -59,7 +59,7 @@ Deadlands RPG, the Weird West Steampunk, hucksters, Native American shamans, gun
 2. Avenging Kin – A dead brother/sister’s ghost won’t rest until justice is served
 3. Disgraced Family Name – Your clan’s reputation is mud; can you redeem it?
 4. Adopted by Natives/Outsiders – Raised by those your birth family would call enemies
-5. The Prodigal Returns – Left for dead, but now you’re back—and someone’s furious
+5. The Prodigal Returns – Left for dead, but now you’re back, and someone’s furious
 6. Feud-Bound – Generations of hatred, and you’re the latest to carry the weight
 
 ### 2. Comrades in Arms
@@ -73,7 +73,7 @@ Deadlands RPG, the Weird West Steampunk, hucksters, Native American shamans, gun
 ### 3. Love & Loss
 1. The One Who Got Away – Left ’em behind, but the heart won’t forget
 2. Widow(er) with a Vow – The grave wasn’t enough to end your promises
-3. Forbidden Romance – Love across enemy lines—Union/Confederate, Settler/Native, etc
+3. Forbidden Romance – Love across enemy lines, Union/Confederate, Settler/Native, etc
 4. The Ghost of a Lover – Their spirit won’t move on until you do… or join them
 5. Dance-Hall Sweetheart – A saloon flame who knows too many of your secrets
 6. Shotgun Wedding – Married for honor, convenience, or a loaded reason
@@ -217,7 +217,7 @@ Deadlands RPG, the Weird West Steampunk, hucksters, Native American shamans, gun
 2. The Rusted Nail Fort – A bandit hideout made from wrecked locomotives
 3. The Coyote’s Den – A cave network where stolen gold and wanted men disappear
 4. The Hangman’s Oasis – A desert watering hole where every drink comes with a curse
-5. The Bone Orchard – A graveyard where outlaws bury their secrets—alive
+5. The Bone Orchard – A graveyard where outlaws bury their secrets, alive
 6. The Iron Hive – A rusted steamboat turned into a floating thieves’ guild
 
 ### 3. Supernatural Sites
@@ -371,7 +371,7 @@ Deadlands RPG, the Weird West Steampunk, hucksters, Native American shamans, gun
 6. The Reckoner’s Gaze – You’ve drawn the attention of something far worse than men
 
 ### 3. Desperation & Impossible Choices
-1. The Lesser Evil – Save the town or save your soul—pick one
+1. The Lesser Evil – Save the town or save your soul, pick one
 2. The Last Bullet – You have one shot left… and two targets
 3. The Devil’s Hourglass – A sand timer appears; when it runs out, someone unseen dies
 4. The Hungry Dark – The shadows are alive, and they’re closing in
@@ -392,13 +392,13 @@ Deadlands RPG, the Weird West Steampunk, hucksters, Native American shamans, gun
 3. The Missing Year – You wake up with a gun in your hand and no memory of the last 12 months
 4. The Prophet’s Last Words – A dying man whispers a secret that changes everything
 5. The Map to Nowhere – That treasure you’ve been hunting? It was a trap
-6. The Name in the Ledger – Your soul is already sold—you just didn’t know it
+6. The Name in the Ledger – Your soul is already sold, you just didn’t know it
 
 ### 6. The Reckoning’s Touch
 1. The Four Horsemen Ride – Apocalyptic omens appear, and you’re the cause
 2. The Black Rain – A storm washes away sins… and everyone who remembers them
 3. The Hungry Ground – The earth itself starts swallowing people
-4. The Silent Scream – No one in town can speak—except to confess crimes
+4. The Silent Scream – No one in town can speak, except to confess crimes
 5. The Mirror Plague – Reflections show what you could become… if you survive
 6. The End of the Line – The train you’re on isn’t stopping… because there’s no track left
 
@@ -413,7 +413,7 @@ Deadlands RPG, the Weird West Steampunk, hucksters, Native American shamans, gun
 6. The Reckoner’s Chariot – A black steam-coach pulled by skeletal horses, appearing before disasters
 
 ### 2. Unnatural Mounts
-1. Undead Steed – A horse brought back via dark magic—its eyes burn, and it never tires
+1. Undead Steed – A horse brought back via dark magic, its eyes burn, and it never tires
 2. Clockwork Stallion – A mechanical marvel that whirs and hisses, needing constant winding
 3. Wendigo-Possessed Bull – A monstrous, frost-breathing beast that craves human flesh
 4. Thunderbird’s Roost – A giant, half-tamed eagle ridden by Sioux sky warriors
@@ -464,7 +464,7 @@ Deadlands RPG, the Weird West Steampunk, hucksters, Native American shamans, gun
 
 ### 2. Frontier Philosophies
 1. The Steel Gospel – Machines will save our souls from the Reckoning
-2. Blood Quantum – The land belongs to those who bleed for it—literally
+2. Blood Quantum – The land belongs to those who bleed for it, literally
 3. Harrowed Existentialism – If death means nothing, do any rules matter?
 4. The Third Testament – God’s new covenant is written in gunpowder and ghost rock
 5. The Darwinian West – Out here, evolution favors the cruelest
@@ -492,7 +492,7 @@ Deadlands RPG, the Weird West Steampunk, hucksters, Native American shamans, gun
 3. The Bone Railroad – Tracks laid with human remains to… somewhere unholy
 4. The Twenty-Three Martyrs – A cult wanting to be sacrificed to empower their god
 5. The Maze Program – Pinkertons mapping towns so they can disappear them later
-6. The Doomsday Book – A ledger predicting who dies next—in your handwriting
+6. The Doomsday Book – A ledger predicting who dies next, in your handwriting
 
 ### 6. Social Contradictions
 1. Undead Suffrage – Should a Harrowed get to vote? (It’s dividing the territory.)

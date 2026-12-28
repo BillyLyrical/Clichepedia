@@ -68,7 +68,7 @@ Generic Japanese Anime in a science fiction game
 3. The Worthy Opponent – A sworn enemy who secretly admires your strength
 4. The Ace You Couldn’t Kill – Spared each other in battle; now fate keeps reuniting you
 5. The Prisoner Exchange – You and your nemesis were captured and escaped together
-6. The Inherited Feud – Your ancestors fought; now you must end—or continue—it
+6. The Inherited Feud – Your ancestors fought; now you must end, or continue, it
 
 ### 3. Love & Tragedy
 1. Frozen in Time – Your lover is cryo-locked, and you race to revive them
@@ -82,12 +82,12 @@ Generic Japanese Anime in a science fiction game
 1. The Fallen Master – Your teacher became the villain you must now stop
 2. The Unfinished Lesson – Your mentor died mid-training, leaving you incomplete
 3. The Rogue Apprentice – Your student now uses your teachings against you
-4. The A.I. Sensei – A combat AI drilled you mercilessly—and you hate/respect it
+4. The A.I. Sensei – A combat AI drilled you mercilessly, and you hate/respect it
 5. The Inherited Will – You carry the dreams of a dead mentor who sacrificed everything
 6. The Trial by Betrayal – To graduate, you must defeat your master in mortal combat
 
 ### 5. Synthetic Bonds
-1. The Mech’s Soul – Your giant robot has a personality—and it chooses you
+1. The Mech’s Soul – Your giant robot has a personality, and it chooses you
 2. The Hacked Heart – An enemy combat AI developed emotions and defected to your side
 3. The Puppet’s Rebellion – A bio-doll you created gained free will and worships you
 4. The Network Child – A digital entity sees you as its parent after you accidentally coded it
@@ -283,7 +283,7 @@ Generic Japanese Anime in a science fiction game
 2. The Crystal Hive – Insectoid aliens that crystallize organic matter for their nests
 3. Gravity Beasts – Twisted entities that distort local physics, crushing prey into spheres
 4. Neon Predators – Invisible creatures visible only under artificial light, hunting in cities
-5. The Echo Clones – Failed teleportation experiments that duplicate—then hunt—their originals
+5. The Echo Clones – Failed teleportation experiments that duplicate, then hunt, their originals
 6. Nano Swarm Legion – A single consciousness controlling a storm of self-replicating machines
 
 ### 5. Ancient War Machines
@@ -522,7 +522,7 @@ Generic Japanese Anime in a science fiction game
 
 ### 3. Futuristic Megacities & Stations
 1. Neo-Tokyo Orbital – A sprawling space station replicating Earth’s lost cities
-2. The Celestial Bazaar – A merchant megastation where anything can be bought—for a price
+2. The Celestial Bazaar – A merchant megastation where anything can be bought, for a price
 3. Prometheus Core – A research station experimenting with pocket dimensions
 4. The Ark of Sol – A generation ship that forgot its mission and became a dystopia
 5. Eclipse Nexus – A black-market hub hidden inside a dying star’s corona
@@ -624,7 +624,7 @@ Generic Japanese Anime in a science fiction game
 1. [MENTOR FIGURE] teaches [MC] the truth about [WAR/EXPERIMENT/PROPHECY]
 2. [TEAM] undergoes [BRUTAL TRAINING ARC], revealing [MC]’s [LIMITER/LATENT POWER]
 3. [MC] learns their [POWER/MECH] is tied to [ANCIENT ALIEN TECH/ILLEGAL HUMAN EXPERIMENTS]
-4. [SUDDEN BETRAYAL]—[TRUSTED ALLY] was a [SPY/DOUBLE AGENT] all along!
+4. [SUDDEN BETRAYAL], [TRUSTED ALLY] was a [SPY/DOUBLE AGENT] all along!
 5. [TEAM] uncovers [GOVERNMENT/EVIL ORG]’s plan to [ERASE HUMANITY/CONTROL TIME]
 6. [MC] has [VISION/DREAM] hinting at their [TRUE DESTINY/PAST LIFE]
 
@@ -639,8 +639,8 @@ Generic Japanese Anime in a science fiction game
 ### 5. FINAL PREPARATIONS / POWER-UP
 1. [MC] undergoes [HARSH TRAINING/UPGRADE] to master [ULTIMATE TECH/FORM]
 2. [TEAM REUNITES] stronger than ever, with [NEW GEAR/RESOLVE]
-3. [MC] unlocks [FINAL EVOLUTION]—[GOLDEN FORM/TRUE POWER]
-4. [SACRIFICE]—[ALLY] stays behind to [HOLD OFF ENEMIES/BUY TIME]
+3. [MC] unlocks [FINAL EVOLUTION], [GOLDEN FORM/TRUE POWER]
+4. [SACRIFICE], [ALLY] stays behind to [HOLD OFF ENEMIES/BUY TIME]
 5. [MC] confronts [RIVAL] one last time, leading to [DUEL/REDEMPTION]
 6. [TEAM] launches [SUICIDE ATTACK] on [VILLAIN’S STRONGHOLD]
 
@@ -648,8 +648,8 @@ Generic Japanese Anime in a science fiction game
 1. [MC] vs. [FINAL BOSS] in [EPIC SPACE/DUSTY RUINS DUEL], pushing [POWER] to [LIMIT]
 2. [VILLAIN] transforms into [MONSTROUS FINAL FORM], forcing [TEAMWORK ATTACK]
 3. [MC] defeats [VILLAIN] but must choose between [KILLING/SAVING] them
-4. [LAST-SECOND TWIST]—[GREATER THREAT] emerges, forcing [UNEXPECTED ALLIANCE]
+4. [LAST-SECOND TWIST], [GREATER THREAT] emerges, forcing [UNEXPECTED ALLIANCE]
 5. [MC] sacrifices [THEMSELVES/TECH] to [SAVE WORLD], but [SURVIVES MYSTERIOUSLY]
-6. [EPILOGUE]—[NEW WORLD ORDER], [MC] walks off into [SUNSET/UNKNOWN FUTURE]
+6. [EPILOGUE], [NEW WORLD ORDER], [MC] walks off into [SUNSET/UNKNOWN FUTURE]
 
 

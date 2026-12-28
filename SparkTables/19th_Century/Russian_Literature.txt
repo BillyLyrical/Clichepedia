@@ -389,7 +389,7 @@ The literary works of Tolstoy, Chekhov, Pushkin, Lermontov, Gogol, and Dostoevsk
 ### 5. Supernatural or Uncanny Turns
 1. The cursed icon’s miracle was a peasant’s sleight-of-hand
 2. The ghostly duelist is a living man seeking revenge
-3. The devil’s contract was never signed—the victim tricked himself
+3. The devil’s contract was never signed, the victim tricked himself
 4. The haunted house’s screams are a political prisoner in the walls
 5. The prophetic dream was planted by a hidden enemy
 6. The doppelgänger was a twin separated at birth
@@ -398,7 +398,7 @@ The literary works of Tolstoy, Chekhov, Pushkin, Lermontov, Gogol, and Dostoevsk
 1. The nihilist’s suicide note reveals he finally found meaning
 2. The prisoner released after decades chooses to return to his cell
 3. The atheist’s deathbed confession was a joke on the priest
-4. The widow remarries—to her husband’s murderer
+4. The widow remarries, to her husband’s murderer
 5. The anarchist realizes he craves tyranny
 6. The saintly figure admits her goodness was just cowardice
 

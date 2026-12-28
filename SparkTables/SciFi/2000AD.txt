@@ -4,7 +4,7 @@
 
 ===== Roles =====
 
-### 1: The Law & The Fist
+### 1. The Law & The Fist
 1. Judges of the Law
 2. Hired City Strontium-Dog
 3. Rogue Genetic Infantryman
@@ -12,7 +12,7 @@
 5. Psi-Division Mind-Witch
 6. Ex-SJS Internal Affairs
 
-### 2: High-Tech & Gear
+### 2. High-Tech & Gear
 1. Neural-Link Drone Pilot
 2. Bio-Hacking Street Surgeon
 3. Heavy Ordnance Gunner
@@ -20,7 +20,7 @@
 5. Data-Thief Console Cowboy
 6. Clockwork Automaton Servant
 
-### 3: The Underworld
+### 3. The Underworld
 1. Rad-Waste Mutant Scavenger
 2. Low-Life Juice-Head
 3. Mob-Linked Organ Legger
@@ -28,7 +28,7 @@
 5. Professional Contract Assassin
 6. Illegal Tech Smuggler
 
-### 4: Alien & Outsider
+### 4. Alien & Outsider
 1. Mercenary Trake-Slaughterer
 2. Reptilian Star-Merchant
 3. Hive-Mind Swarm Drone
@@ -36,7 +36,7 @@
 5. Displaced Galactic Refugee
 6. Space-Knight Errant
 
-### 5: The Weird & Occult
+### 5. The Weird & Occult
 1. Dimensional Rift-Walker
 2. Ancient Cursed Immortal
 3. Chaos-Touched Zealot
@@ -44,7 +44,7 @@
 5. Eldritch Horror Researcher
 6. Gothic Soul-Reaper
 
-### 6: Civil & Support
+### 6. Civil & Support
 1. Tabloid News-Bot
 2. Corporate Fixer-Agent
 3. Rebel Cell Leader
@@ -54,7 +54,7 @@
 
 ===== Ties =====
 
-### 1: Legal & Bureaucratic
+### 1. Legal & Bureaucratic
 1. Assigned Case Partner
 2. Parole Officer Supervision
 3. Witness Protection Guardian
@@ -62,7 +62,7 @@
 5. Rival Bench Judge
 6. Registered Bounty Target
 
-### 2: Martial & Conflict
+### 2. Martial & Conflict
 1. Last Squad Survivor
 2. Bitter Blood Feud
 3. Former Drill Instructor
@@ -70,7 +70,7 @@
 5. Prisoner Of War
 6. Traitorous Former Ally
 
-### 3: Criminal & Shadow
+### 3. Criminal & Shadow
 1. Crime Syndicate Contact
 2. Getaway Driver Peer
 3. Fenced Stolen Goods
@@ -78,7 +78,7 @@
 5. Cell Block Mentor
 6. Informant Snitch Connection
 
-### 4: Blood & Found Family
+### 4. Blood & Found Family
 1. Cloned Genetic Sibling
 2. Estranged Sector Kin
 3. Adopted War Orphan
@@ -86,7 +86,7 @@
 5. Cybernetic Hive Link
 6. Tribal Pack Leader
 
-### 5: Strange & Supernatural
+### 5. Strange & Supernatural
 1. Telepathic Mind Link
 2. Reincarnated Soul Mate
 3. Possession Vessel Host
@@ -94,7 +94,7 @@
 5. Shared Prophetic Vision
 6. Dimensional Rift Tether
 
-### 6: Commercial & Civic
+### 6. Commercial & Civic
 1. Corporate Sponsor Handler
 2. Medical Insurance Proxy
 3. Media Circus Agent
@@ -104,7 +104,7 @@
 
 ===== Needs =====
 
-### 1: Survival & Security
+### 1. Survival & Security
 1. Clear Personal Debt
 2. Secure Safe Haven
 3. Find Clean Water
@@ -112,7 +112,7 @@
 5. Obtain Life-Saving Meds
 6. Escape Mutant Zone
 
-### 2: Authority & Order
+### 2. Authority & Order
 1. Earn Street Cred
 2. Enforce Strict Justice
 3. Rise In Rank
@@ -120,7 +120,7 @@
 5. Expose Institutional Graft
 6. Restore Fallen House
 
-### 3: Greed & Acquisition
+### 3. Greed & Acquisition
 1. Score Big Credit-Haul
 2. Own Illegal Tech
 3. Seize Corporate Assets
@@ -128,7 +128,7 @@
 5. Collect Rare Artifacts
 6. Buy Total Amnesty
 
-### 4: Knowledge & Truth
+### 4. Knowledge & Truth
 1. Decode Encrypted Files
 2. Locate Lost Colony
 3. Uncover Origin Secret
@@ -136,7 +136,7 @@
 5. Prove Alien Presence
 6. Master Psychic Talent
 
-### 5: Revenge & Conflict
+### 5. Revenge & Conflict
 1. Kill Former Traitor
 2. Burn Rival Syndicate
 3. Avenge Fallen Squad
@@ -144,7 +144,7 @@
 5. Win Blood Sport
 6. Reclaim Stolen Honor
 
-### 6: Connection & Legacy
+### 6. Connection & Legacy
 1. Protect Last Kin
 2. Find Missing Partner
 3. Found New Colony
@@ -154,7 +154,7 @@
 
 ===== Things =====
 
-### 1: Standard Issue & Law
+### 1. Standard Issue & Law
 1. Voice-Coded Lawgiver Pistol
 2. Daystick Riot Baton
 3. High-Explosive Breach Charge
@@ -162,7 +162,7 @@
 5. Sealed Evidence Container
 6. Anti-Laser Aerosol Can
 
-### 2: High-Tech & Cyber
+### 2. High-Tech & Cyber
 1. Neural-Interface Deck
 2. Illegal Bio-Chip Upgrade
 3. Portable Holo-Projector
@@ -170,7 +170,7 @@
 5. Military-Grade Signal Jammer
 6. Overclocked Cooling Unit
 
-### 3: Survival & Scavenged
+### 3. Survival & Scavenged
 1. Geiger-Counter Watch
 2. Patchwork Filtration Mask
 3. Collapsible Solar Still
@@ -178,7 +178,7 @@
 5. Re-Celled Power Battery
 6. Sharpened Rebar Club
 
-### 4: Weapons & Violence
+### 4. Weapons & Violence
 1. Monofilament Edge Blade
 2. Shrapnel-Burst Frag Grenade
 3. Heavy Stub-Rifle
@@ -186,7 +186,7 @@
 5. Long-Range Needle Gun
 6. Chemical Spray Squirter
 
-### 5: Strange & Rare
+### 5. Strange & Rare
 1. Pulsing Alien Artifact
 2. Encrypted Black Box
 3. Glowing Isotope Rod
@@ -194,7 +194,7 @@
 5. Preserved Human Brain
 6. Dimensional Tuning Fork
 
-### 6: Social & Mundane
+### 6. Social & Mundane
 1. Counterfeit Credit Voucher
 2. Fake Sector Passport
 3. Tabloid News-Slug
@@ -204,7 +204,7 @@
 
 ===== Places =====
 
-### 1: Urban & Meg-City
+### 1. Urban & Meg-City
 1. High-Rise Hab-Block Flat
 2. Abandoned Transit Tunnel
 3. Rooftop Sniper Nest
@@ -212,7 +212,7 @@
 5. Neon-Lit Noodle Bar
 6. High-Security Sector Vault
 
-### 2: Law & Authority
+### 2. Law & Authority
 1. Sector House Precinct
 2. Fortified Isolation Block
 3. Orbital Surveillance Hub
@@ -220,7 +220,7 @@
 5. Under-City Holding Pen
 6. Judicial Council Chambers
 
-### 3: The Wastes & Rad-Zones
+### 3. The Wastes & Rad-Zones
 1. Crashed Starship Hull
 2. Toxic Cursed-Earth Bunker
 3. Hollowed-Out Dead Tree
@@ -228,7 +228,7 @@
 5. Mutant Shanty Town
 6. Ancient Cathedral Ruin
 
-### 4: High-Tech & Research
+### 4. High-Tech & Research
 1. Secret Bio-Genetic Lab
 2. Deep-Sea Mining Base
 3. Hidden Data Server-Farm
@@ -236,7 +236,7 @@
 5. Virtual Reality Server
 6. Floating Weather Station
 
-### 5: Shadow & Underworld
+### 5. Shadow & Underworld
 1. Disused Weapon Silo
 2. Smuggler-Run Space Port
 3. Back-Alley Organ Clinic
@@ -244,7 +244,7 @@
 5. Illegal Gambling Den
 6. Heavy-Metal Junk Yard
 
-### 6: Strange & Cosmic
+### 6. Strange & Cosmic
 1. Inter-Dimensional Rift Gate
 2. Hollow Asteroid Outpost
 3. Psychic Resonance Spire
@@ -254,7 +254,7 @@
 
 ===== Foes =====
 
-### 1: Robotic & Automated
+### 1. Robotic & Automated
 1. Heavy Sentinel Droid
 2. Swarm Drone Cluster
 3. Malfunctioning Cargo-Mech
@@ -262,7 +262,7 @@
 5. Logic-Dead Combat Android
 6. Maintenance Spider Bot
 
-### 2: Law & Order
+### 2. Law & Order
 1. Street-Judge Enforcer
 2. Riot-Control Tank
 3. K-9 Cyber-Hound
@@ -270,7 +270,7 @@
 5. Hover-Bike Pursuit Unit
 6. Heavy-Armour SJS Agent
 
-### 3: The Mutated
+### 3. The Mutated
 1. Two-Headed Rad-Scavenger
 2. Bloated Fleshy Horror
 3. Telekinetic Feral Mutant
@@ -278,7 +278,7 @@
 5. Giant Waste-Land Rat
 6. Winged Scavenging Beast
 
-### 4: Soldiers & Mercs
+### 4. Soldiers & Mercs
 1. Corporate Security Guard
 2. Veteran Desert Trooper
 3. Power-Armoured Bounty Hunter
@@ -286,7 +286,7 @@
 5. Trench-Coat Sniper
 6. Heavy-Shield Phalanx Unit
 
-### 5: Aliens & Horrors
+### 5. Aliens & Horrors
 1. Chitinous Hive Warrior
 2. Slimy Shape-Shifting Mimic
 3. Multi-Limbed Star-Reaper
@@ -294,7 +294,7 @@
 5. Void-Born Shadow Stalker
 6. Bio-Engineered War Beast
 
-### 6: Street & Syndicate
+### 6. Street & Syndicate
 1. Juiced-Up Ganger Thug
 2. Cyber-Enhanced Street Samurai
 3. Masked Cultist Zealot
@@ -304,7 +304,7 @@
 
 ===== Sides =====
 
-### 1: Legal & Administrative
+### 1. Legal & Administrative
 1. Justice Department Command
 2. Sector Surveillance Bureau
 3. Civil Admin Council
@@ -312,7 +312,7 @@
 5. Grand Hall High-Judges
 6. Internal Affairs Inquisition
 
-### 2: Corporate & Industrial
+### 2. Corporate & Industrial
 1. Genetic Tech Conglomerate
 2. Off-World Mining Combine
 3. Media News Monopoly
@@ -320,7 +320,7 @@
 5. Private Security Firm
 6. Pharmaceutical Trade Union
 
-### 3: The Underworld
+### 3. The Underworld
 1. Black Market Cartel
 2. Mutant Rights Front
 3. Cyber-Junker Street Gang
@@ -328,7 +328,7 @@
 5. Organ-Legger Smuggling Ring
 6. Assassin Guild Chapter
 
-### 4: Military & Paramilitary
+### 4. Military & Paramilitary
 1. Rogue Colony Militia
 2. Special Forces Remnant
 3. Orbital Strike Command
@@ -336,7 +336,7 @@
 5. Planetary Defense Force
 6. Veteran Brother-Hood
 
-### 5: Ideological & Weird
+### 5. Ideological & Weird
 1. Anti-Tech Luddite Sect
 2. Chaos-Worshipping Death Cult
 3. Trans-Humanist Evolutionists
@@ -344,7 +344,7 @@
 5. Psychic Awakening Movement
 6. Genetic Purity League
 
-### 6: External & Alien
+### 6. External & Alien
 1. Star-Empire Vanguard
 2. Hive-Mind Swarm Cluster
 3. Galactic Refugee Flotilla
@@ -354,7 +354,7 @@
 
 ===== Twists =====
 
-### 1: Identity & Origin
+### 1. Identity & Origin
 1. Hidden Genetic Clone
 2. Secret SJS Informant
 3. Target Is Family
@@ -362,7 +362,7 @@
 5. Long-Dead Rival Returns
 6. Character Is Robot
 
-### 2: Law & Justice
+### 2. Law & Justice
 1. Judge Is Corrupt
 2. Crime Was Legal
 3. Evidence Was Planted
@@ -370,7 +370,7 @@
 5. Victim Is Guilty
 6. Verdict Already Decided
 
-### 3: Tech & Science
+### 3. Tech & Science
 1. Virus Is Sentient
 2. Cure Is Poison
 3. Device Is Bomb
@@ -378,7 +378,7 @@
 5. Battery Is Empty
 6. Glitch Was Intentional
 
-### 4: Factions & Loyalty
+### 4. Factions & Loyalty
 1. Ally Is Traitor
 2. Foe Is Benefactor
 3. Employer Never Existed
@@ -386,7 +386,7 @@
 5. Orders Were Fake
 6. Both Sides Partnered
 
-### 5: The Weird & Cosmic
+### 5. The Weird & Cosmic
 1. Time Loop Confirmed
 2. Reality Is Simulation
 3. Ghost Is Telepath
@@ -394,7 +394,7 @@
 5. Vision Is History
 6. Alien Is Human
 
-### 6: Stakes & Situation
+### 6. Stakes & Situation
 1. Money Is Worthless
 2. Clock Was Faster
 3. Escape Path Trapped
@@ -404,7 +404,7 @@
 
 ===== Ships =====
 
-### 1: Urban & Patrol
+### 1. Urban & Patrol
 1. Armoured Justice Hover-Bike
 2. Block-City Riot Tank
 3. Automated Taxi-Drone
@@ -412,7 +412,7 @@
 5. High-Speed Mag-Lev Pod
 6. Judicial Execution Wagon
 
-### 2: Industrial & Utility
+### 2. Industrial & Utility
 1. Multi-Legged Cargo Walker
 2. Deep-Core Drill Rig
 3. Massive Trash-Hauler Truck
@@ -420,7 +420,7 @@
 5. Heavy-Lift Sky Crane
 6. Radioactive Waste Barge
 
-### 3: Combat & Pursuit
+### 3. Combat & Pursuit
 1. Stealth Drop-Ship Flyer
 2. Twin-Cannon Attack Speeder
 3. Mobile Artillery Crawler
@@ -428,7 +428,7 @@
 5. Submersible Assault Boat
 6. Armoured Troop Transport
 
-### 4: Space-Faring Ships
+### 4. Space-Faring Ships
 1. Rusty Belt-Miner Freighter
 2. Sleek Imperial Yacht
 3. Cramped Refugee Shuttles
@@ -436,7 +436,7 @@
 5. Biological Living Vessel
 6. Automated Long-Range Probe
 
-### 5: Biological & Mounts
+### 5. Biological & Mounts
 1. Cyber-Enhanced War Horse
 2. Giant Rad-Wasteland Bat
 3. Six-Legged Alien Steed
@@ -444,7 +444,7 @@
 5. Armoured Tundra Mammoth
 6. Genetically Engineered Raptor
 
-### 6: Exotic & Rare
+### 6. Exotic & Rare
 1. Solar-Sail Racing Sloop
 2. Dimensional Rift Skiff
 3. Gravity-Defying Surf Board
@@ -454,7 +454,7 @@
 
 ===== Folk =====
 
-### 1: The Galactic High-Born
+### 1. The Galactic High-Born
 1. Slender Blue-Skinned Aristocrats
 2. Telepathic Energy Beings
 3. Multi-Armed Stellar Architects
@@ -462,7 +462,7 @@
 5. Golden-Masked Trade Lords
 6. Winged Solar Priests
 
-### 2: Industrial & Gritty
+### 2. Industrial & Gritty
 1. Squat Heavy-Gravity Miners
 2. Green-Skinned Salvage Orks
 3. Iron-Skinned Foundry Serfs
@@ -470,7 +470,7 @@
 5. Cybernetic Hive Workers
 6. Grimy Asteroid Scavengers
 
-### 3: Bestial & Feral
+### 3. Bestial & Feral
 1. Feline Apex Hunters
 2. Six-Legged Pack Predators
 3. Reptilian Swamp Warriors
@@ -478,7 +478,7 @@
 5. Insectoid Tunnel Diggers
 6. Avian Cliff Dwellers
 
-### 4: Biological Horrors
+### 4. Biological Horrors
 1. Parasitic Flesh Mimics
 2. Chitinous Swarm Soldiers
 3. Bloated Spore Spreaders
@@ -486,7 +486,7 @@
 5. Tentacled Deep-Sea Ravagers
 6. Living Virus Colonies
 
-### 5: The Outcasts
+### 5. The Outcasts
 1. Grey Skinny Abductees
 2. Faceless Void Travellers
 3. Displaced Dimensional Refugees
@@ -494,7 +494,7 @@
 5. Cursed Blood-Drinking Exiles
 6. Radiation-Eating Ghouls
 
-### 6: Artificial & Odd
+### 6. Artificial & Odd
 1. Sentient Gas Clouds
 2. Liquid Metal Shapers
 3. Living Rock Giants
@@ -504,7 +504,7 @@
 
 ===== Planets =====
 
-### 1: Planetary Types
+### 1. Planetary Types
 1. Toxic Green Acid-World
 2. Frozen Tundra Death-Sphere
 3. Arid Desert Mining-Rock
@@ -512,7 +512,7 @@
 5. Volcanic Magma-Choked Hell
 6. Dense Jungle Carnivore-Moon
 
-### 2: Industrial Stations
+### 2. Industrial Stations
 1. Massive Fuel-Refining Rig
 2. Automated Orbital Scrap-Yard
 3. Cluttered Asteroid Belt-Mine
@@ -520,7 +520,7 @@
 5. Rotating Cargo-Hub Ring
 6. Geothermal Power-Siphon Spire
 
-### 3: Civil & Trade
+### 3. Civil & Trade
 1. Gilded Pleasure-Palace Satellite
 2. Overcrowded Hub-World Metropolis
 3. Galactic Trade-Concourse Station
@@ -528,7 +528,7 @@
 5. Medical-Quarantine Hospital Ship
 6. Deep-Space Relay Outpost
 
-### 4: Law & Military
+### 4. Law & Military
 1. Maximum-Security Prison Moon
 2. Hidden Stealth-Base Nebula
 3. Fortress-World Artillery Post
@@ -536,7 +536,7 @@
 5. Border-Patrol Checkpoint Buoy
 6. Cloned-Soldier Training Facility
 
-### 5: Cosmic Phenomena
+### 5. Cosmic Phenomena
 1. Swirling Purple Ion-Cloud
 2. Time-Dilating Black Hole
 3. Radioactive Supernova Remnant
@@ -544,7 +544,7 @@
 5. Frozen Crystal Comet-Tail
 6. Shifting Dimensional Rift-Zone
 
-### 6: Strange & Ancient
+### 6. Strange & Ancient
 1. Hollowed-Out Dead Planetoid
 2. Abandoned Precursor Ring-City
 3. Living Biological Space-Hive
@@ -554,7 +554,7 @@
 
 ===== Vibes =====
 
-### 1: Urban Decay
+### 1. Urban Decay
 1. Chipped Grey Concrete
 2. Leaking Hydraulic Fluid
 3. Flickering Neon Signs
@@ -562,7 +562,7 @@
 5. Peeling Propaganda Posters
 6. Overflowing Plastic Bin-Bags
 
-### 2: High-Tech Brutalism
+### 2. High-Tech Brutalism
 1. Brushed Chrome Surfaces
 2. Polished Black Glass
 3. Glowing Blue Data-Lines
@@ -570,7 +570,7 @@
 5. Hum of Cooling-Fans
 6. Sterile White Plastic
 
-### 3: The Rad-Wastes
+### 3. The Rad-Wastes
 1. Jagged Twisted Rebar
 2. Sun-Bleached Bone Fragments
 3. Corroded Copper Wiring
@@ -578,7 +578,7 @@
 5. Layer of Yellow Dust
 6. Scavenged Tyre Treads
 
-### 4: Body & Flesh
+### 4. Body & Flesh
 1. Scarred Synthetic Skin
 2. Whirring Bionic Joints
 3. Exposed Neural Plugs
@@ -586,7 +586,7 @@
 5. Pumping Veins-And-Tubes
 6. Cold Metallic Teeth
 
-### 5: Cultural Grit
+### 5. Cultural Grit
 1. Cheap Synthetic Tobacco
 2. Smell of Recycled Air
 3. Grimy Fingerprint Smudges
@@ -594,7 +594,7 @@
 5. Distorted Loudspeaker Announcements
 6. Cracked Ceramic Tiles
 
-### 6: The Gothic-Space
+### 6. The Gothic-Space
 1. Heavy Brass Cogs
 2. Velvet-Lined Caskets
 3. Dripping Wax Candles
@@ -605,7 +605,7 @@
 
 ===== Plot =====
 
-### 1: The Inciting Incident
+### 1. The Inciting Incident
 1. [HERO] discovers [MACGUFFIN] within [LOCATION]
 2. [JUDGE] investigates [CRIME] involving [FACTION]
 3. [GANGER] receives [ORDERS] from [SYNDICATE]
@@ -613,7 +613,7 @@
 5. [MERCENARY] is hired for [CONTRACT]
 6. [ALIEN] crashes [SHIP] near [SECTOR]
 
-### 2: The Rising Action
+### 2. The Rising Action
 1. [HERO] flees [FOE] through [LOCATION]
 2. [JUDGE] interrogates [CONTACT] about [BOND]
 3. [FACTION] raids [LOCATION] for [OBJECT]
@@ -621,7 +621,7 @@
 5. [HERO] forms [BOND] with [OUTSIDER]
 6. [SYNDICATE] escalates [AMBITION] using [GEAR]
 
-### 3: The Midpoint Shift
+### 3. The Midpoint Shift
 1. [HERO] suffers [TWIST] regarding [BOND]
 2. [LOCATION] is destroyed by [FACTION]
 3. [MACGUFFIN] is stolen by [FOE]
@@ -629,7 +629,7 @@
 5. [AMBITION] is revealed as [TWIST]
 6. [HERO] loses [TOOL] to [SYNDICATE]
 
-### 4: The Complication
+### 4. The Complication
 1. [HERO] ventures into [RAD-ZONE]
 2. [FOE] deploys [MINION] to kill [HERO]
 3. [BOND] is tested by [AMBITION]
@@ -637,7 +637,7 @@
 5. [HERO] adopts [GEAR] from [ALIEN]
 6. [LOCATION] becomes trap for [JUDGE]
 
-### 5: The Climax
+### 5. The Climax
 1. [HERO] confronts [FOE] at [LOCATION]
 2. [JUDGE] delivers [JUSTICE] to [FACTION]
 3. [HERO] destroys [MACGUFFIN] to stop [AMBITION]
@@ -645,7 +645,7 @@
 5. [BOND] sacrifices [SELF] for [HERO]
 6. [HERO] triggers [OBJECT] against [SYNDICATE]
 
-### 6: The Resolution
+### 6. The Resolution
 1. [HERO] earns [AMBITION] but loses [BOND]
 2. [JUDGE] returns to [SECTOR-HOUSE]
 3. [FACTION] retreats into [SPACE]

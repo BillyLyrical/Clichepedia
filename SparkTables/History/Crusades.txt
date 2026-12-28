@@ -67,7 +67,7 @@ Cartoon Crusades, Catholicism, Heresy, Inquisition, The Siege of Jerusalem, Sain
 2. Former Brethren – Two monks, one now a Cathar, the other his hunter
 3. Miraculous Rivals – Saints (or frauds) claiming the same divine vision
 4. The Apostate & the Zealot – Once comrades, now mortal enemies over doctrine
-5. Grail Witnesses – Two who saw the relic—one calls it divine, the other demonic
+5. Grail Witnesses – Two who saw the relic, one calls it divine, the other demonic
 6. Pope & Anti-Pope Spies – Each has dirt on the other’s sins
 
 ### 3. War & Survival
@@ -84,7 +84,7 @@ Cartoon Crusades, Catholicism, Heresy, Inquisition, The Siege of Jerusalem, Sain
 3. Assassin & Target – The killer begins to believe their mark is holy
 4. Witch & Accuser – The witch knows the accuser’s darkest secret
 5. Templar & Hidden Treasure – Two who buried a relic… and now it calls to them
-6. Leper & Healer – One claims to cure the other—for a terrible price
+6. Leper & Healer – One claims to cure the other, for a terrible price
 
 ### 5. Visions & Madness
 1. Shared Delusion – Two pilgrims who saw the same false miracle
@@ -150,7 +150,7 @@ Cartoon Crusades, Catholicism, Heresy, Inquisition, The Siege of Jerusalem, Sain
 3. Convert the Pope – Turn the Vicar of Christ to your heresy
 4. Die in the Holy Land – Even if you must walk there alone
 5. Become a Relic – Ensure your bones are venerated as holy remains
-6. Witness the End – The world is rotting—burn it clean
+6. Witness the End – The world is rotting, burn it clean
 
 ===== Things =====
 
@@ -359,7 +359,7 @@ Cartoon Crusades, Catholicism, Heresy, Inquisition, The Siege of Jerusalem, Sain
 2. Stigmata Appears – A random character bleeds from Christ’s wounds. Miracle or a curse?
 3. The Host Turns to Ash – Communion bread crumbles to dust; God is displeased
 4. A Vision of the Grail – Someone claims to see it… but is it real or madness?
-5. The Devil’s Contract – A signed parchment appears, granting power—at what cost?
+5. The Devil’s Contract – A signed parchment appears, granting power, at what cost?
 6. Angels Over the Battlefield – Celestial figures watch… but do they judge or hunger?
 
 ### 2. Heresy & Betrayal
@@ -390,13 +390,13 @@ Cartoon Crusades, Catholicism, Heresy, Inquisition, The Siege of Jerusalem, Sain
 1. Two Popes, One Faith – Which is the real vicar of Christ?
 2. The Bishop’s Bastard – An heir appears, demanding recognition
 3. The Forged Bull – A papal decree is fake… but who benefits?
-4. The Saint’s False Bones – The relic is a fake—who’s been profiting?
+4. The Saint’s False Bones – The relic is a fake, who’s been profiting?
 5. The Heretic Cardinal – A prince of the Church secretly preaches rebellion
 6. The King’s Crusade Vow – He swore an oath… but now refuses to go
 
 ### 6. Madness & Miracles
 1. The Talking Corpse – A dead man sits up and accuses his killer
-2. The Blood River – A stream runs red—divine sign or massacre upstream?
+2. The Blood River – A stream runs red, divine sign or massacre upstream?
 3. The Bread Turns to Flesh – A village’s food becomes human meat
 4. The Unkillable Man – A soldier survives wounds that should be fatal
 5. The Cross Burns Cold – A crucifix is ice-cold to the touch
@@ -484,7 +484,7 @@ Cartoon Crusades, Catholicism, Heresy, Inquisition, The Siege of Jerusalem, Sain
 3. The Barefoot Preachers – A trend of discarding shoes to mimic Christ’s poverty
 4. The Black Veil Widows – Women who dress as nuns to avoid remarriage
 5. The Bleeding Brooches – Jewelry filled with (alleged) martyr’s blood
-6. The Heretic’s Hood – Pointed hats imposed on accused blasphemers—now worn in defiance
+6. The Heretic’s Hood – Pointed hats imposed on accused blasphemers, now worn in defiance
 
 ### 5. Courtly Plots & Schemes
 1. The Poisoned Chalice Plot – A bishop’s wine is laced during Mass
@@ -558,7 +558,7 @@ Cartoon Crusades, Catholicism, Heresy, Inquisition, The Siege of Jerusalem, Sain
 1. The Bloody Palm Crusade – Thousands take the cross after a relic weeps in Rome
 2. The Siege of the City of Judas – A fortress said to house Christ’s betrayer’s bones falls… or does it?
 3. The Peasant’s March – Starving serfs, armed with scythes and visions, storm a cathedral
-4. The Albigensian Purge – Entire towns vanish in smoke—heretics or innocents?
+4. The Albigensian Purge – Entire towns vanish in smoke, heretics or innocents?
 5. The Baltic Heresy War – Pagans and Christians blur into something new and terrifying
 6. The Children’s Exodus – Thousands of youths vanish on their way to Jerusalem
 
@@ -568,7 +568,7 @@ Cartoon Crusades, Catholicism, Heresy, Inquisition, The Siege of Jerusalem, Sain
 3. The Great Conflagration – A fire burns a holy city… but the relics won’t char
 4. The Plague of Ravens – Birds blot out the sun, dropping bones instead of dung
 5. The Bleeding Sky – Red rain falls for forty days. Is it blood or something worse?
-6. The Silent Monastery – An entire cloister is found dead at their prayers—no wounds
+6. The Silent Monastery – An entire cloister is found dead at their prayers, no wounds
 
 ### 3. Political Upheavals
 1. The Antipope’s Coronation – Two men claim St. Peter’s throne; both have miracles

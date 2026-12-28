@@ -5,7 +5,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 
 ===== Adventure 1 : The Murder =====
 
-## 1: Foundation
+## 1. Foundation
 
 1. Shepherd plays singing flute.
 2. Bone instrument accuses duke.
@@ -14,7 +14,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Ghostly melody names killer.
 6. Carved bone speaks truth.
 
-## 2: Obstacle
+## 2. Obstacle
 
 1. Hired assassins attack party.
 2. Corrupt guards block river.
@@ -23,7 +23,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Bribed magistrate seizes relic.
 6. Ambush at crossroads bridge.
 
-## 3: Complication
+## 3. Complication
 
 1. Bone requires secret name.
 2. Usurper claims land rightful.
@@ -32,7 +32,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Flute demands blood tribute.
 6. Ancient grave holds traps.
 
-## 4: Reversal
+## 4. Reversal
 
 1. Instrument stolen at night.
 2. False heir frames party.
@@ -41,7 +41,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Usurper orders immediate execution.
 6. Key witness poisoned early.
 
-## 5: Climax
+## 5. Climax
 
 1. Public duel at court.
 2. Flute plays during feast.
@@ -50,7 +50,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Spirit forces public confession.
 6. Siege of ancestral hall.
 
-## 6: Resolution
+## 6. Resolution
 
 1. Bone buried with honour.
 2. Rightful heir claims seat.
@@ -62,7 +62,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 
 ===== Adventure 2 : The Gala =====
 
-## 1: Foundation
+## 1. Foundation
 
 1. True heir tends geese.
 2. Impostor announces royal wedding.
@@ -71,7 +71,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Party infiltrates castle kitchen.
 6. Scullery maid shows birthmark.
 
-## 2: Obstacle
+## 2. Obstacle
 
 1. Corrupt guards search guests.
 2. Magpie steals royal seal.
@@ -80,7 +80,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Suspicious seneschal questions party.
 6. Enchanted hounds smell blood.
 
-## 3: Complication
+## 3. Complication
 
 1. Mirror requires secret chant.
 2. Groom believes false bride.
@@ -89,7 +89,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Evidence hidden under hearth.
 6. Impostor poisons noble guests.
 
-## 4: Reversal
+## 4. Reversal
 
 1. Magic mirror shatters suddenly.
 2. True heir arrested publicly.
@@ -98,7 +98,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Wedding ceremony begins early.
 6. Disguise fails under spotlight.
 
-## 5: Climax
+## 5. Climax
 
 1. Party interrupts wedding vows.
 2. Truth mirror reflects monster.
@@ -107,7 +107,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Impostor draws cursed blade.
 6. Ballroom riot breaks out.
 
-## 6: Resolution
+## 6. Resolution
 
 1. True heir takes crown.
 2. Impostor trapped in barrel.
@@ -118,7 +118,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 
 ===== Adventure 3 : The Sanctuary =====
 
-## 1: Foundation
+## 1. Foundation
 
 1. Wealthy sanctuary offers rest.
 2. Opulent feast hides poison.
@@ -127,7 +127,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Luring illusion traps party.
 6. Captor welcomes weary guests.
 
-## 2: Obstacle
+## 2. Obstacle
 
 1. Blind captor checks locks.
 2. Cursed food induces sleep.
@@ -136,7 +136,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Captor tests party strength.
 6. Alarm runes trigger noise.
 
-## 3: Complication
+## 3. Complication
 
 1. Captor relies on sound.
 2. Fattening spell weakens resolve.
@@ -145,7 +145,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Cell mechanism requires sacrifice.
 6. Captor mistakes player identity.
 
-## 4: Reversal
+## 4. Reversal
 
 1. Feast deadline moves up.
 2. Escape attempt trips trap.
@@ -154,7 +154,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Sanctuary facade starts crumbling.
 6. Lock mechanism changes combination.
 
-## 5: Climax
+## 5. Climax
 
 1. Push captor into furnace.
 2. Spring trap onto host.
@@ -163,7 +163,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Trick captor into cage.
 6. Break structural binding pillar.
 
-## 6: Resolution
+## 6. Resolution
 
 1. Sanctuary collapses into dust.
 2. Trapped victims freed alive.
@@ -174,7 +174,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 
 ===== Adventure 4 : The Taboo =====
 
-## 1: Foundation
+## 1. Foundation
 
 1. Patron offers luxurious hospitality.
 2. Forbidden vault key granted.
@@ -183,7 +183,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Estate grounds heavily guarded.
 6. Missing predecessors leave clues.
 
-## 2: Obstacle
+## 2. Obstacle
 
 1. Alarm wards detect magic.
 2. Patrols search guest quarters.
@@ -192,7 +192,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Host demands constant presence.
 6. Trapped corridor tests stealth.
 
-## 3: Complication
+## 3. Complication
 
 1. Key leaves permanent mark.
 2. Host demands key returned.
@@ -201,7 +201,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Lock requires living blood.
 6. Secret door shifts position.
 
-## 4: Reversal
+## 4. Reversal
 
 1. Magical mark glows brightly.
 2. Estate goes on lockdown.
@@ -210,7 +210,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Patron discovers breached door.
 6. Locking trap seals exit.
 
-## 5: Climax
+## 5. Climax
 
 1. Host unveils monstrous form.
 2. Ambush in bloody vault.
@@ -219,7 +219,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Host controls animated corpses.
 6. Break structural binding wards.
 
-## 6: Resolution
+## 6. Resolution
 
 1. Macabre evidence ruins patron.
 2. Estate crumbles into ash.
@@ -230,7 +230,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 
 ===== Adventure 5 : The Beast =====
 
-## 1: Foundation
+## 1. Foundation
 
 1. Blighted land demands investigation.
 2. Mob hires monster hunters.
@@ -239,7 +239,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Rotting forest blocks passage.
 6. Desperate servant seeks aid.
 
-## 2: Obstacle
+## 2. Obstacle
 
 1. Feral beasts attack perimeter.
 2. Territorial wards repel magic.
@@ -248,7 +248,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Cursed flora chokes path.
 6. Hostile guardian demands proof.
 
-## 3: Complication
+## 3. Complication
 
 1. Slaying ruler dooms land.
 2. Curse demands true sacrifice.
@@ -257,7 +257,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Broken vow caused transformation.
 6. Hidden key breaks binding.
 
-## 4: Reversal
+## 4. Reversal
 
 1. Mob breaches outer wall.
 2. Curse worsens rapidly overnight.
@@ -266,7 +266,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Ritual components destroyed unexpectedly.
 6. Magical ward collapses entirely.
 
-## 5: Climax
+## 5. Climax
 
 1. Defend gates from mob.
 2. Subdue beast without killing.
@@ -275,7 +275,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Duel beast inside court.
 6. Break binding under fire.
 
-## 6: Resolution
+## 6. Resolution
 
 1. Land heals; ruler restored.
 2. Permanent blight consumes realm.
@@ -286,7 +286,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 
 ===== Adventure 6 : The Oath =====
 
-## 1: Foundation
+## 1. Foundation
 
 1. Panicked council hides contract.
 2. Mass disappearance empties town.
@@ -295,7 +295,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Enchanted melody lingers nearby.
 6. Desperate elders seek aid.
 
-## 2: Obstacle
+## 2. Obstacle
 
 1. Controlled swarms block pass.
 2. Sonic wards deafen infiltrators.
@@ -304,7 +304,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Enchanted beasts attack gates.
 6. Trapped path triggers alarms.
 
-## 3: Complication
+## 3. Complication
 
 1. Contract contains hidden clause.
 2. Specialist demands severe tribute.
@@ -313,7 +313,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Enchanted food lures captives.
 6. True name breaks binding.
 
-## 4: Reversal
+## 4. Reversal
 
 1. Midnight deadline approaches fast.
 2. Specialist turns party's allies.
@@ -322,7 +322,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Mass transformation ritual begins.
 6. Divination triggers curse trap.
 
-## 5: Climax
+## 5. Climax
 
 1. Force council pay debt.
 2. Destroy sonic magic focus.
@@ -331,7 +331,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 5. Escape portal before midnight.
 6. Duel specialist amidst swarm.
 
-## 6: Resolution
+## 6. Resolution
 
 1. Debt paid; captives restored.
 2. Corrupt elders face exile.

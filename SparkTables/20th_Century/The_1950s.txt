@@ -214,7 +214,7 @@ The 1950s, The Sixth decade of the 20th Century
 
 ### 2. Urban Shadows
 1. Dimly-Lit Diner Booth (where deals go down at 3 AM)
-2. Rooftop Water Tower (overlooking the city—perfect for surveillance)
+2. Rooftop Water Tower (overlooking the city, perfect for surveillance)
 3. Abandoned Factory (hideout for gangs or fugitives)
 4. Pawn Shop Back Room (where stolen goods disappear)
 5. Hotel Room 309 (rented by the hour for clandestine meetings)
@@ -223,7 +223,7 @@ The 1950s, The Sixth decade of the 20th Century
 ### 3. Roadside Americana
 1. Deserted Gas Station (hub for drifters and fugitives)
 2. Motel on Route 66 (where everyone pays in cash)
-3. Bus Depot Locker #42 (not for luggage—for secrets)
+3. Bus Depot Locker #42 (not for luggage, for secrets)
 4. Drive-Thru Car Hop (where the carhops know more than the menu)
 5. Closed for Season Lakeside Cabin (never really closed)
 6. Train Yard Boxcar (mobile hideout for the desperate)
@@ -356,7 +356,7 @@ The 1950s, The Sixth decade of the 20th Century
 
 ### 1. Betrayals & Reveals
 1. The All-American Boy Next Door is a communist sleeper agent
-2. The war hero father never actually served—stole another man’s identity
+2. The war hero father never actually served, stole another man’s identity
 3. Your loyal secretary has been leaking documents to the competition
 4. The kindly small-town doctor is running illegal medical experiments
 5. The grieving widow actually murdered her husband for the insurance
@@ -373,7 +373,7 @@ The 1950s, The Sixth decade of the 20th Century
 ### 3. Crime & Corruption
 1. The murder victim was already dead before the fatal gunshot
 2. The diner’s jukebox is a front for numbers racketeering
-3. The missing loot was hidden in plain sight—inside a coffin
+3. The missing loot was hidden in plain sight, inside a coffin
 4. The honest cop orchestrated the crime to get promoted solving it
 5. The mob boss’s son is working undercover to take down the family
 6. The arson fire was set to destroy evidence of something worse
@@ -384,20 +384,20 @@ The 1950s, The Sixth decade of the 20th Century
 3. The family fortune came from Nazi gold hidden in the walls
 4. The orphan taken in is actually the mistress’s secret child
 5. The war buddy’s death was faked to assume your father’s life
-6. The cherished family heirloom is stolen—the real one’s in a museum
+6. The cherished family heirloom is stolen, the real one’s in a museum
 
 ### 5. Identity & Deception
 1. The female reporter is actually a man in disguise (or vice versa)
 2. The escaped convict underwent plastic surgery to look like someone else
 3. The quiet librarian writes violent pulp novels under a pseudonym
-4. The dead soldier isn’t in the grave—he’s drinking at a bar in Mexico
+4. The dead soldier isn’t in the grave, he’s drinking at a bar in Mexico
 5. The twin separated at birth has been sabotaging your life for years
 6. The Negro musician is actually passing as white to record hits
 
 ### 6. Supernatural & Sci-Fi
 1. The commie threat is actually an alien infiltration
 2. The town’s water supply causes hallucinations (or mutations)
-3. The missing scientist didn’t disappear—he de-aged himself
+3. The missing scientist didn’t disappear, he de-aged himself
 4. The nuclear test site opened a portal to another dimension
 5. The teen’s nightmares are actually repressed memories of abduction
 6. The government’s weather balloon is harvesting human test subjects
@@ -547,7 +547,7 @@ The 1950s, The Sixth decade of the 20th Century
 ### 6. Aesthetic Vibes
 1. Neon Noir (Flickering motel signs over crime scenes)
 2. Suburban Uncanny (Identical houses, different horrors)
-3. Jukebox Futurism (Rocket shapes on everything—even toasters)
+3. Jukebox Futurism (Rocket shapes on everything, even toasters)
 4. Greaser Romantic (Switchblades and heartbreak at the malt shop)
 5. Red Scare Gothic (Whispered accusations in church basements)
 6. Atomic Kitsch (Cute mushroom cloud salt shakers)

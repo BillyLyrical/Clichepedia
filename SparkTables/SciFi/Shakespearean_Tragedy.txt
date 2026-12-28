@@ -60,7 +60,7 @@ Shakespearean Tragedy in Space
 3. The Exiled Parent – A disgraced monarch watching their heir from afar
 4. The Adopted War-Orphan – Raised by enemies, torn between loyalties
 5. The Cybernetic Prodigal – A child rebuilt by machines, returning unrecognized
-6. The Twin Stars – Siblings bound by a psychic link—one must die for the other to live
+6. The Twin Stars – Siblings bound by a psychic link, one must die for the other to live
 
 ### 2. Loyalty & Betrayal
 1. The Mutiny Pact – A crew’s sworn brotherhood shattered by ambition
@@ -74,7 +74,7 @@ Shakespearean Tragedy in Space
 1. The Entanglement Bond – Lovers linked by quantum fate; one’s death kills the other
 2. The Cryo-Sleep Affair – A romance paused for centuries, resumed too late
 3. The Forbidden Code – An AI and a human, breaking laws of consciousness
-4. The Warlord’s Concubine – A prisoner who loves their captor—until the revolt
+4. The Warlord’s Concubine – A prisoner who loves their captor, until the revolt
 5. The Event Horizon Kiss – A final embrace before being torn apart by gravity
 6. The Phantom Lover – A holographic romance, fading with the ship’s power
 
@@ -117,7 +117,7 @@ Shakespearean Tragedy in Space
 2. Control the Last Warp Gate – Hold the key to interstellar travel hostage
 3. Become the Black-Hole Monarch – Reign from the edge of oblivion
 4. Usurp the AI Godmind – Overthrow the machine that governs humanity
-5. Unify the Broken Colonies – Forge peace—or perish in the attempt
+5. Unify the Broken Colonies – Forge peace, or perish in the attempt
 6. Ascend as a Post-Human – Shed mortality through forbidden tech
 
 ### 3. Vengeance & Justice
@@ -630,7 +630,7 @@ Shakespearean Tragedy in Space
 
 ### 4. THE EMPIRE BURNS
 1. [REVOLT] erupts when [PEASANT FLEET] (junk-ships) overwhelms [ROYAL DREADNOUGHT]
-2. [PLANET-KILLER WEAPON] is activated—but [MALFUNCTIONS], destroying [HOMEWORLD INSTEAD]
+2. [PLANET-KILLER WEAPON] is activated, but [MALFUNCTIONS], destroying [HOMEWORLD INSTEAD]
 3. [VAULT] containing [ANCESTRAL AI] is opened, unleashing [JUDGMENT UPON THE DYNASTY]
 4. [GALACTIC STORM] isolates [CAPITAL], starving [TITANIC WAR MACHINES]
 5. [LAST ALLY] dies in [PROTAGONIST]’s arms, whispering [YOU DID THIS TO US]
@@ -649,5 +649,5 @@ Shakespearean Tragedy in Space
 2. [HOLO-CHRONICLE] edits [PROTAGONIST] into [MONSTER/SAINT], erasing [TRUE STORY]
 3. [BARD-DROID] sings [EPIC OF FALLEN KING] to [ORPHANED CREW], who [DON’T UNDERSTAND]
 4. [GRAVEWORLD] is seeded with [GENETIC LEGACY], destined to [REPEAT HISTORY]
-5. [CURSED RELIC] is [LAUNCHED INTO SUN]—[IT SURVIVES]
+5. [CURSED RELIC] is [LAUNCHED INTO SUN], [IT SURVIVES]
 6. [STAR-ENTITY] whispers [NEXT TIME, END BETTER.]

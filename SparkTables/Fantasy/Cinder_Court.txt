@@ -1,7 +1,7 @@
 ====== Cinder Court ======
 
 The Dresden Files set in a Fairy Tale Kingdom
-A Dresden Files Fairy Tale — where hardboiled hedge-wizards take cases in kingdoms of glass towers and poisoned apples, solving murders with rune-chalk and sarcasm while dodging knights, nightmares, and the ever-watchful eyes of the Fae Courts.
+A Dresden Files Fairy Tale, where hardboiled hedge-wizards take cases in kingdoms of glass towers and poisoned apples, solving murders with rune-chalk and sarcasm while dodging knights, nightmares, and the ever-watchful eyes of the Fae Courts.
 Think trench coats over velvet doublets, familiars with union cards, and a grumpy wizard who owes the Queen of Thorns three favors and a bottle of whiskey.
 
 === ROLES ===
@@ -797,11 +797,11 @@ Think trench coats over velvet doublets, familiars with union cards, and a grump
 6. [HERO] shatters [MIRROR], defying [SIDE].
 
 ### 6. Aftermath
-1. [HERO] walks into [GRAVEYARD]—legend born.
+1. [HERO] walks into [GRAVEYARD], legend born.
 2. [KINGDOM] pretends nothing happened.
 3. [HERO] buries [THING] under [MOON STONE].
 4. [HERO] becomes tavern tale in [RAT ALLEY].
 5. [RIDE]’s bones mark [BATTLEFIELD].
-6. [HERO]’s [TIE] inherits [CASE]—cycle continues.
+6. [HERO]’s [TIE] inherits [CASE], cycle continues.
 
 

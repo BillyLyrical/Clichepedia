@@ -169,7 +169,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 1. The Mirror of Souls – Reflects a person’s true nature, revealing hidden curses or past lives
 2. The Emperor’s Seal – A jade stamp that legitimizes rulership… or dooms those unworthy to wield it
 3. The Eight Trigrams Compass – A navigational tool that charts paths through both land and the spirit world
-4. The Phoenix Feather – A single plume that can resurrect the dead—once
+4. The Phoenix Feather – A single plume that can resurrect the dead, once
 5. The Black Tortoise Amulet – Grants invulnerability, but slowly turns the wearer to stone
 6. The Moon Rabbit’s Mortar – A celestial alchemy tool that can refine immortality elixirs – or poisons
 
@@ -178,7 +178,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 2. The Infinite Inkstone – Never dries; its calligraphy can summon what is written
 3. The Hundred-Forged Needle – A physician’s tool that can stitch wounds closed with a single touch
 4. The Ghost Lantern – A paper lamp that illuminates the unseen world when lit with a drop of blood
-5. The Farmer’s Jade Sickle – Harvests crops in minutes—but rumors say it once reaped souls
+5. The Farmer’s Jade Sickle – Harvests crops in minutes, but rumors say it once reaped souls
 6. The Scholar’s Cursed Brush – Writes truths the wielder cannot deny, even at their own peril
 
 ### 4. Vehicles & Vessels
@@ -191,7 +191,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 
 ### 5. Cursed & Dangerous Objects
 1. The Blood Coin – A cursed copper piece that brings wealth… but only through tragedy
-2. The Screaming Jar – A sealed urn containing a tormented spirit that whispers secrets—and lies
+2. The Screaming Jar – A sealed urn containing a tormented spirit that whispers secrets, and lies
 3. The Widow’s Comb – A beautiful hairpiece that slowly drains the life of whoever wears it
 4. The General’s Last Orders – A scroll that, when read aloud, compels listeners to relive a doomed battle
 5. The Hungry Bell – A temple bell that, when rung, summons something that should not be fed
@@ -200,7 +200,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 ### 6. MacGuffins & Plot Devices
 1. The Peach of Immortality – A single fruit from the gods’ orchard, granting eternal life – or doom
 2. The Broken Halberd of Lu Bu – A weapon fragment said to still carry its wielder’s unstoppable rage
-3. The Dragon’s Pearl – A glowing orb that controls rain, floods, or storms—coveted by emperors and dragons alike
+3. The Dragon’s Pearl – A glowing orb that controls rain, floods, or storms, coveted by emperors and dragons alike
 4. The Book of the Yellow Emperor – A lost medical text that could cure any ailment… or create plagues
 5. The Key to the Underworld – A jade amulet that opens gates to the land of the dead
 6. The Unfinished Poem – A verse left incomplete by a dying scholar; finishing it may rewrite fate
@@ -327,7 +327,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 1. The White Cloud Monastery – Daoist monks who master martial arts and alchemy
 2. The Silent Sutra Sect – Buddhist scholars who preserve forbidden knowledge in a hidden library
 3. The Iron Body School – A martial arts clan whose techniques render them nearly invulnerable
-4. The Star-Gazers’ College – Astrologers who predict disasters—and sometimes cause them
+4. The Star-Gazers’ College – Astrologers who predict disasters, and sometimes cause them
 5. The Alchemists of the Golden Flame – Seekers of immortality who dabble in dangerous elixirs
 6. The Exorcist Brotherhood – Wandering priests who bind demons and restless spirits
 
@@ -359,7 +359,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 
 ### 1. Betrayals & Shifting Loyalties
 1. The Letter in the Sleeve – A secret missive reveals a trusted ally is working for the enemy
-2. The Poisoned Banquet – A celebratory feast turns deadly—who switched the cups?
+2. The Poisoned Banquet – A celebratory feast turns deadly, who switched the cups?
 3. The General’s Secret Son – A battlefield foe is revealed to be the illegitimate child of a noble
 4. The Broken Oath – A sworn brotherhood dissolves when honor clashes with survival
 5. The Turncoat Magistrate – A corrupt official switches sides mid-negotiation for personal gain
@@ -375,14 +375,14 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 
 ### 3. Sudden Violence & Chaos
 1. The Assassin’s Mistake – A killing blow hits the wrong target, framing an innocent
-2. The Burning Bridge – Escape or pursuit is cut off by flames—was it sabotage or accident?
+2. The Burning Bridge – Escape or pursuit is cut off by flames, was it sabotage or accident?
 3. The Duel of Honor – A personal feud erupts into public combat at the worst time
 4. The Stampede – Battlefield elephants/terracotta horses break loose, crushing friend and foe
 5. The Rebellion’s Spark – A small protest ignites a citywide riot
-6. The Dragon’s Wrath – A river floods or a mountain quakes—was it natural or divine?
+6. The Dragon’s Wrath – A river floods or a mountain quakes, was it natural or divine?
 
 ### 4. Hidden Truths Revealed
-1. The Emperor’s Double – The ruler is an impostor—who knows the truth?
+1. The Emperor’s Double – The ruler is an impostor, who knows the truth?
 2. The Unmarked Grave – A buried corpse holds proof of a royal bloodline
 3. The Alchemist’s Failure – An immortality elixir turns its drinker into a monster
 4. The Lost Edict – A missing imperial decree changes the fate of a province
@@ -392,17 +392,17 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 ### 5. Moral Dilemmas & Impossible Choices
 1. The Child on the Battlefield – An orphan stands between two warring champions
 2. The Bridge of Knives – To cross, someone must bleed on the sacred blades
-3. The Ghost’s Bargain – A spirit offers help—in exchange for a living host
+3. The Ghost’s Bargain – A spirit offers help, in exchange for a living host
 4. The Last Rice Bowl – A village’s final food stores must be given to either refugees or soldiers
-5. The Traitor’s Mercy – A hated foe surrenders—but sparing them angers allies
+5. The Traitor’s Mercy – A hated foe surrenders, but sparing them angers allies
 6. The Caged Songbird – Freeing a captive dooms a city’s protection
 
 ### 6. Cosmic & Fateful Twists
 1. The Reincarnated Rival – A past-life enemy returns, remembering everything
-2. The Inverted Prophecy – The oracle’s words were misinterpreted—disaster is coming
+2. The Inverted Prophecy – The oracle’s words were misinterpreted, disaster is coming
 3. The Heavenly Trial – The gods demand a mortal solve their divine dispute
 4. The Year of the Broken Zodiac – Animal spirits abandon their roles, causing chaos
-5. The Unlucky Constellation – The stars align against a faction—but why?
+5. The Unlucky Constellation – The stars align against a faction, but why?
 6. The Phoenix’s Judgment – A trial by fire decides who is worthy to rule
 
 ===== Ships =====
@@ -453,7 +453,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 3. The Never-Arriving Caravan – A merchant train doomed to circle the desert for eternity
 4. The Horse of 1000 Needles – A steed that grants speed but pierces its rider’s skin with every gallop
 5. The Drowning Chariot – A noble’s carriage that sinks into any body of water it crosses
-6. The Bridge of One Crossing – A spectral path that appears only once—those who step off vanish
+6. The Bridge of One Crossing – A spectral path that appears only once, those who step off vanish
 
 ===== Folk =====
 
@@ -521,18 +521,18 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 3. Curse of the Unfilial – Target who dishonored family is haunted by weeping ancestor shades
 4. Dance of the Paper Souls – Animate funeral effigies to fight, but they mimic the dead’s personalities
 5. Bloodline Geas – A family curse that activates if descendants break an ancient oath
-6. Mandate of the Yellow Emperor – Channel the wisdom of the first emperor for perfect strategy—but his arrogance comes with it
+6. Mandate of the Yellow Emperor – Channel the wisdom of the first emperor for perfect strategy, but his arrogance comes with it
 
 ### 3. Body & Martial Magic
 1. Golden Needle Alchemy – Insert needles to suppress pain, enhance reflexes, or delay death – with side effects
 2. Drunken God’s Stagger – Move unpredictably in battle, but must actually be intoxicated
 3. Iron Skin Meditation – Skin hardens like forged metal, but the caster slowly rusts
-4. Meridian Strike – A pressure-point touch that paralyzes, heals, or kills—caster must know which meridian is which
+4. Meridian Strike – A pressure-point touch that paralyzes, heals, or kills, caster must know which meridian is which
 5. Hundred Steps Without Breath – Run at supernatural speed, but collapse gasping afterward
 6. Flesh-Sculpting Art – Reshape faces and bodies like clay, but original features return at midnight
 
 ### 4. Fate & Illusion Magic
-1. Butterfly Dream Hex – Trap a target in an illusion of their greatest desire—but they may not wake up
+1. Butterfly Dream Hex – Trap a target in an illusion of their greatest desire, but they may not wake up
 2. Thread of Destiny – Tie two people’s fates together; their wounds and luck become shared
 3. Moonlit Mirage – Create a perfect double that lasts until dawn or until touched
 4. Riddle of the Stone Sage – Ask a question, and the next object you touch answers cryptically
@@ -542,17 +542,17 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 ### 5. Forbidden & Blood Magic
 1. Nine Skulls Divination – Learn the future by arranging skulls, but one must be a fresh victim’s
 2. Black Tortoise Pact – Gain unbreakable defense, but your shadow becomes a ravenous monster
-3. Heart-Stealing Ritual – Rip out a still-beating heart to extend your life—the donor’s ghost will follow you
-4. Soulfire Lantern – Burn fragments of your soul for intense power—recovery takes years
+3. Heart-Stealing Ritual – Rip out a still-beating heart to extend your life, the donor’s ghost will follow you
+4. Soulfire Lantern – Burn fragments of your soul for intense power, recovery takes years
 5. Great Drought Summons – Call forth a desert spirit that withers the land in exchange for service
 6. Chain of the Unworthy – Bind a spirit into servitude, but each command leaves a visible iron scar on your skin
 
 ### 6. Celestial & Cosmic Magic
 1. Starfall Invocation – Pull down a meteorite, but its impact site becomes a cursed zone
-2. Phoenix Rebirth Ceremony – Return from death once—but as something not quite human
+2. Phoenix Rebirth Ceremony – Return from death once, but as something not quite human
 3. Heaven’s Rebuke – Call divine judgment on a target, but the gods are fickle in their punishments
 4. Dragon’s Debt – A water dragon grants a boon, but you must repay it in a year or drown
-5. Jade Emperor’s Decree – Issue a command that must be obeyed—including by yourself
+5. Jade Emperor’s Decree – Issue a command that must be obeyed, including by yourself
 6. Ritual of the Broken Sky – Temporarily nullify all magic in a region, including your own
 
 ===== Vibes =====
@@ -593,7 +593,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 1. Brushing Sleeves Against a Doorway – To ward off eavesdropping spirits
 2. The Unfinished Knot – A ribbon tied loosely, symbolizing unresolved fate
 3. Spitting Three Times – To curse someone without words
-4. Offering Tea with Both Hands – A sign of respect—or a hidden blade in the saucer
+4. Offering Tea with Both Hands – A sign of respect, or a hidden blade in the saucer
 5. Burning False Money – Paper offerings for the dead, but some counterfeiters sell cursed versions
 6. The Silent Nod – How assassins acknowledge their targets
 
@@ -620,7 +620,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 2. [WARLORD'S SPY] infiltrates [HERO'S CAMP] by posing as [BLIND MINSTREL]
 3. [GHOST BRIDE] demands [HERO] complete [UNFINISHED BUSINESS] to escape [UNDERWORLD]
 4. [TALKING MONKEY] steals [MAGICAL PEACH], forcing [PARTY] to chase it through [SPIRIT REALM]
-5. [ALCHEMIST] offers [ELIXIR OF LIFE]—if [HERO] retrieves [DRAGON'S TEAR] from [WAR ZONE]
+5. [ALCHEMIST] offers [ELIXIR OF LIFE], if [HERO] retrieves [DRAGON'S TEAR] from [WAR ZONE]
 6. [BROKEN SWORD SPIRIT] possesses [WARRIOR], driving them to [AVENGE OLD WRONG]
 
 ### 3. The Web of Intrigue
@@ -629,7 +629,7 @@ Darger and Surplus Chasing the Phoenix by Michael Swanwick (treated as Epic Fant
 3. [HERO] seduces [GENERAL'S WIFE] to steal [BATTLE PLANS], sparking [CHAOTIC DUEL]
 4. [WIZARD PRIME MINISTER] manipulates [EMPEROR] using [ILLUSION MAGIC] and [FORGED PROPHECIES]
 5. [WARLORD] poisons [ALLIED GENERAL] during [PEACE FEAST], framing [INNOCENT SERVANT]
-6. [UNDERWORLD GOD] offers [VICTORY] in exchange for [SOULS OF SOLDIERS]—but at what cost?
+6. [UNDERWORLD GOD] offers [VICTORY] in exchange for [SOULS OF SOLDIERS], but at what cost?
 
 ### 4. The Dark Revelation
 1. [PHOENIX] reveals itself not as [DIVINE GUIDE] but [APOCALYPTIC HARBINGER]

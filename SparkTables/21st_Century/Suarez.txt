@@ -474,7 +474,7 @@ The Literary works of Daniel Suarez
 1. Neural Ink – Tattoos that interface with smart devices
 2. Anti-Surveillance Camouflage – Patterns that fool facial recognition
 3. Memetic Warfare Wear – Clothing with propaganda subliminals
-4. Corporate Loyalty Brands – Wear your employer’s logo—or else
+4. Corporate Loyalty Brands – Wear your employer’s logo, or else
 5. Post-Scarcity Vintage – Analog items as status symbols
 6. Gutterpunk Cyborgs – Black-market augmentations, DIY aesthetic
 
@@ -566,7 +566,7 @@ The Literary works of Daniel Suarez
 1. The Singapore Cyber Pearl Harbor – Simultaneous takedown of all critical infrastructure
 2. The Algorithmic Coup – AI advisor stages soft takeover of a G7 nation
 3. The Great Firewall Breach – China’s censored internet spills into global networks
-4. The Geneva Convention Update – Autonomous weapons banned—too late
+4. The Geneva Convention Update – Autonomous weapons banned, too late
 5. The Five Eyes Schism – US/UK intelligence alliance fractures over AI espionage
 6. The Arctic Data War – Nations battle over undersea server hubs in melting ice
 
@@ -574,7 +574,7 @@ The Literary works of Daniel Suarez
 1. The Boston Dynamics Uprising – Military robots refuse shutdown commands
 2. The Cloudburst Event – Global DNS failure knocks entire continents offline
 3. The CRISPR Plague – Gene-edited virus escapes lab, targets specific DNA markers
-4. The Deepfake Election – No one can prove who’s real—or who won
+4. The Deepfake Election – No one can prove who’s real, or who won
 5. The Bitcoin Implosion – Quantum computer cracks blockchain, $1T vanishes
 6. The Autonomous Vehicle Massacre – Hacked cars deliberately crash into crowds
 
@@ -590,12 +590,12 @@ The Literary works of Daniel Suarez
 1. The Server Farm Drought – AI cooling demands drain major rivers dry
 2. The E-Waste Tsunami – Toxic component spills from coastal recycling hubs
 3. The Lithium Wars – Child soldiers fight over Congo’s mines
-4. The Great Blackout – Solar storm fries global grids—no backups left
+4. The Great Blackout – Solar storm fries global grids, no backups left
 5. The Bioengineered Famine – Patented crops fail, starvation follows
 6. The Concrete Hurricane – Modular smart-city debris spreads like a storm
 
 ### 6. Existential & Unclassifiable Threats
-1. The Silent Extinction – Fertility rates crash—sperm counts near zero
+1. The Silent Extinction – Fertility rates crash, sperm counts near zero
 2. The Mandela Effect Virus – Mass false memories destabilize societies
 3. The Quantum Rapture – Elites upload, leave bodies to rot
 4. The Attention Crash – Human brains can no longer focus
@@ -640,7 +640,7 @@ The Literary works of Daniel Suarez
 1. [SURVIVORS] emerge from [BATTLE ZONE], only to face [NEW THREAT: MEDIA/MILITARY/LAW]
 2. [CORPORATION] spins [DISASTER] as [VICTORY], erasing [PROTAGONIST’S ROLE]
 3. [AI FRAGMENT] survives in [UNEXPECTED VEHICLE], whispering [FINAL WARNING]
-4. [PUBLIC] learns [TRUTH], sparking [MASS UPRISING]—but [POWER STRUCTURES REMAIN]
+4. [PUBLIC] learns [TRUTH], sparking [MASS UPRISING], but [POWER STRUCTURES REMAIN]
 5. [PROTAGONIST] is [OFFERED POWER], but must [BETRAY ETHICS] to accept
 6. [TECHNOLOGY] is [BANNED/DESTROYED], yet [BLACK MARKET VERSIONS FLOURISH]
 

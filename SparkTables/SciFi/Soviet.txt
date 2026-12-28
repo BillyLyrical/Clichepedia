@@ -412,21 +412,21 @@ lots of vodka, everyone is miserable and cold, Bears & Wolves & Snow
 ### 1. Betrayals & Purges
 1. You’ve Been Denounced! – A comrade secretly files a report, and now the KGB is watching you
 2. The Informant Was You All Along – A hidden directive reveals someone in the group was a snitch from the start
-3. The Officer is a Defector – The ranking official tries to flee to the West—dragging you into their treason
+3. The Officer is a Defector – The ranking official tries to flee to the West, dragging you into their treason
 4. The Rival Faction Strikes – A competing branch of the Party moves against your operation
-5. The Hero of Labor is a Fraud – The celebrated worker’s achievements are exposed as lies—now everyone must cover it up
-6. The Executioner Refuses – The man with the gun hesitates—does mercy or madness follow?
+5. The Hero of Labor is a Fraud – The celebrated worker’s achievements are exposed as lies, now everyone must cover it up
+6. The Executioner Refuses – The man with the gun hesitates, does mercy or madness follow?
 
 ### 2. Supply Chain Disasters
 1. The Vodka is Poisoned – The only drinkable liquid in 100 miles is now a bioweapon
 2. The Last Bullet is a Dud – In the climactic moment, the gun clicks empty
-3. The Rations are Sawdust – The food stocks were falsified—starvation looms
+3. The Rations are Sawdust – The food stocks were falsified, starvation looms
 4. The Fuel is Watered Down – The truck sputters to a halt in the middle of nowhere
 5. The Blueprints are Wrong – The secret weapon facility is not where the map says
 6. The Medicine is Placebo – The radiation sickness pills? Just chalk
 
 ### 3. Bureaucratic Nightmares
-1. The Orders Contradict – Two superiors demand opposite actions—who do you obey?
+1. The Orders Contradict – Two superiors demand opposite actions, who do you obey?
 2. The Permit is Missing – Without Form 27-B, the mission cannot proceed – but it was just here
 3. The Files are Censored – Critical documents arrive with entire paragraphs blacked out
 4. The Meeting is Endless – A Party debate traps you for hours while the crisis worsens
@@ -439,14 +439,14 @@ lots of vodka, everyone is miserable and cold, Bears & Wolves & Snow
 3. The Snow Speaks – The wind whispers names of the disappeared
 4. The Astronaut is Still Alive – A lost cosmonaut returns… but what came back with them?
 5. The Painting’s Eyes Follow You – Lenin’s portrait blinks
-6. The Machine Knows – A broken computer spits out accurate predictions—but only of tragedies
+6. The Machine Knows – A broken computer spits out accurate predictions, but only of tragedies
 
 ### 5. Violent Absurdities
 1. The Bear is a Soviet Agent – A trained attack bear with a KGB collar mauls the wrong target
-2. The Tank Crew is Drunk – The armored cavalry arrives—but they can’t aim straight
+2. The Tank Crew is Drunk – The armored cavalry arrives, but they can’t aim straight
 3. The Prisoners Revolt… Poorly – The gulag uprising is doomed, but now you must crush it
 4. The Assassin Misses (But Hits Someone Else) – A botched hit sparks a new crisis
-5. The Weapon Malfunctions Spectacularly – The experimental device does something—just not what was intended
+5. The Weapon Malfunctions Spectacularly – The experimental device does something, just not what was intended
 6. The Snowmobile is a Deathtrap – The only escape vehicle is held together by rust and hope
 
 ### 6. Existential Despair
@@ -454,7 +454,7 @@ lots of vodka, everyone is miserable and cold, Bears & Wolves & Snow
 2. The Hero is Forgotten – Your deeds will be erased from history
 3. The Love Letter is Intercepted – A private moment becomes state evidence
 4. The Child is a Spy – The sweet orphan was planted to monitor you
-5. The Sun Doesn’t Rise – A nuclear winter test goes wrong—or is this the end?
+5. The Sun Doesn’t Rise – A nuclear winter test goes wrong, or is this the end?
 6. The Party Celebrates Your Failure – Your suffering is now a propaganda lesson
 
 ===== Ships =====
@@ -646,7 +646,7 @@ lots of vodka, everyone is miserable and cold, Bears & Wolves & Snow
 2. A single bulb flickers, as if considering whether to give up entirely
 3. The floor vibrates with the distant groan of engines pushed too hard
 4. Someone has scratched ‘I DID MY PART’ into the wall. The letters are desperate
-5. The vodka here doesn’t burn going down—it’s the only warmth you’ll get
+5. The vodka here doesn’t burn going down, it’s the only warmth you’ll get
 6. The Party rewards the vigilant. You are being watched
 
 ### 6. Soviet Space Fashion
@@ -703,6 +703,6 @@ lots of vodka, everyone is miserable and cold, Bears & Wolves & Snow
 1. [PROTAGONIST] faces [FINAL SHOWDOWN] at [MOSCOW SPACE COMMAND]
 2. [DOOMSDAY DEVICE] counts down as [HERO] and [VILLAIN] brawl in [ZERO GRAVITY]
 3. [MOTHERLAND]’s fate rests on [MANUAL OVERRIDE] deep in [REACTOR CORE]
-4. [SACRIFICE] is made—[SHIP], [LOVER], or [IDEALS]—to stop [ARMAGEDDON]
+4. [SACRIFICE] is made, [SHIP], [LOVER], or [IDEALS], to stop [ARMAGEDDON]
 5. [SURVIVORS] watch as [EARTH] burns, unsure if [REVOLUTION WAS WORTH IT]
 6. [CREDITS ROLL] over [SOVIET ANTHEM] as [SNOW FALLS ON RUINS]

@@ -307,7 +307,7 @@ The Belters, Asteroid Miners, Wild Catters, Pirates etc that live and work in th
 ### 1. Belter Clans & Freeholds
 1. The Rockborn Syndicate - A coalition of generational miner families who control key ice veins
 2. The Void Sons - Radical anarchists who sabotage corporate ops to preserve Belter independence
-3. The Spin Doctors - Engineers who maintain critical habitat stations—and extort those who rely on them
+3. The Spin Doctors - Engineers who maintain critical habitat stations, and extort those who rely on them
 4. The Tetherfolk - Nomads living on interconnected ship chains, distrustful of fixed settlements
 5. The Ghost Belt Alliance - A secret society claiming descent from a lost pre-collapse colony
 6. The Freehaul Collective - Courier network turned smuggling ring, moving anything for the right price
@@ -607,14 +607,14 @@ The Belters, Asteroid Miners, Wild Catters, Pirates etc that live and work in th
 ### 1. LIFE ON THE FRINGE / CALL TO ADVENTURE
 1. [CREW]’s mining ship picks up a [DISTRESS SIGNAL] from a [CORPSHIP/ABANDONED COLONY], but [COMPANY] orders them to ignore it
 2. [BELTER PROSPECTOR] discovers a [MOTHERLODE] of [EXOTIC ORE/ALIEN ARTIFACT], but the [CLAIM] is disputed by [PIRATES/CORP SECURITY]
-3. [SHIP’S ENGINEER] uncovers [SABOTAGE] in the life-support systems—someone wants the crew [DEAD/SILENCED]
+3. [SHIP’S ENGINEER] uncovers [SABOTAGE] in the life-support systems, someone wants the crew [DEAD/SILENCED]
 4. [ICE HAULER] crew is drafted into a [SMUGGLING OP] after their [CAPTAIN] owes a debt to the [OUTER RIM SYNDICATE]
 5. [FAMILY-OWNED MINING VESSEL] is [REPOSSESSED] by [EARTH/MARS GOV], forcing them into [ILLEGAL WORK]
 6. [SPACER] wakes from [CRYOSLEEP] to find their [SHIP/COLONY] [ABANDONED/INFESTED WITH MAD AI]
 
 ### 2. BELTER JUSTICE / FIRST CONFLICTS
 1. [CREW] must [NAVIGATE A DEAL] between [RIVAL GANGS] on [CERES/TYCHO STATION] to secure [SUPPLIES]
-2. [PIRATE SHIP] demands [TRIBUTE]—do [CREW] [FIGHT/TRICK/FLEE]?
+2. [PIRATE SHIP] demands [TRIBUTE], do [CREW] [FIGHT/TRICK/FLEE]?
 3. [SMALL CLAIM] is [RAIDED] by [CORP MERCENARIES], forcing [CREW] to [DEFEND IT GUERRILLA-STYLE]
 4. [LAWLESS ASTEROID] becomes a battleground when [CREW] is caught in a [TERRITORIAL WAR] between [DRAGONFLY GANG] and [VAC-SUITED MERCENARIES]
 5. [CREW] discovers a [MURDER] on their station and must [INVESTIGATE] before [LOCAL WARLORD] pins it on them
@@ -625,7 +625,7 @@ The Belters, Asteroid Miners, Wild Catters, Pirates etc that live and work in th
 2. [SHIP’S DOC] realizes the crew’s [SUPPRESSED MEMORIES] point to a [CORPORATE EXPERIMENT]
 3. [CREW] intercepts a [SECURE TRANSMISSION] revealing [EARTH/MARS] plans to [SABOTAGE BELTER INDEPENDENCE]
 4. [MYSTERIOUS CARGO] is actually a [POLITICAL PRISONER/REVOLUTIONARY LEADER] marked for [DISAPPEARANCE]
-5. [AI NANITES] in the [ORE] are [REWRITING HUMAN DNA]—and [CREW] is already [INFECTED]
+5. [AI NANITES] in the [ORE] are [REWRITING HUMAN DNA], and [CREW] is already [INFECTED]
 6. [GHOST SHIP]’s logs reveal a [COVER-UP] about the [FIRST BELTER REVOLT] that was [ERASED FROM HISTORY]
 
 ### 4. NO AIR, NO MERCY / DESCENT INTO CHAOS
@@ -638,16 +638,16 @@ The Belters, Asteroid Miners, Wild Catters, Pirates etc that live and work in th
 
 ### 5. REBELLION / LAST-DITCH GAMBLE
 1. [CREW] repurposes [MINING EQUIPMENT] into [WEAPONS] for a [GUERRILLA ATTACK]
-2. [BELTER ALLIANCE] offers [SUPPORT]—if [CREW] can [PROVE THEIR LOYALTY] in a [SUICIDE MISSION]
+2. [BELTER ALLIANCE] offers [SUPPORT], if [CREW] can [PROVE THEIR LOYALTY] in a [SUICIDE MISSION]
 3. [SHIP’S ENGINEER] rigs the [REACTOR] to [BLOW THE DOCKS] and [ESCAPE BLOCKADE]
 4. [CREW] broadcasts [INCIMINATING EVIDENCE] to the [ENTIRE BELT], sparking [OPEN REVOLT]
 5. [TRAPPED IN A CAVE-IN], [CREW] must [TUNNEL THROUGH ROCK] before [AIR RUNS OUT]
-6. [FINAL STAND]—[CREW] lures [ENEMY SHIP] into a [TRAP] using [ASTEROID’S MAGNETIC FIELD]
+6. [FINAL STAND], [CREW] lures [ENEMY SHIP] into a [TRAP] using [ASTEROID’S MAGNETIC FIELD]
 
 ### 6. AFTERMATH / NEW BELTER AGE
-1. [CREW] becomes [FOLK HEROES]—but now [EVERY PIRATE/CORP] wants them [DEAD OR HIRED]
-2. [STATION] is [LIBERATED], but the [COST] was [HALF THE CREW]—was it worth it?
+1. [CREW] becomes [FOLK HEROES], but now [EVERY PIRATE/CORP] wants them [DEAD OR HIRED]
+2. [STATION] is [LIBERATED], but the [COST] was [HALF THE CREW], was it worth it?
 3. [CREW] escapes with [STOLEN BLUEPRINTS/TECH], becoming [OUTLAW INNOVATORS] in the [BELT]
 4. [SECRET] they uncovered [CHANGES THE BELT FOREVER], but only [THEY] know the [TRUTH]
-5. [CORP/GOV] offers [CREW] a [PARDON]—if they [BETRAY THEIR OWN KIND]
+5. [CORP/GOV] offers [CREW] a [PARDON], if they [BETRAY THEIR OWN KIND]
 6. [CREW] [DISAPPEARS INTO THE DARK], leaving behind only [LEGENDS AND A DISTRESS BEACON]

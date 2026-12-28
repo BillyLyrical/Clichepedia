@@ -1,5 +1,9 @@
 ====== The Fichtean Curve ======
 
+Crisis-driven plot structure: incident, rising crises, climax.
+
+===== TABLE =====
+
 ### 1. INCITING INCIDENT
 1. [PROTAGONIST] discovers [SHOCKING SECRET] about [ANTAGONIST] at [LOCATION]
 2. [OUTSIDER] arrives in [SETTING], disrupting [STATUS QUO]

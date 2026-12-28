@@ -83,14 +83,14 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 2. The Student Who Surpassed – Now rivals, but respect lingers
 3. Reluctant Guardian – Forced to protect someone they didn’t choose
 4. Mentor Turned Tyrant – I taught you everything… now I’ll undo it
-5. Anonymous Patron – A mysterious figure funds their training—why?
+5. Anonymous Patron – A mysterious figure funds their training, why?
 6. The Unfinished Lesson – A skill they never mastered in time
 
 ### 5. Comrades & Crew
 1. War Band Brothers – Veterans of a battle no one else remembers
 2. The Crew’s Locket – Each member holds a fragment of a treasure map
 3. Prison Brethren – Escaped together; trust forged in chains
-4. The Missing Piece – One member vanished—was it betrayal or sacrifice?
+4. The Missing Piece – One member vanished, was it betrayal or sacrifice?
 5. Guild of Shadows – All answer to the same hidden master
 6. The Drinking Pact – One last job, sworn over ale… but it never is
 
@@ -168,7 +168,7 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 3. The Alchemist’s Last Formula – Ink that shifts to reveal its secrets only under moonlight
 4. The Chain of the Slave-King – Broken links grant strength, but each carries a memory of suffering
 5. The Bishop’s Hollow Bible – A tome with a hidden compartment for poison or pardons
-6. The Phantom’s Mask – Wear it to become someone else—permanently, if left on too long
+6. The Phantom’s Mask – Wear it to become someone else, permanently, if left on too long
 
 ### 3. Tools of Intrigue
 1. The Spymaster’s Quill – Writes in ink only the intended reader can see
@@ -188,10 +188,10 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 
 ### 5. MacGuffins of Destiny
 1. The Iron Crown of the Bastard King – Whoever wears it is rightful ruler… but it burns the unworthy
-2. The Last Will of the Sun King – A document that divides the kingdom—if it’s ever found
+2. The Last Will of the Sun King – A document that divides the kingdom, if it’s ever found
 3. The Witch-Queen’s Unborn Child – A bottled fetus that dreams the future
 4. The Clockwork Heart – A surgeon’s masterpiece that can revive the dead… once
-5. The Bishop’s Black Eucharist – A single communion wafer that grants divine favor—or damns the eater
+5. The Bishop’s Black Eucharist – A single communion wafer that grants divine favor, or damns the eater
 6. The Duelist’s Silence – A pistol shot frozen in time; when fired, it kills both shooter and target
 
 ### 6. Props with a Past
@@ -246,7 +246,7 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 ### 6. Grand & Terrible Landmarks
 1. The Sun King’s Broken Colossus – A shattered statue that weeps gold when lightning strikes
 2. The Executioner’s Grand Staircase – A palace steps where traitors are beheaded, one per day
-3. The Warlock’s Lighthouse – Its beam doesn’t guide ships—it steers them into rocks
+3. The Warlock’s Lighthouse – Its beam doesn’t guide ships, it steers them into rocks
 4. The Cathedral of the Nameless Saint – A holy site dedicated to a martyr no one remembers
 5. The Marquis’ Hedge Maze – Its walls are made of thorns… and the bones of lost guests
 6. The Clockwork Bastille – A prison where time moves differently, and inmates age decades in days
@@ -281,7 +281,7 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 1. The Dagger’s Echo – A killer who strikes from where shadows overlap
 2. The Wineskin Poisoner – A jovial drunk who serves death in vintage cups
 3. The Gravedancer – An undertaker who strangles with burial shrouds
-4. The Coin-Flip Killer – Leaves a gold piece on each victim’s eyes—heads or tails?
+4. The Coin-Flip Killer – Leaves a gold piece on each victim’s eyes, heads or tails?
 5. The Candlelighter – Arsonist who only burns buildings with people inside
 6. The Barber-Surgeon – His straight razor cures more than just beards
 
@@ -324,7 +324,7 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 2. The Black Quill Society – Pamphleteers whose words spark riots
 3. The Bastille’s Shadow – Escapees from the infamous prison, now hunting their jailers
 4. The Sickle & Rapier – Farmers and disgraced duelists fighting side by side
-5. The Children of the Guillotine – Radicals who believe all nobility must fall—literally
+5. The Children of the Guillotine – Radicals who believe all nobility must fall, literally
 6. The Lamplighters – Spies who communicate through coded streetlamp signals
 
 ### 4. The Occult’s Whisper
@@ -345,7 +345,7 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 
 ### 6. The Grey Middle
 1. The Wandering Circus – A troupe of performers who smuggle fugitives in plain sight
-2. The Mercenary’s Crossroads – A tavern where oaths are sworn—and broken—over ale
+2. The Mercenary’s Crossroads – A tavern where oaths are sworn, and broken, over ale
 3. The Bankers of the Broken Scale – Moneylenders who finance both sides of every war
 4. The Hermit’s Accord – A secretive order that negotiates truces… for a terrible price
 5. The Courier’s Guild – Messengers who never read the letters they carry – officially
@@ -367,7 +367,7 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 3. The Prophecy Was Misread – The chosen one is not who you think
 4. The Prisoner Wanted to Be Caught – Their cell is the perfect hideout
 5. The Holy Relic is a Fake – The real one was lost centuries ago
-6. The Witness is Lying… For You – Their false testimony saves you—but damns another
+6. The Witness is Lying… For You – Their false testimony saves you, but damns another
 
 ### 3. Power Shifts
 1. The King is Already Dead – The court is ruled by a puppet
@@ -431,7 +431,7 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 1. The Hangman’s Horse – Its reins are a noose; dismounting strangles the rider
 2. The Duelist’s Shadowmare – A steed made of darkness that only gallops at midnight
 3. The Witch’s Herd – Goats with human eyes; they obey only those who feed them secrets
-4. The Stolen Warhorse – It bucks unless ridden toward battle—any battle
+4. The Stolen Warhorse – It bucks unless ridden toward battle, any battle
 5. The Courier’s Clockwork Mule – Never tires, but winds down at dramatic moments
 6. The Phantom Stag – A noble’s mount returned from the grave; its hooves leave bloodstains
 
@@ -487,7 +487,7 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 
 ### 5. The Unnatural
 1. The Dollfolk – People of porcelain and clockwork, pretending to be human while slowly winding down
-2. The Noonwraiths – Only exist in daylight, burning to ash at sunset—then reforming at dawn
+2. The Noonwraiths – Only exist in daylight, burning to ash at sunset, then reforming at dawn
 3. The Keyborn – Each has a lock embedded in their chest; turn it, and their soul spills out
 4. The Winebloods – Nobles who replaced their blood with vintage, growing drunk on their own emotions
 5. The Glass-Eyed – See through time but can’t interact with the present, trapped as passive observers
@@ -505,16 +505,16 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 
 ### 1. Blood & Blades
 1. Duelist’s Last Breath – Spend HP to guarantee your next attack never misses, but you cough blood for hours after
-2. Scar-Script – Carve a name into your skin to curse someone—but the wound never heals
+2. Scar-Script – Carve a name into your skin to curse someone, but the wound never heals
 3. The Musketeer’s Vengeance – A bullet fired with this spell always hits, but the shooter’s gun explodes afterward
 4. Riposte of the Phantom – Parry an attack so perfectly the attacker sees their own death in your eyes
-5. The Guillotine’s Whisper – Behead a corpse to ask it one question—it answers with its last living thought
+5. The Guillotine’s Whisper – Behead a corpse to ask it one question, it answers with its last living thought
 6. Wine-to-Venom – Turn any drink to poison, but you must sip it first to activate the magic
 
 ### 2. Shadows & Lies
 1. The Cardinal’s False Confession – Speak a lie, and the target believes it… until they hear church bells
 2. Mask of a Thousand Faces – Wear another’s visage, but their memories haunt you in dreams
-3. The Courier’s Vanishing Ink – Write a message only the intended can read—then it burns their fingers
+3. The Courier’s Vanishing Ink – Write a message only the intended can read, then it burns their fingers
 4. Thief’s Shadow-Step – Teleport to any shadow you’ve stolen an object from
 5. The Actor’s Last Line – Repeat words spoken in anger, and they become truth for a day
 6. Mirror of Misdirection – Swap places with your reflection… but it hates you and will sabotage you later
@@ -522,23 +522,23 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 ### 3. Oaths & Curses
 1. The Iron Vow – Swear on a weapon; breaking the oath makes it turn against you
 2. The Lover’s Bargain – Trade years of your life to make someone love you… but they’ll die when the debt is due
-3. The Prisoner’s Chain – Bind a foe’s soul to a place—if they leave, they rot from the feet up
+3. The Prisoner’s Chain – Bind a foe’s soul to a place, if they leave, they rot from the feet up
 4. The Debtor’s Brand – Owe a favor? Your palm burns until it’s repaid
-5. The Judge’s Last Word – Speak a command, and the target must obey—but you lose your voice for a week
+5. The Judge’s Last Word – Speak a command, and the target must obey, but you lose your voice for a week
 6. The Witch’s Tithe – Gain power by sacrificing memories; forget a face, a name, or a day you were happy
 
 ### 4. Holy & Heretical
 1. The Martyr’s Fire – Hold a burning relic without pain, but bystanders feel your wounds instead
 2. The Penitent’s Whip – Flagellate yourself to heal another’s injuries
 3. The Forbidden Psalm – Sing a hymn that shatters glass… and eardrums
-4. The Bishop’s Blind Eye – Touch a sinner to absolve them—but you inherit their guilt
+4. The Bishop’s Blind Eye – Touch a sinner to absolve them, but you inherit their guilt
 5. The Graveyard Communion – Eat soil from a grave to inherit the dead’s skills for one night
 6. The Heretic’s Last Rites – Die to resurrect instantly… as someone else’s problem
 
 ### 5. Alchemy & Oddities
 1. The Clockwork Heart – Replace your heart with a ticking engine; you no longer sleep, but you must wind it daily
 2. The Apothecary’s Mistake – Brew a potion that works perfectly… but with a random side effect
-3. The Portrait of Aging – Paint someone’s likeness to steal their youth—but the painting ages too
+3. The Portrait of Aging – Paint someone’s likeness to steal their youth, but the painting ages too
 4. The Blacksmith’s Bargain – Forge a blade that never dulls, but it thirsts for your blood
 5. The Dollmaker’s Animation – Bring a doll to life; it obeys you but is terrifyingly literal
 6. The Alchemist’s Last Gold – Turn lead to gold, but each ounce costs a year of your life
@@ -547,9 +547,9 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 1. The Gambler’s Die – Roll a six-sided die to alter fate; each face has a terrible cost
 2. The Prophet’s Headache – See the future in migraines, but the visions are always bad news
 3. The Broken Omen – Shatter a mirror to avoid death once… but your reflection now haunts you
-4. The Debt to Time – Borrow seconds from your future to act faster now—pay it back in slowed time later
+4. The Debt to Time – Borrow seconds from your future to act faster now, pay it back in slowed time later
 5. The Moon’s Contract – Sign your name in moonlight for power, but you’re bound to its phases
-6. The Final Bargain – Cheat death by offering a substitute corpse—it must be someone you love
+6. The Final Bargain – Cheat death by offering a substitute corpse, it must be someone you love
 
 ===== Vibes =====
 
@@ -567,7 +567,7 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 3. Cathedral Stained Glass Glow – Saints’ eyes follow you, their colors pooling on the floor like spilled wine
 4. Theatre-Glow – Footlights that cast actors in angelic halos… until the tragic finale
 5. Smoke from the Execution Pyre – It smells like pork and perfume, clinging to clothes for days
-6. Midnight Ink-Black – Not just dark—a void that swallows whispers whole
+6. Midnight Ink-Black – Not just dark, a void that swallows whispers whole
 
 ### 3. Clothing & Adornments
 1. Mourning Rings – Jewelry holding a lock of the dead’s hair, worn by killers as trophies
@@ -575,7 +575,7 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 3. The Duke’s Last Cravat – A neckcloth so starched it could slit a throat if flicked just right
 4. Pistol-Garters – Silk stockings hiding pocket-sized firearms
 5. Gravedigger’s Veil – Black lace that lets the wearer see ghosts… and ghosts see them
-6. The Revolutionary’s Red Heel – Nobles once wore them to mock the blood-soaked poor—now rebels do it in defiance
+6. The Revolutionary’s Red Heel – Nobles once wore them to mock the blood-soaked poor, now rebels do it in defiance
 
 ### 4. Sounds & Music
 1. The Click of a Duelist’s Boot-Heel – A deliberate signal that the fight has begun
@@ -599,7 +599,7 @@ The Anonymised stories of Alexandre Dumas in a Generfic DnD fantasy world
 3. A Clock Struck at Midnight – Its hands frozen at the hour of a murder
 4. The Bishop’s Empty Scabbard – He carries no sword… but his cane is weighted strangely
 5. A Playbill with a Bloodstain – The splatter obscures the lead actor’s name
-6. The Barber’s Rusty Razor – It’s not his shaving tool—it’s his suicide insurance
+6. The Barber’s Rusty Razor – It’s not his shaving tool, it’s his suicide insurance
 
 ===== Plot =====
 

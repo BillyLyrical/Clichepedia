@@ -134,10 +134,10 @@ Mörk Borg RPG
 3. I must bathe in eclipse-light to stop my decay
 4. I will learn the name that kills when spoken
 5. The stars owe me a debt. I’ll collect in flesh
-6. I will live forever—even if I’m the last thing alive
+6. I will live forever, even if I’m the last thing alive
 
 ### 5. The Broken & Yearning
-1. I need to hear my mother’s voice one last time—even if I must dig her up
+1. I need to hear my mother’s voice one last time, even if I must dig her up
 2. I want to see the sky again before I go blind
 3. I must hold something beautiful before my hands rot off
 4. I will find the child I abandoned in the war
@@ -184,10 +184,10 @@ Mörk Borg RPG
 3. I must bathe in eclipse-light to stop my decay
 4. I will learn the name that kills when spoken
 5. The stars owe me a debt. I’ll collect in flesh
-6. I will live forever—even if I’m the last thing alive
+6. I will live forever, even if I’m the last thing alive
 
 ### 5. The Broken & Yearning
-1. I need to hear my mother’s voice one last time—even if I must dig her up
+1. I need to hear my mother’s voice one last time, even if I must dig her up
 2. I want to see the sky again before I go blind
 3. I must hold something beautiful before my hands rot off
 4. I will find the child I abandoned in the war
@@ -342,14 +342,14 @@ Mörk Borg RPG
 3. The Last Alchemists – Seek the Philosopher’s Stone, unaware it’s a cursed black tumor
 4. The Black Star Astrologers – Chart the descent of a malevolent comet; their predictions always come true
 5. The Hollow Scholars – Study only erased histories; their libraries are full of blank pages
-6. The Moth Cabal – Believe enlightenment lies in consuming forbidden texts—literally
+6. The Moth Cabal – Believe enlightenment lies in consuming forbidden texts, literally
 
 ### 6. The Shadow Powers
 1. The Whisper Pact – A network of spies who communicate only through shared hallucinations
 2. The Thirteen Knives – Assassins who kill by severing the threads of fate
 3. The Husk Syndicate – Crime lords who deal in memories, selling them like contraband
 4. The Black Vein Cartel – Smuggle cursed relics in their own hollowed-out bones
-5. The Apostates of the Final Dawn – Believe the apocalypse is a lie—and work to make it true
+5. The Apostates of the Final Dawn – Believe the apocalypse is a lie, and work to make it true
 6. The Dripping Court – A secret tribunal that judges souls before death; their verdicts are always guilty
 
 ===== Twists =====
@@ -357,7 +357,7 @@ Mörk Borg RPG
 ### 1. Divine Betrayals
 1. The Last Prayer was a Curse – The holy words the party has been reciting are actually summoning the apocalypse
 2. The God is Dead… and Rotting – The deity they serve is a corpse, and its decay is poisoning reality
-3. The Prophecy is a Lie – The foretold savior was never meant to save anyone—just die spectacularly
+3. The Prophecy is a Lie – The foretold savior was never meant to save anyone, just die spectacularly
 4. The Saints are the Sinners – The revered holy figures were the ones who doomed the world in the first place
 5. The Divine Feast – The gods are eating the last remnants of the world… and the party is next
 6. The Altar is a Mouth – Every prayer has been feeding something far older and hungrier than any god
@@ -365,7 +365,7 @@ Mörk Borg RPG
 ### 2. The World Itself is a Lie
 1. The Sun is a False Eye – It’s always been watching, judging… and now it’s blinking
 2. The Ground is Skin – The earth is the flesh of a slumbering titan, and it’s starting to twitch
-3. Time is a Spiral – The apocalypse has happened before, and it will happen again—forever
+3. Time is a Spiral – The apocalypse has happened before, and it will happen again, forever
 4. The Stars are Holes – The night sky is riddled with punctures, and something is reaching through
 5. The Air is Poisoned by Truth – Breathing too deeply makes you remember past lives… all of them horrible
 6. The World is a Prison – And the warden just turned the key
@@ -468,7 +468,7 @@ Mörk Borg RPG
 3. The Blacklung Miners – Cough up chunks of coal… and sometimes their own lungs
 4. The Rat-Eaters – Sewer-scavengers with too many teeth and too few morals
 5. The Bone-Grinders – Millers who use cemeteries as their granaries
-6. The Last Porters – Carry the weight of the world—literally. Their backs are breaking
+6. The Last Porters – Carry the weight of the world, literally. Their backs are breaking
 
 ### 3. The Forgotten Races
 1. The Moon-Cursed – A clan of lycanthropes whose transformations are permanent… and rotting
@@ -509,7 +509,7 @@ Mörk Borg RPG
 2. Black Psalm – Sing a hymn that melts flesh, including your own tongue
 3. Corpsewalk – Possess a corpse… until its original soul fights back
 4. Gutwire – Pull a victim’s intestines like puppet strings – they stay alive for it
-5. The Last Breath – Kill a creature to steal its final words—they’re always prophetic
+5. The Last Breath – Kill a creature to steal its final words, they’re always prophetic
 6. Dripstone Curse – Target’s bones slowly turn to porous stone; they crumble in 6 days
 
 ### 2. Curses Worse Than Death
@@ -517,7 +517,7 @@ Mörk Borg RPG
 2. The Weeping Brand – A wound that never heals and weeps black tears when lied to
 3. The Rat King’s Kiss – Victim’s teeth loosen, replaced by squirming rodent incisors
 4. The Hundredth Cut – Every injury ever suffered suddenly reopens at midnight
-5. The Papery Plague – Skin turns to brittle parchment; words appear on it—someone else’s memories
+5. The Papery Plague – Skin turns to brittle parchment; words appear on it, someone else’s memories
 6. The Drowning Dream – Victim drowns in their sleep once a week until they die for real
 
 ### 3. Artifacts of Doom

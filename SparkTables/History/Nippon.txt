@@ -84,14 +84,14 @@ Japanese Samurai and Bushido and Shinto pre-gunpowder fantasy rpg
 3. Haunted Blade – Your sword whispers secrets… and demands blood
 4. Fox’s Debt – A kitsune tricked you, but now owes you a favor
 5. Temple Guardian – You are bound to protect a sacred shrine
-6. Moonlit Oath – You swore an oath under a celestial sign—now it watches
+6. Moonlit Oath – You swore an oath under a celestial sign, now it watches
 
 ### 5. Love & Passion
 1. Forbidden Lover – A rival clan’s heir shares your secret affection
 2. Widow’s Vow – Your beloved died; you refuse to let go
 3. Geisha’s Secret – A courtesan knows your darkest truth
 4. Childhood Promise – You pledged to reunite, but war tore you apart
-5. Poisoned Kiss – A lover’s embrace is deadly—by accident or design
+5. Poisoned Kiss – A lover’s embrace is deadly, by accident or design
 6. Duel of Hearts – You and a rival compete for the same person’s favor
 
 ### 6. Fate & Destiny
@@ -140,12 +140,12 @@ Japanese Samurai and Bushido and Shinto pre-gunpowder fantasy rpg
 1. Find Your Kidnapped Lover – Taken by slavers – or something worse
 2. Protect Your Lord’s Orphaned Child – The last heir to their legacy
 3. Earn Your Adoptive Father’s Pride – He saved you, but never praises you
-4. Marry Against Clan Wishes – Love or duty—you refuse to choose
+4. Marry Against Clan Wishes – Love or duty, you refuse to choose
 5. Free Your Geisha Sister from Debt – Her contract is a prison
 6. Rebuild Your Destroyed Tea House – A place of peace in a war-torn land
 
 ### 6. Freedom & Rebellion
-1. Live as a Masterless Blade – No lord, no laws—only your sword
+1. Live as a Masterless Blade – No lord, no laws, only your sword
 2. Start a Peasant Revolution – The oppressed deserve vengeance
 3. Destroy the Samurai Caste – You hate the system that birthed you
 4. Fake Your Death & Disappear – To escape your past forever
@@ -172,7 +172,7 @@ Japanese Samurai and Bushido and Shinto pre-gunpowder fantasy rpg
 
 ### 3. War & Siege
 1. Thunder-Cage Ballista – A massive crossbow that shoots chain-lightning bolts
-2. Demon-Ward Totems – Carved stakes that repel evil—until they rot
+2. Demon-Ward Totems – Carved stakes that repel evil, until they rot
 3. Ghostfire Arrows – Burn with blue flames that harm spirits and flesh alike
 4. The Crimson Wheel – A spinning blade chariot fueled by blood rituals
 5. Daimyo’s War Drum – Its beats inspire allies but summon storms
@@ -184,7 +184,7 @@ Japanese Samurai and Bushido and Shinto pre-gunpowder fantasy rpg
 3. The Oni King’s Heart – A still-beating organ that grants demonic power
 4. Sun Goddess’ Mirror (Shard) – Reflects the true soul of whoever gazes in
 5. Bottle of the Plague-Kami – Unstopping it unleashes a divine pestilence
-6. The Empty Throne’s Mandate – A blank imperial decree—fill it, and it becomes law
+6. The Empty Throne’s Mandate – A blank imperial decree, fill it, and it becomes law
 
 ### 5. Ships & Vehicles
 1. Red Crane Junk – A ship with sails painted to scare away sea spirits
@@ -198,7 +198,7 @@ Japanese Samurai and Bushido and Shinto pre-gunpowder fantasy rpg
 1. Bowl of Infinite Noodles – Never empties, but eating too much curses you with hunger
 2. Samurai’s Severed Pinky – A preserved trophy that twitches when danger nears
 3. Paper Prison – A folded origami box containing a trapped yokai
-4. Blind Poet’s Inkstone – Writing with it reveals hidden truths—at a cost
+4. Blind Poet’s Inkstone – Writing with it reveals hidden truths, at a cost
 5. Sake of the Forgotten – Drink it to erase a memory… or recover one
 6. The Laughing Oni Mask – Wearer gains strength but can’t stop grinning
 
@@ -218,7 +218,7 @@ Japanese Samurai and Bushido and Shinto pre-gunpowder fantasy rpg
 3. The Black Lotus Compound – A hidden ninja enclave beneath a teahouse
 4. Falling Petal Palace – A noble estate slowly sinking into a cursed bog
 5. The Ghost General’s Barracks – An abandoned garrison haunted by undead soldiers
-6. The Burning Archive – A samurai library where forbidden texts are kept—and sometimes burn themselves
+6. The Burning Archive – A samurai library where forbidden texts are kept, and sometimes burn themselves
 
 ### 3. Shadow & Underworld
 1. The Rat’s Nest – A maze-like slum where informants and thieves trade secrets
@@ -364,7 +364,7 @@ Japanese Samurai and Bushido and Shinto pre-gunpowder fantasy rpg
 
 ### 2. Supernatural Disruptions
 1. Your Sword Speaks - It’s possessed and won’t stop judging your actions
-2. Fox Wedding Omen - A kitsune marriage procession crosses your path—interrupting it curses you
+2. Fox Wedding Omen - A kitsune marriage procession crosses your path, interrupting it curses you
 3. Moon’s Reflection Lies - Your shadow moves independently tonight
 4. Purification Ritual Backfires - The shrine’s corruption transfers to you
 5. Oni Blood Awakens - You suddenly grow horns during an important meeting
@@ -376,7 +376,7 @@ Japanese Samurai and Bushido and Shinto pre-gunpowder fantasy rpg
 3. The Armory is Empty - Someone sold your clan’s weapons to bandits
 4. Alliance Sealed in Bad Faith - The marriage partner is already pregnant by another
 5. Poison in the Peace Treaty - Signing it will kill you; refusing means war
-6. The Daimyo is a Puppet - Literally—a ningyo (doll) replaced the real lord
+6. The Daimyo is a Puppet - Literally, a ningyo (doll) replaced the real lord
 
 ### 4. Personal Ties Betrayed
 1. Your Sensei Taught You Wrong - Your signature technique has a fatal flaw
@@ -507,50 +507,50 @@ Japanese Samurai and Bushido and Shinto pre-gunpowder fantasy rpg
 ### 1. Kami Magic
 1. Purifying Flame – A sacred fire that burns only the wicked, leaving the pure unharmed
 2. Kami’s Whisper – Hear the voice of a local spirit, but it may demand a favor in return
-3. Fox’s Illusion – Create a brief, perfect disguise—but if you lie while using it, your face sticks that way for a day
+3. Fox’s Illusion – Create a brief, perfect disguise, but if you lie while using it, your face sticks that way for a day
 4. Blood Pact – Swear an oath sealed with blood; breaking it invites a curse
 5. Mirror of Truth – A reflective surface shows a person’s true nature for one heartbeat
-6. Dance of the Dead – Summon ancestral spirits to answer three questions—but they will ask one in return
+6. Dance of the Dead – Summon ancestral spirits to answer three questions, but they will ask one in return
 
 ### 2. Onmyōji Arts
 1. Paper Talisman Trap – A slip of paper explodes, burns, or binds when triggered
-2. Five Elements Ward – Create a barrier of earth, water, fire, wind, or void—but it weakens the opposite element in you
-3. Fate-Severing Cut – With a blade and incantation, you can slice a thread of destiny—but you don’t choose which one
+2. Five Elements Ward – Create a barrier of earth, water, fire, wind, or void, but it weakens the opposite element in you
+3. Fate-Severing Cut – With a blade and incantation, you can slice a thread of destiny, but you don’t choose which one
 4. Moonlit Shadow Walk – Step through shadows to reappear elsewhere, but risk arriving with missing memories
-5. Rising Dragon Strike – A punch or weapon strike carries the force of a tidal wave—once per battle
-6. Ghost Lantern – Summon a floating light that reveals the unseen—and attracts the hungry dead
+5. Rising Dragon Strike – A punch or weapon strike carries the force of a tidal wave, once per battle
+6. Ghost Lantern – Summon a floating light that reveals the unseen, and attracts the hungry dead
 
 ### 3. Blood Magic
-1. Crimson Thread – Control a person’s limb like a puppet using their blood—but they feel everything
-2. Life-Stealing Strike – Heal your wounds by dealing them to another—corrupting your soul each time
-3. Bone Sculpting – Reshape a living creature’s bones—agony may break their mind
-4. Demon’s Bargain – Gain immense power for a night—but a random loved one dies at dawn
+1. Crimson Thread – Control a person’s limb like a puppet using their blood, but they feel everything
+2. Life-Stealing Strike – Heal your wounds by dealing them to another, corrupting your soul each time
+3. Bone Sculpting – Reshape a living creature’s bones, agony may break their mind
+4. Demon’s Bargain – Gain immense power for a night, but a random loved one dies at dawn
 5. Cursed Birth – Place a hex on an unborn child, granting them power and suffering
-6. Echoes of Pain – Inflict an old wound of yours onto another—but it returns to you twice as strong later
+6. Echoes of Pain – Inflict an old wound of yours onto another, but it returns to you twice as strong later
 
 ### 4. Martial Mysticism
 1. Iaijutsu of the Void – Draw your blade so fast it cuts the air itself, creating a vacuum slash
-2. One Mind, One Cut – A single, perfect strike that never misses—but leaves you exhausted
-3. Dancing Willow Form – Move like the wind, dodging all attacks for three breaths—then collapse
+2. One Mind, One Cut – A single, perfect strike that never misses, but leaves you exhausted
+3. Dancing Willow Form – Move like the wind, dodging all attacks for three breaths, then collapse
 4. Iron Mountain Stance – Become immovable, but you cannot act until you release it
 5. Blade of the Last Sunset – A technique that kills both attacker and defender in a single clash
-6. Scar Memorization – Study an opponent’s old wound to strike it perfectly—even if it’s healed
+6. Scar Memorization – Study an opponent’s old wound to strike it perfectly, even if it’s healed
 
 ### 5. Yokai Bargains
-1. Tengu’s Flight – Leap unnaturally far—but crows will harass you for a week
-2. Kappa’s Healing Water – Restore health by drinking from a kappa’s head—but you owe them a favor
-3. Nekomata’s Luck – Gain nine minor blessings—but each one twists slightly
-4. Oni’s Rage – Grow in size and strength—but lose yourself to bloodlust
-5. Kitsune’s Wedding Charm – Make someone adore you—but if they discover the trick, their love turns to hate
-6. Jorōgumo’s Silk – Spin unbreakable thread—but it slowly binds your soul, too
+1. Tengu’s Flight – Leap unnaturally far, but crows will harass you for a week
+2. Kappa’s Healing Water – Restore health by drinking from a kappa’s head, but you owe them a favor
+3. Nekomata’s Luck – Gain nine minor blessings, but each one twists slightly
+4. Oni’s Rage – Grow in size and strength, but lose yourself to bloodlust
+5. Kitsune’s Wedding Charm – Make someone adore you, but if they discover the trick, their love turns to hate
+6. Jorōgumo’s Silk – Spin unbreakable thread, but it slowly binds your soul, too
 
 ### 6. Geas & Oaths
-1. Silent Geas – You cannot speak of a certain event—writing or gesturing about it causes pain
+1. Silent Geas – You cannot speak of a certain event, writing or gesturing about it causes pain
 2. Blade-Bound Oath – Swear on your weapon; breaking it shatters the steel and your honor
 3. Moon Vow – Gain power at night but weaken under sunlight
 4. Name Geas – If someone learns your true name, they gain power over you
-5. Feast of Remembrance – You must prepare a meal for the dead annually—or join them
-6. Breath Debt – A spirit lends you strength—but you must repay each breath with another’s life
+5. Feast of Remembrance – You must prepare a meal for the dead annually, or join them
+6. Breath Debt – A spirit lends you strength, but you must repay each breath with another’s life
 
 ===== Vibes =====
 
@@ -613,7 +613,7 @@ Japanese Samurai and Bushido and Shinto pre-gunpowder fantasy rpg
 6. [MONK] predicts [BLOOD MOON] will awaken [SEALED ONI]
 
 ### 2. The Sword's Call
-1. [ANCESTRAL KATANA] bleeds when [HEIR] touches it—[CURSE OR DUTY?]
+1. [ANCESTRAL KATANA] bleeds when [HEIR] touches it, [CURSE OR DUTY?]
 2. [LORD] commands [SAMURAI] to [DELIVER SECRET SCROLL] through [BANDIT LANDS]
 3. [GEISHA] whispers of [SHOGUN'S TREASON] before [MYSTERIOUS DISAPPEARANCE]
 4. [BETRAYED GENERAL] returns as [YŪREI], demanding [POSTHUMOUS HONOR]
@@ -621,33 +621,33 @@ Japanese Samurai and Bushido and Shinto pre-gunpowder fantasy rpg
 6. [PEASANT REVOLT] begins after [TAX COLLECTOR] defiles [JIZŌ STATUE]
 
 ### 3. Trials of Honor
-1. [DUEL] at [TORII GATES]—loser's blood stains [SACRED ROPE (Shimenawa)]
+1. [DUEL] at [TORII GATES], loser's blood stains [SACRED ROPE (Shimenawa)]
 2. [SAMURAI] must choose: [SAVE HOSTAGE] or [OBEY LORD'S ORDER TO ATTACK]
 3. [TSURUGI] is stolen by [NINJA] who leaves [MAP TO SHINOBI CLAN VILLAGE]
-4. [ILLNESS] spreads—[ONMYŌJI] says only [PRAYER AT FALLEN TEMPLE] can cure it
+4. [ILLNESS] spreads, [ONMYŌJI] says only [PRAYER AT FALLEN TEMPLE] can cure it
 5. [FOX WIFE] tests [SAMURAI'S COMPASSION] while disguised as [CRIPPLED BEGGAR]
 6. [IMPERIAL ENVOY] demands [TRIBUTE] of [100 WARRIOR HEADS] by [NEW MOON]
 
 ### 4. The Shadow of Dishonor
-1. [SAMURAI] fails [GIRI (duty)], becoming [RONIN]—[FAMILY COMMITS SEPPUKU]
+1. [SAMURAI] fails [GIRI (duty)], becoming [RONIN], [FAMILY COMMITS SEPPUKU]
 2. [BATTLE] turns when [RAIN REVEALS] the [ENEMY GENERAL] is [LONG-DEAD FATHER]
-3. [TEMPLE] burns—[SACRED MIRROR] shatters, unleashing [AMATERASU'S WRATH]
+3. [TEMPLE] burns, [SACRED MIRROR] shatters, unleashing [AMATERASU'S WRATH]
 4. [BETRAYAL]: [TRUSTED RETAINER] is [ONI IN DISGUISE], poisoning [LORD]
 5. [CURSED ARMOR] possesses [WEARER], forcing them to [MURDER ALLIES]
-6. [FAMINE] drives [VILLAGE] to [EAT GRAVE OFFERINGS]—angering [ANCESTORS]
+6. [FAMINE] drives [VILLAGE] to [EAT GRAVE OFFERINGS], angering [ANCESTORS]
 
 ### 5. The Way Through Blood
 1. [SAMURAI] performs [MISOGI PURIFICATION] in [WATERFALL OF SUICIDES]
 2. [BLIND SWORDSMAN] teaches [KENJUTSU SECRET] before [DYING IN BATTLE]
 3. [SHRINE MAIDEN] channels [KAMI'S POWER] to [CLEANSE CURSED LAND]
-4. [HEIR] learns [FAMILY'S TREASON]—must choose [LOYALTY] or [JUSTICE]
+4. [HEIR] learns [FAMILY'S TREASON], must choose [LOYALTY] or [JUSTICE]
 5. [TATARI (vengeful spirit)] demands [SAMURAI] kill [INNOCENT CHILD] to [LIFT CURSE]
 6. [LAST STAND]: [7 SAMURAI] defend [VILLAGE] against [100 BANDITS]
 
 ### 6. The Blossom's End
-1. [DUEL] at [DAWN]—both warriors die, [CHERRY BLOSSOMS] stain red
+1. [DUEL] at [DAWN], both warriors die, [CHERRY BLOSSOMS] stain red
 2. [LORD] posthumously pardons [RONIN], restoring [CLAN HONOR] too late
 3. [SELF-IMMOLATION]: [DEFEATED GENERAL] burns [CASTLE] as [FINAL ACT OF DEFIANCE]
 4. [KAMI APPEARS], declaring the [WARRIOR'S SOUL] will become [TUTELARY SPIRIT]
-5. [SCROLL OF NAMES] is burned—[SHADOW CLAN] erased from history
+5. [SCROLL OF NAMES] is burned, [SHADOW CLAN] erased from history
 6. [SURVIVOR] plants [SWORD] as [GRAVE MARKER], vowing [NEVER TO FIGHT AGAIN]

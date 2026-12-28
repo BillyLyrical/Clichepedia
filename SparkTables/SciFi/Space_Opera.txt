@@ -134,7 +134,7 @@ The Space Opera rpg, Farscape, The Vorkosigan Saga by Lois McMaster Bujold,
 ### 4. Revenge & Justice
 1. Hunt Down the Betrayer Who Destroyed Your Homeworld
 2. Expose the War Crimes of a Celebrated Admiral
-3. Bring a Pirate King to Trial—or a Grave
+3. Bring a Pirate King to Trial, or a Grave
 4. Avenge a Fallen Mentor’s Murder
 5. Ruin the Noble House That Framed You
 6. Make a Corrupt Megacorp Pay for Its Crimes
@@ -640,7 +640,7 @@ The Space Opera rpg, Farscape, The Vorkosigan Saga by Lois McMaster Bujold,
 6. [GALACTIC COUNCIL] brands the crew [OUTLAWS], forcing them to [GO ROGUE]
 
 ### 5. The Battle for the Galaxy
-1. [SUPERWEAPON] is activated—[STAR DESTROYER] / [DIMENSIONAL RIFT]
+1. [SUPERWEAPON] is activated, [STAR DESTROYER] / [DIMENSIONAL RIFT]
 2. [FINAL FLEET BATTLE] takes place amid [COLLAPSING STAR SYSTEM]
 3. [SACRIFICE] must be made to overload the [DOOMSDAY DEVICE]
 4. [HERO] duels [ARCH-NEMESIS] on the [BRIDGE OF A DYING FLAGSHIP]

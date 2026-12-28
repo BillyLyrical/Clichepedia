@@ -1,11 +1,11 @@
-====== Ancient Greek Myth ======
+===== Ancient Greek Myth =====
 
 A Roleplaying Game about Generic Ancient Greek Myth
 Classic, Mythic, Heroic, Tragic, with Jungian themes
 Prioritising Classic Ancient Greek Myth,
 but can also include modern interpolations and interpretations based on Ancient Greek Myth,
 
-== Adventure 1 : The Odyssey ==
+===== Adventure 1 : The Odyssey =====
 
 ### 1. Foundation
 
@@ -61,7 +61,7 @@ but can also include modern interpolations and interpretations based on Ancient 
 5. [PARTY] claims [CONQUERED ISLE], founding a [NEW POLIS] upon its [RUINS]
 6. [SURVIVING CREW] disperses across [GREEK WORLD], spreading [SONGS OF PARTY'S DEEDS]
 
-== Adventure 2 : The Polis ==
+===== Adventure 2 : The Polis =====
 
 ### 1. Foundation
 
@@ -117,7 +117,7 @@ but can also include modern interpolations and interpretations based on Ancient 
 5. [PROPHECY] reveals the [NEW POLIS] will one day conquer the [OLD HOMELAND] that exiled [REFUGEES]
 6. [PARTY MEMBER] ascends [THRONE], while [REST OF PARTY] sets out toward the [NEXT FRONTIER]
 
-== Adventure 3 : The Siege ==
+===== Adventure 3 : The Siege =====
 
 ### 1. Foundation
 
@@ -173,7 +173,7 @@ but can also include modern interpolations and interpretations based on Ancient 
 5. [TRAGIC COST OF SIEGE] leaves [COALITION] fractured, forcing [PARTY] to return home to [CHANGED LANDS]
 6. [FALLEN CHAMPIONS] are given a [MYTHIC FUNERAL PYRE], immortalising [PARTY'S DEEDS] in [EPIC POETRY]
 
-== Adventure 4 : The Prophecy ==
+===== Adventure 4 : The Prophecy =====
 
 ### 1. Foundation
 
@@ -229,7 +229,7 @@ but can also include modern interpolations and interpretations based on Ancient 
 5. [TRAGIC TRIUMPH] leaves [PARTY MEMBER] cleansed of [CURSE], but their [ANCESTRAL LINE] is severed
 6. [NEW ORACLE] emerges from [RUINS], delivering a [FINAL REVELATION] about [PARTY'S NEXT DESTINY]
 
-== Adventure 5 : The Divine ==
+===== Adventure 5 : The Divine =====
 
 ### 1. Foundation
 
@@ -285,7 +285,7 @@ but can also include modern interpolations and interpretations based on Ancient 
 5. [CITY] is consecrated anew under [PARTY'S PROTECTION], becoming a [NEUTRAL SANCTUARY]
 6. [PROPHECY] reveals the [REAL WINNER] of the proxy war was a [CHTHONIC ENTITY] feeding on [BLOODSHED]
 
-== Adventure 6 : The Heist ==
+===== Adventure 6 : The Heist =====
 
 ### 1. Foundation
 

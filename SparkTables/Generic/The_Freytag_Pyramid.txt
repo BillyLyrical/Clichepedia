@@ -1,5 +1,8 @@
 ====== The Freytag Pyramid ======
 
+Freytag's dramatic arc from exposition to denouement.
+
+===== TABLE =====
 
 ### 1. EXPOSITION
 1. [PROTAGONIST] introduces their [CORE DESIRE] while struggling with [FLAW/WEAKNESS]

@@ -167,7 +167,7 @@ Dan Simmons Hyperion stories Genericised and Anonymised
 2. The Clock That Counts Backward – Measures the time left until a fixed doom
 3. The Mirror of Elsewhen – Shows reflections of lives you never lived
 4. The Black Key of Thresholds – Opens doors that should stay closed
-5. The Blood Compass – Points toward whatever you love most—or fear most
+5. The Blood Compass – Points toward whatever you love most, or fear most
 6. The Chain of Unbreaking Oaths – Binds promises with irreversible weight
 
 ### 3. MacGuffins of Power
@@ -189,7 +189,7 @@ Dan Simmons Hyperion stories Genericised and Anonymised
 ### 5. Objects of Mystery
 1. The Book of the Neverborn – Blank pages that fill themselves with names of the unborn
 2. The Bell of the Fallen Towers – Rings only in the presence of forgotten gods
-3. The Engine of Slow Miracles – A machine that heals—one excruciating piece at a time
+3. The Engine of Slow Miracles – A machine that heals, one excruciating piece at a time
 4. The Lantern of the Last Light – Its flame is lit from a star that no longer exists
 5. The Crown of the Hollow King – Worn by a ruler who was never real
 6. The Thread of the Weaver – Snip it, and a life unravels
@@ -197,7 +197,7 @@ Dan Simmons Hyperion stories Genericised and Anonymised
 ### 6. Cursed Relics
 1. The Skull of the Silent Prophet – Whispers secrets that drive men mad
 2. The Sword That Feasts – Grows heavier with every kill
-3. The Coin of Infinite Choices – Lands on its edge every time—reality bends to comply
+3. The Coin of Infinite Choices – Lands on its edge every time, reality bends to comply
 4. The Doll of the Forgotten Child – Whoever holds it becomes someone else’s memory
 5. The Cage of the Unmaker – A prison for something that was never meant to be contained
 6. The Contract in Blood – Sign it, and your death becomes a transaction
@@ -250,7 +250,7 @@ Dan Simmons Hyperion stories Genericised and Anonymised
 3. The Stairway of the Lost – Descend, and you meet versions of yourself that never were
 4. The Mirror Shore – A beach where the waves reflect another world
 5. The Whispering Crossroads – Every path leads to a different fate, but all demand a price
-6. The Last Station – A train platform where no train arrives—only departures
+6. The Last Station – A train platform where no train arrives, only departures
 
 ===== Foes =====
 
@@ -358,7 +358,7 @@ Dan Simmons Hyperion stories Genericised and Anonymised
 1. The Ally Was the Enemy All Along – The trusted mentor is the mastermind behind the horror
 2. The Prophecy Was a Lie – The guiding vision was planted to manipulate events
 3. The Artifact Chooses a New Wielder – The sacred weapon rejects its bearer for someone else
-4. The Dead Were Never Dead – The fallen return—changed, hungry, or vengeful
+4. The Dead Were Never Dead – The fallen return, changed, hungry, or vengeful
 5. The Mission Was a Sacrifice Play – The quest was never meant to succeed, only to distract
 6. The True Villain Was a Pawn – The tyrant is just another puppet in a larger game
 
@@ -624,12 +624,12 @@ Dan Simmons Hyperion stories Genericised and Anonymised
 1. [SOLDIER] recounts the [ATROCITY THEY COMMITTED], unaware they were [MANIPULATED BY GODS]
 2. [SCIENTIST] reveals their [LIFE’S WORK] created the [MONSTER], and now it [HUNGERS FOR THEM]
 3. [POET]’s masterpiece was [STOLEN BY AN AI], which now [CONTROLS HUMAN CULTURE]
-4. [PARENT] describes their [CHILD’S CURSE]—how they [AGE BACKWARDS] or [DREAM OF EXTINCTION]
+4. [PARENT] describes their [CHILD’S CURSE], how they [AGE BACKWARDS] or [DREAM OF EXTINCTION]
 5. [PRIEST] confesses their [FAITH WAS A LIE], and the [TRUE GOD] is [UNIMAGINABLY ALIEN]
 6. [SPY] admits they were sent to [KILL A PILGRIM], but now [DOUBTS THEIR MISSION]
 
 ### 4. THE UNVEILING OF COSMIC HORROR
-1. [TIME TRAVEL] is real—but only as a [WEAPON], erasing civilizations from history
+1. [TIME TRAVEL] is real, but only as a [WEAPON], erasing civilizations from history
 2. [THE SHRIKE] is not a [MONSTER] but a [MESSENGER], and its [CRUELTY HAS PURPOSE]
 3. [HUMANITY’S GODS] are [ALIEN INTRUDERS], farming souls for [INCOMPREHENSIBLE REASONS]
 4. [THE CORE WORLDS] are already [DEAD], their [DESTINY] a [SIMULATION IN DECAY]
@@ -640,14 +640,14 @@ Dan Simmons Hyperion stories Genericised and Anonymised
 1. [PILGRIMS] enter the [TIME TOMB], where [CAUSALITY COLLAPSES] and [SELVES FRAGMENT]
 2. [FINAL GUARDIAN] is a [PAST VERSION] of one pilgrim, begging them to [TURN BACK]
 3. [CHOICE] must be made: [KILL THE GOD], [BECOME THE GOD], or [SURRENDER TO FATE]
-4. [THE SHRIKE] offers [POWER BEYOND MEASURE]—if a pilgrim will [SEVER THEIR OWN HUMANITY]
+4. [THE SHRIKE] offers [POWER BEYOND MEASURE], if a pilgrim will [SEVER THEIR OWN HUMANITY]
 5. [TRUTH] is revealed: the [REAL MONSTER] is [HUMAN AMBITION], and it has [ALREADY WON]
-6. [LAST SACRIFICE] required—one pilgrim must [STAY BEHIND], trapped in [ETERNAL RECURRENCE]
+6. [LAST SACRIFICE] required, one pilgrim must [STAY BEHIND], trapped in [ETERNAL RECURRENCE]
 
 ### 6. THE AMBIGUOUS ASCENSION
 1. [SOLE SURVIVOR] emerges, but their [MIND IS GONE], whispering [PROPHECIES NO ONE UNDERSTANDS]
 2. [NEW ERA DAWNS] as the [OLD GODS DIE], but the [PRICE] was [ALL MEMORY OF THE PAST]
 3. [PILGRIM] becomes the [NEW SHRIKE], doomed to [TERRIFY FUTURE GENERATIONS]
-4. [TIME RESETS]—the pilgrimage [BEGINS AGAIN], with slight [VARIATIONS]
+4. [TIME RESETS], the pilgrimage [BEGINS AGAIN], with slight [VARIATIONS]
 5. [HUMANITY] is [ERASED FROM HISTORY], leaving only [ONE POEM] as their [EPITAPH]
-6. [THE SHRIKE WEEPS]—for the first time—as it [GRANTS A MERCY] no one predicted
+6. [THE SHRIKE WEEPS], for the first time, as it [GRANTS A MERCY] no one predicted

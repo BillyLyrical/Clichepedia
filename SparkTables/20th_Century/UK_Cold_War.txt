@@ -38,7 +38,7 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 
 ### 5. The Support & Technical Roles
 1. The Gadget Maker – Provides low-tech, unreliable espionage tools
-2. The Forger – Documents, identities, alibis—all flawed under pressure
+2. The Forger – Documents, identities, alibis, all flawed under pressure
 3. The Radio Operator – The only lifeline in the field, often compromised
 4. The Safehouse Keeper – Paranoid, exhausted, running out of places to hide
 5. The Medic with a Dark Past – Patch-up jobs and moral ambiguity
@@ -74,20 +74,20 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 1. Handler & Asset – A relationship built on manipulation and necessity
 2. The Unreliable Cutout – The middleman who might fold under pressure
 3. Rival Case Officers – Competing for the same promotion, same target, same glory
-4. The Disavowed Agent – Officially, they don’t exist—unofficially, they’re still useful
+4. The Disavowed Agent – Officially, they don’t exist, unofficially, they’re still useful
 5. The Rogue Element – A lone wolf who keeps interfering with the mission
 6. The Bureaucratic Nemesis – The pencil-pusher who keeps blocking field ops
 
 ### 4. Ideological & Political Alignments
 1. True Believer vs. Cynic – One fights for the cause, the other just wants to survive
 2. The Defector’s Regret – Switched sides, now wonders if it was a mistake
-3. The Ideological Rival – Same side, different methods—clashing over morality
+3. The Ideological Rival – Same side, different methods, clashing over morality
 4. The Useful Idiot – A pawn who doesn’t realize they’re being used
 5. The Compromised Idealist – Started pure, now drowning in moral gray
 6. The Party Loyalist – Will turn in their own mother for the state
 
 ### 5. Criminal & Underground Networks
-1. The Black Market Contact – Need something off the books? They can get it—for a price
+1. The Black Market Contact – Need something off the books? They can get it, for a price
 2. The Informant with a Grudge – Helps only to settle a personal score
 3. The Smuggler with a Heart – Breaks the law but has their own code
 4. The Gangster Playing Both Sides – Profits from chaos, sells to East and West
@@ -146,7 +146,7 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 
 ### 6. Redemption & Truth
 1. Atone for Past Sins – They did terrible things for the right reasons
-2. Clear Their Name – Officially, they’re a traitor—unofficially, they were framed
+2. Clear Their Name – Officially, they’re a traitor, unofficially, they were framed
 3. Find the Missing Piece of the Puzzle – The one file that explains everything
 4. Protect the Truth from Being Buried – Even if no one will ever know
 5. Save One Good Thing from the Wreckage – Not everything has to burn
@@ -171,7 +171,7 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 6. Lockpicks (Homemade, Fragile) – Works on cheap locks, snaps under pressure
 
 ### 3. Documents & Intelligence
-1. The Missing Microfilm – Contains something devastating—if anyone can find it
+1. The Missing Microfilm – Contains something devastating, if anyone can find it
 2. The Defector’s Notebook – Coded, partial, and possibly a trap
 3. The Blackmail Dossier – Ruins careers, but exposing it risks your own
 4. The Burned Cable – Only fragments remain, hinting at a mole
@@ -183,11 +183,11 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 2. The Broken Watch (Bugged?) – Stopped at the exact time of the assassination
 3. A Hotel Key (Wrong Room Number) – Deliberate misdirection or a fatal mistake?
 4. The Unsent Love Letter – Found in a dead drop, addressed to an enemy agent
-5. The Whiskey Flask (Laced with Truth Serum) – Shared between allies—or interrogators
+5. The Whiskey Flask (Laced with Truth Serum) – Shared between allies, or interrogators
 6. The Chess Piece (Hollow, Contains a Message) – Left behind by a ghost
 
 ### 5. MacGuffins & Plot-Drivers
-1. The List of Sleepers – Names of agents about to be activated—or eliminated
+1. The List of Sleepers – Names of agents about to be activated, or eliminated
 2. The Nuclear Blueprint (Partial) – Stolen, but useless without the missing half
 3. The Defector’s Daughter – Not a document, but leverage
 4. The Ambassador’s Dirty Secret – Enough to start a war, if revealed
@@ -273,7 +273,7 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 ### 3. The Shadows & Unseen Threats
 1. The Ghost Agent – Officially doesn’t exist, leaves no traces
 2. The Sleeper Awakened – Lived next door for years, now holding a gun to your head
-3. The Courier Who Knows Too Much – Delivers packages—and death
+3. The Courier Who Knows Too Much – Delivers packages, and death
 4. The Janitor with a Wiretap – Sees everything, hears everything, reports everything
 5. The Taxi Driver (Not a Driver) – Takes you where you really don’t want to go
 6. The Maintenance Man – Fixes pipes, plants bugs, disappears
@@ -339,7 +339,7 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 ### 5. The Ideological Wildcards
 1. The Anti-Colonial Revolutionaries – Hate the West, distrust the East, armed and angry
 2. The Neo-Fascist Underground – Old loyalties, new enemies, very dangerous
-3. The Communist True Believers – Not just Soviets—true fanatics outside the system
+3. The Communist True Believers – Not just Soviets, true fanatics outside the system
 4. The Anarchist Hackers (Proto-Tech) – Crude 60s tech, big disruptive ideas
 5. The Apocalypse Cult – Think the Cold War should go hot
 6. The Peace Activists (Some Are Spies) – Useful idiots or deep-cover operatives?
@@ -391,7 +391,7 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 2. The Meeting Turns into a Bloodbath – And you’re holding the smoking gun
 3. The Wrong Person Got Kidnapped – Now you have to rescue an enemy agent
 4. The Bomb Was a Diversion – The real attack just happened elsewhere
-5. The Assassin Missed Their Target—And Hit Your Ally – Was it an accident?
+5. The Assassin Missed Their Target, And Hit Your Ally – Was it an accident?
 6. The Prisoner You Were Sent to Extract? They’re Already Dead – And it looks like your work
 
 ### 6. The Surreal & Unthinkable
@@ -422,7 +422,7 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 
 ### 3. Aircraft
 1. De Havilland Dove (Agency Transport) – Leaks fuel, but still flies – usually
-2. Chartered Cessna (Pilot is a Ex-Mercenary) – Will fly anywhere—for a price
+2. Chartered Cessna (Pilot is a Ex-Mercenary) – Will fly anywhere, for a price
 3. Glider (Silent Insertion) – If the wind cooperates
 4. Helicopter (One Engine Failure from Disaster) – Loud, unstable, and hard to track
 5. Vintage Biplane (For Tourism) – Slow enough to be shot at
@@ -534,7 +534,7 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 1. Trench Coats with Torn Linings – Hiding more than just weapons
 2. Cigarette Burns on Suit Cuffs – Stress marks in polyester
 3. Fake Horn-Rimmed Glasses – Clear lenses, but the look sells the lie
-4. Mismatched Gloves – One leather, one wool—hurried dressing
+4. Mismatched Gloves – One leather, one wool, hurried dressing
 5. Slightly Muddy Oxfords – Country house meetings gone wrong
 6. Lipstick-Stained Coffee Cups – Hers? Theirs? A plant?
 
@@ -561,7 +561,7 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 1. The London Dock Strikes – Communists or just angry workers?
 2. The Aden Emergency – British forces clash with insurgents
 3. The Rhodesian Rebellion – A colony fractures, spies pick sides
-4. The Belfast Blow-Up – IRA activity spikes—foreign backing suspected
+4. The Belfast Blow-Up – IRA activity spikes, foreign backing suspected
 5. The Greek Junta Coup – Fascists take power, NATO looks the other way
 6. The Angolan Arms Pipeline – MI6 and KGB funnel weapons to opposite sides
 
@@ -579,7 +579,7 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 3. The Vienna Tape Scandal – Recordings surface, implicating half of Whitehall
 4. The Lisbon Drop Failure – A courier vanishes with a briefcase full of secrets
 5. The Malta Incident – A submarine surfaces with the wrong cargo
-6. The Cyprus Blackout – A listening post goes silent—was it sabotage?
+6. The Cyprus Blackout – A listening post goes silent, was it sabotage?
 
 ### 4. Cold War Flashpoints
 1. The Berlin Wall Misunderstanding – Shots fired at Checkpoint Charlie
@@ -592,7 +592,7 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 ### 5. Assassinations & "Accidents"
 1. The Poisoned Umbrella Affair – A Bulgarian dissident dies in London
 2. The Defenestration of Agent K – Did he jump, or was he pushed?
-3. The Car Bomb in Beirut – A British attaché’s car explodes—who ordered it?
+3. The Car Bomb in Beirut – A British attaché’s car explodes, who ordered it?
 4. The Drowning in the Thames – A washed-up body with a coded tattoo
 5. The Suicide in the Safehouse – A gun, one shell casing, no fingerprints
 6. The Helicopter Crash – Official story: mechanical failure. Reality: sabotage
@@ -635,7 +635,7 @@ Worn Down Low Budget British Cold War Espionage set ig the 60s, like a le Carre 
 1. [PROTAGONIST] is ambushed in [FOGGY ALLEY], fights off [KGB/STASI THUGS] with [UMBRELLA DAGGER]
 2. [TRUSTED ALLY] reveals they’ve been [BLACKMAILED], hands over [FAKE INTEL]
 3. [SAFEHOUSE] is [BUGGED], forcing [PROTAGONIST] to [IMPROVISE DECOY MEETING]
-4. [DEAD LETTER] arrives too late—[INFORMANT] is already [DISAPPEARED/VANISHED]
+4. [DEAD LETTER] arrives too late, [INFORMANT] is already [DISAPPEARED/VANISHED]
 5. [PROTAGONIST] decodes [CIPHER], realizing [ENTIRE MISSION] was a [DIVERSION]
 6. [VILLAIN] monologues in [SMOKY BACKROOM], revealing [PROTAGONIST] was [PAWN IN LARGER GAME]
 

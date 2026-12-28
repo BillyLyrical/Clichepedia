@@ -364,9 +364,9 @@ The 1930s, The Fourth decade of the 20th Century
 
 ### 2. Law & Corruption
 1. The Cop is the Killer – The detective on the case is covering his own tracks
-2. The Fugitive is Framed – The man you’re chasing didn’t do it—but he knows who did
+2. The Fugitive is Framed – The man you’re chasing didn’t do it, but he knows who did
 3. Evidence Planted… By the Victim – The dead man wanted you to suspect his rival
-4. The Jailbreak is a Trap – The warden let you escape—to lead him to the big boss
+4. The Jailbreak is a Trap – The warden let you escape, to lead him to the big boss
 5. The Witness is the Next Target – Protect them? No, they’re the assassin
 6. The Trial is Rigged – The jury was bribed… by the defendant
 
@@ -389,9 +389,9 @@ The 1930s, The Fourth decade of the 20th Century
 ### 5. Adventure & Mysteries
 1. The Map Leads to a Trap – The treasure was bait for greedy men
 2. The Artifact is a Fake – The real one was switched years ago
-3. The Expedition is a Cover – They’re not here for ruins—they’re hiding a body
+3. The Expedition is a Cover – They’re not here for ruins, they’re hiding a body
 4. The Aviator is a Ghost – The pilot you’ve been chasing died in a crash… last year
-5. The Journalist is the Story – They’re not reporting the news—they’re making it
+5. The Journalist is the Story – They’re not reporting the news, they’re making it
 6. The “Foreign Correspondent” is a Spy – His press pass is as fake as his accent
 
 ### 6. Occult & Madness

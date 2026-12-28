@@ -1,6 +1,10 @@
 ====== Ties ======
 
-### 1 Allies & Companions  
+Relationships between characters: allies, rivals, lovers, kin.
+
+===== TABLE =====
+
+### 1. Allies & Companions
 1. Sworn Brothers  
 2. Loyal Protégé  
 3. Battle-Forged  
@@ -8,7 +12,7 @@
 5. Reluctant Allies  
 6. Two-Halves Whole  
 
-### 2 Rivals & Enemies  
+### 2. Rivals & Enemies
 1. Bitter Rivals  
 2. Nemesis & Hero  
 3. Honorable Foes  
@@ -16,7 +20,7 @@
 5. Frenemies  
 6. Shadow & Light  
 
-### 3 Romantic & Passionate  
+### 3. Romantic & Passionate
 1. Star-Crossed Lovers  
 2. Forbidden Love  
 3. Toxic Obsession  
@@ -24,7 +28,7 @@
 5. Unrequited Longing  
 6. Fated Partners  
 
-### 4 Power & Control  
+### 4. Power & Control
 1. Master & Servant  
 2. Puppet & Puppeteer  
 3. Usurper & King  
@@ -32,7 +36,7 @@
 5. Deceiver & Fool  
 6. Tyrant & Rebel  
 
-### 5 Blood & Betrayal  
+### 5. Blood & Betrayal
 1. Sibling Warriors  
 2. Parent & Heir  
 3. Traitor & Betrayed  
@@ -40,7 +44,7 @@
 5. Blood Feud  
 6. Inheritance Rivals  
 
-### 6 Mystical & Supernatural  
+### 6. Mystical & Supernatural
 1. Cursed Companions  
 2. Revenant & Hunter  
 3. Prophet & Doubter  

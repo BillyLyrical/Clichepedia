@@ -131,7 +131,7 @@ JRR Tolkien's Middle Earth
 ### 4. Wanderlust & Freedom
 1. Outrun Your Doom – Prophecy says you’ll die in battle; you aim to cheat fate
 2. See the Undying Lands – You’re no elf, but you’ll find a way to Valinor
-3. Cross the Belegaer Sea – Not west—east, where no ship returns
+3. Cross the Belegaer Sea – Not west, east, where no ship returns
 4. Live as a Beast – The Skin-Changers’ gift calls you; civilization be damned
 5. Die Anywhere But Here – Your village is a prison; the world will be your grave
 6. Walk Every Road in Middle-earth – And leave your name in every inn’s guest-book
@@ -442,7 +442,7 @@ JRR Tolkien's Middle Earth
 3. Phantom Stallion – Leaves no tracks, dies at sunrise – then reforms next moon
 4. Flying Gondor Lantern – Lifts one person, fueled by lost hopes
 5. Werewolf Pack – They’ll carry you… if you feed them fresh meat
-6. The Lonely Mountain’s Wind – A song summons it to fill your sails—once
+6. The Lonely Mountain’s Wind – A song summons it to fill your sails, once
 
 ### 6. Siege & War Machines
 1. Grond’s Little Brother – Miniature battering ram, orc-powered
@@ -475,7 +475,7 @@ JRR Tolkien's Middle Earth
 2. Lossoth (Snowmen of Forochel) – Ice-dwellers who shun the burning southerners
 3. Dead Men of Dunharrow – Cursed oathbreakers, neither living nor dead
 4. Wandering Half-Elves – Belonging to neither world, yet bound to both
-5. Orc-Raised Humans – Raised in darkness, now seeking redemption—or revenge
+5. Orc-Raised Humans – Raised in darkness, now seeking redemption, or revenge
 6. Bree’s Mixed-Bloods – Neither hobbit nor man, tolerated but never trusted
 
 ### 4. The Wise & the Mighty
@@ -508,7 +508,7 @@ JRR Tolkien's Middle Earth
 1. Light of Eärendil – A whispered phrase makes an object glow like the Evening Star
 2. Lothlórien’s Dream-Touch – A thread of Elven rope compels sleepers to recall forgotten joys
 3. Voice of the Eldar – Singing in Quenya briefly charms beasts and quietens storms
-4. Mirror of Galadriel – A bowl of water shows truths—but only those that bring sorrow
+4. Mirror of Galadriel – A bowl of water shows truths, but only those that bring sorrow
 5. Doom of Mandos – An oath spoken in this tongue cannot be broken without curse
 6. Fading – The caster becomes translucent, but each use brings them closer to the Undying Lands
 
@@ -516,7 +516,7 @@ JRR Tolkien's Middle Earth
 1. Baruk Khazâd! – A shouted phrase makes a weapon ignite with dragon-fire for one strike
 2. Stone-Speak – Runes carved into rock reveal hidden doors… or awaken buried things
 3. Mithril Ward – A sigil on armor turns blades aside, but drains the wearer’s vigor
-4. Greed’s Price – Gold touched by this rune multiplies—but steals memories for each coin
+4. Greed’s Price – Gold touched by this rune multiplies, but steals memories for each coin
 5. Ancestral Memory – Drinking ale from a clan-cup grants a dead dwarf’s skill for an hour
 6. Durin’s Wake – A hammer-strike echoes with the force of a long-dead king’s wrath
 
@@ -524,7 +524,7 @@ JRR Tolkien's Middle Earth
 1. Morgul Blade’s Kiss – A wound that never heals, turning the victim wraith-like over time
 2. Black Breath – A whispered curse drains hope; victims see shadows as clawed hands
 3. Pit of Angband – Opens a fissure spewing ash and distant screams – closes at dawn
-4. Gollum’s Luck – Steals another’s fortune for a day—but your face twists slightly
+4. Gollum’s Luck – Steals another’s fortune for a day, but your face twists slightly
 5. Orcish Battle-Frenzy – Blood makes the user stronger, but they forget allies’ faces
 6. The Nine Whispers – Speak a Nazgûl’s true name to command it… once
 
@@ -542,15 +542,15 @@ JRR Tolkien's Middle Earth
 3. Dúnedain Star-Gaze – Reading constellations reveals safe paths, but only under moonless skies
 4. Breeland Herb-Lore – A poultice of kingsfoil heals wounds, but the patient dreams of Númenor
 5. Coward’s Courage – A pinch of pipe-weed ash makes you fearless… until the next dawn
-6. Miller’s Curse – Grinding grain backwards at midnight brings famine—or unnatural plenty
+6. Miller’s Curse – Grinding grain backwards at midnight brings famine, or unnatural plenty
 
 ### 6. Cosmic & Ancient
 1. Eru’s Unfinished Theme – Humming it alters fate slightly, but the Music fights back
 2. Silmaril’s Echo – A fake jewel shines with true light, but burns the unworthy
 3. Doom of the Valar – Invoking this name stops time for a breath… and draws their gaze
-4. Dragon-Spell – A word in Valyrian (wait, wrong universe) makes fire dance in your palm—once
+4. Dragon-Spell – A word in Valyrian (wait, wrong universe) makes fire dance in your palm, once
 5. Palantír’s Gaze – Using a substitute (crystal ball, well-water) shows truth… and shows you to others
-6. The Last Alliance’s Ghosts – A battlefield chant summons spectral aid—but they demand vengeance
+6. The Last Alliance’s Ghosts – A battlefield chant summons spectral aid, but they demand vengeance
 
 ===== Vibes =====
 
@@ -616,7 +616,7 @@ JRR Tolkien's Middle Earth
 1. [COMPANY] crosses [EPIC LANDSCAPE], pursued by [WARGS/SCOUTS]
 2. [LOYAL COMPANION] sacrifices themselves at [BRIDGE/CHASM], holding off [FOES]
 3. [MYSTICAL GUIDE] (ELF/ENT/MAIAR) shares wisdom, but warns “[THIS IS NOT MY WAR].”
-4. [BETRAYAL]—one of the [FELLOWSHIP] steals [CRUCIAL ITEM] for [PERSONAL REASON]
+4. [BETRAYAL], one of the [FELLOWSHIP] steals [CRUCIAL ITEM] for [PERSONAL REASON]
 5. [LOST CITY] is found, but its [GUARDIAN/CURSE] tests the [GROUP’S WORTH]
 6. [SACRED PLACE] is defiled by [ENEMY], forcing the [COMPANY] to flee under [OMINOUS SIGN]
 
@@ -633,7 +633,7 @@ JRR Tolkien's Middle Earth
 2. [CURSED ITEM] is finally destroyed, but at the cost of [BELOVED CHARACTER]
 3. [LAST ALLIANCE] of [MEN/ELVES/DWARVES] marches under [BLEAKEST ODDS]
 4. [FORGOTTEN KING] returns, but their [GLORY IS FADED], and the world has moved on
-5. [SACRIFICE]—a [CHARACTER] gives their life to [HOLD THE GATE/DESTROY THE EVIL]
+5. [SACRIFICE], a [CHARACTER] gives their life to [HOLD THE GATE/DESTROY THE EVIL]
 6. [FINAL PUSH] begins as [DARK TOWER] crumbles and [LANDSCAPE ITSELF] rebels
 
 ### 5. The Passing of an Age
@@ -641,7 +641,7 @@ JRR Tolkien's Middle Earth
 2. [ELF/MAIAR] departs for [UNDYING LANDS], leaving [MORTAL FRIEND] behind
 3. [KING IS CROWNED], but their [JOY IS SOBER], for they rule a [SHRINKING WORLD]
 4. [HERO] returns home to find [THEIR LAND CHANGED] and themselves [OUT OF PLACE]
-5. [MAGIC FADES]—[FOREST/ARTIFACT/SPELL] that once [GLOWED] is now [DULL/ORDINARY]
+5. [MAGIC FADES], [FOREST/ARTIFACT/SPELL] that once [GLOWED] is now [DULL/ORDINARY]
 6. [SCARRED SURVIVOR] sails west, seeking [HEALING/ANSWERS] beyond the sea
 
 ### 6. The Echo of Myth

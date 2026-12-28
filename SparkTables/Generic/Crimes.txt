@@ -1,5 +1,9 @@
 ====== Crimes ======
 
+Offences and illegal acts, from street violence to white-collar fraud.
+
+===== TABLE =====
+
 ### 1. Violent Crimes
 1. Murder
 2. Manslaughter

@@ -168,7 +168,7 @@ Dirty diesel Merchant Marine in space, grotty, gritty, rust bucket sciene fictio
 3. Case of Void-Fentanyl – The most addictive drug in the galaxy
 4. Stolen A.I. Core – Whispers to the crew when they sleep
 5. Corpse in a Cryotube – Not dead, just… waiting
-6. Forged Navy Seals – Enough to get a ship impounded—or rich
+6. Forged Navy Seals – Enough to get a ship impounded, or rich
 
 ### 3. Mysterious Relics
 1. The Singing Crystal – Emits a tone that liquefies bone at the right frequency
@@ -442,7 +442,7 @@ Dirty diesel Merchant Marine in space, grotty, gritty, rust bucket sciene fictio
 3. The Wet Rat – Leaks condensation, always feels damp inside
 4. The Broken Yoke – Former agri-barge, now hauling illegals under false manifests
 5. The Spare Parts – Literally held together by parts stolen from other ships
-6. The Cheap Date – You get what you pay for—usually a rough ride and a hangover
+6. The Cheap Date – You get what you pay for, usually a rough ride and a hangover
 
 ### 6. Derelicts & Ghost Ships
 1. The River of Stars – A once-glorious liner, now a drifting tomb
@@ -467,7 +467,7 @@ Dirty diesel Merchant Marine in space, grotty, gritty, rust bucket sciene fictio
 2. The Void-Junkies – Addicted to zero-G euphoria, their bones brittle from too much float-time
 3. The Rat-Kings – Gang bosses wired into their crews via spinal jacks; one mind, many bodies
 4. The Ghost Fences – Dealers in lost cargo; some say they’re actually dead, just don’t know it
-5. The Knuckle-Dusters – Gene-bruisers with knucklebone grafts—fight dirty, die messy
+5. The Knuckle-Dusters – Gene-bruisers with knucklebone grafts, fight dirty, die messy
 6. The Coffin-Born – Cloned vat-thugs with expiration dates; cheap muscle that rots fast
 
 ### 3. Nomadic Spaceborne Clans
@@ -525,7 +525,7 @@ Dirty diesel Merchant Marine in space, grotty, gritty, rust bucket sciene fictio
 2. The Black Lung – A toxic dust cloud that clogs engines and slowly suffocates crews
 3. The Dying Star Maw – A collapsing red giant surrounded by the wrecks of ships that came too close
 4. The Static Womb – A region where electronics fail, and organic brains hallucinate lost memories
-5. The Oil-Slick Abyss – A nebula filled with flammable gas—one spark, and everything burns
+5. The Oil-Slick Abyss – A nebula filled with flammable gas, one spark, and everything burns
 6. The God’s Ashtray – A field of dead pulsars, their corpses still emitting erratic gravity waves
 
 ### 4. Abandoned Colony Worlds
@@ -534,7 +534,7 @@ Dirty diesel Merchant Marine in space, grotty, gritty, rust bucket sciene fictio
 3. The Last Stop – A colony that starved to death; their final messages are still looping in the comms array
 4. The Iron Sepulcher – A planet where the cities are tombs, and the only movement is rust
 5. The Forgotten Nursery – A cloning vat-world, now overrun with half-formed, gibbering mutants
-6. The Silent Garden – A bio-engineered paradise where the plants absorb sound—and flesh
+6. The Silent Garden – A bio-engineered paradise where the plants absorb sound, and flesh
 
 ### 5. Pirate Strongholds & Black Ports
 1. The Bloody Dock – A spaceport where every landing fee is paid in bullets or blood
@@ -542,11 +542,11 @@ Dirty diesel Merchant Marine in space, grotty, gritty, rust bucket sciene fictio
 3. The Black Chain – A series of linked asteroids, each ruled by a different crime lord
 4. The Ghost Harbor – A port that only appears on sensors when it wants to be found
 5. The Knife’s Edge – A station built on a precarious orbit; one wrong move, and it tumbles into the void
-6. The Last Chance – A fuel stop at the edge of known space—where the desperate go to disappear
+6. The Last Chance – A fuel stop at the edge of known space, where the desperate go to disappear
 
 ### 6. Cursed & Haunted Zones
 1. The Wailing Rift – A tear in space where lost ships drift endlessly, crewed by corpses
-2. The Hungry Stars – A cluster that eats time—missions here take days, but years pass outside
+2. The Hungry Stars – A cluster that eats time, missions here take days, but years pass outside
 3. The Echo Planet – A world where every sound ever made on its surface still lingers in the air
 4. The Blind Nebula – A cloud that absorbs all light; those who enter are never seen again
 5. The Suicide Belt – An asteroid field where every rock has a crashed ship embedded in it

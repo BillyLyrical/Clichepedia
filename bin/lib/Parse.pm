@@ -552,10 +552,9 @@ sub parse_spark {
             next;
         }
 
-        # subsection heading
+        # subsection heading (keep source numbers, e.g. "1. Foundation")
         if ($l =~ /^(#{2,4})\s*(.+)$/) {
             my $t = $2;
-            $t =~ s/^\d+[\.\)]\s*//;
             if ($sec) {
                 $sub = { kind => 'sub', title => $t, items => [] };
                 push @{ $sec->{body} }, $sub;

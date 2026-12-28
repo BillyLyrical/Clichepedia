@@ -459,8 +459,8 @@ Shadowrun RPG
 2. Elf – Graceful, long-lived, often seen in high society or anarchist collectives
 3. Dwarf – Tough, stubborn, with a knack for mechanics and underground networks
 4. Ork – Physically powerful, marginalized, often forming street gangs or activist groups
-5. Troll – Hulking, horned, and heavily armored—either feared bodyguards or gentle giants
-6. Gnome  – Small, hyper-intelligent, and rare—rumored to be AIs in organic bodies
+5. Troll – Hulking, horned, and heavily armored, either feared bodyguards or gentle giants
+6. Gnome  – Small, hyper-intelligent, and rare, rumored to be AIs in organic bodies
 
 ### 2. Awakened & Mutants
 1. Mageborn – Born with magic, whether corporate-trained or gutter-punk shamans
@@ -495,7 +495,7 @@ Shadowrun RPG
 6. Revivalist – Worships the CFD-infected, believing they’re the next evolution
 
 ### 6. The Truly Weird
-1. Infected (Vampire) – Not the romantic kind—more like a feral, blood-crazed CEO
+1. Infected (Vampire) – Not the romantic kind, more like a feral, blood-crazed CEO
 2. AI Fragment – A piece of a rogue AI hiding in a human’s cyberware
 3. UGE Kid – A child born with unexplained genetic mutations – future SURGE candidate?
 4. Dissonant – Rejects the modern world, lives like it’s pre-tech

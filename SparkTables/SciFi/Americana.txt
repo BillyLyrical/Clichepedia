@@ -7,7 +7,7 @@ Atom Punk, 1950s Science Fiction Movies,
 Heinlein and Asimov, Happy Days, Casual sexism/racism,
 Everyone smokes, The Space Merchants by Frederik Pohl
 Time Out of Joint by Philip K. Dick
-Have Space Suit—Will Travel by Robert A. Heinlein
+Have Space Suit, Will Travel by Robert A. Heinlein
 The Weapon Shops of Isher by A.E. van Vogt
 Lucky Starr and the Pirates of the Asteroids by Isaac Asimov
 Marlon Brando - The Wild one,  juke box,
@@ -520,7 +520,7 @@ Marlon Brando - The Wild one,  juke box,
 3. Starlight Ballroom – A hollowed-out asteroid turned dance hall, where gravity shifts with the beat
 4. The Boogie-Woogie Belt – A loose ring of asteroids where outlaw bands broadcast pirate radio
 5. The Honky-Tonk Hollow – A domed lunar colony filled with dive bars and backroom brawls
-6. The Vinyl Vortex – A swirling nebula that emits old radio signals—some say you can hear lost songs in the static
+6. The Vinyl Vortex – A swirling nebula that emits old radio signals, some say you can hear lost songs in the static
 
 ### 2. Atomic-Age Americana Worlds
 1. Levittown-7 – A prefab planet where every house is identical and the HOA enforces strict anti-alien policies
@@ -536,7 +536,7 @@ Marlon Brando - The Wild one,  juke box,
 3. The Brain Coral Reef – A floating colony of telepathic space polyps that whisper your darkest fears
 4. The Bug-Eyed Baronies – A feudal system of hive-planets ruled by giant insect overlords
 5. The Mutant Mesa – A radioactive wasteland where hillbilly aliens hunt two-headed space possums
-6. The Robot Graveyard – A derelict station where obsolete machines still follow their last orders—violently
+6. The Robot Graveyard – A derelict station where obsolete machines still follow their last orders, violently
 
 ### 4. Hillbilly Star Systems
 1. Okie’s Drift – A ramshackle cluster of trailer-park asteroids held together by duct tape and prayer
@@ -577,13 +577,13 @@ Marlon Brando - The Wild one,  juke box,
 2. Fins & Rocket Shapes – Even toasters look like they could blast off at any second
 3. Plastics! – Space suits have clear bubble helmets with a single antenna, like something from The Jetsons
 4. Atompunk Logos – The Atomic Starburst symbol is slapped on everything, from fuel cans to lunchboxes
-5. Raygun Wiring – Tech is all vacuum tubes, analog dials, and sparking coils—no sleek touchscreens here
+5. Raygun Wiring – Tech is all vacuum tubes, analog dials, and sparking coils, no sleek touchscreens here
 6. Danger: Radiation – Warning signs are everywhere, but nobody seems that concerned
 
 ### 3. B-Movie Monster Kitsch
 1. It Came from Outer Space! – Planets have names like The Forbidden Zone or Doomworld-9
 2. Giant Space Bugs – Cockroach-like aliens skitter in the shadows of derelict stations
-3. Warning: Toxic Love – Venusian vixens leave lipstick marks on glasses—that may or may not be poison
+3. Warning: Toxic Love – Venusian vixens leave lipstick marks on glasses, that may or may not be poison
 4. Mad Science Labs – Full of Jacob’s Ladder spark gaps, bubbling beakers, and a severed tentacle in a jar
 5. We Come in Peace (LOL) – Alien invaders broadcast hammy ultimatums in echoing, overdramatic tones
 6. Shoot First, Ask Never – Every hero carries a snub-nosed ray pistol with a pearl handle

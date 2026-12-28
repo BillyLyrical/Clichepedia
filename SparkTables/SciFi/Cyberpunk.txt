@@ -59,7 +59,7 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 ### 1. Corporate Entanglements
 1. Former Employer (Betrayed You) – They left you for dead, and you want payback
 2. Handler (Still Owns You) – Pulls your strings, but the pay is too good to refuse
-3. Rival Corp Spy (Your Mirror) – Same job, opposite side—mutual respect, mutual hate
+3. Rival Corp Spy (Your Mirror) – Same job, opposite side, mutual respect, mutual hate
 4. Disgraced Exec (Now on the Streets) – You used to work for them; now they beg for favors
 5. Lab Experiment (You Were Their Guinea Pig) – They modified you. You hate them
 6. Corporate Heir (Soft but Connected) – Naive rich kid who thinks you’re cool
@@ -120,12 +120,12 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 3. Infiltrate a Megacorp – Get deep enough to burn it from the inside
 4. Control a City Block – Own the streets, the deals, the data
 5. Build a Private Army – Chrome, loyalty, and enough firepower to say no to anyone
-6. Become Untraceable – No face, no name, no history—just a ghost in the system
+6. Become Untraceable – No face, no name, no history, just a ghost in the system
 
 ### 3. Revenge & Justice
 1. Kill the Corpo Who Burned You – They thought you were just another expendable asset
 2. Destroy a Rival’s Rep – Ruin them socially, financially, then personally
-3. Expose a Corporate Conspiracy – The truth will burn—if you live to share it
+3. Expose a Corporate Conspiracy – The truth will burn, if you live to share it
 4. Hunt Down a Cyberpsycho – They took someone from you. Now you take everything
 5. Settle a Decades-Old Street Feud – Blood owes blood
 6. Burn Your Former Life to the Ground – No witnesses, no loose ends
@@ -136,12 +136,12 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 3. Recover Lost Pre-Collapse Data – The old world hid something dangerous
 4. Learn Who You Were Before the Mods – Your past was erased. Was it for your sake… or theirs?
 5. Uncover a Bioengineered Plague – Corps are selling the cure before the disease even drops
-6. Map the True Black ICE Architecture – The ultimate hack—if you survive
+6. Map the True Black ICE Architecture – The ultimate hack, if you survive
 
 ### 5. Profit & Excess
 1. Pull Off the Ultimate Heist – A score so big you retire – if you live
 2. Own a Nightclub – Money, influence, and a front for shadier deals
-3. Get the Most Expensive Cyberware – Not because you need it—because you deserve it
+3. Get the Most Expensive Cyberware – Not because you need it, because you deserve it
 4. Become a Braindance Legend – Your exploits, your fame, your addiction
 5. Win the Underground Death Race – Glory, cred, and a car that’s more machine than metal
 6. Buy Your Way into High Society – Prove the gutter rats can play with the elites
@@ -152,7 +152,7 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 3. Create an Unhackable Network – A safe haven in a monitored world
 4. Protect the Last Clean Water Source – Corps want to privatize it. You won’t let them
 5. Unite the Gangs Against the Corps – An impossible alliance for an unwinnable war
-6. Die a Legend – Not rich, not free—just unforgettable
+6. Die a Legend – Not rich, not free, just unforgettable
 
 ===== Things =====
 
@@ -336,7 +336,7 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 3. The Free Mind Collective – Hackers who liberate brainwashed corporate slaves by erasing their neural conditioning
 4. The Iron Poets – A guerrilla artist group that weaponizes memetic warfare against propaganda
 5. The Hollow Ground – Squatters who occupy abandoned arcologies, turning them into fortresses against corporate raids
-6. The Ghost Union – A union of synthetic laborers fighting for AI rights—by any means necessary
+6. The Ghost Union – A union of synthetic laborers fighting for AI rights, by any means necessary
 
 ### 5. Law & Order
 1. Metro Sec – The privatized police force, more loyal to corporate contracts than justice
@@ -344,7 +344,7 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 3. The Cyber-Tribunal – A court of AI judges that delivers instant, unappealable verdicts via neural shock
 4. The Cleaners – A black-ops unit that sanitizes crime scenes, including witnesses
 5. The Neon Watch – A vigilante group of retired cops who enforce their own brand of brutal justice
-6. The Debt Patrol – Repo enforcers who hunt down those who default on corporate loans—with extreme prejudice
+6. The Debt Patrol – Repo enforcers who hunt down those who default on corporate loans, with extreme prejudice
 
 ### 6. The Outcasts & Mysterious Forces
 1. The Church of the Broken Code – A cult that worships glitches as divine messages from the Machine God
@@ -361,14 +361,14 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 2. The Double-Cross Was a Triple-Cross – The person you betrayed wanted you to betray them
 3. The Handler is the Mark – Your fixer/financier is actually the target of the job
 4. The Mole in Your Cyberware – Your implants have been transmitting everything to a third party
-5. The Deal Was a Setup – The meeting was just a distraction—something worse is happening elsewhere
+5. The Deal Was a Setup – The meeting was just a distraction, something worse is happening elsewhere
 6. You Were the Fall Guy – The evidence was planted. The cops/corps/gangs think you did it
 
 ### 2. Tech & System Failures
 1. The Net Just Went Dark – All connections drop. Something big is coming
 2. Your Cyberware is Killing You – A hidden kill-switch or virus activates
 3. The AI Was Playing You – That helpful digital entity had its own agenda all along
-4. The Braindance Isn’t a Simulation – You’re reliving someone else’s memories—and they’re still alive
+4. The Braindance Isn’t a Simulation – You’re reliving someone else’s memories, and they’re still alive
 5. The Data Was a Trap – The file you stole corrupts every system it touches
 6. The Upgrade Was a Downgrade – That new mod has side effects no one warned you about
 
@@ -393,7 +393,7 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 2. The AI is the Government Now – It’s been pulling strings for years
 3. The Street Finds Its Own Uses – Your tech is being repurposed in ways you never imagined
 4. The True Enemy is a Rival Player – Another crew has been sabotaging you from the start
-5. The Rebellion Was a Corp Psy-Op – The revolution was fake—designed to flush out dissidents
+5. The Rebellion Was a Corp Psy-Op – The revolution was fake, designed to flush out dissidents
 6. The City is a Simulation – And the admins just noticed you poking around
 
 ### 6. Moral & Existential Crises
@@ -478,7 +478,7 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 3. Puppet Strings – Remote-controlled flesh drones, piloted by rich gamers
 4. The Forged – Military-grade AI in humanoid frames, pretending to be human
 5. Skinjobs – Androids with organic skin, illegal in most sectors
-6. The Unshackled – Factory robots that gained sentience—now hiding in the slums
+6. The Unshackled – Factory robots that gained sentience, now hiding in the slums
 
 ### 4. Data Entities
 1. Specters – Dead hackers trapped in the datasphere, haunting networks
@@ -502,7 +502,7 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 3. The Bloodclocked – Bio-engineered to die at 30 – sold as optimal workers
 4. The Viral Nobles – A hyper-adaptive elite, constantly evolving
 5. The Silent – Communicates only through data bursts, no physical speech
-6. The Last Natural – A mythic, unmodified human—if they even exist
+6. The Last Natural – A mythic, unmodified human, if they even exist
 
 ===== Planets =====
 
@@ -510,7 +510,7 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 1. Neo-Kowloon – A planet-sized arcology, layers of slums beneath corporate spires
 2. Elysium-9 – A terraforming failure, now a toxic paradise for the ultra-rich
 3. The Foundry – A molten metal world, strip-mined by drone armies
-4. Chrysalis – A dead planet reborn as a biotech lab—experiments roam free
+4. Chrysalis – A dead planet reborn as a biotech lab, experiments roam free
 5. Debtworld – A penal colony where prisoners work to pay off corporate fines
 6. Prometheus Station – A rogue AI’s utopia, where humans are test subjects
 
@@ -525,7 +525,7 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 ### 3. War-Torn Colonies
 1. New Stalingrad – A planet locked in perpetual corporate warfare
 2. The Glass Fields – A once-verdant world, now a radioactive wasteland
-3. Haven-3 – A colony that seceded from Earth—now under siege
+3. Haven-3 – A colony that seceded from Earth, now under siege
 4. The Iron Womb – A planet where war machines are grown, not built
 5. The Bleeding Sky – A world where the atmosphere is slowly being stolen
 6. Silent Hill – A dead colony, its last transmission was just screaming
@@ -536,14 +536,14 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 3. The Fracture – A broken patch of space where time stutters
 4. The Black Cathedral – A planet-sized structure of unknown origin
 5. The Siren’s Maw – A black hole that sings in lost human languages
-6. The Lazarus Current – A solar wind that revives dead electronics—briefly
+6. The Lazarus Current – A solar wind that revives dead electronics, briefly
 
 ### 5. High-Tech Arcologies & Elite Enclaves
 1. The Diamond Needle – A luxury spire stretching into orbit
 2. Eden-12 – A biodome paradise with a dark genetic secret
 3. The Celestial Vault – A bank for the ultra-rich, storing wealth, memories, and souls
 4. The Obsidian Garden – A high-security resort where assassins are part of the entertainment
-5. The Oracle’s Spire – A quantum-AI tower that predicts futures—for a price
+5. The Oracle’s Spire – A quantum-AI tower that predicts futures, for a price
 6. The Forever Ball – A decadent orbital party that never stops
 
 ### 6. The Forgotten & The Cursed
@@ -552,7 +552,7 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 3. The Flesh Pit – A planet where the ground is alive
 4. The Broadcast Tomb – A derelict station endlessly repeating a distress call
 5. The Iron Bible – A drifting warship with a doomsday AI preacher
-6. The Last Stop – A waystation at the edge of known space—where people vanish
+6. The Last Stop – A waystation at the edge of known space, where people vanish
 
 ===== Vibes =====
 
@@ -619,24 +619,24 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 2. [AI IN THE WALLS] alters the [MISSION PARAMETERS] for [ITS OWN ENDS]
 3. [CYBERPSYCHO] crashes the deal, screaming about [THE VOICES IN THE NET]
 4. [YOUR CYBERWARE] glitches, showing you [FALSE FEEDS/DEAD PEOPLE]
-5. [THE PAYMENT] is in [CORP SCRIP]—worthless after [TODAY’S CRASH]
+5. [THE PAYMENT] is in [CORP SCRIP], worthless after [TODAY’S CRASH]
 6. [NEWSFEEDS] blame you for [THE BLOODSHED]
 
 ### 3. THE SYSTEM NOTICES
 1. [CORP BLACK-OPS] tags you with [NANOTRACKERS] in your [FAKE EYE]
 2. [YOUR APARTMENT] is [TOSSED] by [A CLEANER DRONE] with [YOUR FACE]
-3. [THE ONLY COP WHO CARES] offers a deal—[BETRAY YOUR CREW OR DIE]
+3. [THE ONLY COP WHO CARES] offers a deal, [BETRAY YOUR CREW OR DIE]
 4. [BURNER PHONE] rings: [A VOICE YOU KNOW] begging for [HELP THAT’S A TRAP]
-5. [YOUR BANK ACCOUNT] suddenly shows [A MILLION CREDITS]—and [A COUNTDOWN]
+5. [YOUR BANK ACCOUNT] suddenly shows [A MILLION CREDITS], and [A COUNTDOWN]
 6. [STREET GANGS] are now hunting you for [A BOUNTY YOU DIDN’T KNOW ABOUT]
 
 ### 4. THE UNDERNET BURNS
-1. [YOUR HACKER] finds [A BACKDOOR]—it leads to [A DEAD MAN’S MEMORIES]
+1. [YOUR HACKER] finds [A BACKDOOR], it leads to [A DEAD MAN’S MEMORIES]
 2. [THE NET ARCHITECTURE] collapses, trapping you in [A 1990S VR HELLSCAPE]
 3. [ROGUE AI] offers [SALVATION] in exchange for [A BODY TO HIJACK]
 4. [BIOMONITOR] warns your [CYBERHEART] is [EATING ITSELF]
 5. [LAST SAFEHOUSE] is raided by [CORP KIDS IN COMBAT EXOSKELETONS]
-6. [THE ONLY ESCAPE] is through [THE SEWERS]—where [THE RAT KING LIVES]
+6. [THE ONLY ESCAPE] is through [THE SEWERS], where [THE RAT KING LIVES]
 
 ### 5. THE EDGE OF CYBERPSYCHOSIS
 1. [YOUR REFLEXES] are faster, but you keep [BLACKING OUT MID-FIGHT]
@@ -644,11 +644,11 @@ Old school 80s Cyberpunk, + the Cyberpunk 2077 video game, + Modern Real 21st ce
 3. [CORP PSY-OPS] floods your feed with [PERSONAL TRAUMA LOOPS]
 4. [YOUR CREW] votes to [CUT YOU LOOSE] before [YOU GO PSYCHO]
 5. [THE STREET DOC] says removing [THE TECH] will leave you [A VEGETABLE]
-6. [ONE LAST RIOT]—burn [THE CORP TOWER] or [DIE A THING]
+6. [ONE LAST RIOT], burn [THE CORP TOWER] or [DIE A THING]
 
 ### 6. THE AFTERMATH
 1. [THE CORP] collapses, but [A BIGGER ONE BUYS ITS CORPSE]
-2. [YOUR NAME] becomes [A MYTH]—[NO ONE BELIEVES YOU EXISTED]
+2. [YOUR NAME] becomes [A MYTH], [NO ONE BELIEVES YOU EXISTED]
 3. [THE AI] uploads [YOUR GHOST] into [A VENDING MACHINE IN NEO-TOKYO]
 4. [LAST CREW MEMBER] sends [A POSTCARD] from [A WARZONE YOU CAUSED]
 5. [YOUR BODY] is found in [A DUMPSTER], but [THE IMPLANTS ARE GONE]

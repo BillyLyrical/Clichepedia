@@ -226,7 +226,7 @@ You're inside a massively multiplayer online Fantasy role-playing game (MMORPG),
 3. Duskport – Pirate haven where the streets flood with every tide
 4. The Ashen Pact – A coalition of exiled mages in a charred crater
 5. Grimhold – Dwarven stronghold sealed after a digging accident
-6. The Lotus Bazaar – A merchant utopia—if you ignore the disappearances
+6. The Lotus Bazaar – A merchant utopia, if you ignore the disappearances
 
 ### 4. Otherworldly Realms
 1. The Bleeding Gate – A rift to a dimension where blood is currency
@@ -305,7 +305,7 @@ You're inside a massively multiplayer online Fantasy role-playing game (MMORPG),
 ===== Sides =====
 
 ### 1. Criminal Underworld
-1. The Shatterhand Syndicate – Smugglers who deal in broken relics—each piece cursed
+1. The Shatterhand Syndicate – Smugglers who deal in broken relics, each piece cursed
 2. The Gutterborn – Sewer-dwelling ratfolk who trade in blackmail and plague
 3. The Sanguine Coin – Assassins who only kill with the target’s own gold
 4. The Hollow Veil – Doppelgänger cult that replaces key figures
@@ -313,17 +313,17 @@ You're inside a massively multiplayer online Fantasy role-playing game (MMORPG),
 6. The Nightshade Cartel – Alchemists selling miracles with hidden costs
 
 ### 2. Noble Houses
-1. House Veyne – Necromancer aristocracy—eternal rulers through undeath
+1. House Veyne – Necromancer aristocracy, eternal rulers through undeath
 2. The Stormborn – Descendants of a lightning god, hoard storms in gems
 3. The Oathbroken – Exiled knights who now sell their honor as a service
-4. The Silvershroud – A family that sees through lies—but goes mad from truth
+4. The Silvershroud – A family that sees through lies, but goes mad from truth
 5. The Ironroot Clan – Dwarves who graft metal into their flesh
 6. The Ashenbrides – Widows who burn suitors for political gain
 
 ### 3. Secret Societies
 1. The Bleeding Quill – Scribes who rewrite history with blood-ink
 2. The Eclipse Concord – Worshippers of a dead sun, seeking eternal night
-3. The Laughing Mask – Revolutionaries who kill with joy—literally
+3. The Laughing Mask – Revolutionaries who kill with joy, literally
 4. The Chainbreakers – Slave-liberators who believe all laws are shackles
 5. The Glass-Eyed Cabal – Spies who replace their eyes with scrying orbs
 6. The Thirteenth Hour – A cult that steals time from others’ lifespans
@@ -337,10 +337,10 @@ You're inside a massively multiplayer online Fantasy role-playing game (MMORPG),
 6. The Bleakmark Sentinels – Guards who tattoo crimes onto criminals’ skin
 
 ### 5. Rebel Factions
-1. The Cracked Bell – Peasant revolt—symbol: a bell that never rings
+1. The Cracked Bell – Peasant revolt, symbol: a bell that never rings
 2. The Unbound – Mages who reject all magical laws, causing chaos
 3. The Ghost Tide – Refugees who fake hauntings to reclaim their homes
-4. The Last Coin – A thieves’ guild that only steals from the rich—allegedly
+4. The Last Coin – A thieves’ guild that only steals from the rich, allegedly
 5. The Hollow Pact – Deserters who live inside a hollowed-out titan
 6. The Wren’s Teeth – Child spies trained to topple kingdoms from within
 
@@ -360,11 +360,11 @@ You're inside a massively multiplayer online Fantasy role-playing game (MMORPG),
 3. The Hero is the Final Boss – A legendary champion you’ve been aiding is actually the source of the catastrophe
 4. The Good Faction is Worse – The noble kingdom you’re defending commits atrocities in secret
 5. The Mentor’s Hidden Sin – Your teacher/master was responsible for the very evil they trained you to fight
-6. The Traitor Was Brainwashed – The turncoat didn’t act willingly—something (or someone) forced them
+6. The Traitor Was Brainwashed – The turncoat didn’t act willingly, something (or someone) forced them
 
 ### 2. Cosmic/Lore Shifts
 1. The Gods are Dead (You Killed Them) – The pantheon’s absence is revealed to be your past life’s doing
-2. The World is a Simulation – Glitches weren’t bugs—they were hints of a deeper falsehood
+2. The World is a Simulation – Glitches weren’t bugs, they were hints of a deeper falsehood
 3. The Apocalypse Already Happened – The post-war world is actually the afterlife
 4. Magic is a Parasite – Spells draw power from a dying entity’s suffering
 5. The Dungeon is Alive – The labyrinth you’ve been raiding is a slumbering titan
@@ -392,12 +392,12 @@ You're inside a massively multiplayer online Fantasy role-playing game (MMORPG),
 3. The Weather is Sentient – Storms are the land’s dying screams
 4. The Trees are Watching – The forest reports to an elder entity
 5. The Sun is Fake – A magical construct hides the true, dead sky
-6. The Ocean is Hollow – The water is a lid—something stirs beneath
+6. The Ocean is Hollow – The water is a lid, something stirs beneath
 
 ### 6. Meta/Gameplay Twists
 1. NPCs Know They’re in a Game – And they resent players for treating them as tools
 2. The Main Quest is Optional – The real story was in side quests all along
-3. Permadeath was the Point – The game’s hardcore mode is canon—your souls fuel the world
+3. Permadeath was the Point – The game’s hardcore mode is canon, your souls fuel the world
 4. The Final Boss is Another Player – A max-level veteran playing the villain’s role
 5. The Glitches are Lore – Pixelation and lag are signs of reality unraveling
 6. The New Expansion is a Lie – The promised content is actually an in-universe scam
@@ -450,14 +450,14 @@ You're inside a massively multiplayer online Fantasy role-playing game (MMORPG),
 3. Quicksand Sloth – Sinks slowly but is immune to terrain damage
 4. The Gambler’s Dice – A floating die that randomizes movement speed
 5. Reverse Centipede – Riders cling to its belly as it skitters upside-down
-6. The Regretful Unicorn – Grants wishes—but always with unintended consequences
+6. The Regretful Unicorn – Grants wishes, but always with unintended consequences
 
 ===== Politics =====
 
 ### 1. Political Systems
 1. The Meritocracy of Blades – Leaders are chosen through public duels – rigged by secret elites
 2. The Necrocracy – Only the undead can vote; the longer dead, the greater your influence
-3. The Lottery Crown – Kings are chosen at random—some flee, some rise to the occasion
+3. The Lottery Crown – Kings are chosen at random, some flee, some rise to the occasion
 4. The Silent Senate – Laws are passed via sign language; speech is forbidden in chambers
 5. The Chain of Thorns – Rule passes to whoever can hold a cursed scepter the longest
 6. The Puppet Republic – A democracy where all candidates are secretly the same shapeshifter
@@ -482,7 +482,7 @@ You're inside a massively multiplayer online Fantasy role-playing game (MMORPG),
 1. Ashweave – Garments woven from funeral pyre threads – mourning as style
 2. Gleamrot – Deliberately tarnished gold to mock the wealthy
 3. Facescarf – Stolen faces stitched into clothing – worn by identity thieves
-4. Stormstrands – Hair braided with lightning—flickers when angry
+4. Stormstrands – Hair braided with lightning, flickers when angry
 5. Bone Corsetry – Corsets made from the ribs of executed criminals
 6. The Naked Truth – A sect that wears only illusions – and is scandalized by actual nudity
 
@@ -573,9 +573,9 @@ You're inside a massively multiplayer online Fantasy role-playing game (MMORPG),
 ### 3. Magical Cataclysms
 1. The Spellplague Returns – Wild magic erases/replaces chunks of reality
 2. The Grand Hex – Every firstborn in the kingdom falls into a waking coma
-3. The Leyline Surge – Magic flows backward—healing harms, fire freezes
+3. The Leyline Surge – Magic flows backward, healing harms, fire freezes
 4. The Necrotic Dawn – The dead rise… but only those who died peacefully
-5. The Mirage War – Two armies battle endlessly in a desert—both are illusions
+5. The Mirage War – Two armies battle endlessly in a desert, both are illusions
 6. The Curse of Translation – Words rearrange themselves to reveal damning truths
 
 ### 4. Political Upheavals
@@ -584,21 +584,21 @@ You're inside a massively multiplayer online Fantasy role-playing game (MMORPG),
 3. The Masked Inquisition – A new law: all must wear masks to prevent treasonous expressions
 4. The Blood Census – A king demands every citizen prove lineage… or pay a migrant tax
 5. The Guild Purge – Adventurers’ guilds are outlawed for hoarding power
-6. The Hollow Throne – The royal seat is found empty—yet decrees still issue from it
+6. The Hollow Throne – The royal seat is found empty, yet decrees still issue from it
 
 ### 5. Economic Disasters
 1. The Goldrot – Coins crumble to dust; barter becomes the only currency
-2. The Silk Road Massacre – A caravan route is littered with corpses—all holding identical contracts
+2. The Silk Road Massacre – A caravan route is littered with corpses, all holding identical contracts
 3. The Phantom Market – A bazaar appears, selling impossible goods… for memories
 4. The Salt Monopoly – A syndicate poisons freshwater sources to control salt prices
 5. The Debt Plague – Those in arrears develop physical symptoms – gold veins, rusting skin
 6. The Hollow Harvest – Crops grow abundant… but are tasteless and nutrient-void
 
 ### 6. Divine/Otherworldly Events
-1. The Godswalk – A deity descends—mortal, amnesiac, and hunted
+1. The Godswalk – A deity descends, mortal, amnesiac, and hunted
 2. The Celestial Trial – The stars go dark as heavens judge the world’s worth
 3. The Angel Trade – Fallen angels sell their wings for mortal vices
-4. The Prayer Drought – The gods stop answering—or answer too literally
+4. The Prayer Drought – The gods stop answering, or answer too literally
 5. The Demon Census – Hell demands every mortal sign a non-damnation clause
 6. The Hollow Miracle – A saint resurrects… but refuses to speak of the afterlife
 
@@ -606,48 +606,48 @@ You're inside a massively multiplayer online Fantasy role-playing game (MMORPG),
 
 ### 1. The Noob Zone
 1. [PLAYER] spawns in [STARTING ZONE], greeted by a [BUGGED NPC] repeating the same line
-2. [GLITCH]—a [HIGH-LEVEL RAID BOSS] briefly appears in the noob area before vanishing
+2. [GLITCH], a [HIGH-LEVEL RAID BOSS] briefly appears in the noob area before vanishing
 3. [FIRST PARTY] forms with [RANDOMS], but one is a [SECRET DEV] testing mechanics
 4. [TUTORIAL QUEST] leads to a [HIDDEN DUNGEON] not in the patch notes
-5. [PLAYER] finds a [CURSED ITEM] that can’t be dropped—now [GM TICKETS] flood in
+5. [PLAYER] finds a [CURSED ITEM] that can’t be dropped, now [GM TICKETS] flood in
 6. [SERVER-WIDE ANNOUNCEMENT]: “Unplanned maintenance in 30 minutes. Log out now.”
 
 ### 2. The Grind Begins
-1. [PLAYER] joins [GUILD]—only to learn it’s a [FRONT FOR RMT GOLDFARMERS]
+1. [PLAYER] joins [GUILD], only to learn it’s a [FRONT FOR RMT GOLDFARMERS]
 2. [ELITE MOB] spawns on top of a [QUEST GIVER], locking progress until reset
 3. [PVP ZONE] becomes a [GANKSQUAD WARZONE] as rival guilds fight over [RESOURCE NODE]
-4. [PLAYER] discovers a [BROKEN BUILD]—exploiting it gets them [TEMPORARY BANNED]
-5. [GUILD LEADER] is exposed as a [SCAMMER]—drama erupts in [DISCORD]
+4. [PLAYER] discovers a [BROKEN BUILD], exploiting it gets them [TEMPORARY BANNED]
+5. [GUILD LEADER] is exposed as a [SCAMMER], drama erupts in [DISCORD]
 6. [MYSTERY PLAYER] whispers: “Meet me at [COORDINATES]. The game isn’t what you think.”
 
 ### 3. The Hidden Truth
 1. [PLAYER] finds [DELETED NPC] still in-game, muttering about “[THE OLD SERVER].”
 2. [DATAMINED VOICELINE] plays during a [DUNGEON], hinting at [UNRELEASED EXPANSION]
-3. [DEAD GUILD HALL] is discovered—its last message: “[THEY’RE WATCHING US LOG IN].”
+3. [DEAD GUILD HALL] is discovered, its last message: “[THEY’RE WATCHING US LOG IN].”
 4. [PLAYER] clips through a wall, finding [DEV ROOM] filled with [UNFINISHED MODELS]
-5. [STRANGE ITEM] starts a [SECRET QUESTLINE]—progress is wiped if you log out
+5. [STRANGE ITEM] starts a [SECRET QUESTLINE], progress is wiped if you log out
 6. [GM CHARACTER] appears, says “[STOP DIGGING],” then vanishes
 
 ### 4. The War for Reality
 1. [RAID BOSS] escapes its instance, now roaming the [OPEN WORLD]
 2. [PLAYER]’s character starts [GLITCHING], gaining [UNAUTHORIZED ADMIN COMMANDS]
 3. [GUILDS] unite to fight [SENTIENT AI NPC] that’s hijacking spawn points
-4. [WORLD EVENT] triggers—skybox turns [STATIC], mobs become [UNKILLABLE]
+4. [WORLD EVENT] triggers, skybox turns [STATIC], mobs become [UNKILLABLE]
 5. [PLAYER] receives [DIRECT MESSAGE] from a [DEAD ACCOUNT]: “Help us escape.”
-6. [SERVER MERGE]—players from [SHUTDOWN REALM] appear, claiming they never logged out
+6. [SERVER MERGE], players from [SHUTDOWN REALM] appear, claiming they never logged out
 
 ### 5. The Final Raid
 1. [PLAYERS] breach the [DEVELOPER VAULT], finding [UNRELEASED PLAYABLE RACE]
-2. [CORRUPTED WORLD BOSS] must be killed—but defeating it [DELETES YOUR CHARACTER]
-3. [GM INTERVENTION]—half help, half try to [WIPE THE SERVER]
-4. [PLAYER] finds the [SOURCE CODE ITEM]—using it risks a [PERMABAN]
-5. [CLICKABLE OBJECT] in [STARTING ZONE] was the key all along—now it’s [ACTIVATED]
-6. [FINAL CUTSCENE] plays—your character looks directly at the camera
+2. [CORRUPTED WORLD BOSS] must be killed, but defeating it [DELETES YOUR CHARACTER]
+3. [GM INTERVENTION], half help, half try to [WIPE THE SERVER]
+4. [PLAYER] finds the [SOURCE CODE ITEM], using it risks a [PERMABAN]
+5. [CLICKABLE OBJECT] in [STARTING ZONE] was the key all along, now it’s [ACTIVATED]
+6. [FINAL CUTSCENE] plays, your character looks directly at the camera
 
 ### 6. The Aftermath
-1. [PLAYER] wakes up in [REAL LIFE]—their [INGAME ITEM] is on their desk
+1. [PLAYER] wakes up in [REAL LIFE], their [INGAME ITEM] is on their desk
 2. [BANNED ACCOUNT] still receives [WHISPERS] from [NONEXISTENT CHARACTERS]
-3. [NEW PATCH] drops—it’s just a [BLACK SCREEN] with text: “We know what you did.”
-4. [FORMER GUILDMATES] report [DREAMS OF THE GAME]—all the same nightmare
-5. [PLAYER] logs into a [PRIVATE SERVER] that shouldn’t exist—every NPC knows their name
+3. [NEW PATCH] drops, it’s just a [BLACK SCREEN] with text: “We know what you did.”
+4. [FORMER GUILDMATES] report [DREAMS OF THE GAME], all the same nightmare
+5. [PLAYER] logs into a [PRIVATE SERVER] that shouldn’t exist, every NPC knows their name
 6. [EPILOGUE]: A [FRESH NOOB] spawns in. The [BUGGED NPC] says: “You’re back.”

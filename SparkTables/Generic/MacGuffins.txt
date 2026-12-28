@@ -1,5 +1,8 @@
 ====== MacGuffins ======
 
+Objects, people and secrets that drive a plot.
+
+===== TABLE =====
 
 ### 1. Treasure & Lost Wealth
 1. The Holy Grail – Indiana Jones, Monty Python

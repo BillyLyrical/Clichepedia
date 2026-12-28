@@ -165,13 +165,13 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 ### 2. Weapons of War & Defense
 1. Notched seax (everyman’s blade, tool and weapon)
 2. Ash-wood spear (peasant levy’s only pride)
-3. Bent hunting bow (for deer—or poaching)
+3. Bent hunting bow (for deer, or poaching)
 4. Wooden shield (painted with fading clan marks)
-5. Blacksmith’s hammer (for nails—or skulls)
+5. Blacksmith’s hammer (for nails, or skulls)
 6. Sling with river-stones (shepherd’s weapon, outlaw’s tool)
 
 ### 3. Objects of Faith & Superstition
-1. Wooden reliquary (holds a saint’s finger bone—maybe)
+1. Wooden reliquary (holds a saint’s finger bone, maybe)
 2. Wax prayer tablet (scratched with desperate pleas)
 3. Iron-bound witch’s broom (blessed or cursed?)
 4. Bloodstained martyr’s cloak (heirloom of a doomed house)
@@ -231,7 +231,7 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 ### 4. Sacred & Cursed Sites
 1. The White Oak – A tree where folk leave offerings… or bodies
 2. Black Cairn – A barrow that hums when the wind blows north
-3. Saint Othric’s Well – Its waters heal—or drive men mad
+3. Saint Othric’s Well – Its waters heal, or drive men mad
 4. The Ashen Circle – Stones where no shadows fall at noon
 5. The Drowning Pool – A bog that swallows sinners whole
 6. The Forgotten Chapel – Its altar is stained with old blood
@@ -316,7 +316,7 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 1. The Thorn Brotherhood – Bandits who leave a single rose on their victims
 2. The Grey Foxes – Smugglers who know every ford and forest path
 3. The Hanged Men – Desperate rebels with ropes still around their necks
-4. The Wolf-Spears – Tribal outcasts who hunt the king’s deer—and his taxmen
+4. The Wolf-Spears – Tribal outcasts who hunt the king’s deer, and his taxmen
 5. The Broken Wheel – Peasant revolt led by a disgraced knight
 6. The Ghost Faction – A whisper-network of spies and saboteurs
 
@@ -326,7 +326,7 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 3. The Silent Sisters – A convent that trades in secrets and poisons
 4. The Old Faith – Druidic holdouts clinging to groves and standing stones
 5. The Bloody Abbey – A monastery built on a battlefield, its monks obsessed with martyrdom
-6. The Pilgrim’s Brotherhood – Wanderers who guard sacred roads—for a price
+6. The Pilgrim’s Brotherhood – Wanderers who guard sacred roads, for a price
 
 ### 4. Foreign Invaders & Mercenary Companies
 1. The Sea Wolves – Raiders who’ve traded ships for land and titles
@@ -339,10 +339,10 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 ### 5. Local Powers & Guilds
 1. The Wool Guild – Controls trade, and thus the fate of villages
 2. The Charcoal Burners’ Union – Secretive, vital, and brutally pragmatic
-3. The Miller’s Cartel – Grinds more than grain—enemies disappear near their mills
+3. The Miller’s Cartel – Grinds more than grain, enemies disappear near their mills
 4. The River Lords – Boat captains who rule the waterways like kings
 5. The Smiths’ Covenant – Armorers who decide which wars are fought
-6. The Night Watch – Not guards—a protection racket with badges
+6. The Night Watch – Not guards, a protection racket with badges
 
 ### 6. Secret Societies & Cults
 1. The Bone Circle – Graverobbers who sell relics and corpses
@@ -366,7 +366,7 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 1. Frost Without Mercy – An early winter dooms the harvest
 2. The Black River – The waterway runs thick with blood or plague
 3. Wolf Winter – Starving packs descend on villages
-4. The Crows Circle – Birds gather before the death—why?
+4. The Crows Circle – Birds gather before the death, why?
 5. Blighted Seed – Next year’s crops sprout twisted and foul
 6. The Silent Hunt – Game vanishes; something scared it all away
 
@@ -374,7 +374,7 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 1. The Blood Feud Ignites – A generations-old conflict erupts anew
 2. The Butcher’s Work – A massacre with no clear enemy to blame
 3. The Broken Truce – Peace talks end with a severed hand on the table
-4. The Wild Hunt Rides – Not spirits—just desperate men in masks
+4. The Wild Hunt Rides – Not spirits, just desperate men in masks
 5. The Pit Fights Back – Gladiators revolt, armed with stolen weapons
 6. The Night of Knives – A coordinated coup in the dark
 
@@ -383,7 +383,7 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 2. The Hidden Lineage – A bastard is the true heir
 3. The Forgotten Pact – An ancestor’s deal still binds the living
 4. The Saint’s Lie – A revered relic is a fake – or something worse
-5. The Burned Letter – Someone salvaged it—and now they know
+5. The Burned Letter – Someone salvaged it, and now they know
 6. The Cursed Birthright – The family’s wealth was never theirs to take
 
 ### 5. Power Shifts
@@ -432,7 +432,7 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 1. The Thane’s Last Horse – Lame, but too proud to be put down
 2. The Banner-Mare – Carries the warlord’s standard; arrows always miss her
 3. The Rust-Steed – An aging warhorse, its barding flecked with old blood
-4. The Pilgrim’s Mule – Bears relics in its saddlebags—and a curse
+4. The Pilgrim’s Mule – Bears relics in its saddlebags, and a curse
 5. The Huntsman’s Grey – Trained to track men, not deer
 6. The Spurless Rider – A knight’s destrier gone feral, now haunting the moors
 
@@ -507,7 +507,7 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 ### 1. Hedge Witchery & Folk Charms
 1. The Shepherd’s Binding – Knots in wool halt bleeding… but rot the flesh if left too long
 2. Milk-Stealing Curse – A hag’s glare dries a cow’s udder until repaid with blood
-3. The Black Salt Blessing – Scattered at the doorstep, it bars evil—but stains the soul
+3. The Black Salt Blessing – Scattered at the doorstep, it bars evil, but stains the soul
 4. Dolly-Pricking – Stab a poppet, and a man feels the wound as a dull ache
 5. The Hearth’s Memory – Whisper a name into the fire; if it flares, they’ll die by winter
 6. Turnskin Trick – Rub a wolf’s pelt on your face to smell its thoughts – and it yours
@@ -539,10 +539,10 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 ### 5. Dark Bargains
 1. The Name Trade – Give a witch your true name for a favor… but she owns it now
 2. The Years’ Tithe – Heal any wound, but lose a month of life per inch of flesh
-3. The Hollow Gift – Speak any language—but forget your mother tongue by sunrise
+3. The Hollow Gift – Speak any language, but forget your mother tongue by sunrise
 4. The Crow’s Eyes – See in the dark, but daylight burns like vinegar
 5. The Bloodhound’s Nose – Track anyone by scent… but only smell rot thereafter
-6. The Unpaid Price – A spell works once for free—the second casting kills you
+6. The Unpaid Price – A spell works once for free, the second casting kills you
 
 ### 6. The Old Powers
 1. Standing Stone Sleep – Lie in a stone circle’s center to dream of ancient wars
@@ -617,12 +617,12 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 2. [STRANGE LIGHTS] appear in the [OLD FOREST], scaring [SHEPHERDS]
 3. [BEGGAR] whispers of [CANNIBALS/RAIDERS] seen near the [ABANDONED MILL]
 4. [DROUGHT/FLOOD] ruins [CROPS], forcing [VILLAGE] to [EAT SEED GRAIN]
-5. [MURDER] occurs—[VICTIM] found with [SIGIL CARVED IN CHEST]
+5. [MURDER] occurs, [VICTIM] found with [SIGIL CARVED IN CHEST]
 6. [MONASTERY] closes its gates, hoarding [GRAIN/RELICS] from the [NEEDY]
 
 ### 3. The Struggle to Survive
 1. [HERO] barters with [OUTLAWS] for [FOOD], risking [CAPTURE/BETRAYAL]
-2. [CHILD] falls ill—[HERB-WIFE] says only [RARE ROOT] from [MARSH] can save them
+2. [CHILD] falls ill, [HERB-WIFE] says only [RARE ROOT] from [MARSH] can save them
 3. [WOLF PACK] stalks the [VILLAGE], killing [LIVESTOCK/BOY]
 4. [HERO] is caught [STEALING BREAD], sentenced to [STOCKS/WHIPPING]
 5. [NEIGHBOR] accuses [HERO] of [THEFT], turning [TOWN] against them
@@ -630,10 +630,10 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 
 ### 4. The Descent into Darkness
 1. [HERO] watches [HOME BURN] as [RAIDERS/LORD’S MEN] take everything
-2. [STARVATION] sets in—[VILLAGE] debates [EATING THE DEAD]
-3. [PLAGUE] spreads—[PRIEST] flees, leaving [DYING UNBURIED]
+2. [STARVATION] sets in, [VILLAGE] debates [EATING THE DEAD]
+3. [PLAGUE] spreads, [PRIEST] flees, leaving [DYING UNBURIED]
 4. [HERO] is betrayed by [FRIEND], sold into [SLAVERY/INDENTURE]
-5. [WINTER] comes early—[HERO] must [ABANDON ELDER] to save [CHILD]
+5. [WINTER] comes early, [HERO] must [ABANDON ELDER] to save [CHILD]
 6. [MADMAN] claims to hear [FAE WHISPERS], leading [FOOLISH YOUTH] to doom
 
 ### 5. The Flicker of Hope
@@ -641,7 +641,7 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 2. [DESERTED SOLDIER] teaches [HERO] to [FIGHT/TRAP], offering [ALLYSHIP]
 3. [KIND STRANGER] shares [LAST LOAF], revealing [SECRET PATH] to safety
 4. [HERO] stands up to [TYRANT], inspiring [VILLAGE] to [REBEL/SABOTAGE]
-5. [BROKEN BELL] rings on its own—[OLD LEGEND] says it warns of [SAVIOR’S COMING]
+5. [BROKEN BELL] rings on its own, [OLD LEGEND] says it warns of [SAVIOR’S COMING]
 6. [RAVEN] leads [HERO] to [ABANDONED HERMIT’S HUT] with [SURVIVAL TOOLS]
 
 ### 6. The Bitter Dawn
@@ -650,4 +650,4 @@ Generic Mundane Low Fantasy & Historical Dark Ages Europe, everyday background s
 3. [HERO] leaves [RUINED HOME], seeking [RUMORED SAFE HAVEN] beyond [MOUNTAINS]
 4. [CHURCH] returns, offering [FOOD] in exchange for [LOYALTY/CONVERSION]
 5. [HERO] carves [NAMES OF THE DEAD] into [OAK TREE], the only [MEMORIAL]
-6. [SPRING] comes—[SURVIVORS] plant [SEEDS], knowing [HARDSHIP WILL RETURN]
+6. [SPRING] comes, [SURVIVORS] plant [SEEDS], knowing [HARDSHIP WILL RETURN]

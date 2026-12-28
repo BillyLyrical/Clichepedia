@@ -573,23 +573,23 @@ Goldsmith • Locksmith • Armourer • Apothecary • Glassblower • Saddler
 2. Fireball – A roaring explosion of flame, the artillery of arcanists
 3. Fly – Defy gravity with whispered words and a touch of feathers
 4. Invisibility – Vanish from sight, but not from consequence
-5. Polymorph – Twist flesh into new forms—sometimes permanently
+5. Polymorph – Twist flesh into new forms, sometimes permanently
 6. Wish – Reality bends to your will… at a cost
 
 ### 2. Divine Miracles & Curses
 1. Cure Wounds – Mend flesh with a prayer, but never scars of the soul
-2. Raise Dead – Call a spirit back to its body—if the gods allow it
+2. Raise Dead – Call a spirit back to its body, if the gods allow it
 3. Geas – A binding oath that punishes disobedience with agony
 4. Blade Barrier – A whirling storm of divine steel, cutting down the wicked
 5. Bestow Curse – A hex that withers limbs, silences tongues, or invites madness
-6. Divine Intervention – When the cleric’s faith summons their god’s direct aid—or silence
+6. Divine Intervention – When the cleric’s faith summons their god’s direct aid, or silence
 
 ### 3. Dark & Forbidden Magic
 1. Animate Dead – Twist corpses into obedient puppets. The souls scream silently
 2. Feeblemind – Reduce a genius to a drooling wretch with a single touch
 3. Soul Cage – Trap a dying spirit to fuel your own power
 4. Power Word: Kill – Seven syllables to end a life. No roll, no save
-5. Summon Greater Demon – A gamble every time—will it obey, or turn on you?
+5. Summon Greater Demon – A gamble every time, will it obey, or turn on you?
 6. Clone – Cheat death… if you trust your own duplicate
 
 ### 4. Enchantments & Mind Magic
@@ -598,14 +598,14 @@ Goldsmith • Locksmith • Armourer • Apothecary • Glassblower • Saddler
 3. Modify Memory – Steal, alter, or bury secrets in another’s skull
 4. Suggestion – A whispered idea becomes an irresistible command
 5. Dream – Walk into another’s sleep as a phantom or a nightmare
-6. Otto’s Irresistible Dance – Force a foe to jig helplessly—even mid-combat
+6. Otto’s Irresistible Dance – Force a foe to jig helplessly, even mid-combat
 
 ### 5. Strange & Eldritch Phenomena
 1. Warp Wood – Twist trees into screaming faces, bows into useless coils
 2. Flesh to Stone – A medusa’s gaze captured in spell form
 3. Reverse Gravity – Watch armies flail helplessly in the sky
 4. Maze – Banish a foe into an extradimensional labyrinth
-5. Prismatic Wall – A rainbow of death—disintegrate, burn, or petrify on contact
+5. Prismatic Wall – A rainbow of death, disintegrate, burn, or petrify on contact
 6. Time Stop – For a heartbeat, the world stands still. Only you move
 
 ### 6. Legendary Geases & Curses
@@ -706,7 +706,7 @@ Goldsmith • Locksmith • Armourer • Apothecary • Glassblower • Saddler
 3. [PARTY] must destroy [EVIL ARTIFACT] in [VOLCANO/ABYSS/HEART OF BATTLE]
 4. [GOD] tests heroes with [TRIAL OF WORTHINESS] before granting [DIVINE BOON]
 5. [LAST STAND] at [BRIDGE/CASTLE/GATE] against [OVERWHELMING HORDE]
-6. [SACRIFICE] must be made—[ONE HERO DIES] to seal [DIMENSIONAL RIFT]
+6. [SACRIFICE] must be made, [ONE HERO DIES] to seal [DIMENSIONAL RIFT]
 
 ### 6. THE AFTERMATH
 1. [KING] rewards heroes with [LAND/TITLE], but [POLITICAL INTRIGUE] follows

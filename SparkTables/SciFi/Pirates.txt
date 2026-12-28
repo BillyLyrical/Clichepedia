@@ -126,7 +126,7 @@ With any copyrighted material suitable renamed.
 ### 3. Cosmic Mysteries
 1. Find the Ghost Ship – A vessel that sails the void without a crew… or does it?
 2. Decipher the Alien Code – Ancient ruins hint at a weapon that could shatter fleets
-3. Open the Black Gate – A wormhole to another galaxy—what’s on the other side?
+3. Open the Black Gate – A wormhole to another galaxy, what’s on the other side?
 4. Meet the Starborn – Rumors say they’re gods, or monsters, or both
 5. Learn the Truth of the Void Kraken – Is it a beast, a machine, or something worse?
 6. Discover the First Pirate – Who truly broke free from Earth’s chains?
@@ -152,7 +152,7 @@ With any copyrighted material suitable renamed.
 2. Forge a Dynasty – Your children will rule the stars
 3. Live Forever – Cybernetics? Alien tech? Dark pacts? You’ll find a way
 4. Write the Grand Ballad – A saga so epic, no spacer will ever forget it
-5. Build a Monument – A station, a tomb, a weapon—something to outlast you
+5. Build a Monument – A station, a tomb, a weapon, something to outlast you
 6. Die Legendarily – If you go down, it’ll be in flames, taking an armada with you
 
 ===== Things =====
@@ -163,13 +163,13 @@ With any copyrighted material suitable renamed.
 3. The Ghost Diamond – A gem containing a trapped void-spirit that whispers secrets
 4. The Blackheart Opal – Absorbs souls; the more you kill, the brighter it glows
 5. The Engine of Aeons – A relic that can rewind time… for a price
-6. The Siren’s Coin – Flip it to summon a cosmic storm—or a ghost ship
+6. The Siren’s Coin – Flip it to summon a cosmic storm, or a ghost ship
 
 ### 2. Cursed Relics
 1. The Bleeding Cutlass – A sword that thirsts for its wielder’s blood as much as enemies’
 2. The Iron Captain’s Mask – Fuses to the face, turning the wearer into a merciless tyrant
 3. The Drowned Logbook – Writing in it alters reality… but drowns the author in dreams
-4. The Bone Compass – Points to what you desire most—but leads you through hell first
+4. The Bone Compass – Points to what you desire most, but leads you through hell first
 5. The Hollow Spyglass – Shows distant truths… and slowly steals your memories
 6. The Casket of Echoes – Open it to hear the last words of the dead – including your future
 
@@ -384,7 +384,7 @@ With any copyrighted material suitable renamed.
 ### 4. Cursed Luck
 1. The Losing Streak – Every gamble, every shot, every choice goes wrong
 2. The Bleeding Hull – The ship’s wounds won’t stop weeping black fluid
-3. The Hungry Void – A crewmember vanishes hourly—swallowed by nothing
+3. The Hungry Void – A crewmember vanishes hourly, swallowed by nothing
 4. The Doppelganger – A duplicate of someone appears, claiming they’re the real one
 5. The Siren’s Song – It’s all you can hear. Jump into the void or go mad
 6. The Locked Room – A chamber on the ship wasn’t there yesterday
@@ -559,11 +559,11 @@ With any copyrighted material suitable renamed.
 
 ### 1. Materials & Tech
 1. Solar Sails – Giant, iridescent membranes that catch cosmic winds, patched with stolen fabrics
-2. Brass & Burnished Steel – Gears, rivets, and exposed pipes—tech looks lived-in, not sleek
+2. Brass & Burnished Steel – Gears, rivets, and exposed pipes, tech looks lived-in, not sleek
 3. Glowglass – Cracked vials of bioluminescent liquid used for lighting
 4. Voidwood – A rare, lightweight timber that grows in zero-G, used for ship decks
 5. Scavenged Plating – Hulls are a patchwork of salvaged armor, engraved with old ship names
-6. Gravity Anchors – Worn like belts or bolted to boots—keeps crews grounded during boarding
+6. Gravity Anchors – Worn like belts or bolted to boots, keeps crews grounded during boarding
 
 ### 2. Sounds & Atmospheres
 1. Creaking Hulls – The groan of metal under stress, like an old ship at sea

@@ -360,7 +360,7 @@ Late 20th Century Washington DC, Congress, Senate, Whitehouse, Pentagon, K Stree
 3. The Dead Man Switch – A slain operative’s secrets auto-release unless stopped
 4. The Double Agent – The enemy’s top spy is actually your deep-cover asset
 5. The Benefactor’s Lie – The patron funding your mission has ulterior motives
-6. The Unmarked Grave – A dead target is alive—and talking
+6. The Unmarked Grave – A dead target is alive, and talking
 
 ### 2. Power Shifts
 1. The Silent Coup – A quiet bureaucratic takeover has already happened
@@ -368,27 +368,27 @@ Late 20th Century Washington DC, Congress, Senate, Whitehouse, Pentagon, K Stree
 3. The Defector’s Gambit – A high-profile turncoat’s loyalty is questionable
 4. The Purge – A faction is eliminating its own members to cover tracks
 5. The Blackmail Backfire – Leverage used against a target was planted
-6. The Puppetmaster’s Death – The real power behind the throne is gone—chaos ensues
+6. The Puppetmaster’s Death – The real power behind the throne is gone, chaos ensues
 
 ### 3. Hidden Truths
-1. The Lost File – A classified document reveals everything—but it’s gone missing
+1. The Lost File – A classified document reveals everything, but it’s gone missing
 2. The Biological Proof – A DNA test or medical record changes everything
 3. The Forgotten Witness – A janitor, secretary, or cab driver saw everything
-4. The Altered Tape – Key evidence has been edited—but by whom?
+4. The Altered Tape – Key evidence has been edited, but by whom?
 5. The Fake Patriot – A hero was actually a foreign asset
-6. The Burned Identity – A crucial figure never existed—they were a construct
+6. The Burned Identity – A crucial figure never existed, they were a construct
 
 ### 4. Sudden Violence
-1. The Unplanned Hit – An assassination wasn’t ordered—it was personal
+1. The Unplanned Hit – An assassination wasn’t ordered, it was personal
 2. The Frame-Up – A murder is pinned on the wrong person deliberately
 3. The Bomb That Didn’t Go Off – Someone wanted it found
 4. The Hostage Exchange – A kidnapping was staged to trade prisoners
-5. The Overkill – A target was eliminated too thoroughly—why?
+5. The Overkill – A target was eliminated too thoroughly, why?
 6. The Wrong Body – The corpse isn’t who everyone thinks it is
 
 ### 5. Systemic Collapse
 1. The Bank Run – A financial panic is being engineered
-2. The Grid Attack – Power, phones, or networks go down—sabotage or drill?
+2. The Grid Attack – Power, phones, or networks go down, sabotage or drill?
 3. The Recall Order – A critical military unit is suddenly stood down
 4. The Fake Emergency – A crisis is manufactured to pass a hidden agenda
 5. The Insider Trading Spike – Someone knew a disaster was coming
@@ -617,7 +617,7 @@ Late 20th Century Washington DC, Congress, Senate, Whitehouse, Pentagon, K Stree
 2. [INTEL AGENCY] interferes in [ELECTION] by [COVERT ACTION]
 3. [SMEAR CAMPAIGN] falsely links [POLITICIAN] to [CRIMINAL ORGANIZATION]
 4. [FUNDRAISER] at [K STREET FIRM] secures [ILLICIT DONATION] from [CORPORATION]
-5. [DEBATE NIGHT]—[CANDIDATE] collapses after [SECRET HEALTH CRISIS]
+5. [DEBATE NIGHT], [CANDIDATE] collapses after [SECRET HEALTH CRISIS]
 6. [VOTER FRAUD] scheme uncovered in [KEY DISTRICT], triggering [RECOUNT]
 
 ### 3. MILITARY-INDUSTRIAL COMPLEX & WAR PROFITEERING

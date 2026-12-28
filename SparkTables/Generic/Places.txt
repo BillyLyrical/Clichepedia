@@ -1,5 +1,9 @@
 ====== Places ======
 
+Famous and legendary locations from history, fiction and myth.
+
+===== TABLE =====
+
 ### 1. Ancient Wonders
 1. Great Pyramid of Giza
 2. Hanging Gardens of Babylon

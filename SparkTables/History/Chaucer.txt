@@ -47,7 +47,7 @@ Charles Dickens and Geoffrey Chaucer sit down with a few beers to write up some 
 ### 6. The Quietly Tragic
 1. The Ghost Who Can’t Scare – Just wants to tell someone about their grandkids
 2. The Werewolf Baker – Full moon? Time for really aggressive kneading
-3. The Cursed Tailor – Sews clothes that fit too well—people never take them off
+3. The Cursed Tailor – Sews clothes that fit too well, people never take them off
 4. The Mermaid Afraid of Water – Sells seashells on the shore, hums ocean hymns sadly
 5. The Retired Barbarian – Now a knitter. Yarn is surprisingly tough to conquer
 6. The Immortal Gardener – Watches roses bloom and wither, over and over. Sighs a lot
@@ -55,7 +55,7 @@ Charles Dickens and Geoffrey Chaucer sit down with a few beers to write up some 
 ===== Ties =====
 
 ### 1. Bonds of Blood
-1. The Disappointing Heir – Father wanted a warrior; they’re a pastry chef. (Still wins wars—with cake)
+1. The Disappointing Heir – Father wanted a warrior; they’re a pastry chef. (Still wins wars, with cake)
 2. The Estranged Sibling – Left to seek glory, returns years later… just to borrow coin
 3. The Overbearing Aunt – Knows every spell, insists on fixing your love life. (Try this charm, dear)
 4. The Bastard Cousin – Better liked than the true heir; nobody admits it
@@ -107,7 +107,7 @@ Charles Dickens and Geoffrey Chaucer sit down with a few beers to write up some 
 ### 1. The Hungry & Thirsty
 1. The Wizard Who Just Wants Lunch – Forget the prophecy, where’s the tavern?
 2. The Barbarian Seeking the Perfect Stew – Will conquer kingdoms for the right spices
-3. The Thief Who Steals Leftovers – Not for gold—just really hates wasting food
+3. The Thief Who Steals Leftovers – Not for gold, just really hates wasting food
 4. The Bard in Need of a Muse (and a Drink) – Inspiration is literally at the bottom of this tankard
 5. The Farmer Who Wants One Good Harvest – Just one year without goblins trampling the cabbages
 6. The Vampire with a Cheese Addiction – It’s embarrassing. (I crave… gouda)
@@ -121,7 +121,7 @@ Charles Dickens and Geoffrey Chaucer sit down with a few beers to write up some 
 6. The Dwarf Who Wants to Fly – Built wings out of barrel lids. Results: mixed
 
 ### 3. The Schemers & Plotters
-1. The Mayor Who Wants a Dragon Tax – It’s only fair—they do hoard wealth
+1. The Mayor Who Wants a Dragon Tax – It’s only fair, they do hoard wealth
 2. The Bandit with a Retirement Plan – One last heist! (Spoiler: It’s never the last)
 3. The Wizard Plotting to End All Magic – It’s chaotic. Let’s switch to accounting
 4. The Priest Running a Secret Tavern – The ale is holy. Probably
@@ -146,7 +146,7 @@ Charles Dickens and Geoffrey Chaucer sit down with a few beers to write up some 
 
 ### 6. The Quietly Desperate
 1. The Hero Who Wants to Be Forgotten – Tired of songs. Tired of statues. Just tired
-2. The Bard Who Needs One True Story – Not a tall tale—something real
+2. The Bard Who Needs One True Story – Not a tall tale, something real
 3. The Old Soldier Seeking a Final Battle – Not to win. Just to end
 4. The Witch Who Wants to Be Loved – Not feared. (Still curses people who mispronounce her name)
 5. The King Who Wants to Be a Jester – Laughter doesn’t need taxes
@@ -364,10 +364,10 @@ Charles Dickens and Geoffrey Chaucer sit down with a few beers to write up some 
 
 ### 2. Sudden, Violent Changes of Fortune
 1. The Tavern Burns Down (Mid-Drink) – The quest hook? Literally in ashes now
-2. The Bridge Was Sabotaged – By which idiot? No time to argue—jump!
+2. The Bridge Was Sabotaged – By which idiot? No time to argue, jump!
 3. The Dragon is Just… Gone – No roar, no fight. Just an empty hoard and awkward silence
 4. The Ship Sinks (Slowly, Dramatically) – The captain insists this is fine
-5. The Coronation is Interrupted – Not by rebels—by the priest’s food poisoning
+5. The Coronation is Interrupted – Not by rebels, by the priest’s food poisoning
 6. The Prison Break… Into a Worse Prison – Oops, this dungeon has worse rats
 
 ### 3. The Supernatural Complication
@@ -446,7 +446,7 @@ Charles Dickens and Geoffrey Chaucer sit down with a few beers to write up some 
 
 ### 6. The Utterly Absurd
 1. The Barrel-Roll Express – A hollowed-out ale cask. Somehow downhill always
-2. The Library’s Bookworm – A giant worm that digests books—and lets you ride inside
+2. The Library’s Bookworm – A giant worm that digests books, and lets you ride inside
 3. The Gossip’s Sedan Chair – Carried by invisible spirits who narrate your secrets
 4. The Cheese-Wheel Chariot – A halfling racing vehicle. Edible in emergencies
 5. The Bard’s Broken Lute Sled – Slides on musical notes. (Only in winter)
@@ -517,7 +517,7 @@ Charles Dickens and Geoffrey Chaucer sit down with a few beers to write up some 
 2. Geas of the Overly Honest – Forces truth… but only about trivial things
 3. Curse of the Third Sneeze – Third sneeze in a row summons a minor demon
 4. The Never-Dry Sock – Left foot always damp. No known counterspell
-5. Hex of the Unfinished – Victim can’t complete any—
+5. Hex of the Unfinished – Victim can’t complete any
 6. Doom of the Pedantic – You must correct grammar. Even in ancient runes
 
 ### 3. Blood Magic
@@ -559,7 +559,7 @@ Charles Dickens and Geoffrey Chaucer sit down with a few beers to write up some 
 2. Shattered Clockwork – Gears rusted into lace, still ticking somewhere in time
 3. Witch-Woven Thistlecloth – Stiff as parchment, smells like lost tempers
 4. Dragonhide Parchment – Scorched at the edges, ink resists where the scales were
-5. Moth-Eaten Velvet – Once royal, now a beggar’s cloak—still holds a hint of perfume
+5. Moth-Eaten Velvet – Once royal, now a beggar’s cloak, still holds a hint of perfume
 6. Hollowed Elderwood – A staff that hums when held too tightly
 
 ### 2. Colors That Lie
@@ -567,7 +567,7 @@ Charles Dickens and Geoffrey Chaucer sit down with a few beers to write up some 
 2. Blightroot Green – The shade of mushrooms that definitely whisper
 3. Kingsfoil Gold – Gilded with real gold leaf… and the king’s melted crown
 4. Rat’s-Bane Red – Bright enough to see in the dark. Dark enough to hide stains
-5. Widow’s Iron – Not black, not grey—the color of a blade left too long in snow
+5. Widow’s Iron – Not black, not grey, the color of a blade left too long in snow
 6. Fool’s Marigold – A yellow so cheerful it hurts to look at
 
 ### 3. Sounds That Stick
@@ -626,7 +626,7 @@ Charles Dickens and Geoffrey Chaucer sit down with a few beers to write up some 
 3. [LOVE-STRUCK FOOL] serenades [THE WRONG WINDOW], waking [A VICIOUS DOG]
 4. [SELF-RIGHTIOUS JUDGE] is caught [IN A BROTHEL] by [HIS OWN WIFE]
 5. [DRUNKEN BLACKSMITH] promises [A MAGIC SWORD], delivers [A BENT SPOON]
-6. [GROUP CHORUS] shakes heads—[THIS ALWAYS HAPPENS]
+6. [GROUP CHORUS] shakes heads, [THIS ALWAYS HAPPENS]
 
 ### 4. THE RECKONING
 1. [THIEF] tries to rob [A BEGGAR], who turns out to be [A DISGUISED NOBLE]
@@ -634,20 +634,20 @@ Charles Dickens and Geoffrey Chaucer sit down with a few beers to write up some 
 3. [CRUEL MASTER] is [FORCED TO EAT HIS OWN SHOES] by [HIS STARVING APPRENTICE]
 4. [VAIN BEAUTY] wakes up with [A HIDEOUS RASH] from [CHEAP PERFUME]
 5. [SLANDEROUS GOSSIP] finds [THEIR OWN SECRETS] carved on [THE TAVERN WALL]
-6. [GROUP CHORUS] murmurs, “[SERVES THEM RIGHT]”—except [ONE GUILTY LISTENER]
+6. [GROUP CHORUS] murmurs, “[SERVES THEM RIGHT]”, except [ONE GUILTY LISTENER]
 
 ### 5. THE QUIET MERCY
-1. [MISER] leaves [A SINGLE COIN] on a grave—[IT SAVES HIS SOUL]
+1. [MISER] leaves [A SINGLE COIN] on a grave, [IT SAVES HIS SOUL]
 2. [ABANDONED DOG] leads [A DRUNK] home through [A SNOWSTORM]
 3. [TWO ENEMIES] share [A LAST BOTTLE] before [THE HANGING]
-4. [PROUD MOTHER] finally admits [HER SON IS A THIEF]—[HE REFORMS]
+4. [PROUD MOTHER] finally admits [HER SON IS A THIEF], [HE REFORMS]
 5. [OLD LOVERS] reunite by [MISTAKE], decide [IT’S CLOSE ENOUGH]
 6. [GROUP CHORUS] falls silent, [TOUCHED DESPITE THEMSELVES]
 
 ### 6. THE JOURNEY RESUMES
-1. [THE INNKEEPER] kicks them out at dawn—[THEY OWE MONEY]
+1. [THE INNKEEPER] kicks them out at dawn, [THEY OWE MONEY]
 2. [TWO RIVALS] agree to [TRAVEL TOGETHER], but [STILL COMPLAIN]
-3. [THE URCHIN] keeps [THE STOLEN TOKEN]—[IT’S WORTHLESS]
+3. [THE URCHIN] keeps [THE STOLEN TOKEN], [IT’S WORTHLESS]
 4. [THE WIDOW] leaves behind [A HAT], which [BECOMES A LOCAL LEGEND]
 5. [THE GROUP] promises to meet again, [THEY NEVER WILL]
 6. [NARRATOR] shrugs: “[SUCH IS LIFE].”

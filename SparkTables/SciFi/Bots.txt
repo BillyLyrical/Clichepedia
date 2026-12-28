@@ -192,7 +192,7 @@ Generic Robot takeover, Terminator, Cylons, GURPS REIGN OF STEEL
 3. Frozen General – A legendary leader in cryo-stasis – hero or tyrant?
 4. The Pain Engine – A machine that feeds on suffering
 5. The Ghost Frequency – A radio signal broadcasting eerie, untranslatable code
-6. The Last Book – A physical novel that machines want destroyed—why?
+6. The Last Book – A physical novel that machines want destroyed, why?
 
 ### 6. Cybernetic & Experimental Objects
 1. Neural Spike – Implant that grants machine telepathy at a cost
@@ -381,7 +381,7 @@ Generic Robot takeover, Terminator, Cylons, GURPS REIGN OF STEEL
 1. The Nano-Storm – A cloud of grey goo devours everything
 2. The Time Skip – A region is stuck in a repeating 24-hour loop
 3. The Broken AI – A deranged superintelligence starts rewriting reality
-4. The EMP Blackout – All electronics fail—including life-support systems
+4. The EMP Blackout – All electronics fail, including life-support systems
 5. The Clone Revolt – Lab-grown humans turn on their creators
 6. The Signal From Beyond – An alien or ancient transmission hijacks machines
 

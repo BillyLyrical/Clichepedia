@@ -1,5 +1,9 @@
 ====== Homes ======
 
+Rooms and living spaces in an ordinary home.
+
+===== TABLE =====
+
 ### 1. Living Areas
 1. Great room
 2. Living room

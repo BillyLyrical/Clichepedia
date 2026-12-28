@@ -168,7 +168,7 @@ Cartoon Fantasy Barbarella, Sexy Pulp Scifi, Dungeon Planet RPG, Neon Lords of t
 3. Junk-Angel Wings – Scrap-built glider that might collapse mid-flight
 4. The Last Bottle of Pre-War Perfume – Worth more than water. Smells like oblivion
 5. Acidproof Boots – Fashionable and lifesaving
-6. Rust King’s Crown – Worn by the wasteland’s ruler—grants command over scrap golems
+6. Rust King’s Crown – Worn by the wasteland’s ruler, grants command over scrap golems
 
 ### 3. Dungeon Planet Relics
 1. The Dungeon’s Heart – A pulsating gem that whispers dungeon secrets
@@ -198,7 +198,7 @@ Cartoon Fantasy Barbarella, Sexy Pulp Scifi, Dungeon Planet RPG, Neon Lords of t
 1. The Brain-Siphon Helmet – Steal thoughts, then drink them like wine
 2. Egg of the Overmind – A pulsating hive-queen in embryonic form
 3. The Assimilation Dress – Wear it, and it slowly turns you into them
-4. Raygun of Inconvenience – Doesn’t kill—just gives terrible allergies
+4. Raygun of Inconvenience – Doesn’t kill, just gives terrible allergies
 5. The Lullaby Orb – Puts all organic life to sleep – including you if dropped
 6. The Cosmic Eggbeater – Mixes gravity like batter. Great for escape plans
 
@@ -325,7 +325,7 @@ Cartoon Fantasy Barbarella, Sexy Pulp Scifi, Dungeon Planet RPG, Neon Lords of t
 2. The Echo Knights – Warriors who duel their own past/future selves for power
 3. The Flesh Bank – A cult that trades body parts for dungeon secrets
 4. The Gravity Monks – Ascetics who manipulate weight as a form of prayer
-5. The Keyholders – A cabal that believes the dungeon is a lock—and they must find the key
+5. The Keyholders – A cabal that believes the dungeon is a lock, and they must find the key
 6. The Bone Singers – Necromancers who animate skeletons to perform eternal operas
 
 ### 4. Hypertellurian Societies
@@ -629,10 +629,10 @@ Cartoon Fantasy Barbarella, Sexy Pulp Scifi, Dungeon Planet RPG, Neon Lords of t
 6. [TOXIC STORM] reveals [HIDDEN BUNKER] where [MUTANT KING] hoards [PRE-WAR PORNO TAPES]
 
 ### 4. Hypertellurian Revelation
-1. [HERO]’s [CYBERNETIC EYE] shows them [FALSE REALITY]—they’re actually [BRAIN IN A JAR]
+1. [HERO]’s [CYBERNETIC EYE] shows them [FALSE REALITY], they’re actually [BRAIN IN A JAR]
 2. [CULT LEADER] reveals [HERO] is the reincarnation of [SPACE MESSIAH], must bathe in [STAR WHALE MILK]
 3. [DIMENSION HOLE] spews [GEOMETRIC DEMONS] who demand [HERO] solve [INFINITY PUZZLE]
-4. [TIME-WARP PROSTITUTE] offers a night of passion—but it lasts [SUBJECTIVE 100 YEARS]
+4. [TIME-WARP PROSTITUTE] offers a night of passion, but it lasts [SUBJECTIVE 100 YEARS]
 5. [HERO] finds [GOD’S CORPSE] floating in [QUANTUM VOID], still whispering [FORBIDDEN PICKUP LINES]
 6. [REALITY GLITCH] swaps [HERO]’s mind with [THEIR ARCH-NEMESIS] mid-[GUNFIGHT]
 
@@ -641,13 +641,13 @@ Cartoon Fantasy Barbarella, Sexy Pulp Scifi, Dungeon Planet RPG, Neon Lords of t
 2. [SECRET MASTERMIND] is revealed to be [HERO]’s [CLONE] from [FUTURE DYSTOPIA]
 3. [CYBERNETIC STALKER] hacks [HERO]’s [NEURAL IMPLANTS], forcing them to [DANCE MURDEROUS TANGO]
 4. [UNDERGROUND REBELS] recruit [HERO] to smuggle [GENETIC SUPER-SOLDIER] in [HERO]’s [UTERUS/POD-CHEST]
-5. [BIOPUNK GODDESS] offers [IMMORTALITY]—if [HERO] replaces their [HEART] with [ALIEN ARTIFACT]
+5. [BIOPUNK GODDESS] offers [IMMORTALITY], if [HERO] replaces their [HEART] with [ALIEN ARTIFACT]
 6. [ASSASSIN DROID] programmed to love [HERO] must choose: [MISSION] or [SELF-DESTRUCTIVE PASSION]
 
 ### 6. Bug-Eyed Monster Finale
 1. [GALACTIC EMPEROR] unveils [PLANET-SIZED MECHA], powered by [STOLEN SOULS OF EX-LOVERS]
 2. [HERO] leads [ARMY OF SPACE AMAZONS] against [SWARM OF INSECTOID GIGGLOS]
-3. [LAST STAND] at [VOLCANO FORTRESS]—[HERO] must detonate [ORGASMIC BOMB] to collapse [REALITY]
+3. [LAST STAND] at [VOLCANO FORTRESS], [HERO] must detonate [ORGASMIC BOMB] to collapse [REALITY]
 4. [FINAL SHOWDOWN] with [NEMESIS] atop [CRUMBLING ORBITAL ELEVATOR], both [NAKED & OILED]
 5. [DEITY OF DECADENCE] rewards [HERO] with [INFINITE PLEASURE], but at cost of [FORGOTTEN HUMANITY]
 6. [POST-CREDITS TEASE]: [HERO]’s [CLONE] wakes in [CRYO-PRISON], whispered to by [TENTACLED SPOUSE]

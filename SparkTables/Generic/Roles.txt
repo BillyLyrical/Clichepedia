@@ -1,5 +1,9 @@
 ====== Roles ======
 
+Character archetypes: heroes, mentors, villains, allies and wildcards.
+
+===== TABLE =====
+
 ### 1. The Heroes
 1. The Warrior – Courageous, skilled in battle
 2. The Chosen One – Destined for greatness

@@ -108,13 +108,13 @@
 1. Claim the Throne by Any Means – Legitimacy is optional; perception is everything
 2. Corner the Philosopher’s Gold Market – Control the flow of alchemical currency
 3. Become an Immortal Legal Entity – Shed your mortal flesh, become a corporate charter
-4. Rule the London Underground – Not the tunnels—the black market beneath the law
+4. Rule the London Underground – Not the tunnels, the black market beneath the law
 5. Replace the Queen with a Doppelgänger – And pull the strings yourself
 6. Bind a Demon to the Bank of England – Let Hell itself underwrite your loans
 
 ### 2. Revenge & Retribution
 1. Destroy the Family That Exiled You – Preferably via a very public scandal
-2. Burn the Alchemist’s Guild to Ash – They stole your life’s work—now steal theirs
+2. Burn the Alchemist’s Guild to Ash – They stole your life’s work, now steal theirs
 3. Humble the Merchant Who Owns Your Debt – Ruin them without breaking the contract
 4. Kill the Spy Who Seduced & Betrayed You – But first, make them love you again
 5. Unmask the Inquisitor Who Burned Your Kin – Prove they serve darker masters
@@ -123,14 +123,14 @@
 ### 3. Knowledge & Forbidden Truths
 1. Decode the Lost Protocols of Zion – The real ones, not the decoys
 2. Steal Dr. Dee’s Ciphered Journals – The Queen’s astrologer knew too much
-3. Learn the True Name of London’s Spirit – The city is alive—and it hungers
+3. Learn the True Name of London’s Spirit – The city is alive, and it hungers
 4. Recover Shakespeare’s Burned Play – The one that predicted the Plague
 5. Unlock the Sixth Column of Alchemy – The one the Guild erased from history
 6. Discover Who Really Sank the Armada – It wasn’t the storm
 
 ### 4. Survival & Escape
 1. Erase Your Name from the Debt Ledgers – Before the Clockwork Collectors come
-2. Flee the Plague—Without Losing Status – The rich always find a way
+2. Flee the Plague, Without Losing Status – The rich always find a way
 3. Break Your Pact with the Mirror Prophet – Their visions are eating your soul
 4. Survive the Assassins Guild’s Purge – You were supposed to die last Tuesday
 5. Escape the Alchemical Contract – Your body isn’t yours anymore
@@ -174,7 +174,7 @@
 1. The Invisible Ink Knife – Wounds appear only under moonlight
 2. Cipher-Harpsichord – Plays music that encodes secret messages
 3. Mask of the Faceless – Assume another’s face… until they die wearing yours
-4. Venomous Love Letters – The recipient falls madly in love—or dies
+4. Venomous Love Letters – The recipient falls madly in love, or dies
 5. Clockwork Messenger Raven – Repeats conversations verbatim… to anyone
 6. The Lodestone Dagger – Always points to the last person who lied to you
 
@@ -209,7 +209,7 @@
 2. The Whispering Gallery – A hidden hall in Whitehall Palace where every word echoes to the Queen’s ears
 3. The Bank of Albion – A marble fortress where contracts are signed in blood-gold ink
 4. The Shattered Tower – A ruined castle where exiled plotters plan their return
-5. The Moonlit Court – Nobles gather here to scheme—unaware the court is under London
+5. The Moonlit Court – Nobles gather here to scheme, unaware the court is under London
 6. The Theatre of Shadows – A playhouse where performances predict real murders
 
 ### 2. Alchemical & Scientific Enclaves
@@ -300,7 +300,7 @@
 3. The Chain Hounds – Spectral dogs dragging the weight of broken oaths
 4. The Hollow Nobles – Aristocrats whose bodies are empty shells for something else
 5. The Plague Saints – Martyrs whose corpses spread disease as a blessing
-6. The London Gargoyles – They don’t just watch the city—they enforce its oldest laws
+6. The London Gargoyles – They don’t just watch the city, they enforce its oldest laws
 
 ===== Sides =====
 
@@ -398,7 +398,7 @@
 1. The World is a Play – The characters are actors who’ve forgotten their lines
 2. The Fourth Wall is a Bank Vault – Secrets are kept there, and someone’s breaking in
 3. The GM is a Faction – They’re aware of the players and are manipulating them
-4. The Historical Events are Scripted – The Spanish Armada, the Plague—all staged
+4. The Historical Events are Scripted – The Spanish Armada, the Plague, all staged
 5. The Heroes are Villains in Another Timeline – Their victories cause horrors elsewhere
 6. The Campaign is a Loop – The final revelation is the first scene again
 

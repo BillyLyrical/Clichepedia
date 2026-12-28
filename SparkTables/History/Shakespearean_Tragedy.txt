@@ -71,16 +71,16 @@ Shakespearean Tragedy Plays
 6. Servant’s Silent Suffering (e.g., Ophelia’s obedience to Polonius)
 
 ### 3. Romantic Bonds
-1. Doomed Love (e.g., Romeo & Juliet—though technically a romance, similar tragic pairs like Othello & Desdemona fit)
+1. Doomed Love (e.g., Romeo & Juliet, though technically a romance, similar tragic pairs like Othello & Desdemona fit)
 2. Jealous Possession (e.g., Othello’s obsession with Desdemona)
 3. Political Marriage (e.g., Claudius & Gertrude)
-4. Unrequited Love (e.g., Helena & Demetrius in MND—though rare in tragedies)
+4. Unrequited Love (e.g., Helena & Demetrius in MND, though rare in tragedies)
 5. Love Corrupted by Power (e.g., Macbeth & Lady Macbeth’s toxic partnership)
 6. Posthumous Devotion (e.g., Antony’s love for Cleopatra in Antony and Cleopatra)
 
 ### 4. Friendships & Alliances
 1. Brotherhood in Arms (e.g., Brutus & Cassius)
-2. Mentor-Protégé (e.g., Polonius & Laertes—though flawed)
+2. Mentor-Protégé (e.g., Polonius & Laertes, though flawed)
 3. False Friendship (e.g., Iago & Othello)
 4. Philosophical Companions (e.g., Hamlet & Horatio)
 5. Fleeting Alliances (e.g., Macbeth & Banquo before betrayal)
@@ -181,7 +181,7 @@ Shakespearean Tragedy Plays
 ### 4. Personal Tokens & Tragic Props
 1. Desdemona’s Handkerchief (Fabric of doomed love in Othello)
 2. Ophelia’s Flowers (Symbols of madness and lost virtue)
-3. Lady Macbeth’s Candle (Out, out, brief candle—life’s fragility)
+3. Lady Macbeth’s Candle (Out, out, brief candle, life’s fragility)
 4. The Fool’s Coxcomb (Mockery of wisdom in King Lear)
 5. Titus’s Severed Hand (Titus Andronicus’s grotesque justice)
 6. The Wedding Bed/Deathbed (Desdemona’s murder site)
@@ -398,7 +398,7 @@ Shakespearean Tragedy Plays
 1. The Prophecy Fulfills Itself – Attempts to avoid fate make it happen – Macbeth
 2. The Hero’s Greatest Strength Becomes Their Weakness – Hamlet’s intellect paralyzes him
 3. The Villain’s Victory is Hollow – They win… but at what cost? – Richard III
-4. The Gods Are Not Just—They’re Cruel – Innocents suffer arbitrarily – King Lear
+4. The Gods Are Not Just, They’re Cruel – Innocents suffer arbitrarily – King Lear
 5. The Revenge Achieves Nothing – The avenger dies right after succeeding – Hamlet
 6. The Tragedy Could Have Been Avoided… If Only – One small change would have saved them all
 
@@ -508,7 +508,7 @@ Shakespearean Tragedy Plays
 1. The Bloodline Curse (All Macbeth’s line shall fall)
 2. The Dying Oath (Last words that manifest, e.g., The serpent that did sting thy father’s life…)
 3. The Witch’s Hex (Personalized misfortune, like sleeplessness or infertility)
-4. The Land’s Rot (Crops fail, animals sicken—punishment for regicide)
+4. The Land’s Rot (Crops fail, animals sicken, punishment for regicide)
 5. The Traitor’s Brand (Visible mark of guilt, like Cain’s)
 6. The Broken Geas (Punishment for oath-breaking, e.g., Swear on this sword…)
 
@@ -567,13 +567,13 @@ Shakespearean Tragedy Plays
 2. Blood-Rust on Armor – Old battles never scrubbed clean
 3. Splintered Throne Arms – Claw marks from a dying king’s grip
 4. Torn Heraldry – Coats of arms slashed by enemy blades
-5. Crimson Handprints – On walls, on faces—accusatory and inescapable
+5. Crimson Handprints – On walls, on faces, accusatory and inescapable
 6. Blackened Scabs – Unhealed wounds, both literal and political
 
 ### 3. Nature’s Cruel Beauty
 1. Thorn-Crowned Skulls – Left on pikes, adorned by creeping vines
 2. Storm-Bent Trees – Roots clutching buried secrets
-3. Ravens at Dawn – Not just omens—witnesses to treason
+3. Ravens at Dawn – Not just omens, witnesses to treason
 4. Frostbitten Fingers – On beggars and kings alike
 5. Moonlit Cobwebs – Strung between swords in abandoned armories
 6. Blighted Wheat – Fields that won’t grow, no matter the sacrifice
@@ -610,37 +610,37 @@ Shakespearean Tragedy Plays
 3. [FOE] curses [ROLE]’s [RIDE], setting [EVENT] in motion
 4. [VIBE] darkens as [FOLK] warn: “[TWIST] will destroy [SIDE]”
 5. [ROLE] sacrifices [TIE] to gain [THING], blind to [FOE]’s trap
-6. [POLITIC] crumbles—[ROLE] crowns themselves in [PLACE]’s ashes
+6. [POLITIC] crumbles, [ROLE] crowns themselves in [PLACE]’s ashes
 
 ### 2. THE BETRAYAL
 1. [ROLE]’s [TIE] stabs them in [PLACE], stealing [THING]
 2. [FOLK] cheer [EVENT], unaware [TWIST] dooms them all
-3. [FOE] offers [NEED]—but only if [ROLE] burns [SIDE]
+3. [FOE] offers [NEED], but only if [ROLE] burns [SIDE]
 4. [RIDE] carries [ROLE] to [PLACE], where [VIBE] turns to blood
 5. [POLITIC] demands [ROLE] kill [TIE], or lose [THING]
-6. [SIDE] falls—[FOE] laughs as [ROLE]’s [TWIST] is revealed
+6. [SIDE] falls, [FOE] laughs as [ROLE]’s [TWIST] is revealed
 
 ### 3. THE DESCENT
-1. [ROLE] raves in [PLACE], clutching [THING]—now cursed
+1. [ROLE] raves in [PLACE], clutching [THING], now cursed
 2. [FOLK] flee [VIBE] as [EVENT] marks [ROLE] for death
 3. [NEED] rots; [FOE] parades [TWIST] through [SIDE]
 4. [RIDE] drags [ROLE] through [PLACE], haunted by [TIE]’s ghost
-5. [POLITIC] collapses—[ROLE]’s [THING] is just a corpse’s crown
+5. [POLITIC] collapses, [ROLE]’s [THING] is just a corpse’s crown
 6. [SIDE]’s last hope dies with [ROLE]’s [TWIST] in [PLACE]
 
 ### 4. THE RECKONING
 1. [FOE] corners [ROLE] in [PLACE], forcing [NEED] upon them
-2. [FOLK] revolt—[EVENT] leaves [ROLE] with nothing but [VIBE]
+2. [FOLK] revolt, [EVENT] leaves [ROLE] with nothing but [VIBE]
 3. [TIE] returns as a ghost, demanding [ROLE] repent for [THING]
-4. [RIDE] arrives too late—[PLACE] is already [FOE]’s trophy
+4. [RIDE] arrives too late, [PLACE] is already [FOE]’s trophy
 5. [TWIST] reveals: [ROLE]’s [POLITIC] was built on [SIDE]’s bones
 6. [ROLE] stumbles into [PLACE], where [EVENT] ends them
 
 ### 5. THE DEATH
-1. [ROLE] dies clutching [THING]—[FOE] spits on their corpse
+1. [ROLE] dies clutching [THING], [FOE] spits on their corpse
 2. [FOLK] mourn [VIBE], but [SIDE] is already lost
 3. [RIDE] carries [ROLE]’s body to [PLACE], where [TWIST] awaits
-4. [POLITIC] rewrites history—[ROLE] is now [FOE]’s villain
+4. [POLITIC] rewrites history, [ROLE] is now [FOE]’s villain
 5. [NEED] is buried with [ROLE], [PLACE] their only tomb
 6. [EVENT] leaves [SIDE] in ruins, [THING] forever cursed
 
@@ -648,6 +648,6 @@ Shakespearean Tragedy Plays
 1. [FOLK] whisper [ROLE]’s name in [PLACE], fearing [VIBE]
 2. [FOE] rules, but [TWIST] poisons their [POLITIC]
 3. [SIDE]’s ghosts haunt [PLACE], screaming for [THING]
-4. [RIDE] carries [TIE] away—the last witness to [EVENT]
+4. [RIDE] carries [TIE] away, the last witness to [EVENT]
 5. [NEED] is forgotten; [ROLE]’s [THING] is now a cautionary tale
 6. [VIBE] lingers: “All this, because [ROLE] dared to [TWIST]”

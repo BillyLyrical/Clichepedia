@@ -49,7 +49,7 @@ sub render_playbook {
 
     if (@{ $d->{cantrips} }) {
         $h .= '<h2>Cantrips</h2><ul class="cantrips">';
-        $h .= '<li>' . escape_html($_) . '</li>' for @{ $d->{cantrips} };
+        $h .= "\n<li>" . escape_html($_) . "</li>" for @{ $d->{cantrips} };
         $h .= '</ul>';
     }
 
@@ -102,7 +102,7 @@ sub render_bestiary {
 
         if ($has_num) {
             $h .= '<ol>';
-            $h .= '<li>' . escape_html($_->{text}) . '</li>' for @{ $sec->{items} };
+            $h .= "\n<li>" . escape_html($_->{text}) . "</li>" for @{ $sec->{items} };
             $h .= '</ol>';
         }
         elsif ($has_bul) {
@@ -110,7 +110,7 @@ sub render_bestiary {
             for my $it (@{ $sec->{items} }) {
                 my $t = escape_html($it->{text});
                 $t = "<b>$1:</b> $2" if $it->{text} =~ /^([^:]+):\s*(.+)$/ && $it->{kind} eq 'bullet';
-                $h .= '<li>' . $t . '</li>';
+                $h .= "\n<li>" . $t . "</li>";
             }
             $h .= '</ul>';
         }
@@ -133,7 +133,7 @@ sub render_grimoire {
 
     if (@{ $d->{cantrips} }) {
         $h .= '<h2>Cantrips</h2><ul class="cantrips">';
-        $h .= '<li>' . escape_html($_) . '</li>' for @{ $d->{cantrips} };
+        $h .= "\n<li>" . escape_html($_) . "</li>" for @{ $d->{cantrips} };
         $h .= '</ul>';
     }
 
@@ -207,7 +207,7 @@ sub render_spark_body {
             $h .= '<h3>' . escape_html($el->{title}) . '</h3>';
             if ($el->{items} && @{ $el->{items} }) {
                 $h .= '<ol>';
-                $h .= '<li>' . inline_tokens($_) . '</li>' for @{ $el->{items} };
+                $h .= "\n<li>" . inline_tokens($_) . "</li>" for @{ $el->{items} };
                 $h .= '</ol>';
             }
         }
@@ -220,7 +220,7 @@ sub render_spark_body {
         }
         elsif ($kind eq 'items') {
             $h .= '<ol>';
-            $h .= '<li>' . inline_tokens($_) . '</li>' for @{ $el->{items} };
+            $h .= "\n<li>" . inline_tokens($_) . "</li>" for @{ $el->{items} };
             $h .= '</ol>';
         }
         elsif ($kind eq 'para') {

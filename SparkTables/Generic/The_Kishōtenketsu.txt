@@ -1,5 +1,9 @@
 ====== The Kishōtenketsu ======
 
+The kishotenketsu structure expanded to six beats.
+
+===== TABLE =====
+
 ### 1. Ki – Introduction
 1. [CHARACTER] is introduced in [SETTING], displaying [DISTINCTIVE TRAIT]
 2. [CHARACTER] encounters [MINOR EVENT] that hints at [THEME]

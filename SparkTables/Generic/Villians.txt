@@ -1,5 +1,9 @@
 ====== Villians ======
 
+Villain archetypes across genre, from tyrants to undead.
+
+===== TABLE =====
+
 ### 1. Ruthless Rulers  
 1. The Lich King  
 2. The Blood Warlock  

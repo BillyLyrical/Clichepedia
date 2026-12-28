@@ -104,7 +104,7 @@ Fantasy Elves
 
 ===== Needs =====
 
-1. Preservation of Nature  
+### 1. Preservation of Nature
 1. Safeguard ancient forests from deforestation and corruption  
 2. Restore balance to blighted lands and poisoned rivers  
 3. Establish sacred groves as protected sanctuaries  
@@ -112,7 +112,7 @@ Fantasy Elves
 5. Forge alliances with elemental spirits and dryads  
 6. Monitor and counteract mortal encroachment on wild places  
 
-2. Cultural Legacy & Wisdom  
+### 2. Cultural Legacy & Wisdom
 1. Maintain and expand the Great Library of Starlight Archives  
 2. Pass down ancestral songs, runes, and oral histories to new generations  
 3. Preserve elven craftsmanship in art, armor, and architecture  
@@ -120,7 +120,7 @@ Fantasy Elves
 5. Document the decline and rebirth of mortal empires as cautionary tales  
 6. Teach the Old Tongue to ensure linguistic continuity  
 
-3. Arcane Mastery  
+### 3. Arcane Mastery
 1. Advance high magic through celestial alignment rituals  
 2. Unlock lost spells from the Age of Silver Boughs  
 3. Train elite battlemages for defense of the realm  
@@ -128,7 +128,7 @@ Fantasy Elves
 5. Map ley line convergence points for strategic sanctum placement  
 6. Counter dark sorcery threatening the Weave of reality  
 
-4. Sovereignty & Defense  
+### 4. Sovereignty & Defense
 1. Reinforce borders with living thornwalls and illusionary veils  
 2. Maintain elite scout networks across mortal lands  
 3. Forge pacts with neighboring fae courts for mutual aid  
@@ -136,7 +136,7 @@ Fantasy Elves
 5. Secure ancient relics hidden in forgotten barrows  
 6. Prepare contingency plans against dragon incursions or undead tides  
 
-5. Spiritual Harmony  
+### 5. Spiritual Harmony
 1. Commune with the World Tree’s dreaming roots  
 2. Guide souls of the departed through the Moonlit Veil  
 3. Mediate disputes through dream-councils and astral trials  
@@ -144,13 +144,13 @@ Fantasy Elves
 5. Cultivate inner stillness to resist shadow whispers  
 6. Balance light and shadow within elven society  
 
-6. Long-Term Survival & Evolution  
+### 6. Long-Term Survival & Evolution
 1. Address declining birthrates through sacred bonding rites  
 2. Explore alliances with select mortal scholars and mystics  
 3. Seed hidden enclaves beyond the fading borders of the realm  
 4. Adapt traditions without surrendering core identity  
 5. Monitor celestial omens for signs of the Final Twilight  
-6. Prepare for the Great Withdrawal—or the Unexpected Reawakening  
+6. Prepare for the Great Withdrawal, or the Unexpected Reawakening  
 
 ===== Things =====
 
@@ -365,42 +365,42 @@ Fantasy Elves
  2: Betrayals & Alliances  
 1. The Elven Council has been secretly negotiating with the orc horde to eliminate rival elven clans.  
 2. The loyal bodyguard is a spy for the human empire, paid to sabotage elven defenses.  
-3. The forest dryads are colluding with the blight corrupting the land—for a price.  
-4. The protagonist’s closest friend orchestrated the tragedy that started their quest—to “save” them from a darker fate.  
+3. The forest dryads are colluding with the blight corrupting the land, for a price.  
+4. The protagonist’s closest friend orchestrated the tragedy that started their quest, to “save” them from a darker fate.  
 5. The ancient elven artifact they seek is sentient and manipulating them into freeing its imprisoned creator (a fallen god).  
 6. The rebel faction they joined is funded by the very tyrant they’re fighting, who wants to purge “weak” elves.  
 
  3: Prophecies & Curses  
 1. The prophecy they’re trying to fulfill was forged by their enemy to lure them into a trap.  
 2. The curse afflicting their bloodline is actually a blessing that grants immortality at the cost of empathy.  
-3. The “chosen one” title refers to their enemy—they’ve been misinterpreting the prophecy for decades.  
+3. The “chosen one” title refers to their enemy, they’ve been misinterpreting the prophecy for decades.  
 4. Breaking the curse requires sacrificing the one person they vowed to protect.  
 5. The stars foretold their death, but only if they don’t commit a great evil by next moon.  
 6. The prophecy is a loop: every time they “save” the realm, they accidentally cause the next cataclysm.  
 
  4: Hidden Realities  
 1. The elven homeland exists in a pocket dimension, and the “real world” is the illusion.  
-2. Time flows backward in their realm—they’re living the aftermath of their future failure.  
+2. Time flows backward in their realm, they’re living the aftermath of their future failure.  
 3. The war they’re fighting is a hallucination induced by a sentient mist that feeds on elven sorrow.  
 4. Their entire society is a memory construct created by a dying god to preserve their legacy.  
 5. The “monsters” they hunt are refugees from a collapsed timeline where elves were the villains.  
-6. Magic is leaching from the world because elves are not native to this plane—their presence is the blight.  
+6. Magic is leaching from the world because elves are not native to this plane, their presence is the blight.  
 
  5: Sacrifices & Costs  
-1. Reviving the World Tree requires weaving it from the souls of every elf in the realm—including the protagonist.  
+1. Reviving the World Tree requires weaving it from the souls of every elf in the realm, including the protagonist.  
 2. The spell to heal the land demands the caster to become the new vessel for the blight’s corruption.  
 3. Peace with humans can only be bought by surrendering the elves’ immortality to the human king.  
-4. To defeat the lich, they must transform into one—and lose their identity forever.  
+4. To defeat the lich, they must transform into one, and lose their identity forever.  
 5. The artifact that can save their people is powered by consuming ancestral memories; using it erases their history.  
 6. Victory requires assassinating their pacifist leader, who is unknowingly channeling the enemy’s power.  
 
  6: Cosmic & Existential  
-1. The elves were created by a dead god’s last dream—and the dream is ending.  
+1. The elves were created by a dead god’s last dream, and the dream is ending.  
 2. Their realm is a prison for elven souls; “ascension” is just deletion from the cycle of rebirth.  
-3. The stars they navigate by are the eyes of a sleeping leviathan—and it’s waking up hungry.  
+3. The stars they navigate by are the eyes of a sleeping leviathan, and it’s waking up hungry.  
 4. Magic is the blood of a chained cosmic entity; every spell shortens its life and hastens apocalypse.  
 5. All elves are fragments of a single shattered deity, and reunification means the end of individuality.  
-6. The “darkness” corrupting the land is sentient entropy—and it sees elves as the infection to be cleansed.  
+6. The “darkness” corrupting the land is sentient entropy, and it sees elves as the infection to be cleansed.  
 
 ===== Rides =====
 
@@ -454,7 +454,7 @@ Fantasy Elves
 
 ===== Folk =====
 
-1. Noble Houses  
+### 1. Noble Houses
 1. House Virelith – Masters of Moonlit Diplomacy  
 2. House Thalorien – Keepers of the Starfire Scrolls  
 3. House Sylmora – Patrons of Arcane Botany  
@@ -462,7 +462,7 @@ Fantasy Elves
 5. House Elenwe – Weavers of Dreamline Alliances  
 6. House Orlanthir – Sovereigns of the Skyglass Spires  
 
-2. Artisan Guilds  
+### 2. Artisan Guilds
 1. The Hollowflute Carvers – Crafters of soul-resonant instruments  
 2. The Glimmerweave Collective – Weavers of enchanted silks  
 3. The Shardglass Artificers – Makers of prismatic lenses and mirrors  
@@ -470,7 +470,7 @@ Fantasy Elves
 5. The Moonforged Smiths – Armorers who temper steel in lunar tides  
 6. The Bloomstone Masons – Architects shaping crystal-infused stone  
 
-3. Warrior Orders  
+### 3. Warrior Orders
 1. The Ashenleaf Sentinels – Silent forest guardians  
 2. The Eclipse Blades – Shadow-walkers sworn to dusk and dawn  
 3. The Silver Thorn Lancers – Elite mounted skirmishers  
@@ -478,7 +478,7 @@ Fantasy Elves
 5. The Starfall Archers – Long-range mystic marksmen  
 6. The Howling Bough Reavers – Wildhunt berserkers bound to ancient trees  
 
-4. Mystic Sects  
+### 4. Mystic Sects
 1. The Dreaming Choir – Meditators who sing reality into soft focus  
 2. The Oathbound of the Silent Grove – Vow-bound seers of silence  
 3. The Mirrorwalkers – Diviners reading reflections of possible futures  
@@ -486,7 +486,7 @@ Fantasy Elves
 5. The Rootmind Communion – Druidic telepaths linked through mycelial networks  
 6. The Whisperveil Cabal – Keepers of forbidden names and echoes  
 
-5. Common Folk & Tradesfolk  
+### 5. Common Folk & Tradesfolk
 1. Mossweavers – Harvesters of luminescent forest mosses  
 2. Skybark Couriers – Agile messengers using gliding vines  
 3. Dewtenders – Farmers of morning-mist crops  
@@ -494,7 +494,7 @@ Fantasy Elves
 5. Embergrinders – Artisans who pulverize cooled starfall into pigment  
 6. Glassroot Tappers – Collectors of sap from crystal-rooted trees  
 
-6. Outcasts & Marginalized Peoples  
+### 6. Outcasts & Marginalized Peoples
 1. The Hollowed – Elves who lost their reflections (and part of their soul)  
 2. The Dusk-Touched – Cursed with twilight phasing, never fully present  
 3. The Nameless Exiles – Banished for unspeakable linguistic crimes  
@@ -554,7 +554,7 @@ Fantasy Elves
 
 ===== Vibes =====
 
-1. Generic Flavour  
+### 1. Generic Flavour
 1. Whispering forests older than memory  
 2. Moonlight distilled into song  
 3. Time that flows like slow honey  
@@ -562,7 +562,7 @@ Fantasy Elves
 5. Ancient pacts written in starlight  
 6. Laughter like wind through silver leaves  
 
-2. Vibes  
+### 2. Vibes
 1. Ethereal melancholy  
 2. Graceful aloofness with hidden warmth  
 3. Haunting serenity  
@@ -570,7 +570,7 @@ Fantasy Elves
 5. Reverent communion with nature  
 6. Timeless stillness with sudden bursts of wild joy  
 
-3. Little Telling Details  
+### 3. Little Telling Details
 1. Hair that subtly shifts hue with the seasons  
 2. Bare feet that never bruise on stone  
 3. Eyes that reflect constellations at dusk  
@@ -578,7 +578,7 @@ Fantasy Elves
 5. Jewelry that hums in harmony with nearby streams  
 6. Writing in ink that fades unless read with intent  
 
-4. Materials  
+### 4. Materials
 1. Moon-silk (fabric spun from dew and spiderwebs)  
 2. Heartwood from trees that remember every storm  
 3. Opalescent beetle-shell inlays  
@@ -586,15 +586,15 @@ Fantasy Elves
 5. Living vines coaxed into shape and hardened by song  
 6. Crystalized starlight embedded in ceremonial glass  
 
-5. Aesthetic  
-1. Gilded decay—beauty embracing gentle ruin  
+### 5. Aesthetic
+1. Gilded decay, beauty embracing gentle ruin  
 2. Flowing silhouettes that blur into the landscape  
 3. Bioluminescent embroidery along hems and cuffs  
-4. Architecture grown, not built—arches of willow and bone  
+4. Architecture grown, not built, arches of willow and bone  
 5. Armor shaped like petals and thorns  
 6. Color palettes of mist, moss, pearl, and twilight  
 
-6. Sensory Motifs  
+### 6. Sensory Motifs
 1. The sound of leaves rustling in a language almost understood  
 2. The taste of honeyed frost on morning air  
 3. The scent of rain on ancient stone and blooming nightshade  
@@ -633,22 +633,22 @@ Fantasy Elves
 2. [ELVEN HERO]’s [SOUL-BINDING AMULET] is shattered, causing them to slowly forget their own name.  
 3. [ELVEN HERO] must sacrifice [DEAREST ALLY] to awaken [SLEEPING TITAN] guarding [FINAL KEY].  
 4. [ENEMY LICH] reveals [ELVEN HERO]’s bloodline is cursed by [ELVEN TRAITOR] from the [FIRST WAR].  
-5. [ELVEN HERO] loses their [ELVEN GRACE]—unable to hear the [WHISPER OF TREES]—after touching [VOID STONE].  
+5. [ELVEN HERO] loses their [ELVEN GRACE], unable to hear the [WHISPER OF TREES], after touching [VOID STONE].  
 6. [ELVEN HERO] confronts [DARK REFLECTION] in [MIRROR OF REGRETS], forced to relive [GREATEST FAILURE].
 
 ### 5. The Revelation / Transformation  
 1. [ELVEN HERO] learns they are not [MORTAL] but [STAR-FORGED SPIRIT] bound to [WORLD-SOUL].  
 2. [ELVEN HERO] realizes [ENEMY] is their [LOST SIBLING], corrupted by [ANCIENT PLAGUE].  
 3. [ELVEN HERO] unlocks [TRUE NAME] and reclaims [ANCESTRAL POWER] from [WELL OF MEMORY].  
-4. [ELVEN HERO] understands [PROPHECY] was misread—[PEACE], not [BATTLE], is the true path.  
+4. [ELVEN HERO] understands [PROPHECY] was misread, [PEACE], not [BATTLE], is the true path.  
 5. [ELVEN HERO] merges with [GUARDIAN TREE] to become [LIVING BRIDGE] between realms.  
 6. [ELVEN HERO] forgives [TRAITOROUS MENTOR], breaking the cycle of [ELVEN PRIDE] that doomed their kin.
 
 ### 6. The Return / Restoration  
 1. [ELVEN HERO] plants [SEED OF RENEWAL] in [BURNED FOREST], reviving the [ELVEN ROOTS].  
-2. [ELVEN HERO] crowns [UNLIKELY SUCCESSOR]—a [HALF-ELF OUTCAST]—as ruler of [REBORN KINGDOM].  
+2. [ELVEN HERO] crowns [UNLIKELY SUCCESSOR], a [HALF-ELF OUTCAST], as ruler of [REBORN KINGDOM].  
 3. [ELVEN HERO] seals the [GATE OF SHADOWS] using their own [ELVEN IMMORTALITY] as the lock.  
 4. [ELVEN HERO] teaches [YOUNG GENERATION] the [LOST SONGS], ensuring [ELVEN CULTURE] endures.  
 5. [ELVEN HERO] departs on a [STARSHIP OF LEAVES] to wander the cosmos, becoming legend.  
-6. [ELVEN HERO] weaves [FINAL TAPESTRY] showing [PAST], [PRESENT], and [FUTURE]—then fades into [EVER-TWILIGHT].
+6. [ELVEN HERO] weaves [FINAL TAPESTRY] showing [PAST], [PRESENT], and [FUTURE], then fades into [EVER-TWILIGHT].
 

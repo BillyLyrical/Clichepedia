@@ -214,7 +214,7 @@ Generic Japanese Anime in a fantasy game
 
 ### 2. Natural Wonders
 1. The Whispering Canyon – A gorge where the wind carries voices of the dead
-2. The Bloodroot Forest – Trees with crimson sap that heal—or corrupt
+2. The Bloodroot Forest – Trees with crimson sap that heal, or corrupt
 3. The Sky-Shatter Peaks – Mountains floating in shards, defying gravity
 4. The Glass Desert – A wasteland of frozen sand, reflecting mirages of the past
 5. The Moonlit Lagoon – Waters that glow at night, hiding a sunken temple
@@ -468,14 +468,14 @@ Generic Japanese Anime in a fantasy game
 3. The Glassblooded – Nobles who replaced their blood with liquid magic, making them powerful but brittle
 4. Rageborn – Berserkers whose emotions manifest as elemental auras – e.g., fiery anger, icy sorrow
 5. Dreamforged – Created from the dreams of others, they fade if forgotten
-6. The Hollowed – Ate forbidden fruit and lost their shadows—along with their morals
+6. The Hollowed – Ate forbidden fruit and lost their shadows, along with their morals
 
 ### 3. Monstrous & Cursed
 1. The Moon-Hungry – Lycanthropes who transform based on lunar phases, not just full moons
 2. Chainbound – Sinners wrapped in spectral chains that grow heavier with each misdeed
 3. Flesh-Puppets – Reanimated corpses stitched together with stolen memories
 4. The Whisper-Dead – Ghosts who don’t realize they’re dead and walk among the living
-5. Blightkin – Plague survivors whose bodies mutate to adapt—often grotesquely
+5. Blightkin – Plague survivors whose bodies mutate to adapt, often grotesquely
 6. The Ever-Thirsty – Vampires who drink not just blood, but time, memories, or luck
 
 ### 4. Elemental & Nature Spirits
@@ -490,7 +490,7 @@ Generic Japanese Anime in a fantasy game
 1. Clockwork Souls – Sentient automatons with human memories grafted into gears
 2. Alchemical Homunculi – Lab-grown beings who require potions to survive
 3. Rune-Golems – Animated by ancient spells, they seek purpose beyond their creators’ orders
-4. The Stitched – Patchwork people made from multiple corpses—each limb has its own voice
+4. The Stitched – Patchwork people made from multiple corpses, each limb has its own voice
 5. Glass Marionettes – Delicate, doll-like beings controlled by unseen strings
 6. Echoes – Imperfect clones of famous heroes, doomed to live in their shadows
 
@@ -507,17 +507,17 @@ Generic Japanese Anime in a fantasy game
 ### 1. Elemental Magic
 1. Dragon’s Breath Symphony – Fire magic that grows stronger when conducted with precise hand movements
 2. Tidecaller’s Lament – Summons a localized tsunami, but the caster’s tears fuel its size
-3. Stoneheart Curse – Turns flesh to granite—victims retain awareness as statues for decades
+3. Stoneheart Curse – Turns flesh to granite, victims retain awareness as statues for decades
 4. Stormbind – Lightning that chains between targets, but the caster’s bones vibrate painfully afterward
 5. Winter’s Whisper – A single spoken word freezes everything in a 10-meter radius… including allies
 6. Ember Ghost – Fire that burns memories instead of flesh
 
 ### 2. Forbidden Arts
 1. Bloodprice Teleport – Instant travel, but requires sacrificing a liter of your own blood per kilometer
-2. Soulforge – Transforms living beings into weapons—retains their consciousness
+2. Soulforge – Transforms living beings into weapons, retains their consciousness
 3. Eclipse Pact – Gain godlike power for 1 hour… but lose 1 year of life per minute
 4. Hateful Resurrection – Revive the dead, but they return obsessed with killing the caster
-5. The 13th Hour – Stop time for everyone except yourself—each use erases 1 memory permanently
+5. The 13th Hour – Stop time for everyone except yourself, each use erases 1 memory permanently
 6. Familiar’s Bargain – Merge with your familiar for immense power… but you can’t fully separate afterward
 
 ### 3. Utility & Trickery
@@ -526,7 +526,7 @@ Generic Japanese Anime in a fantasy game
 3. Weightless Step – Walk on air, but gravity doubles for you when the spell ends
 4. Mend & Mangle – Repair any object… by stealing materials from a random nearby item
 5. Silent Message – Send telepathic words… as uncontrollable song lyrics
-6. Lantern of Truth – Forces everyone in its light to answer questions honestly—including the caster
+6. Lantern of Truth – Forces everyone in its light to answer questions honestly, including the caster
 
 ### 4. Curses & Geases
 1. The Debt of Blood – A geas that demands equivalent harm be repaid – eye for an eye, literally

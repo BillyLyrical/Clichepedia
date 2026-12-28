@@ -109,12 +109,12 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 2. Secure Vodka (or Drugs) – Numb the pain, even if it kills you slowly
 3. Escape the Cold – Find shelter before winter claims another soul
 4. Avoid the Draft – Bribe, hide, or maim yourself to dodge conscription
-5. Get Medical Help – A rotting tooth, infected wound, or worse—no doctors care
+5. Get Medical Help – A rotting tooth, infected wound, or worse, no doctors care
 6. Protect Your Last Valuables – Before thieves, police, or family take them
 
 ### 2. Crime & Underground Power
 1. Pay Off the Bratva – Or lose a finger – or your life
-2. Smuggle Something Valuable – Guns, drugs, people—high risk, higher reward
+2. Smuggle Something Valuable – Guns, drugs, people, high risk, higher reward
 3. Take Over a Racket – Push out a rival and claim their turf
 4. Launder Dirty Money – Before the tax inspectors come knocking
 5. Get Revenge on a Betrayer – Blood must be repaid in blood
@@ -123,7 +123,7 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 ### 3. Money & Corruption
 1. Bribe the Right Official – To get permits, avoid prison, or secure a favor
 2. Scam a Foreign Investor – Promise riches, deliver nothing, flee
-3. Steal Government Funds – Everyone else is doing it—why not you?
+3. Steal Government Funds – Everyone else is doing it, why not you?
 4. Sell State Secrets – The West pays well for Soviet-era intel
 5. Win a Rigged Lottery – Because honest work doesn’t exist anymore
 6. Become an Oligarch’s Pet – Do their dirty work, get a slice of the pie
@@ -138,7 +138,7 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 
 ### 5. Power & Control
 1. Rise in the Party – Play the political game, claw your way up
-2. Control a Black Market Hub – Food, weapons, people—profit from misery
+2. Control a Black Market Hub – Food, weapons, people, profit from misery
 3. Become a Local Warlord – Rule a town through fear and vodka
 4. Infiltrate the FSB – Gain leverage over those who watch you
 5. Own a Media Outlet – Spin the truth, shape the narrative
@@ -289,7 +289,7 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 ### 5. Monsters & Cursed Beings
 1. Gulag Ghost – The frozen dead don’t stay quiet
 2. Chernobyl Mutant – Glowing eyes, too many limbs, hungry
-3. Baba Yaga’s Proxy – Not the fairy tale—this one eats lost travelers
+3. Baba Yaga’s Proxy – Not the fairy tale, this one eats lost travelers
 4. The Door-to-Door Reaper – A figure in an old Soviet gas mask, collecting debts
 5. The Siberian Howler – Something in the snow screams like a man
 6. The Last Soviet Super-Soldier – A forgotten experiment, still following orders
@@ -326,14 +326,14 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 3. European Union Sanction Enforcers – Watching, judging, squeezing
 4. Turkish Black Market Empire – Controlling ports, drugs, and mercenaries
 5. Ukrainian Separatist Cells – Fighting a shadow war in the borderlands
-6. Ex-Soviet Republic Warlords – Moldova, Georgia, Kazakhstan—all hungry for revenge
+6. Ex-Soviet Republic Warlords – Moldova, Georgia, Kazakhstan, all hungry for revenge
 
 ### 4. Rebel & Dissident Groups
 1. Anarchist Collectives – Burning government buildings, dreaming of chaos
 2. Neo-Bolsheviks – Wanting to restore the USSR by any means
 3. Anti-Corruption Militias – Vigilantes with guns and a death wish
 4. Religious Zealots – Orthodox fanatics or doomsday cults
-5. Ethnic Separatists – Tatars, Siberians, Chechens—all wanting freedom
+5. Ethnic Separatists – Tatars, Siberians, Chechens, all wanting freedom
 6. Hacktivist Networks – Anonymous, but with Russian fatalism
 
 ### 5. Corporate & Oligarch Empires
@@ -357,16 +357,16 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 ### 1. Betrayal & Backstabbing
 1. It Was Always Business – Your closest ally was working for the enemy the whole time
 2. The False Safehouse – Your hideout was a trap; someone sold you out
-3. The Bribe Was Bigger – The cop/guard/official you paid off takes your money—then turns you in anyway
+3. The Bribe Was Bigger – The cop/guard/official you paid off takes your money, then turns you in anyway
 4. The Double Agent – The informant you trusted is playing both sides
 5. The Family Curse – A relative rats you out to save themselves
 6. The Last-Minute Switch – Your extraction vehicle drives off without you
 
 ### 2. Violence & Chaos
 1. The Unplanned Massacre – A simple job turns into a bloodbath
-2. The Wrong Apartment – You raided the wrong flat—now the real target is hunting you
+2. The Wrong Apartment – You raided the wrong flat, now the real target is hunting you
 3. The Booby-Trapped Loot – The briefcase/money/stash is rigged to explode
-4. The Rival Gang Hits First – Someone else is after the same prize—and they’re not negotiating
+4. The Rival Gang Hits First – Someone else is after the same prize, and they’re not negotiating
 5. The FSB Raid – Black Berets kick in the door at the worst possible moment
 6. The Prison Riot – The gulag erupts, and you’re caught in the middle
 
@@ -400,7 +400,7 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 3. The Burning Building – Escape means leaving something (or someone) behind
 4. The Border Closes – The last route to freedom slams shut
 5. The Famine Hits – Food runs out, and so does mercy
-6. The Choice: Kill or Die – Someone must bleed—you or them
+6. The Choice: Kill or Die – Someone must bleed, you or them
 
 ===== Rides =====
 
@@ -456,23 +456,23 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 
 ### 1. Political Factions & Ideologies
 1. Neo-Soviet Revanchists – The West will collapse, and we will rise again
-2. Oligarchic Capitalists – Privatize everything—even the air you breathe
+2. Oligarchic Capitalists – Privatize everything, even the air you breathe
 3. Ultra-Nationalist Black Hundreds – Russia for ethnic Russians, bullets for the rest
 4. Anarcho-Syndicalist Collectives – No gods, no masters, no vodka monopolies
-5. Orthodox Theocrats – The Tsar was God’s chosen—bring him back
+5. Orthodox Theocrats – The Tsar was God’s chosen, bring him back
 6. Cyber-Democracy Hacktivists – Blockchain voting, digital gulags, same old corruption
 
 ### 2. Philosophies of Despair & Survival
 1. Fatalistic Nihilism – Nothing matters, so why bother? (Vodka helps.)
 2. Post-Apocalyptic Pragmatism – Morality is a luxury we can’t afford
 3. Soviet Nostalgia – At least under Stalin, the trains ran on time
-4. Criminal Honor Code – A thief must keep his word—unless the price is right
+4. Criminal Honor Code – A thief must keep his word, unless the price is right
 5. Mystical Determinism – The future is written in the snow and blood
 6. Hyper-Cynical Realism – Everyone lies, especially the truth-tellers
 
 ### 3. Underground Movements & Rebellions
 1. The Red Star Revival – Guerrilla Marxists bombing oligarchs’ yachts
-2. Siberian Separatists – Moscow steals our oil—we’ll take our freedom
+2. Siberian Separatists – Moscow steals our oil, we’ll take our freedom
 3. The New Decembrists – Intellectuals plotting a doomed coup
 4. The Church of the Last Judgment – Doomsday cult stockpiling weapons
 5. The Green Fist – Eco-terrorists sabotaging pipelines
@@ -488,7 +488,7 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 
 ### 5. Social Plots & Power Struggles
 1. The Great Ruble Crash – Currency collapses, riots erupt, warlords rise
-2. The Frozen Purge – A blizzard traps rivals in a dacha—only one leaves
+2. The Frozen Purge – A blizzard traps rivals in a dacha, only one leaves
 3. The Prison Election – Gulag gangs vote for new leadership – with knives
 4. The Oil Blackout – A pipeline is cut, freezing millions for profit
 5. The New Tsar Conspiracy – A puppet ruler is groomed by shadowy backers
@@ -557,7 +557,7 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 ### 1. Political Upheavals & Coups
 1. The Moscow Blackout – A cyberattack plunges the capital into darkness; riots erupt
 2. The Silent Coup – The president vanishes overnight, replaced by a shadowy committee
-3. The Oligarch Purge – Security forces arrest billionaires—some flee, some suicide
+3. The Oligarch Purge – Security forces arrest billionaires, some flee, some suicide
 4. The People’s Winter – Mass protests freeze under ice and sniper fire
 5. The Siberian Secession – Far-east warlords declare independence; Moscow sends tanks
 6. The New Iron Curtain – Borders slam shut, trapping millions in a collapsing state
@@ -571,7 +571,7 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 6. The Barter Wars – Ammo, vodka, and antibiotics replace money
 
 ### 3. Wars & Conflicts
-1. The Second Chechen War (Again) – Grozny burns—again
+1. The Second Chechen War (Again) – Grozny burns, again
 2. The Baltic Flashpoint – NATO and Russia clash over a phantom border incident
 3. The Arctic Grab – Nuclear icebreakers and mercenaries fight over melting resources
 4. The Transnistria War – A frozen conflict suddenly thaws into slaughter
@@ -587,7 +587,7 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 6. The Volga Drought – Europe’s longest river runs dry, triggering mass migration
 
 ### 5. Crime Waves & Anarchy
-1. The Bank Raid Epidemic – Not robbers—desperate citizens looting their own accounts
+1. The Bank Raid Epidemic – Not robbers, desperate citizens looting their own accounts
 2. The Organ Theft Pandemic – Hospitals sell patients’ kidneys to survive
 3. The Great Prison Break – Thousands of convicts flood the countryside
 4. The Mafia Civil War – Bratva clans turn cities into battlegrounds
@@ -596,7 +596,7 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 
 ### 6. Supernatural & Unexplained
 1. The Red Snow Incident – A blizzard coats Siberia in blood-colored ice
-2. The Ghost Army Sighting – WW2 soldiers march through Pripyat—again
+2. The Ghost Army Sighting – WW2 soldiers march through Pripyat, again
 3. The Stalin Broadcast – Dead leaders’ voices hijack radio waves
 4. The Vanishing Village – An entire town disappears overnight
 5. The Kremlin Blackout – For 13 minutes, all electronics near Red Square die
@@ -624,7 +624,7 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 1. [PROTAGONIST] delivers [ILLEGAL CONTRABAND] to a [MAFIA BOSS], only to be shortchanged with [COUNTERFEIT DOLLARS]
 2. A [TRUSTED CHILDHOOD FRIEND] rats out [PROTAGONIST] to the [SECRET POLICE] in exchange for [IMMIGRATION PAPERS]
 3. [PROTAGONIST] gets trapped in a [GULAG-ERA BUNKER] during a [MAFIA SHOOTOUT], surrounded by [SOVIET-ERA SKELETONS]
-4. The [OLIGARCH’S MISTRESS] offers [PROTAGONIST] a way out—if they steal [COMPROMISING EVIDENCE] from the [KREMLIN ARCHIVES]
+4. The [OLIGARCH’S MISTRESS] offers [PROTAGONIST] a way out, if they steal [COMPROMISING EVIDENCE] from the [KREMLIN ARCHIVES]
 5. [PROTAGONIST] is forced to drink [POISONED VODKA] in a [MAFIA INITIATION], barely surviving thanks to [A STOLEN ANTIDOTE]
 6. A [FORMER KGB AGENT] offers [PROTAGONIST] a deal: “[FIND [LOST NUCLEAR MATERIALS]] or [DISAPPEAR LIKE THE OTHERS].”
 
@@ -638,16 +638,16 @@ Post Soviet Russia. Rundown Communist Russian Cliche SciFi, Cold War Paranoia, F
 
 ### 5. The Nihilistic Choice
 1. [PROTAGONIST] must choose: [HELP KGB TRAP OLIGARCHS] or [JOIN MAFIA IN BURNING EVIDENCE]
-2. A [DYING GULAG PRISONER] whispers the location of [STALIN’S SECRET GOLD]—but extracting it means [LEAVING COMRADES TO DIE]
+2. A [DYING GULAG PRISONER] whispers the location of [STALIN’S SECRET GOLD], but extracting it means [LEAVING COMRADES TO DIE]
 3. [PROTAGONIST] can [EXPOSE CORRUPTION] on live TV, but only if they [SACRIFICE THEIR LAST FRIEND] as proof
 4. The [ORTHODOX PRIEST] offers [PROTAGONIST] a poisoned chalice: “[DIE A MARTYR] or [LIVE AS A TRAITOR].”
-5. [PROTAGONIST] finds [MISSING PARENT]—now a [BROKEN KGB INFORMANT]—who begs for a [MERCY KILLING]
+5. [PROTAGONIST] finds [MISSING PARENT], now a [BROKEN KGB INFORMANT], who begs for a [MERCY KILLING]
 6. The only escape is through the [RADIATION ZONE], where [MUTATED WOLVES] and [PARANOID SURVIVALISTS] lurk
 
 ### 6. The Hollow Resolution
 1. [PROTAGONIST] becomes a [NEW OLIGARCH], gazing emptily at [THE STARVING MASSES] from a [GOLDEN PENTHOUSE]
 2. [PROTAGONIST] flees to [WESTERN COUNTRY], only to be [MOCKED AS A CRIMINAL] and [TRAPPED IN MENIAL LABOR]
-3. The [KGB ARCHIVES] burn, erasing [PROTAGONIST]’s identity—now they’re just [ANOTHER GHOST IN THE SNOW]
+3. The [KGB ARCHIVES] burn, erasing [PROTAGONIST]’s identity, now they’re just [ANOTHER GHOST IN THE SNOW]
 4. [PROTAGONIST] drinks themselves to death in a [ABANDONED SCHOOL], clutching a [FAKE PASSPORT] and [BROKEN ICON]
-5. Years later, a [NEW GENERATION] finds [PROTAGONIST]’s [BLOODY DIARY], but no one cares—[THAT'S JUST HOW RUSSIA IS]
+5. Years later, a [NEW GENERATION] finds [PROTAGONIST]’s [BLOODY DIARY], but no one cares, [THAT'S JUST HOW RUSSIA IS]
 6. The final shot: [PROTAGONIST]’s [GRAVE] is bulldozed for a [NEW OLIGARCH’S MANSION], as vodka bottles roll in the wind

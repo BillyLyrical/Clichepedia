@@ -55,52 +55,52 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 ===== Ties =====
 
 ### 1. Blood & Hearth  
-1. Sibling who stole your childhood toy — still holds it in secret  
+1. Sibling who stole your childhood toy, still holds it in secret  
 2. Elder parent who hides a wound they refuse to let healed  
-3. Young cousin who believes you’re a hero — you’re not sure you are  
+3. Young cousin who believes you’re a hero, you’re not sure you are  
 4. Grandparent who whispers forbidden stories by firelight  
-5. Twin who was given away at birth — now lives in the next village  
+5. Twin who was given away at birth, now lives in the next village  
 6. Adopted sibling who never speaks of their real family  
 
 ### 2. Oath & Duty  
-1. Sworn to protect a noble’s child — they’re a brat, but you’d die for them  
-2. Vowed to a monk after surviving plague — now you serve in silence  
+1. Sworn to protect a noble’s child, they’re a brat, but you’d die for them  
+2. Vowed to a monk after surviving plague, now you serve in silence  
 3. Bound by a blood oath to a knight who vanished in the woods  
 4. Promised your labor to the miller to save your sister from debt  
-5. Took an oath to never raise a weapon — yet you carry one anyway  
-6. Sworn to guard a relic you don’t believe in — but the villagers do  
+5. Took an oath to never raise a weapon, yet you carry one anyway  
+6. Sworn to guard a relic you don’t believe in, but the villagers do  
 
 ### 3. Debt & Gratitude  
-1. Saved a thief from hanging — now they steal only for you  
-2. Borrowed bread from a widow during famine — you now clean her hearth  
-3. A stranger gave you their last coin — you’ve followed their trail for years  
-4. Your life was spared by an enemy — you owe them a favor, not revenge  
-5. The priest buried your father without payment — you now sweep his chapel  
-6. A beggar gave you shelter — now you bring them food, even when you’re hungry  
+1. Saved a thief from hanging, now they steal only for you  
+2. Borrowed bread from a widow during famine, you now clean her hearth  
+3. A stranger gave you their last coin, you’ve followed their trail for years  
+4. Your life was spared by an enemy, you owe them a favor, not revenge  
+5. The priest buried your father without payment, you now sweep his chapel  
+6. A beggar gave you shelter, now you bring them food, even when you’re hungry  
 
 ### 4. Rivalry & Resentment  
-1. The town’s favorite child — you were never chosen to lead the festival  
+1. The town’s favorite child, you were never chosen to lead the festival  
 2. A former friend who betrayed you to the tax collector  
-3. The baker’s son who mocks your accent — you know where he hides his coins  
-4. The guard who took your brother’s horse — and still rides it  
-5. The midwife who refused to help your mother — now she begs you for herbs  
-6. The jester who knows your secret — and tells it in rhyme  
+3. The baker’s son who mocks your accent, you know where he hides his coins  
+4. The guard who took your brother’s horse, and still rides it  
+5. The midwife who refused to help your mother, now she begs you for herbs  
+6. The jester who knows your secret, and tells it in rhyme  
 
 ### 5. Secret & Silence  
-1. You saw a noble commit murder — and swore to never speak  
-2. You bear a birthmark that marks you as cursed — you hide it under your tunic  
-3. You know where the village’s hidden grain is stored — no one else does  
-4. You speak to the dead — but only in dreams, and only when the moon is thin  
-5. You’re not who you say you are — your name was taken from a dead child  
-6. You carry a letter you can’t read — but you know it will change everything  
+1. You saw a noble commit murder, and swore to never speak  
+2. You bear a birthmark that marks you as cursed, you hide it under your tunic  
+3. You know where the village’s hidden grain is stored, no one else does  
+4. You speak to the dead, but only in dreams, and only when the moon is thin  
+5. You’re not who you say you are, your name was taken from a dead child  
+6. You carry a letter you can’t read, but you know it will change everything  
 
 ### 6. Bond of Place  
-1. You were born beneath the same oak as the lord’s heir — the tree is sacred now  
-2. Your family has tended the same well for five generations — it’s drying up  
-3. You sleep in the ruins of the old chapel — it speaks to you at night  
-4. You walk the same path to market every week — the cobbles know your step  
-5. You found your first love by the river bend — she’s gone, but you still leave flowers  
-6. The church bell rings for you — not because you’re dead, but because you’re meant to be
+1. You were born beneath the same oak as the lord’s heir, the tree is sacred now  
+2. Your family has tended the same well for five generations, it’s drying up  
+3. You sleep in the ruins of the old chapel, it speaks to you at night  
+4. You walk the same path to market every week, the cobbles know your step  
+5. You found your first love by the river bend, she’s gone, but you still leave flowers  
+6. The church bell rings for you, not because you’re dead, but because you’re meant to be
 
 ===== Needs =====
 
@@ -110,10 +110,10 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 3. Earn back a sacred relic you once sold in desperation  
 4. Prove you’re not the coward your village believes you to be  
 5. Mend the rift between your village and the neighboring abbey  
-6. Atone for a lie that cost someone their life—by saving three others  
+6. Atone for a lie that cost someone their life, by saving three others  
 
 ### 2. Protection & Preservation  
-1. Guard the last seed of a blighted crop strain—hope for next spring  
+1. Guard the last seed of a blighted crop strain, hope for next spring  
 2. Keep your younger sibling hidden from the lord’s conscription  
 3. Preserve the old tongue by teaching it in secret to children  
 4. Shield the village well from contamination during the drought  
@@ -133,12 +133,12 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 2. Earn a place at the lord’s table, even if only once  
 3. Be accepted by the guild that rejected your parent  
 4. Have your name inscribed on the church’s list of donors  
-5. Be invited to sing at the harvest feast—the highest honor  
+5. Be invited to sing at the harvest feast, the highest honor  
 6. Reunite with your birth family before the next solstice  
 
 ### 5. Justice & Reckoning  
 1. Bring the corrupt tax collector to public shame or trial  
-2. Ensure your brother’s killer faces judgment—not just death  
+2. Ensure your brother’s killer faces judgment, not just death  
 3. Restore stolen land to the widow next door  
 4. Expose the knight who claimed glory for your deed  
 5. Make the bishop acknowledge the miracle he denied  
@@ -150,57 +150,57 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 3. Plant an orchard that will feed generations after you  
 4. Build a bridge so no child drowns crossing the river again  
 5. Pass down your craft to an apprentice who respects its soul  
-6. Ensure your name is remembered—not for what you did, but for what you preserved
+6. Ensure your name is remembered, not for what you did, but for what you preserved
 
 ===== Things =====
 
 ### 1. Sacred Objects  
-1. The Bell of Saint Elara — cracked, but still rings when the innocent speak truth  
-2. A silver thimble said to hold the last tear of a martyr — never empties  
-3. The Pilgrim’s Lantern — burns with blue flame, never consumes oil  
-4. A bone rosary carved from a saint’s finger — counts prayers even when unheld  
-5. The Crown of the Forgotten King — too heavy to wear, but glows when danger nears  
-6. A child’s wooden horse, painted with saints’ names — brings luck to lost travelers  
+1. The Bell of Saint Elara, cracked, but still rings when the innocent speak truth  
+2. A silver thimble said to hold the last tear of a martyr, never empties  
+3. The Pilgrim’s Lantern, burns with blue flame, never consumes oil  
+4. A bone rosary carved from a saint’s finger, counts prayers even when unheld  
+5. The Crown of the Forgotten King, too heavy to wear, but glows when danger nears  
+6. A child’s wooden horse, painted with saints’ names, brings luck to lost travelers  
 
 ### 2. Tools of Trade  
-1. A hammer that never dulls — but only works on wood that once held a soul  
-2. A quill that writes in ink only the writer can read — until spoken aloud  
-3. A loom that weaves not thread, but memories — each thread a forgotten moment  
-4. A sickle that cuts only what is dead — yet grows crops overnight when swung  
-5. A water jug that never runs dry — but fills with whatever the holder most needs  
-6. A pair of shears that snips not cloth, but curses — and leaves silence in their wake  
+1. A hammer that never dulls, but only works on wood that once held a soul  
+2. A quill that writes in ink only the writer can read, until spoken aloud  
+3. A loom that weaves not thread, but memories, each thread a forgotten moment  
+4. A sickle that cuts only what is dead, yet grows crops overnight when swung  
+5. A water jug that never runs dry, but fills with whatever the holder most needs  
+6. A pair of shears that snips not cloth, but curses, and leaves silence in their wake  
 
 ### 3. Relics of the Lost  
-1. A rusted key that opens no door — but makes every lock sigh when held  
-2. A single glove, stained with blood and rose petals — belonged to a vanished queen  
-3. A child’s shoe, too small, found in the woods — it’s always warm to the touch  
-4. A torn map of a town that doesn’t exist — yet redraws itself every midnight  
-5. A wedding ring with no name engraved — but whispers the name of its true owner  
-6. A broken mirror showing not your face — but the face of someone you’ll become  
+1. A rusted key that opens no door, but makes every lock sigh when held  
+2. A single glove, stained with blood and rose petals, belonged to a vanished queen  
+3. A child’s shoe, too small, found in the woods, it’s always warm to the touch  
+4. A torn map of a town that doesn’t exist, yet redraws itself every midnight  
+5. A wedding ring with no name engraved, but whispers the name of its true owner  
+6. A broken mirror showing not your face, but the face of someone you’ll become  
 
 ### 4. Weapons of Necessity  
-1. A farmer’s pitchfork — bent in a duel, now said to pierce shadow-stuff  
-2. A priest’s crook, tipped with iron — repels wolves and lies alike  
-3. A dagger forged from a lightning-struck oak — kills only those who steal  
-4. A hunting bow strung with a widow’s hair — never misses, but each shot steals a memory  
-5. A rusted sword wrapped in linen — no one remembers who wielded it… but it remembers them  
-6. A club carved from a gallows beam — brings calm to the violent who hold it  
+1. A farmer’s pitchfork, bent in a duel, now said to pierce shadow-stuff  
+2. A priest’s crook, tipped with iron, repels wolves and lies alike  
+3. A dagger forged from a lightning-struck oak, kills only those who steal  
+4. A hunting bow strung with a widow’s hair, never misses, but each shot steals a memory  
+5. A rusted sword wrapped in linen, no one remembers who wielded it… but it remembers them  
+6. A club carved from a gallows beam, brings calm to the violent who hold it  
 
 ### 5. Treasures of the Common Folk  
-1. A jar of honey from bees that never sting — said to cure sorrow  
-2. Seven coins from a dead king’s last harvest tax — each bears a different saint’s face  
-3. A child’s drawing of a dragon — now it moves when no one is watching  
-4. A locket with no picture — but hums when near a loved one  
-5. A loaf of bread baked on the winter solstice — stays fresh for a year  
-6. A patchwork quilt stitched by seven women — each square holds a whispered wish  
+1. A jar of honey from bees that never sting, said to cure sorrow  
+2. Seven coins from a dead king’s last harvest tax, each bears a different saint’s face  
+3. A child’s drawing of a dragon, now it moves when no one is watching  
+4. A locket with no picture, but hums when near a loved one  
+5. A loaf of bread baked on the winter solstice, stays fresh for a year  
+6. A patchwork quilt stitched by seven women, each square holds a whispered wish  
 
 ### 6. Strange & Uncanny Things  
-1. A bell that tolls only when someone is lying — even to themselves  
-2. A feather that floats upward — even in a sealed room  
+1. A bell that tolls only when someone is lying, even to themselves  
+2. A feather that floats upward, even in a sealed room  
 3. A stone that grows heavier the more you lie about it  
-4. A book bound in human skin — its pages are blank, but read your dreams  
+4. A book bound in human skin, its pages are blank, but read your dreams  
 5. A lantern that shows not light, but the last thing someone truly believed  
-6. A mirror that reflects not your face — but the face of the person who loved you most, dead or alive
+6. A mirror that reflects not your face, but the face of the person who loved you most, dead or alive
 
 ===== Places =====
 
@@ -355,12 +355,12 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 ===== Twists =====
 
 ### 1. Identity & Lineage  
-1. The humble kitchen maid is the king’s long-lost daughter—born in secret during a stormy exile.  
+1. The humble kitchen maid is the king’s long-lost daughter, born in secret during a stormy exile.  
 2. The kindly old tutor was once a disgraced knight banished for treason he didn’t commit.  
 3. The orphan boy bears the birthmark of a cursed royal bloodline thought to be extinct.  
 4. The village priest is actually a noble in hiding, fleeing a false accusation of murder.  
 5. The jester knows everyone’s secrets because he is the spymaster’s silent apprentice.  
-6. The blacksmith’s wife was raised in the castle nursery—as the true heir’s sworn protector.
+6. The blacksmith’s wife was raised in the castle nursery, as the true heir’s sworn protector.
 
 ### 2. Loyalty & Betrayal  
 1. The loyal guard who saved the prince was only protecting him until the ransom was paid.  
@@ -368,39 +368,39 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 3. The servant who brought meals to the prisoner was smuggling out messages all along.  
 4. The knight who refused the duel was secretly in love with the challenger.  
 5. The steward who kept the estate running was embezzling grain to feed his starving village.  
-6. The wet nurse still whispers orders from the dead queen—to a puppet heir no one suspects.
+6. The wet nurse still whispers orders from the dead queen, to a puppet heir no one suspects.
 
 ### 3. Secrets & Hidden Truths  
-1. The castle’s foundation rests on an older, buried temple—and it’s beginning to wake.  
+1. The castle’s foundation rests on an older, buried temple, and it’s beginning to wake.  
 2. The annual festival celebrates a victory that never happened; the real history was erased.  
 3. The “accidental” fire that killed the duke was set by his own son to claim the title.  
-4. The holy relic in the chapel is a fake—placed there to protect the real one from thieves.  
-5. The town’s prosperity comes from smuggling—not the honest trade everyone praises.  
+4. The holy relic in the chapel is a fake, placed there to protect the real one from thieves.  
+5. The town’s prosperity comes from smuggling, not the honest trade everyone praises.  
 6. The blind bard sees everything; her sight was faked to hear truths meant for darkness.
 
 ### 4. Love & Relationships  
-1. The arranged marriage was never about alliance—it’s to silence a scandalous affair.  
+1. The arranged marriage was never about alliance, it’s to silence a scandalous affair.  
 2. The sweetheart who vanished returned… but as a servant in the household they once ruled.  
 3. The devoted couple are actually siblings separated at birth, unaware of their blood tie.  
 4. The suitor’s grand gestures are funded by stolen church gold.  
-5. The widow mourning her husband never loved him—she’s waiting for his killer to return.  
+5. The widow mourning her husband never loved him, she’s waiting for his killer to return.  
 6. The child believed to be illegitimate is the result of a magical bargain with the forest spirit.
 
 ### 5. Power & Inheritance  
-1. The will left to the youngest son was forged by the family chaplain—who stands to inherit.  
+1. The will left to the youngest son was forged by the family chaplain, who stands to inherit.  
 2. The throne isn’t won by blood but by whoever holds the missing crown hidden in plain sight.  
 3. The steward has been signing royal decrees in the king’s name while he sleeps through illness.  
-4. The land deed everyone fights over grants not wealth—but the right to execute traitors.  
+4. The land deed everyone fights over grants not wealth, but the right to execute traitors.  
 5. The “blessing” from the high priest is actually a binding curse ensuring obedience.  
 6. The kingdom’s law is enforced by a secret council of commoners who appoint the monarch.
 
 ### 6. Misfortune & Revelation  
-1. The plague sweeping the village began with tainted grain—donated by the charity wagon.  
-2. The hero’s greatest triumph was built on a lie—the enemy surrendered peacefully, but was slain anyway.  
+1. The plague sweeping the village began with tainted grain, donated by the charity wagon.  
+2. The hero’s greatest triumph was built on a lie, the enemy surrendered peacefully, but was slain anyway.  
 3. The prophecy everyone fears was invented yesterday by a bored scribe.  
-4. The monster under the bridge is a man wearing armor fused to his skin—left there as punishment.  
+4. The monster under the bridge is a man wearing armor fused to his skin, left there as punishment.  
 5. The treasure map leads to a chest full of letters proving the war was based on lies.  
-6. The miracle healing at the shrine works—but each cure demands a memory be forgotten.
+6. The miracle healing at the shrine works, but each cure demands a memory be forgotten.
 
 ===== Rides =====
 
@@ -418,7 +418,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 3. The Baker’s Delivery Cart – A low, covered cart with a wooden tray for loaves, pulled by a docile donkey and marked with a flour-dusted emblem.  
 4. The Siege Engine Cart – A massive wooden frame hauling a disassembled trebuchet or battering ram; guarded by a team of laborers.  
 5. The Water Cart – A barrel-lined cart drawn by oxen, bringing fresh water from the well to homes without wells.  
-6. The Traveler’s Covered Wagon – A canvas-topped box on two wheels, packed with bedding, pots, and children—home for the itinerant.
+6. The Traveler’s Covered Wagon – A canvas-topped box on two wheels, packed with bedding, pots, and children, home for the itinerant.
 
 ### 3. River & Canal Craft  
 1. The Grain Barge – A flat-bottomed wooden boat with a canvas awning, carrying sacks of wheat down the slow river.  
@@ -454,57 +454,57 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 
 ===== Politics =====
 
-1. The Crown’s Sacred Duty  
-1. The King must attend Mass daily — if he misses, the crops wither (according to the Abbey).  
-2. Royal heirs are trained to weep publicly at funerals — tears prove divine favor.  
-3. A monarch who refuses to joust on St. George’s Day is deemed unfit — the people fear God’s wrath.  
-4. The Queen’s embroidery must depict the kingdom’s victories — missing a single knight’s face invites treason whispers.  
-5. The royal seal must be stamped with beeswax from hives blessed by the Abbey — counterfeit wax causes crop blight.  
-6. The King’s horse must be named after a saint — otherwise, it will bolt during coronation (it always has).
+### 1. The Crown’s Sacred Duty
+1. The King must attend Mass daily, if he misses, the crops wither (according to the Abbey).  
+2. Royal heirs are trained to weep publicly at funerals, tears prove divine favor.  
+3. A monarch who refuses to joust on St. George’s Day is deemed unfit, the people fear God’s wrath.  
+4. The Queen’s embroidery must depict the kingdom’s victories, missing a single knight’s face invites treason whispers.  
+5. The royal seal must be stamped with beeswax from hives blessed by the Abbey, counterfeit wax causes crop blight.  
+6. The King’s horse must be named after a saint, otherwise, it will bolt during coronation (it always has).
 
-2. The Abbey’s Quiet Coup  
-1. Monks control the calendar — they “accidentally” skip a Tuesday to extend Lent and increase tithes.  
-2. Confessionals are wired to the royal treasury — sins of the nobility are recorded in ledger form.  
-3. The Abbot’s favorite sermon is always about “obedient peasants” — delivered while eating venison.  
-4. Pilgrims are required to donate a finger joint to the relic collection — “For the glory of God, and the repair of the cloister roof.”  
-5. Heresy is defined as “disagreeing with the Abbey’s interpretation of a parable” — proven by asking a child to recite it.  
-6. The Abbey owns 73% of the kingdom’s sheep — “Because wool is holy, and God prefers lambs to be taxed.”
+### 2. The Abbey’s Quiet Coup
+1. Monks control the calendar, they “accidentally” skip a Tuesday to extend Lent and increase tithes.  
+2. Confessionals are wired to the royal treasury, sins of the nobility are recorded in ledger form.  
+3. The Abbot’s favorite sermon is always about “obedient peasants”, delivered while eating venison.  
+4. Pilgrims are required to donate a finger joint to the relic collection, “For the glory of God, and the repair of the cloister roof.”  
+5. Heresy is defined as “disagreeing with the Abbey’s interpretation of a parable”, proven by asking a child to recite it.  
+6. The Abbey owns 73% of the kingdom’s sheep, “Because wool is holy, and God prefers lambs to be taxed.”
 
-3. The Merchant Guild’s Silent Revolution  
-1. Only guild members may sell bread — and the crust must be exactly 3 finger-widths thick (to prevent “soul erosion”).  
-2. Merchants pay “fashion taxes” — if your cloak is too plain, you pay extra; if too bright, you’re accused of witchcraft.  
-3. The Guild secretly funds ballads that praise “honest trade” — and subtly vilify knights who raid caravans.  
+### 3. The Merchant Guild’s Silent Revolution
+1. Only guild members may sell bread, and the crust must be exactly 3 finger-widths thick (to prevent “soul erosion”).  
+2. Merchants pay “fashion taxes”, if your cloak is too plain, you pay extra; if too bright, you’re accused of witchcraft.  
+3. The Guild secretly funds ballads that praise “honest trade”, and subtly vilify knights who raid caravans.  
 4. All trade routes must pass through the Guild’s tollhouse… which mysteriously burns down every 7 years.  
-5. A merchant who speaks truth to the King is granted a title — but only if he also donates his entire warehouse.  
+5. A merchant who speaks truth to the King is granted a title, but only if he also donates his entire warehouse.  
 6. The Guild’s emblem is a scale… but the left pan is always heavier. No one questions why.
 
-4. The Knightly Code of Courtesy  
-1. A knight must offer his shield to a beggar before breakfast — or risk losing his horse to “moral rust.”  
+### 4. The Knightly Code of Courtesy
+1. A knight must offer his shield to a beggar before breakfast, or risk losing his horse to “moral rust.”  
 2. Dueling is forbidden… unless both parties recite a love poem first. The winner is the one who makes the crowd cry.  
-3. Knights are required to write one letter of apology per week — to someone they’ve never met.  
+3. Knights are required to write one letter of apology per week, to someone they’ve never met.  
 4. To inherit a title, a knight must complete “The Three Virtuous Chores”: milk a goat, mend a sock, and thank a servant by name.  
-5. A knight who refuses to dance at the harvest festival is declared “unworthy of chivalry” — and must wear a bell for a month.  
+5. A knight who refuses to dance at the harvest festival is declared “unworthy of chivalry”, and must wear a bell for a month.  
 6. The most honored knight is not the bravest… but the one who remembered the cook’s birthday.
 
-5. The Peasant’s Quiet Rebellion  
-1. Villagers secretly name their children after fallen royals — “Prince Bartholomew” is now a common name for goats.  
-2. The “Merry Misrule” festival is held every spring — peasants wear crowns, and the lord must serve them porridge.  
-3. Children are taught to whistle the royal anthem backwards — it’s said to ward off bad luck (and spies).  
-4. Farmers plant turnips in the shape of the Abbey’s seal — and claim it “makes the soil remember justice.”  
-5. Every household hides a single silver coin — not for wealth, but to bribe the next tax collector with “a memory of kindness.”  
+### 5. The Peasant’s Quiet Rebellion
+1. Villagers secretly name their children after fallen royals, “Prince Bartholomew” is now a common name for goats.  
+2. The “Merry Misrule” festival is held every spring, peasants wear crowns, and the lord must serve them porridge.  
+3. Children are taught to whistle the royal anthem backwards, it’s said to ward off bad luck (and spies).  
+4. Farmers plant turnips in the shape of the Abbey’s seal, and claim it “makes the soil remember justice.”  
+5. Every household hides a single silver coin, not for wealth, but to bribe the next tax collector with “a memory of kindness.”  
 6. The most feared rebellion? Silent non-compliance. No one shouts. No one fights. They just… stop smiling.
 
-6. The Fashion of Divine Appearances  
-1. Wearing mismatched socks is heresy — God sees symmetry.  
-2. Noblewomen must wear veils woven with threads from the King’s last tunic — “To remind them they are stitched to his grace.”  
-3. Boots must be polished with goose fat — the shinier, the more pious. A dull boot is a sign of inner doubt.  
-4. The latest trend: embroidery of tiny, smiling animals on sleeves — “To remind us that even mice are blessed.”  
-5. Men wear cloaks lined with feathers from the royal falcon — if a feather falls, you must return to the castle and beg forgiveness.  
+### 6. The Fashion of Divine Appearances
+1. Wearing mismatched socks is heresy, God sees symmetry.  
+2. Noblewomen must wear veils woven with threads from the King’s last tunic, “To remind them they are stitched to his grace.”  
+3. Boots must be polished with goose fat, the shinier, the more pious. A dull boot is a sign of inner doubt.  
+4. The latest trend: embroidery of tiny, smiling animals on sleeves, “To remind us that even mice are blessed.”  
+5. Men wear cloaks lined with feathers from the royal falcon, if a feather falls, you must return to the castle and beg forgiveness.  
 6. The most coveted accessory? A button made from the shell of a snail that crawled across the Queen’s shoe during her coronation.  
 
 ===== Vibes =====
 
-1. Architecture & Spaces  
+### 1. Architecture & Spaces
 1. Rounded turrets with flower boxes spilling over in pastel blooms  
 2. Cobblestone courtyards swept clean daily by cheerful village kids  
 3. Wooden shutters painted in soft blues, yellows, or sage greens  
@@ -512,31 +512,31 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Hearth nooks just big enough for two with embroidered cushions  
 6. Chapel bells that chime a gentle melody on the hour
 
-2. Clothing & Adornment  
+### 2. Clothing & Adornment
 1. Aprons with embroidered mice or birds in tidy rows  
 2. Cloaks fastened with acorn-cap brooches or shell clasps  
 3. Bare feet in summer, but always clean and dusted with flour or petals  
-4. Hair ribbons that never fray—always matching the season’s bloom  
+4. Hair ribbons that never fray, always matching the season’s bloom  
 5. Patched but proud doublets with mismatched but cheerful buttons  
 6. Hats shaped like fruit slices, teacups, or folded parchment
 
-3. Sounds & Voices  
-1. Distant singing—always slightly off-key but full of heart  
+### 3. Sounds & Voices
+1. Distant singing, always slightly off-key but full of heart  
 2. The clink of porcelain during afternoon tea, even in a peasant’s hovel  
 3. Village gossip carried by chatty sparrows and overeager squirrels  
 4. A lullaby hummed while kneading dough or mending socks  
 5. The soft clop of a well-shod donkey returning from market  
-6. Laughter that echoes twice—once from the person, once from a nearby animal
+6. Laughter that echoes twice, once from the person, once from a nearby animal
 
-4. Food & Tabletop  
+### 4. Food & Tabletop
 1. Bread always served warm, wrapped in checkered cloth  
-2. Honey drizzled on everything—even turnip stew (somehow it works)  
+2. Honey drizzled on everything, even turnip stew (somehow it works)  
 3. Teapots that whistle cheerful tunes when boiling  
 4. Pie crusts crimped with fork tines into heart or star shapes  
 5. Butter pats pressed with tiny flower molds  
 6. Leftovers saved in dainty bowls with “For the Crows” neatly chalked on the lid
 
-5. Nature & Seasonal Touches  
+### 5. Nature & Seasonal Touches
 1. Apple trees that bloom pink in spring and drop perfect fruit in fall  
 2. Moss that only grows on the “happy side” of cottages  
 3. Butterflies that land on shoulders during heartfelt confessions  
@@ -544,7 +544,7 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 5. Autumn leaves that swirl into tidy piles by themselves at dusk  
 6. Snow that falls silently but always leaves room for footprints
 
-6. Community & Everyday Magic  
+### 6. Community & Everyday Magic
 1. Every village has one eccentric baker who talks to yeast  
 2. Lost buttons are always returned by helpful field mice by dawn  
 3. Fences lean slightly toward neighbors, as if leaning in to gossip  
@@ -554,108 +554,108 @@ A Roleplaying Game of Disney Medieval life, Plausible and Obvious.
 
 ===== Events =====
 
-1. Royal Politics & Succession   
-1. The queen announces her retirement to a secluded abbey—just days before war is declared. 
-2. The Crown Prince vanishes during a royal hunt—rumors of elopement or abduction swirl.  
+### 1. Royal Politics & Succession
+1. The queen announces her retirement to a secluded abbey, just days before war is declared. 
+2. The Crown Prince vanishes during a royal hunt, rumors of elopement or abduction swirl.  
 3. A visiting foreign princess seeks a royal marriage to secure peace… or sow discord.  
 4. The king falls gravely ill; rival dukes maneuver to name themselves regent.  
-5. A disputed will divides the kingdom between two heirs—civil unrest brews.  
+5. A disputed will divides the kingdom between two heirs, civil unrest brews.  
 6. A royal decree outlaws all “unlicensed magic,” sparking protests from hedge witches and village healers.
 
-2. Magical Anomalies & Enchantments  
-1. A cursed rose blooms in the town square—it withers only when someone tells a true secret.  
+### 2. Magical Anomalies & Enchantments
+1. A cursed rose blooms in the town square, it withers only when someone tells a true secret.  
 2. The royal mirror begins speaking in riddles, foretelling doom unless its demands are met.  
 3. All clocks in the realm freeze at midnight; time magic is leaking from the old library vault.  
-4. A sleeping plague descends on a village—only lullabies can wake the afflicted.  
+4. A sleeping plague descends on a village, only lullabies can wake the afflicted.  
 5. A genie, freed from an antique lamp, grants three chaotic wishes to the town drunk.  
 6. Talking animals arrive from the bordering enchanted forest, seeking asylum from a sorcerous hunter.
 
-3. Economic Shifts & Trade Crises  
-1. A blight ruins the wheat harvest—bread prices soar, and bread riots erupt.  
+### 3. Economic Shifts & Trade Crises
+1. A blight ruins the wheat harvest, bread prices soar, and bread riots erupt.  
 2. The royal mint devalues coinage; merchants refuse to accept the new "penny falcon."  
-3. A new trade route opens through the Whispering Pass—but it’s guarded by toll-demanding trolls.  
+3. A new trade route opens through the Whispering Pass, but it’s guarded by toll-demanding trolls.  
 4. A guild of tailors strikes, halting all royal costume production before the Grand Ball.  
 5. Smugglers flood the market with "enchanted" trinkets that turn to turnips at dawn.  
-6. The king imposes a “happiness tax”—one silver per smile witnessed by royal collectors.
+6. The king imposes a “happiness tax”, one silver per smile witnessed by royal collectors.
 
-4. Social Upheavals & Festivals Gone Wrong  
+### 4. Social Upheavals & Festivals Gone Wrong
 1. The annual Festival of Lanterns ends in chaos when the lanterns take flight and refuse to land.  
-2. A traveling troupe performs a satirical play mocking the Duke—now they’re missing.  
-3. Nobles outlaw commoners from wearing red—“a color reserved for true hearts.”  
+2. A traveling troupe performs a satirical play mocking the Duke, now they’re missing.  
+3. Nobles outlaw commoners from wearing red, “a color reserved for true hearts.”  
 4. A rumor spreads that dancing barefoot on moonlit grass grants wishes… causing mass trampled lawns.  
-5. The town’s baker declares every third loaf free—triggering a bread-fueled brawl.  
-6. A decree bans all cats after one steals the Queen’s jeweled slipper—now rats overrun the granaries.
+5. The town’s baker declares every third loaf free, triggering a bread-fueled brawl.  
+6. A decree bans all cats after one steals the Queen’s jeweled slipper, now rats overrun the granaries.
 
-5. Natural (and Unnatural) Disasters  
+### 5. Natural (and Unnatural) Disasters
 1. A talking thunderstorm settles over the capital, demanding poetry before it will move on.  
-2. The river turns to chocolate—delicious at first, but now it’s hardening into cocoa cliffs.  
+2. The river turns to chocolate, delicious at first, but now it’s hardening into cocoa cliffs.  
 3. A flock of oversized geese descends, honking royal decrees in perfect iambic pentameter.  
 4. The forest migrates overnight, leaving half the village surrounded by ancient oaks.  
-5. A well begins dispensing wishes instead of water—but only if you sing a duet with it.  
+5. A well begins dispensing wishes instead of water, but only if you sing a duet with it.  
 6. A “gentle” earthquake rearranges all the houses… and swaps everyone’s spouses for a week.
 
-6. Wars, Invasions & Unlikely Alliances  
+### 6. Wars, Invasions & Unlikely Alliances
 1. The neighboring kingdom declares war over a disputed recipe for enchanted gingerbread.  
-2. A dragon offers to be the realm’s new tax collector—in exchange for weekly sing-alongs.  
+2. A dragon offers to be the realm’s new tax collector, in exchange for weekly sing-alongs.  
 3. Mice and rats sign a non-aggression pact, uniting under “The Great Crumb Accord.”  
 4. A peace envoy arrives… disguised as a harmless minstrel with a truth-revealing lute.  
 5. Pirates from the Sky-Sea (cloud galleons) raid coastal villages for songbirds and dreams.  
-6. The royal army is accidentally turned into frogs—diplomacy must prevail until the spell wears off.
+6. The royal army is accidentally turned into frogs, diplomacy must prevail until the spell wears off.
 
 ===== Plot =====
 
-1. The Call to Chaos  
+### 1. The Call to Chaos
 
 1. [KING] discovers [ANCIENT TOME] whispering that [ROYAL LINE] is cursed by [FORGOTTEN MAGIC]  
 2. [PRINCE/PRINCESS] is framed for stealing [SACRED RELIC] by [TRUSTED ADVISOR] who vanishes at dawn  
-3. [VILLAGER] hears [TALKING ANIMAL] beg for help—[FOREST] is dying because [MAGIC WELL] has been poisoned  
+3. [VILLAGER] hears [TALKING ANIMAL] beg for help, [FOREST] is dying because [MAGIC WELL] has been poisoned  
 4. [QUEEN] receives a letter sealed in [BLOOD-INK], signed by [DEAD RELATIVE], warning: “The Mirror Lies”  
-5. [MAGICIAN’S APPRENTICE] accidentally casts [WISH SPELL] on [ENTIRE TOWN]—now everyone speaks in rhymes  
+5. [MAGICIAN’S APPRENTICE] accidentally casts [WISH SPELL] on [ENTIRE TOWN], now everyone speaks in rhymes  
 6. [CROWN JEWEL] melts into a living bird and flies into the sky, leaving behind a map drawn in [MOTH WINGS]
 
-2. The Gathering of the Unlikely  
+### 2. The Gathering of the Unlikely
 
 1. [HERO] recruits [BEGGAR WHO KNOWS TOO MUCH], [TALKING FOX WITH A GRUDGE], and [COWARDLY KNIGHT] to find [LOST KEY]  
-2. [WITCH] agrees to help [PRINCE] only if they steal [ROYAL CROWN] from [ENCHANTED TOMB]—and wear it for one night  
+2. [WITCH] agrees to help [PRINCE] only if they steal [ROYAL CROWN] from [ENCHANTED TOMB], and wear it for one night  
 3. [MINSTREL] offers to guide the party… if they perform a ballad that makes [DRAGON] cry  
-4. [FARMER’S DAUGHTER] joins the quest to reclaim [HER GRANDMOTHER’S HEART]—now lodged inside a [GARGOYLE]  
+4. [FARMER’S DAUGHTER] joins the quest to reclaim [HER GRANDMOTHER’S HEART], now lodged inside a [GARGOYLE]  
 5. [CLOWN COURT JESTER] reveals they’re the last heir to [LOST THRONE] and demands a duel… with pies  
-6. [ANIMALS OF THE WOODS] form a council—only [CHILD WHO CAN TALK TO THEM] can translate their demand: “Fix the Sky”
+6. [ANIMALS OF THE WOODS] form a council, only [CHILD WHO CAN TALK TO THEM] can translate their demand: “Fix the Sky”
 
-3. The Descent into the Heart of Darkness  
+### 3. The Descent into the Heart of Darkness
 
-1. [HERO] must enter [CASTLE OF WHISPERS] where every wall echoes their deepest shame—and [TRUSTED ALLY] is already inside  
+1. [HERO] must enter [CASTLE OF WHISPERS] where every wall echoes their deepest shame, and [TRUSTED ALLY] is already inside  
 2. [PRINCESS] is forced to drink from [WELL OF MEMORY] and sees [HER OWN FUTURE] as a tyrant  
-3. [KNIGHT] must defeat [SHADOW VERSION OF THEMSELF] in a mirror maze—but the mirror is made of [SILVER TEARS]  
+3. [KNIGHT] must defeat [SHADOW VERSION OF THEMSELF] in a mirror maze, but the mirror is made of [SILVER TEARS]  
 4. [MAGICIAN] reveals the [CURSE] was cast by [THEIR OWN MOTHER] to prevent [PROPHESIED WAR]  
-5. [TOWN] is revealed to be built atop the bones of a sleeping [GIANT ENCHANTED BEAST]—and it’s waking  
-6. [LOST KINGDOM] is found… but it’s not ruins—it’s a perfectly preserved, empty court… waiting for their return
+5. [TOWN] is revealed to be built atop the bones of a sleeping [GIANT ENCHANTED BEAST], and it’s waking  
+6. [LOST KINGDOM] is found… but it’s not ruins, it’s a perfectly preserved, empty court… waiting for their return
 
-4. The Betrayal Beneath the Crown  
+### 4. The Betrayal Beneath the Crown
 
 1. [QUEEN] orchestrated the entire crisis to force [PRINCE] to kill [HERSELF] and break the blood curse  
 2. [CHANCELLOR] is secretly the [DISGUISED DRAGON] who wants to reclaim the throne by making the kingdom unworthy  
-3. [BEST FRIEND] steals [KEY ITEM] to sell to [ENEMIES]—not for gold, but to save their sick sibling from [CURSED ILLNESS]  
+3. [BEST FRIEND] steals [KEY ITEM] to sell to [ENEMIES], not for gold, but to save their sick sibling from [CURSED ILLNESS]  
 4. [ROYAL PRIEST] has been rewriting history in the [CHURCH RECORDS] to hide that [KING] is not the true heir  
-5. [MAGICIAN] was never helping—they were the one who cast the original curse… and now demand a soul as payment  
-6. [CROWN] itself speaks, revealing it has chosen [SERVANT] as the next ruler—and the hero is merely its puppet
+5. [MAGICIAN] was never helping, they were the one who cast the original curse… and now demand a soul as payment  
+6. [CROWN] itself speaks, revealing it has chosen [SERVANT] as the next ruler, and the hero is merely its puppet
 
-5. The Sacrifice and the Spark  
+### 5. The Sacrifice and the Spark
 
 1. [HERO] must give up [VOICE] to silence the [CURSED SONG] that’s killing the land  
-2. [PRINCE] trades [ROYAL INHERITANCE] for the life of [COMMONER WHO SAVED THEM]—and is cast out of the palace  
-3. [WITCH] burns her [BOOK OF SPELLS] to undo the curse—losing all magic… and all memory of love  
-4. [DRAGON] allows itself to be slain by [CHILD]—but before dying, breathes a single word: “Forgive”  
+2. [PRINCE] trades [ROYAL INHERITANCE] for the life of [COMMONER WHO SAVED THEM], and is cast out of the palace  
+3. [WITCH] burns her [BOOK OF SPELLS] to undo the curse, losing all magic… and all memory of love  
+4. [DRAGON] allows itself to be slain by [CHILD], but before dying, breathes a single word: “Forgive”  
 5. [TOWN] must destroy [MAGIC WELL] to stop the corruption… even though it’s the only thing keeping their crops alive  
-6. [QUEEN] walks into the [MIRROR DIMENSION] to replace [HER OWN EVIL REFLECTION]—and becomes the new guardian
+6. [QUEEN] walks into the [MIRROR DIMENSION] to replace [HER OWN EVIL REFLECTION], and becomes the new guardian
 
-6. The Kingdom Rewoven  
+### 6. The Kingdom Rewoven
 
-1. [NEW RULER] abolishes the [OLD LAWS] and replaces them with [FESTIVAL OF TRUTH]—where everyone speaks honestly for one day  
-2. [CASTLE] becomes a school for [MAGIC, MUSIC, AND KINDNESS]—taught by [EX-DRAGON], [FORMER WITCH], and [COWARDLY KNIGHT]  
+1. [NEW RULER] abolishes the [OLD LAWS] and replaces them with [FESTIVAL OF TRUTH], where everyone speaks honestly for one day  
+2. [CASTLE] becomes a school for [MAGIC, MUSIC, AND KINDNESS], taught by [EX-DRAGON], [FORMER WITCH], and [COWARDLY KNIGHT]  
 3. [CROWN] shatters… and from its shards grows a [TREE OF LIVING STARS] that sings lullabies to sleep the weary  
-4. [PEACE TREATY] is signed not with ink, but with a shared meal—where [ENEMIES] cook together using [MAGIC RECIPE]  
-5. [HERO] refuses the throne—but becomes [GUARDIAN OF THE GATES], watching over the border where [MAGIC AND MORTALS] learn to coexist  
+4. [PEACE TREATY] is signed not with ink, but with a shared meal, where [ENEMIES] cook together using [MAGIC RECIPE]  
+5. [HERO] refuses the throne, but becomes [GUARDIAN OF THE GATES], watching over the border where [MAGIC AND MORTALS] learn to coexist  
 6. The land remembers: the true magic was never in spells… but in [A CHILD’S LAUGHTER], [A MOTHER’S SONG], and [A FROG WHO SANG THE NATIONAL ANTHEM]
 
 

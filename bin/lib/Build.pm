@@ -320,11 +320,11 @@ sub _entry_list {
 
     my $h = '<ul class="entries">';
     for my $d (@dirs) {
-        $h .= '<li class="dir"><a href="' . escape_attr($d->{href}) . '">'
+        $h .= "\n<li class=\"dir\"><a href=\"" . escape_attr($d->{href}) . '">'
             . escape_html($d->{label}) . '/</a></li>';
     }
     for my $f (@files) {
-        $h .= '<li class="file"><a href="' . escape_attr($f->{href}) . '">'
+        $h .= "\n<li class=\"file\"><a href=\"" . escape_attr($f->{href}) . '">'
             . escape_html($f->{label}) . '</a></li>';
     }
     $h .= '</ul>';

@@ -111,7 +111,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 3. Deactivate the Titan’s Wrath – Stop a rogue planet-killer AI before it targets your system
 4. Find the Last Breathable Planet – Locate a habitable world before your oxygen runs out
 5. Break the Ice Queen’s Stasis – Free your frozen crew from her zero-Kelvin prison
-6. Survive the Grimm Expanse – Navigate a sector where fairy tales physically manifest—and kill
+6. Survive the Grimm Expanse – Navigate a sector where fairy tales physically manifest, and kill
 
 ### 2. Power & Dominion
 1. Claim the Solar Throne – Unite the warring factions of a fractured star empire
@@ -134,7 +134,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 2. Hunt the Witch Who Stole Your Name – Retrieve your true identity from a cosmic hag
 3. Destroy the Mirror Legion – Shatter the army of reflections that replaced your people
 4. Break the Curse of the Wandering Comet – Lift the affliction that forces you to never land
-5. Kill the Star That Betrayed You – A sentient sun promised power—then incinerated your home
+5. Kill the Star That Betrayed You – A sentient sun promised power, then incinerated your home
 6. Forgive the Brother Who Left You in the Void – Or let him drift forever
 
 ### 5. Love & Belonging
@@ -197,10 +197,10 @@ Brothers Grim, Han Christan Anderson, European Folklore
 
 ### 6. Plot-Defining MacGuffins
 1. The Grimm Drive – An FTL engine that runs on “happy endings.”
-2. The Cosmic Spindle – A needle that can sew together—or unravel—realities
+2. The Cosmic Spindle – A needle that can sew together, or unravel, realities
 3. The First Storybook – Contains the original tales that shaped the universe
 4. The Heart of the Ice Titan – A frozen core that could terraform a thousand worlds
-5. The Doppler Crown – Grants the wearer’s wishes—but only in parallel universes
+5. The Doppler Crown – Grants the wearer’s wishes, but only in parallel universes
 6. The Last Page – A blank sheet that, when written on, becomes true
 
 ===== Places =====
@@ -214,12 +214,12 @@ Brothers Grim, Han Christan Anderson, European Folklore
 6. The Witch’s Atoll – A cluster of planetoids chained together by a sorceress’s will
 
 ### 2. Spaceborne Phenomena
-1. The Grimm Expanse – A nebula where stories take physical form—and hunt the living
+1. The Grimm Expanse – A nebula where stories take physical form, and hunt the living
 2. The Luminous Maw – A black hole that sings lullabies to those who approach
 3. The Floating Ballroom – A derelict space station where ghostly dancers waltz eternally
 4. The Bridge of Lost Causes – A solar-flare arc that only appears to the desperate
 5. The Quilt Nebula – A patchwork of stolen skies from forgotten worlds
-6. The Oracle’s Event Horizon – A black hole that answers questions—but twists the replies
+6. The Oracle’s Event Horizon – A black hole that answers questions, but twists the replies
 
 ### 3. Stations & Outposts
 1. The Clockwork Citadel – A gear-filled fortress orbiting a dying star
@@ -233,7 +233,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 1. The Storyteller’s Lair – A pocket dimension where archetypes are born
 2. The Hex Grid – A region of space where physics follows fairy-tale logic
 3. The Library of Last Chapters – An archive containing every civilization’s final moments
-4. The Well of Wishes – A space-bound spring that grants desires—with cosmic irony
+4. The Well of Wishes – A space-bound spring that grants desires, with cosmic irony
 5. The Beast’s Belly – A living planetoid that swallows ships whole… and digests slowly
 6. The Grandmother’s Pocket – A cozy, warpspace cabin that’s bigger inside
 
@@ -360,7 +360,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 2. The Quantum Apple’s True Nature – Its effect reverses every time someone tells a lie nearby
 3. The Ice Queen’s Heart Thaws – And now her unleashed emotions cause solar flares
 4. The Grimm Expanse Rewrites You – You wake up as the villain of your own story
-5. The Doppler Crown’s Parallel Betrayal – Your alternate self arrives to reclaim it—by any means
+5. The Doppler Crown’s Parallel Betrayal – Your alternate self arrives to reclaim it, by any means
 6. The First Storybook Starts Erasing Itself – And so do the events it describes
 
 ### 2. Treacherous Revelations
@@ -524,7 +524,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 ### 3. Royal Domains
 1. Swanhall – A floating palace where nobles wear nebula-feather cloaks and duel with zero-G rapiers
 2. The Ice Diamond – The Snow Queen’s throne world, a planet carved from a single frozen comet
-3. The Golden Goose Nest – A ringed station that lays rare-element eggs—stealing one curses the thief
+3. The Golden Goose Nest – A ringed station that lays rare-element eggs, stealing one curses the thief
 4. The Clockwork Ballroom – A space station where aristocrats waltz in perfect, endless loops
 5. The Black Sun Keep – A fortress orbiting a dying star, home to kings who trade years for power
 6. The Lantern Archipelago – A chain of habitats lit by bioluminescent AI, guiding lost travelers
@@ -599,7 +599,7 @@ Brothers Grim, Han Christan Anderson, European Folklore
 1. The Cuckoo’s Cry – Every ship’s AI mimics a different bird, by ancient tradition
 2. Dust on the Slipper – Even in space, glass footwear never stays clean
 3. The Piper’s Tab – No one remembers who he is, but everyone owes him
-4. Baba Yaga’s Receipts – Payment is always exact—a tooth, a year, or a secret
+4. Baba Yaga’s Receipts – Payment is always exact, a tooth, a year, or a secret
 5. The Unfinished Waltz – Some couples vanish mid-dance, reappearing years later
 6. The Last Page – Every book in the Grimm Expanse is missing its final leaf
 

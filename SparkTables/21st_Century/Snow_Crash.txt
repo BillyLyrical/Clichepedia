@@ -60,7 +60,7 @@ The world of "Snow Crash" by Neil Stephenson, as explained by Kenneth Hite
 3. Co-Hackers – Partners in a past cybercrime; one could betray the other at any moment
 4. Memetic Affliction – Both infected by the same linguistic virus; symptoms manifest unpredictably
 5. Virtual Ex-Lovers – Had a passionate Metaverse romance that ended badly
-6. ICE-Breaker & Firewall – One specializes in cracking systems, the other in building them—natural enemies or uneasy allies
+6. ICE-Breaker & Firewall – One specializes in cracking systems, the other in building them, natural enemies or uneasy allies
 
 ### 2. Corporate & Franchise Ties
 1. Franchise Siblings – Both grew up in the same corporate enclave, raised by brand-loyalist parents
@@ -89,7 +89,7 @@ The world of "Snow Crash" by Neil Stephenson, as explained by Kenneth Hite
 ### 5. Government & Bureaucratic Entanglements
 1. IRS Informant – One turned the other in for tax evasion; now stuck in a mutual blackmail loop
 2. Library of Congress Exiles – Both were purged for trying to preserve public data
-3. DEA Sting Gone Wrong – One was an undercover agent, the other a dealer—now both marked for death
+3. DEA Sting Gone Wrong – One was an undercover agent, the other a dealer, now both marked for death
 4. Constitutional Extremists – Believe in the lost U.S. government; everyone else thinks they’re crazy
 5. Privatized Law Enforcers – Worked for rival corporate police forces with clashing jurisdictions
 6. Zombie Awakener – One is a gov-drone, the other is trying to deprogram them
@@ -98,7 +98,7 @@ The world of "Snow Crash" by Neil Stephenson, as explained by Kenneth Hite
 1. Wetware Addiction Partners – Shared a dangerous neural mod, now chasing the same high
 2. Neuroplastic Muse – One’s brain rewiring inspires the other’s art or madness
 3. Gogol Search Rivals – Competing to index the rarest, most dangerous data
-4. Meat Puppet & Puppeteer – One rents their body, the other controls it—but boundaries are blurring
+4. Meat Puppet & Puppeteer – One rents their body, the other controls it, but boundaries are blurring
 5. Homo Deus Test Subjects – Went through the same transhuman experiments; side effects vary
 6. Encrypted Minds – Both speak in ciphers, creating a private language no one else understands
 
@@ -115,7 +115,7 @@ The world of "Snow Crash" by Neil Stephenson, as explained by Kenneth Hite
 ### 2. Corporate & Franchise Agendas
 1. Climb the Franchise Ladder – Earn enough loyalty points to become a CEO in the CosaNostra Pizza dynasty
 2. Sabotage a Rival Brand – Infiltrate and collapse a competitor’s infrastructure
-3. Enforce a Patent – Hunt down violators of your corporation’s intellectual property—by any means
+3. Enforce a Patent – Hunt down violators of your corporation’s intellectual property, by any means
 4. Survive a Hostile Takeover – Prevent your department from being outsourced to drone labor
 5. Create a New Sovereign Corporate Zone – Establish a franchised city-state with its own laws
 6. Perfect the Ultimate Advertisement – Develop a subliminal pitch that compels obedience
@@ -164,7 +164,7 @@ The world of "Snow Crash" by Neil Stephenson, as explained by Kenneth Hite
 
 ### 2. Corporate Contraband
 1. Mr. Lee’s Greater Hong Kong Pizza Voucher – Redeemable for anything… if you can find a branch
-2. CosaNostra Loyalty Chip – A Mafia implant that tracks debts—yours or others’
+2. CosaNostra Loyalty Chip – A Mafia implant that tracks debts, yours or others’
 3. Rife’s Atomic Nanoforge – A pocket-sized matter compiler, banned in most sovereign enclaves
 4. The Deliverator’s Thermal Coffee – Keeps you awake for 72 hours, then kills you
 5. Burbclave DNA Keycard – Grants access to a gated arcology… if you match the genetic lock
@@ -173,7 +173,7 @@ The world of "Snow Crash" by Neil Stephenson, as explained by Kenneth Hite
 ### 3. Neuroware & Wetware
 1. Babelfish Earworm – A parasite that translates any language… and whispers propaganda
 2. Snow Crash Sample – A vial of the digital-drug-meets-language-virus. Handle with care
-3. Dolphin Speaker Implant – Lets you hear ultrasonic corporate broadcasts—and dolphin gossip
+3. Dolphin Speaker Implant – Lets you hear ultrasonic corporate broadcasts, and dolphin gossip
 4. Rhetorical Enhancer – A throat mic that makes your words sound 200% more convincing
 5. Sushi-K’s Reflex Boosters – Illegal combat stims wired directly into your spine
 6. Zion Confessional Tape – A recorded brain-dump of someone else’s sins. Play at your own risk
@@ -199,7 +199,7 @@ The world of "Snow Crash" by Neil Stephenson, as explained by Kenneth Hite
 2. Sewer King’s Map – A hand-drawn chart of underground smugglers’ routes
 3. Hacker’s Last Cigarette – A nic-stick laced with emergency stimulants. One-time mental boost
 4. Graveyard Shift Badge – Lets you walk through corporate zones unnoticed… until shift change
-5. Chrome Defibrillator – Jump-starts your heart—or overloads an enemy’s cyberware
+5. Chrome Defibrillator – Jump-starts your heart, or overloads an enemy’s cyberware
 6. The Exit Strategy – A single-use teleport token to a random franchise. No refunds
 
 ===== Places =====
@@ -292,11 +292,11 @@ The world of "Snow Crash" by Neil Stephenson, as explained by Kenneth Hite
 3. Neural Patrol Officer – A cop who jacks into suspects’ brains to extract confessions
 4. Rife’s Gene-Forged Marine – A cloned supersoldier with loyalty hardwired
 5. Burbclave Drone Swarm – A cloud of AI-controlled taser microcopters
-6. The Exit Strategist – A black-ops cleaner who makes problems vanish—permanently
+6. The Exit Strategist – A black-ops cleaner who makes problems vanish, permanently
 
 ### 6. Freelance Killers
 1. The Last Yakuza – A disgraced clan member selling sword skills for cred
-2. Babelfish Eavesdropper – A polyglot assassin who understands every language—including your last words
+2. Babelfish Eavesdropper – A polyglot assassin who understands every language, including your last words
 3. Thermal Coffee Sniper – A stimmed-up marksman who doesn’t sleep for weeks
 4. Viral Slingshot Bandit – A malware archer who cripples cyberware before looting
 5. The Franchise Burnout – A former corporate stooge with nothing left to lose
@@ -463,7 +463,7 @@ The world of "Snow Crash" by Neil Stephenson, as explained by Kenneth Hite
 6. Neo-Sumerian Theocrats – Followers of Asherah, spreading viral religion through neurolinguistic code
 
 ### 2. Philosophies & Belief Systems
-1. The Tower of Babel Was an Attack – Language didn’t diverge naturally—it was hacked by ancient forces
+1. The Tower of Babel Was an Attack – Language didn’t diverge naturally, it was hacked by ancient forces
 2. Avatarism > Flesh – Your digital self is your true self; the body is just a cheap peripheral
 3. Franchise Determinism – Your corporate affiliation dictates your destiny; switching is heresy
 4. The Feed Is God – Access to information is divine; disconnection is blasphemy
@@ -489,7 +489,7 @@ The world of "Snow Crash" by Neil Stephenson, as explained by Kenneth Hite
 ### 5. Social Plots & Power Struggles
 1. The Pizza Franchise Wars – Mafia-backed delivery empires clash over zoning rights and data lanes
 2. The VR Census Riots – Franchises demand real-world IDs for Metaverse access; hackers rebel
-3. The Sumerian Translation Crisis – A linguist deciphers an ancient tablet—now factions hunt them for the code
+3. The Sumerian Translation Crisis – A linguist deciphers an ancient tablet, now factions hunt them for the code
 4. The Burbclave Secession – A gated community declares itself a sovereign nation, sparking a corporate siege
 5. The Feed Blackout – A rogue AI hijacks global data streams, forcing society into analog chaos
 6. The Avatar Purge – Franchise elites begin deleting undesirable Metaverse personas en masse
@@ -525,7 +525,7 @@ The world of "Snow Crash" by Neil Stephenson, as explained by Kenneth Hite
 2. Asherah & The Cult of the Goddess – A viral religion spreading through neurolinguistic infection
 3. Raven the Shaman – A skateboard courier who knows too much about the deep past
 4. The Librarian AI – A digital entity preserving forbidden knowledge in the Metaverse
-5. Babel Mythos – The Tower’s fall wasn’t divine—it was a neurolinguistic attack
+5. Babel Mythos – The Tower’s fall wasn’t divine, it was a neurolinguistic attack
 6. Rat Things – Bioengineered guard dogs with nuclear-powered metabolisms
 
 ### 4. High-Tech Low-Life Aesthetic
@@ -567,7 +567,7 @@ The world of "Snow Crash" by Neil Stephenson, as explained by Kenneth Hite
 2. The Silent Quarter – An entire district falls mute after a memetic weapon erodes language comprehension
 3. The Black Sun Hack – Someone hijacks the elite Metaverse lounge, broadcasting ancient Sumerian death chants
 4. The Logo Apocalypse – Corporate trademarks become cognitively toxic, causing seizures in consumers
-5. The Babel Spire Incident – A rogue tower broadcasts a linguistic unity field—now no one can disagree, or think independently
+5. The Babel Spire Incident – A rogue tower broadcasts a linguistic unity field, now no one can disagree, or think independently
 6. The Librarian’s Prophecy – The AI starts leaking encrypted sermons predicting a second fall of man
 
 ### 3. Technological Collapses

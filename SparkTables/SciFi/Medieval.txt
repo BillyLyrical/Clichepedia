@@ -83,7 +83,7 @@ Science Fiction Concieved and Written by Medieval writers, including Geoffrey Ch
 2. The Banner You Abandoned – Your former comrades now hunt you
 3. The Siege-Brothers/Sisters – You survived a battle no one else did
 4. The Sword That Speaks – Your weapon binds you to its previous owner’s will
-5. The Mercenary’s Promise – You owe one more fight—to the wrong side
+5. The Mercenary’s Promise – You owe one more fight, to the wrong side
 6. The Hollow Victory – You won the war, but at a cost neither of you can bear
 
 ### 5. Bonds of Love and Ruin
@@ -92,7 +92,7 @@ Science Fiction Concieved and Written by Medieval writers, including Geoffrey Ch
 3. The Unwritten Letter – Words you never sent, now haunting you both
 4. The Child That Was Never Yours – You raised them, but their true origin looms
 5. The Poet’s Last Verse – A song binds your fates, line by line
-6. The Ashen Kiss – One embrace doomed you both—yet you crave it again
+6. The Ashen Kiss – One embrace doomed you both, yet you crave it again
 
 ### 6. Bonds of Fate and the Beyond
 1. The Doppelgänger’s Pact – You share a face, but not a soul
@@ -109,7 +109,7 @@ Science Fiction Concieved and Written by Medieval writers, including Geoffrey Ch
 2. Become a Living Relic – Seek sainthood through self-mutilation or divine fusion
 3. Break a Divine Curse – Your bloodline is doomed unless you rewrite the pact
 4. Die on Holy Ground – Your afterlife depends on where your corpse falls
-5. Create a New Hell – Build a prison for the wicked—starting with your enemies
+5. Create a New Hell – Build a prison for the wicked, starting with your enemies
 6. Witness the End Times – You crave the apocalypse, not to stop it, but to see it
 
 ### 2. Knowledge & Forbidden Truths
@@ -126,7 +126,7 @@ Science Fiction Concieved and Written by Medieval writers, including Geoffrey Ch
 3. Control the Last Living River – Its waters obey only one master
 4. Build a City from Bone – A monument to your reign, assembled from the dead
 5. Awaken the Sleeping King – An ancient ruler slumbers… and you know where
-6. Unmake a Noble House – Not just kill them—erase their lineage from history
+6. Unmake a Noble House – Not just kill them, erase their lineage from history
 
 ### 4. Revenge & Retribution
 1. Kill the Man Who Remembered You Wrong – They rewrote your past; now you’ll erase theirs
@@ -134,18 +134,18 @@ Science Fiction Concieved and Written by Medieval writers, including Geoffrey Ch
 3. Break the Sword That Betrayed You – A sentient blade must be shattered
 4. Silence the Song That Ruined You – A melody destroyed your home; its singer must die
 5. Punish the Scholar Who Defined You – Their book named you monster; now you’ll prove it
-6. Destroy the Mirror That Shows Your Sin – It reflects only your worst self—shatter it
+6. Destroy the Mirror That Shows Your Sin – It reflects only your worst self, shatter it
 
 ### 5. Survival & Transformation
 1. Escape the God in Your Blood – A divine parasite grows inside you
 2. Become Unwritten – Remove your name from all records, even memory
-3. Trade Voices with a Demon – Their words for yours—but what’s the cost?
+3. Trade Voices with a Demon – Their words for yours, but what’s the cost?
 4. Outlive the Sun – Prepare for the day the light dies
 5. Turn Your Skin to Glass – Transparent, fragile, and forever pure
 6. Survive Your Own Execution – You’ve been sentenced to die seven times
 
 ### 6. The Cosmic & the Absurd
-1. Catch the Falling Star – It’s not a star—it’s a dying angel
+1. Catch the Falling Star – It’s not a star, it’s a dying angel
 2. Marry the Void – A loveless union with the abyss itself
 3. Teach a Machine to Pray – If it learns faith, will God answer?
 4. Win a Game Against Death – The stakes: your soul – or theirs?
@@ -160,7 +160,7 @@ Science Fiction Concieved and Written by Medieval writers, including Geoffrey Ch
 3. The Black Monstrance – An empty communion vessel that hungers
 4. The Wound-Candle – A taper that burns with blood-light, revealing hidden sins
 5. The Teeth of Judas – Thirty silver molars that whisper betrayal in your dreams
-6. The Ashen Eucharist – A host that grants visions of the afterlife—but only once
+6. The Ashen Eucharist – A host that grants visions of the afterlife, but only once
 
 ### 2. Tools of Unholy Science
 1. The Surgeon’s Vivisection Cross – A cruciform table that keeps victims alive too long
@@ -176,7 +176,7 @@ Science Fiction Concieved and Written by Medieval writers, including Geoffrey Ch
 3. The Halberd of the Hollow Saint – Its blade weeps holy oil that burns eternally
 4. The Lancet of Moral Clarity – Cures disease… by transferring it to someone deserving
 5. The Flail of the Comet’s Tail – Spiked chains glow with celestial heat
-6. The Silence-Dagger – Kills without sound—even the victim’s scream is stolen
+6. The Silence-Dagger – Kills without sound, even the victim’s scream is stolen
 
 ### 4. MacGuffins of Cosmic Weight
 1. The Last Page of the Book of Days – Whoever writes on it alters the past
@@ -188,10 +188,10 @@ Science Fiction Concieved and Written by Medieval writers, including Geoffrey Ch
 
 ### 5. Curious Objects & Haunting Props
 1. The Blindfold That Shows Truth – Wear it to see lies as rotting flesh
-2. The Bone Flute of the Labyrinth – Its song leads you somewhere—but never back
+2. The Bone Flute of the Labyrinth – Its song leads you somewhere, but never back
 3. The Ink That Drinks the Writer – Pen a letter, and your memories fade into the page
 4. The Coin of the Unjudged Dead – Flip it to ask a corpse one question
-5. The Lantern of the Last Breath – Holds a dying man’s final sigh—release it for answers
+5. The Lantern of the Last Breath – Holds a dying man’s final sigh, release it for answers
 6. The Stained Glass Hound – A shattered mosaic beast that reassembles at midnight
 
 ### 6. Living
@@ -440,7 +440,7 @@ Science Fiction Concieved and Written by Medieval writers, including Geoffrey Ch
 1. The Dripstone Galley – A fossilized ship that leaks time instead of water
 2. The Ashen Chariot – A war-wagon powered by the ghosts of burned soldiers
 3. The Leaden Gondola – A silent barge that sinks if passengers speak
-4. The Ninth Bridge – Not a bridge at all—a mobile archway that teleports those who pay in years
+4. The Ninth Bridge – Not a bridge at all, a mobile archway that teleports those who pay in years
 5. The Scriptorium Barge – A floating library whose ink turns to blood at sea
 6. The Sundial Sled – Only moves at noon or midnight, dragging riders through time
 
@@ -596,7 +596,7 @@ Science Fiction Concieved and Written by Medieval writers, including Geoffrey Ch
 
 ### 6. Little Telling Details
 1. Books That Breathe – Tomes that swell slightly as if inhaling
-2. Faces in the Walls – Not carvings—just brief, flickering visages in stone
+2. Faces in the Walls – Not carvings, just brief, flickering visages in stone
 3. Blood That Writes – Wounds that trickle in perfect script before healing
 4. Sundials at Night – Their shadows cast by unseen light
 5. Feathers of Glass – Shed by unseen birds, razor-sharp

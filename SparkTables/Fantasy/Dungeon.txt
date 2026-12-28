@@ -171,11 +171,11 @@ Dungeons and Dungeoneering, A dungeon Generator, Caves and Catacombs, Classic AD
 6. Bone Compass – Points to the nearest corpse – or the next place of death
 
 ### 3. Mystical Artifacts
-1. The Shattered Crown – Wearing it grants visions of ruin—past or future
+1. The Shattered Crown – Wearing it grants visions of ruin, past or future
 2. The Glass Heart – If held, it beats in sync with a distant, unknown entity
 3. The Nameless Tome – Writing in it alters reality, but the cost is unclear
 4. The Drowned Bell – Ringing it summons rain… or something worse
-5. The Skin Mask – When worn, it assumes another’s face—and memories
+5. The Skin Mask – When worn, it assumes another’s face, and memories
 6. The Clockwork Egg – Ticking faintly; what hatches will not be mechanical
 
 ### 4. MacGuffins & Plot Devices
@@ -183,7 +183,7 @@ Dungeons and Dungeoneering, A dungeon Generator, Caves and Catacombs, Classic AD
 2. The Prince’s Stillborn Twin – A preserved corpse that dreams prophecies
 3. The Key to the Silent Vault – A prison for things that never existed
 4. The Dusk Lantern – Extinguishing it plunges the world into momentary night
-5. The Unfinished Symphony – Playing it compels listeners to complete it—fatally
+5. The Unfinished Symphony – Playing it compels listeners to complete it, fatally
 6. The Contract in Ash – Signing it binds your soul, but the terms are erased
 
 ### 5. Ships & Vehicles
@@ -192,14 +192,14 @@ Dungeons and Dungeoneering, A dungeon Generator, Caves and Catacombs, Classic AD
 3. The Hollow Submarine – A vessel that sails through veins of the earth
 4. The Sky-Coffin – A flying craft said to carry only the dead – or soon-to-be dead
 5. The Living Barge – A raft grown from a single, giant organism; it hungers
-6. The Clockwork Galleon – A self-repairing ship—but its gears whisper rebellion
+6. The Clockwork Galleon – A self-repairing ship, but its gears whisper rebellion
 
 ### 6. Oddities & Curios
 1. The Tooth of a Dead God – Harder than diamond, warm to the touch
 2. A Bottle of Frozen Screams – Shaking it unleashes a cacophony of terror
 3. The Coin of Two Faces – Always lands on its edge; flipping it decides fate
 4. The Candle of Reverse Shadows – Light makes darkness cling tighter
-5. The Anatomical Doll – Stabbing it harms someone, somewhere—who?
+5. The Anatomical Doll – Stabbing it harms someone, somewhere, who?
 6. The Stolen Moment – A pocket watch holding a single minute of stopped time
 
 ===== Bosses =====
@@ -260,18 +260,18 @@ Dungeons and Dungeoneering, A dungeon Generator, Caves and Catacombs, Classic AD
 3. The Oubliette of Echoes – A pit where every sound is preserved and repeated eternally
 4. The Shrine of the Broken God – A deity’s shattered idol leaks divine power erratically
 5. The Bone Oratory – A chapel where prayers are written on ribs and skulls
-6. The Mirror Crypt – Tombs sealed behind reflective surfaces—some are gateways
+6. The Mirror Crypt – Tombs sealed behind reflective surfaces, some are gateways
 
 ### 2. Hazardous Terrain
 1. The Chasm of Howling Winds – A bottomless rift filled with screaming gusts
 2. The Fungal Mire – A swamp of bioluminescent mold that induces hallucinations
-3. The Bloodflow Cavern – Stalactites drip crimson liquid—not all of it is water
+3. The Bloodflow Cavern – Stalactites drip crimson liquid, not all of it is water
 4. The Razor Coral Tunnels – Jagged mineral growths slice flesh at the slightest touch
 5. The Trembling Halls – The ground shudders as if something vast stirs beneath
 6. The Ashen Gallery – A burned-out library where words reignite when read aloud
 
 ### 3. Monster Lairs
-1. The Broodmother’s Nest – A cavern choked with eggs—some twitch unnaturally
+1. The Broodmother’s Nest – A cavern choked with eggs, some twitch unnaturally
 2. The Leper’s Warren – Diseased humanoids scuttle in filth-ridden tunnels
 3. The Ghoul Banquet Hall – A mockery of a feast, with guests too fresh to ignore
 4. The Spider Cathedral – A vaulted cavern strung with webs that hum in harmony
@@ -281,7 +281,7 @@ Dungeons and Dungeoneering, A dungeon Generator, Caves and Catacombs, Classic AD
 ### 4. Mystical Anomalies
 1. The Pool of Half-Lives – Drinking swaps your soul with another’s for 1d6 hours
 2. The Clockwork Grotto – Gears grind in the walls, altering the dungeon’s layout
-3. The Gravity Well – Walk on walls or ceilings—but missteps are fatal
+3. The Gravity Well – Walk on walls or ceilings, but missteps are fatal
 4. The Silent Garden – Petrified plants scream if touched – but no sound emerges
 5. The Door of Faces – A portal that demands expressions (joy, agony) to open
 6. The Font of False Memories – Its waters make you remember lives you never lived
@@ -300,7 +300,7 @@ Dungeons and Dungeoneering, A dungeon Generator, Caves and Catacombs, Classic AD
 3. The Chimney of Souls – A vertical shaft where ghostly forms rise endlessly
 4. The False Exit – A door that opens into another, deeper part of the dungeon
 5. The Hall of a Thousand Doors – Most are illusions; one is worse than death
-6. The Threshold of the Unseen – Stepping through renders you invisible—and forgotten
+6. The Threshold of the Unseen – Stepping through renders you invisible, and forgotten
 
 ===== Furniture =====
 
@@ -514,7 +514,7 @@ Dungeons and Dungeoneering, A dungeon Generator, Caves and Catacombs, Classic AD
 
 ### 2. Social Upheavals
 1. The Betrayal – A trusted NPC (or PC?) reveals secret allegiance to an enemy faction
-2. The Doppelgänger – Someone in the party has been replaced—even they might not know
+2. The Doppelgänger – Someone in the party has been replaced, even they might not know
 3. The Mutiny – Hirelings/henchmen revolt mid-dungeon
 4. The Secret Marriage – Two hostile faction leaders are secretly wed
 5. The Inheritance – A dying foe bequeaths their power/curse to a random PC
@@ -526,7 +526,7 @@ Dungeons and Dungeoneering, A dungeon Generator, Caves and Catacombs, Classic AD
 3. The Friendly Fire – All attacks/spells hit random targets for 1d4 rounds
 4. The Monster Truce – Natural enemies unite against the party
 5. The Blood Frenzy – Wounds cause uncontrollable rage (PCs and foes alike)
-6. The Duel Challenge – A boss demands single combat—with the weakest party member
+6. The Duel Challenge – A boss demands single combat, with the weakest party member
 
 ### 4. Mystical Surges
 1. The Spell Plague – Magic effects randomize (fireball may heal, cure wounds may harm)
@@ -708,7 +708,7 @@ Dungeons and Dungeoneering, A dungeon Generator, Caves and Catacombs, Classic AD
 1. [PARTY] enters [DUNGEON NAME], drawn by [RUMOR/LEGEND/BOUNTY]
 2. [GUIDE/BETRAYER] leads the group to [ENTRANCE], then [FLEES/REVEALS TRAP]
 3. [SCOUT] discovers [HIDDEN PASSAGE/AMBUSH], forcing a [QUICK DECISION]
-4. [DARK OMEN]—[PROPHECY/CURSED ITEM]—foretells [FUTURE DISASTER]
+4. [DARK OMEN], [PROPHECY/CURSED ITEM], foretells [FUTURE DISASTER]
 5. [TERRAIN HAZARD] collapses, separating [CHARACTER] from the group
 6. [PARTY] triggers [ANCIENT WARD], awakening [DORMANT GUARDIAN]
 
@@ -725,7 +725,7 @@ Dungeons and Dungeoneering, A dungeon Generator, Caves and Catacombs, Classic AD
 2. [SACRIFICE] must be made to bypass [MORAL-TESTING OBSTACLE]
 3. [PC] accidentally arms [DOOMSDAY DEVICE/APOCALYPSE COUNTDOWN]
 4. [ESCAPE ROUTE] collapses, forcing a [FINAL STAND/BRILLIANT TACTIC]
-5. [CURSED RELIC] offers [UNLIMITED POWER]—if [TERRIBLE COST] is paid
+5. [CURSED RELIC] offers [UNLIMITED POWER], if [TERRIBLE COST] is paid
 6. [TRUE DUNGEON MASTER] is revealed as [BENEVOLENT/MALEVOLENT OBSERVER]
 
 ### 4. TWISTS & BETRAYALS
@@ -742,10 +742,10 @@ Dungeons and Dungeoneering, A dungeon Generator, Caves and Catacombs, Classic AD
 3. [VICTORY] comes at the cost of [CURSED LEGACY/ETERNAL GUARDIANSHIP]
 4. [REWARD] is [TAINTED/STOLEN] by [SHADOWY THIRD PARTY]
 5. [SURVIVORS] emerge to find [DUNGEON'S CURSE] has spread to [TOWN/WILDERNESS]
-6. [LEGENDARY STATUS] is earned—but at the cost of [PERSONAL LOSS]
+6. [LEGENDARY STATUS] is earned, but at the cost of [PERSONAL LOSS]
 
 ### 6. AFTERMATH & LEGACY
-1. [TOWN] celebrates [PARTY]—but [SURVIVING FOE] plots revenge
+1. [TOWN] celebrates [PARTY], but [SURVIVING FOE] plots revenge
 2. [LOOTED ARTIFACT] begins [CORRUPTING/COMMUNING] with its new owner
 3. [UNFINISHED BUSINESS] lures [PCs] back for [SEQUEL HOOK]
 4. [DUNGEON'S TRUE PURPOSE] is revealed in [TOME/VISION], hinting at [GREATER LORE]

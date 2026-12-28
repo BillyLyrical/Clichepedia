@@ -118,7 +118,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 ### 2. Vengeance & Retribution
 1. Blood for a Bloodline – Exterminate the clan that slaughtered your family
 2. The Traitor’s Price – Hunt down the ally who betrayed you to damnation
-3. The Scorned Saint – Prove your corrupted god still deserves worship—by force
+3. The Scorned Saint – Prove your corrupted god still deserves worship, by force
 4. A Name in Flames – Erase every record of your existence from history
 5. The Last Laugh – Humiliate the foe who ruined you, then let them live
 6. The Hollow Judgment – Execute every corrupt noble, even if the realm collapses
@@ -135,7 +135,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 1. The Unshriven – Absolve a sin so great even gods fear to name it
 2. The Last Pilgrimage – Walk a cursed road to redeem a fallen saint
 3. The Devil’s Bargain – Corrupt a pure soul to free yourself from hell
-4. The Heretic’s Dawn – Prove the gods are frauds—by killing one
+4. The Heretic’s Dawn – Prove the gods are frauds, by killing one
 5. The Broken Covenant – Fulfill an ancient pact that was never meant to succeed
 6. The Final Penance – Die in a way that erases all your past crimes
 
@@ -152,7 +152,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 2. The Famine Pact – Consume forbidden flesh to avoid starvation
 3. The Drowning Year – Outlive the eternal flood drowning the world
 4. The Breath Tax – Steal the lifespan of others to prolong your own
-5. The Hollow Cure – Find the medicine that heals all—but empties the soul
+5. The Hollow Cure – Find the medicine that heals all, but empties the soul
 6. The Final Migration – Lead your people to a land that cannot be reached
 
 ===== Things =====
@@ -195,7 +195,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 3. The Blind Judge’s Scale – Weighs souls… but always tips toward chaos
 4. The Architect’s Chisel – Can carve new laws of reality into the fabric of existence
 5. The Lover’s Bargain – A contract that transfers one person’s death to another
-6. The Quiet Fire – A flame that burns nothing but shadows—and secrets
+6. The Quiet Fire – A flame that burns nothing but shadows, and secrets
 
 ### 6. Bizarre & Gonzo
 1. The Beard of the Forgotten King – A detached facial hair that whispers bad advice
@@ -234,7 +234,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 ### 4. Arcana & Wonder
 1. The Celestial Forge – A volcano where falling stars are hammered into weapons
 2. The Library of Last Breath – Books here are written with the final exhalations of dying scholars
-3. The Bridge of One Question – Crossable only by answering—or asking—the perfect riddle
+3. The Bridge of One Question – Crossable only by answering, or asking, the perfect riddle
 4. The Font of Unlearning – Drinking its waters erases knowledge… including how to leave
 5. The Clockwork Abbey – Monks maintain a machine that ticks in time with the universe’s lifespan
 6. The Sky-Crack – A fissure in the air leading to a realm of frozen storms
@@ -359,7 +359,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 
 ### 1. Blood & Betrayal
 1. The Missing Heir – Your patron’s long-dead child is alive… and leading the enemy forces
-2. The Poisoned Gift – That artifact you recovered is a sentient prison—and you just set it free
+2. The Poisoned Gift – That artifact you recovered is a sentient prison, and you just set it free
 3. The Doppelganger Pact – Your ally has been replaced. The imposter doesn’t know either
 4. The Suicide Order – Your faction leader commands you to die for a cause they invented
 5. The Lover’s Gambit – Your romantic partner is the secret architect of everything you fight
@@ -370,7 +370,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 2. The First Lie – Magic is just the world’s dream. Awakening means oblivion
 3. The Godswitch – Deities traded domains last night. War now heals. Medicine kills
 4. The Hollow World – Your realm is a egg. Something is hatching beneath the capital
-5. The Silent War – Two unseen empires are battling via proxy—you’re their chessboard
+5. The Silent War – Two unseen empires are battling via proxy, you’re their chessboard
 6. The Last Day – A prophet’s doomsday was wrong. It’s today. They misread the calendar
 
 ### 3. Power Shifts
@@ -390,7 +390,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 6. The Saint’s Secret – The holy relic is powered by a still-suffering martyr’s screams
 
 ### 5. Tactical Disasters
-1. The Backfire – Your perfect trap springs—on your allies. The enemy helped you build it
+1. The Backfire – Your perfect trap springs, on your allies. The enemy helped you build it
 2. The Wrong Tomb – You looted a grave… but the corpse inside isn’t who you thought
 3. The Armory’s Price – Those magic weapons? They demand escalating sacrifices to function
 4. The Traitor’s Toll – Your escape route collapses. The only survivor is the mole
@@ -426,7 +426,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 ### 3. Aquatic Marauders
 1. The Drowned Man’s Galleon – A ship crewed by drowned sailors, its hull leaking but never sinking
 2. Leviathan’s Ribcage – A submarine carved from a dead sea titan’s bones, diving on lungfuls of air
-3. The Kraken’s Bargain – A living skiff grown from a kraken’s severed tentacle—it hungers for revenge
+3. The Kraken’s Bargain – A living skiff grown from a kraken’s severed tentacle, it hungers for revenge
 4. Tideharrow Skiff – A boat with blade-lined hulls that harvests floating wreckage as it sails
 5. The Marrow Raft – A floating platform of fused skeletons that animate to defend it
 6. The Saltblood Mare – A seahorse the size of a stallion, its mane made of stinging jellyfish tendrils
@@ -463,7 +463,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 3. Gilded Elves – Haughty aristocrats who replace body parts with gold to “purify” themselves of mortality
 4. The Hollow – Humans whose souls were stolen at birth; they wear masks to mimic emotions
 5. Fire blood Orcs – Tribal warriors who ritually inhale volcanic fumes to commune with a fiery god
-6. The Moon-Cursed – Lycanthropes who transform not by the moon—but when they tell a lie
+6. The Moon-Cursed – Lycanthropes who transform not by the moon, but when they tell a lie
 
 ### 2. The Forged
 1. Clayborn – Golem-folk sculpted from sacred mud, slowly cracking unless repaired with ritual poetry
@@ -471,7 +471,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 3. The Clockwork Choir – Gear-driven humanoids who sing to keep their mechanisms wound
 4. Glasslings – Transparent humanoids whose bodies magnify or distort whatever is behind them
 5. The Stitchfolk – Animated patchwork people, each made from scraps of a hundred corpses
-6. The Porcelain Court – Fragile, beautiful beings who reform when shattered—but lose memories each time
+6. The Porcelain Court – Fragile, beautiful beings who reform when shattered, but lose memories each time
 
 ### 3. The Untamed
 1. Thornskin Hobbs – Hedgehog-like nomads with quills that grow into edible fruit when they’re happy
@@ -532,7 +532,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 6. The Unwritten Page – A spell that can only exist as oral tradition; writing it down erases it from the world
 
 ### 4. Nature’s Wrath
-1. The Storm’s Toll – Lightning strikes whenever you speak—unless you pay it in metal
+1. The Storm’s Toll – Lightning strikes whenever you speak, unless you pay it in metal
 2. The Harvest Geas – A field will yield abundant crops… if you bury a living volunteer at its center
 3. The River’s Memory – Drink from a waterway to experience its most traumatic drowning
 4. The Stone Plague – Turn a target’s bones to slowly petrify over a lunar cycle
@@ -542,7 +542,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 ### 5. Shadow & Echo Magic
 1. The Lingering Whisper – Implant a thought in a target’s mind that surfaces only when they’re alone
 2. The Phantom Feast – Summon a grand banquet where eating the food makes you forget one memory per bite
-3. The Borrowed Face – Wear another’s visage until someone recognizes you—then the debt comes due
+3. The Borrowed Face – Wear another’s visage until someone recognizes you, then the debt comes due
 4. The Echo Knife – A blade that kills normally… but the victim’s final scream replays at sunset forever
 5. The Crowded Dark – Conjure shadows that are slightly more sentient than they should be
 6. The Unfinished Lullaby – A song that puts listeners to sleep… but they dream your nightmares, not theirs
@@ -612,7 +612,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 2. [PROPHECY SCRIBBLED IN A BAR] names [UNLIKELY HERO] as the Doom/Liberator of [KINGDOM]
 3. [DYING KNIGHT] bequeaths [SENTIENT SWORD] to [COWARDLY PEASANT], demanding [REVENGE]
 4. [GOD'S FINGER] falls from the sky, embedding in [LOCAL TAVERN], radiating [DIVINE MADNESS]
-5. [WARBAND OF BEASTFOLK] demands tribute—or they’ll unleash [APOCALYPSE BADGER]
+5. [WARBAND OF BEASTFOLK] demands tribute, or they’ll unleash [APOCALYPSE BADGER]
 6. [PORTAL TO OTHERWORLD] opens in [BACK ALLEY], spewing out [FUGITIVE PRINCE/TERRIFYING MIMIC]
 
 ### 2. Rising Tensions
@@ -621,7 +621,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 3. [FESTIVAL] erupts into chaos when [ASSASSIN CULT] poisons [HOLY WINE]
 4. [WARLORDS OF THE WASTE] unite under [FALSE PROPHET], marching on [LAST BASTION]
 5. [CITY’S FOUNDATIONS] crack open, revealing [SLEEPING TITAN]’s heartbeat
-6. [LEGENDARY ARTIFACT] is a fake—the real one is [EMBEDDED IN A LIVING DRAGON’S CHEST]
+6. [LEGENDARY ARTIFACT] is a fake, the real one is [EMBEDDED IN A LIVING DRAGON’S CHEST]
 
 ### 3. The Dark Turn
 1. [MENTOR FIGURE] reveals they’ve been [SECRET VILLAIN’S PUPPET] all along
@@ -634,7 +634,7 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 ### 4. The Revelation
 1. [LOST LIBRARY OF THE ANCIENTS] reveals the gods are [PRISONERS/CHILDREN/ALIENS]
 2. [DYING DRAGON] confesses the [MACGUFFIN] is actually its [STOLEN HEART]
-3. [GHOST KING] exposes the [TRUE HEIR]—who’s currently [IN A DUNGEON/ENSLAVED]
+3. [GHOST KING] exposes the [TRUE HEIR], who’s currently [IN A DUNGEON/ENSLAVED]
 4. [STARVING ORACLE] deciphers the [PROPHECY] was a [SHOPPING LIST/PRANK]
 5. [TIME LOOP] is discovered: [HERO] has lived this [CONFLICT] [1000 TIMES]
 6. [FINAL BATTLEGROUND] is a [GOD’S CORPSE], and waking it means [END OF ALL]
@@ -649,10 +649,10 @@ the rpgs.. Dragon World, AD&D, Warhammer Fantasy, Pathfinder, Unearthed Arcana, 
 
 ### 6. The Aftermath
 1. [VICTORY COST]: [ENTIRE KINGDOM] is now a [CRATER/WILD MAGIC ZONE]
-2. [NEW RULER] crowned—but they’re [ACTUALLY A DOOMED PROPHECY CHILD]
+2. [NEW RULER] crowned, but they’re [ACTUALLY A DOOMED PROPHECY CHILD]
 3. [HERO] vanishes, leaving only [BLOODY SWORD/ENIGMATIC NOTE]
 4. [LOOTED GOD-CORPSE] triggers [ECLIPSE OF MONSTERS] across the land
 5. [REBUILDING] begins, but [DARK PACT] ensures [VILLAIN’S RETURN IN 100 YEARS]
-6. [POST-CREDIT SCENE]: [COMIC RELIEF CHARACTER] finds [VILLAIN’S PHYLACTERY—A RUBBER DUCK]
+6. [POST-CREDIT SCENE]: [COMIC RELIEF CHARACTER] finds [VILLAIN’S PHYLACTERY, A RUBBER DUCK]
 
 

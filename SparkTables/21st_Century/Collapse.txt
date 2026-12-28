@@ -76,13 +76,13 @@ Realistic Near future USA,  Technofeudal Cyberpunk Dystopia, set in a gritty rea
 3. Hacker Collective – Your old crew is scattered, but they still whisper in encrypted channels
 4. The Fixer Who Knows Too Much – They’ve gotten you out of hell before… and could sell you out anytime
 5. Prison Kin – Someone who shared your cell block; now they’re your only link to the outside
-6. The Informant – A cop or corp snitch who feeds you info—for a price, or out of twisted guilt
+6. The Informant – A cop or corp snitch who feeds you info, for a price, or out of twisted guilt
 
 ### 4. Resistance & Rebellion
 1. The Mentor Who Disappeared – Taught you how to fight the system; vanished after a raid
 2. The Burned Operative – A fellow rebel left for dead by the cause; now they hate you for still believing
 3. The Mole – Someone deep inside corporate security, feeding you intel at great risk
-4. The Martyr’s Legacy – A dead comrade’s final act inspires you—or haunts you for not acting sooner
+4. The Martyr’s Legacy – A dead comrade’s final act inspires you, or haunts you for not acting sooner
 5. Divided Loyalties – Your best friend joined the enemy (corps/cops/gangs); you might face them someday
 6. The New Recruit – A naive idealist you’re training; you fear they’ll get themselves killed
 
@@ -91,7 +91,7 @@ Realistic Near future USA,  Technofeudal Cyberpunk Dystopia, set in a gritty rea
 2. The Wanted Scientist – You hide a biotech fugitive; their work could save or doom thousands
 3. The Corporate Pet – A spoiled heir who finds you fascinating; their patronage is a gilded cage
 4. The Ghost in the System – A dead hacker’s consciousness lingers in your devices, guiding/judging you
-5. The Cultist Who Thinks You’re Divine – They’ll die for you—but their prophecies are unhinged
+5. The Cultist Who Thinks You’re Divine – They’ll die for you, but their prophecies are unhinged
 6. The Enemy Who Saved You – A corp enforcer or rival spared your life once; neither of you knows why
 
 ### 6. Frayed & Broken Bonds
@@ -113,7 +113,7 @@ Realistic Near future USA,  Technofeudal Cyberpunk Dystopia, set in a gritty rea
 6. Outrun the Tox-Storms – A chemical plume is rolling in; find shelter or suffocate
 
 ### 2. Power & Control
-1. Climb the Corporate Ladder – Backstab rivals to earn a promotion—and a slightly bigger coffin-apartment
+1. Climb the Corporate Ladder – Backstab rivals to earn a promotion, and a slightly bigger coffin-apartment
 2. Take Over a Gang – Challenge the current boss, but watch your back for knives
 3. Build a Private Army – Recruit desperate souls to carve out your own fiefdom in the ruins
 4. Hack the System – Hijack a corporate AI to rewrite the rules in your favor
@@ -126,14 +126,14 @@ Realistic Near future USA,  Technofeudal Cyberpunk Dystopia, set in a gritty rea
 3. Expose a Corp’s Crime – Leak the files that prove they poisoned a district for profit
 4. Hunt the Death Squad – Track down the enforcers who disappeared your family
 5. Destroy a Surveillance Hub – Blind the system’s eyes, even if just for one night
-6. Ruin a CEO’s Legacy – Not just kill them—make sure history remembers them as a monster
+6. Ruin a CEO’s Legacy – Not just kill them, make sure history remembers them as a monster
 
 ### 4. Escape & Freedom
 1. Flee the City – Reach the rumored free zones beyond corporate control
 2. Buy a Fake Identity – Scrape together enough crypto to vanish from the system
 3. Hijack a Transport – Commandeeer a cargo drone or armored truck to break through checkpoints
 4. Erase Your Bio-ID – Hack the databases that track your every move and transaction
-5. Find the Underground Railroad – A secret network smuggles people out—if you prove trustworthy
+5. Find the Underground Railroad – A secret network smuggles people out, if you prove trustworthy
 6. Die Free – If you can’t escape, at least take down your oppressors on the way out
 
 ### 5. Belief & Ideology
@@ -200,7 +200,7 @@ Realistic Near future USA,  Technofeudal Cyberpunk Dystopia, set in a gritty rea
 3. Child’s Toy Drone – A broken plaything rewired as a spy device
 4. Synth-Meat Wrapper – Still greasy, still stinking of artificial protein
 5. Execution Lottery Ticket – A morbid corp incentive for good behavior
-6. Burned-Out Data Stick – Holds something important—if you can recover it
+6. Burned-Out Data Stick – Holds something important, if you can recover it
 
 ===== Places =====
 
@@ -249,7 +249,7 @@ Realistic Near future USA,  Technofeudal Cyberpunk Dystopia, set in a gritty rea
 2. The AI Cathedral – A data-center where a rogue intelligence broadcasts sermons to the faithful
 3. The Flesh Vault – A biolab where failed experiments still twitch in their tanks
 4. The Hollow Monument – A corporate propaganda statue that whispers secrets if you listen closely
-5. The Dead Signal Array – A broadcast tower that only plays static—except for one hidden frequency
+5. The Dead Signal Array – A broadcast tower that only plays static, except for one hidden frequency
 6. The Bone Yard – A mass grave site where something beneath the earth is still hungry
 
 ===== Foes =====
@@ -359,11 +359,11 @@ Realistic Near future USA,  Technofeudal Cyberpunk Dystopia, set in a gritty rea
 2. The False Flag – The attack you just carried out was actually orchestrated by your own faction
 3. The Bounty Switch – The target you were hired to kill was actually your anonymous employer
 4. The Debt Transfer – Someone you love is suddenly indentured to the worst corp in the city
-5. The Turncoat AI – Your faction’s guiding intelligence has been compromised—or was never on your side
+5. The Turncoat AI – Your faction’s guiding intelligence has been compromised, or was never on your side
 6. The Hostage Paradox – The prisoner you took is worth more dead than alive, and your allies know it
 
 ### 2. Sudden Catastrophes
-1. The Blackout Event – Every piece of tech in the city shuts off for 60 seconds—then comes back different
+1. The Blackout Event – Every piece of tech in the city shuts off for 60 seconds, then comes back different
 2. The Toxic Storm Surge – A chemical flood forces you into enemy territory to survive
 3. The Data Plague – A virus corrupts all digital records, including your identity and bank accounts
 4. . The Food Recall – The last safe source of rations is revealed to be laced with compliance drugs
@@ -371,33 +371,33 @@ Realistic Near future USA,  Technofeudal Cyberpunk Dystopia, set in a gritty rea
 6. . The Structural Collapse – The building/bunker/hideout you’re in starts crumbling due to cheap materials
 
 ### 3. Moral Quandaries & No-Win Scenarios
-1. . The Trolley Problem – Save your faction’s hideout or a bus full of innocent refugees—you have 30 seconds
+1. . The Trolley Problem – Save your faction’s hideout or a bus full of innocent refugees, you have 30 seconds
 2. . The Necessary Sacrifice – To complete the mission, someone in your crew must die. Who chooses?
-3. . The Innocent Bystander – Your assassination target has a child hostage—who also happens to be your estranged sibling
+3. . The Innocent Bystander – Your assassination target has a child hostage, who also happens to be your estranged sibling
 4. . The Cure or the Cause – The only way to stop the bioweapon is to unleash something worse
-5. . The False Martyr – A hero of your movement is exposed as a fraud—but revealing the truth will crush morale
-6. . The Unwitting Pawn – You just helped the enemy without realizing it—do you undo it or cover it up?
+5. . The False Martyr – A hero of your movement is exposed as a fraud, but revealing the truth will crush morale
+6. . The Unwitting Pawn – You just helped the enemy without realizing it, do you undo it or cover it up?
 
 ### 4. Power Shifts & Sudden Opportunities
-1. . The CEO’s Death – The tyrant you feared is assassinated—by a rival even more ruthless
+1. . The CEO’s Death – The tyrant you feared is assassinated, by a rival even more ruthless
 2. . The Vault Breach – A corporate black site is suddenly unlocked, its secrets free for the taking
-3. . The Mutiny – Your faction’s leader is overthrown—and the new boss wants you to prove your loyalty
-4. . The Hidden Benefactor – A mysterious patron offers unlimited resources—with no stated conditions
+3. . The Mutiny – Your faction’s leader is overthrown, and the new boss wants you to prove your loyalty
+4. . The Hidden Benefactor – A mysterious patron offers unlimited resources, with no stated conditions
 5. . The Prison Break – A high-value asset escapes custody and knows your name
-6. . The Lucky Break – You find a way to erase your debt—but it requires betraying someone else
+6. . The Lucky Break – You find a way to erase your debt, but it requires betraying someone else
 
 ### 5. Psychological & Supernatural Twists
 1. . The False Memory – A neural scan reveals your most vivid memory never happened
 2. . The Ghost in the Feed – A dead ally’s face starts appearing on every screen you pass
 3. . The Compliance Trigger – You discover a hypnotic command buried in your neural implant
 4. . The Shared Hallucination – Your entire crew starts seeing the same impossible thing
-5. . The Time Glitch – You experience the next 24 hours twice—with different outcomes
+5. . The Time Glitch – You experience the next 24 hours twice, with different outcomes
 6. . The Voice in the Static – A broken radio starts whispering your secrets in someone else’s voice
 
 ### 6. Enemy Reactions & Escalations
 1. . The Overwhelming Force – The corp you just slighted sends everything after you
 2. . The Scorched Earth – Your enemy destroys their own assets just to deny them to you
-3. . The False Surrender – A rival faction begs for mercy—then springs a trap
+3. . The False Surrender – A rival faction begs for mercy, then springs a trap
 4. . The Bounty Surge – Your head is now worth more than the mission itself
 5. . The Personal Vendetta – An enemy you forgot about makes it deeply personal
 6. . The Unwanted Alliance – To survive, you must team up with your worst enemy
@@ -446,7 +446,7 @@ Realistic Near future USA,  Technofeudal Cyberpunk Dystopia, set in a gritty rea
 
 ### 6. Experimental & One-of-a-Kind
 1. The CEO’s Revenge – A prototype AI-driven battle limo that learns its owner’s enemies
-2. The Lazarus Engine – A stolen fusion-core vehicle that can power a city block—or explode like a nuke
+2. The Lazarus Engine – A stolen fusion-core vehicle that can power a city block, or explode like a nuke
 3. The Skinner’s Chariot – A silent, self-cleaning stalker-van used by a serial killer
 4. The Blackout Hound – A EMP-shielded hoverbike that disables all electronics in its wake
 5. The Ghost Ship – A drone freighter that haunts the skies, its cargo hold filled with skeletons
@@ -490,7 +490,7 @@ Realistic Near future USA,  Technofeudal Cyberpunk Dystopia, set in a gritty rea
 1. The Loyalty Purge – A megacorp roots out disloyal employees via social credit scans
 2. The Patent Plague – A company patents a cure, then releases the disease to create demand
 3. The Company Town Revival – Workers are lured into corporate-run cities with debt amnesty
-4. The AI Succession – A board votes to replace the CEO with an algorithm—by force if necessary
+4. The AI Succession – A board votes to replace the CEO with an algorithm, by force if necessary
 5. The Fake Revolution – A corp funds rebel groups to justify harsher crackdowns
 6. The Eternal Subscription – A basic human need (water, air filters) becomes a pay-per-use service
 
@@ -550,7 +550,7 @@ Realistic Near future USA,  Technofeudal Cyberpunk Dystopia, set in a gritty rea
 3. Last-Church Sermons – Doomsday cults preaching in abandoned parking lots
 4. Corporate Folklore – Whispered myths about CEOs as immortal warlocks or AI gods
 5. The New Superstitions – Lucky charms made from dead circuit boards or CEO effigies
-6. The Endless Queue – Lines for water, food, or jobs that never move—just people waiting to die
+6. The Endless Queue – Lines for water, food, or jobs that never move, just people waiting to die
 
 ===== Events =====
 

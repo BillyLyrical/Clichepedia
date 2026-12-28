@@ -188,7 +188,7 @@ With any copyrighted material suitable renamed.
 3. The Mars Obelisk – An ancient structure that whispers in dead languages
 4. The Infinite Data Egg – A black sphere containing all human knowledge – or lies
 5. The Vanishing Suitcase – A briefcase that’s never empty, but contents change randomly
-6. The Empathy Stone – A crystal that forces harmony—or mind-melds people into one being
+6. The Empathy Stone – A crystal that forces harmony, or mind-melds people into one being
 
 ### 5. Weapons of Paranoia
 1. Sonic Paranoia Gun – Induces hallucinations of pursuers in the target
@@ -204,7 +204,7 @@ With any copyrighted material suitable renamed.
 3. The Static Radio – Picks up broadcasts from a timeline where you’re dead
 4. The Lottery Ticket That Always Wins – But each win alters reality slightly
 5. The Key to Every Door – Works on any lock, but each use changes the destination
-6. The Missing Watch – Counts down to an unknown event—or your death
+6. The Missing Watch – Counts down to an unknown event, or your death
 
 ===== Places =====
 
@@ -376,10 +376,10 @@ With any copyrighted material suitable renamed.
 
 ### 3. Tech & System Failures
 1. The AI is Self-Aware (And Bored) – The master computer starts altering reality for fun
-2. Precrime Got It Wrong – The future murderer they detained was framed—by the system itself
-3. The Time Loop is a Glitch – Repeating the same hour isn’t fate—it’s a machine error
+2. Precrime Got It Wrong – The future murderer they detained was framed, by the system itself
+3. The Time Loop is a Glitch – Repeating the same hour isn’t fate, it’s a machine error
 4. Your Cybernetics Are Rebellious – Your implants have their own agenda
-5. The Drug Was a Lie – The reality-altering substance was just placebo—so why is it working?
+5. The Drug Was a Lie – The reality-altering substance was just placebo, so why is it working?
 6. The War is a Scripted Event – The conflict exists to keep populations controlled
 
 ### 4. Existential Crises
@@ -387,7 +387,7 @@ With any copyrighted material suitable renamed.
 2. Your God is an Algorithm – The divine presence guiding you is a malfunctioning AI
 3. Your Pain is a Broadcast – Your suffering is being used as entertainment
 4. You’re a Side Character – The real protagonist is someone else, and you’re just their foil
-5. Your Free Will is a Subscription – A corporation owns your choices—and the bill is due
+5. Your Free Will is a Subscription – A corporation owns your choices, and the bill is due
 6. You’re the Villain – The atrocities you’re fighting were committed by you in another life
 
 ### 5. Sudden Reversals
@@ -404,7 +404,7 @@ With any copyrighted material suitable renamed.
 3. The Aliens are Human – The extraterrestrials are just future/post-human refugees
 4. Time is a Corporation – Chronology is a patented product, and it’s been hacked
 5. The Void is Speaking – The empty darkness of space has started answering prayers
-6. You’re the Last Real Person – Everyone else is an NPC—or you are
+6. You’re the Last Real Person – Everyone else is an NPC, or you are
 
 ===== Ships =====
 
@@ -592,7 +592,7 @@ With any copyrighted material suitable renamed.
 
 ### 5. Corporate Absurdity
 1. Mandatory Joy – Public spaces pump antidepressants into the air
-2. Branded Oxygen – “Breathe Elysium Air™—Now 10% Purer!”
+2. Branded Oxygen – “Breathe Elysium Air™, Now 10% Purer!”
 3. Non-Union Androids – Scabs with cheap, flickering faceplates
 4. The Fine Print – Contracts written in vanishing ink
 5. Motivational Slogans – “YOU ARE HAPPY. YOU ARE PRODUCTIVE.”
@@ -614,7 +614,7 @@ With any copyrighted material suitable renamed.
 3. [MYSTERIOUS STRANGER] reveals a [GLITCH IN SIMULATION/MEMORY]
 4. [PROTAGONIST]’s [DRUG/TECH] addiction distorts their [SENSE OF TIME/PLACE]
 5. [CLONE/DOPPELGÄNGER] appears, claiming to be the [REAL VERSION]
-6. [NEWS BROADCAST] warns of [IMPENDING APOCALYPSE]—but the date keeps changing
+6. [NEWS BROADCAST] warns of [IMPENDING APOCALYPSE], but the date keeps changing
 
 ### 2. THE CONSPIRACY THICKENS
 1. [TRUSTED ALLY] betrays [PROTAGONIST] over [HIDDEN DATA]
@@ -622,7 +622,7 @@ With any copyrighted material suitable renamed.
 3. [DREAM/VISION] exposes [CORPORATE COVER-UP] involving [MASS MIND CONTROL]
 4. [PROTAGONIST] steals [BLACK MARKET TECH] to [ACCESS ALTERNATE TIMELINE]
 5. [WALLSCREEN AD] eerily references [PROTAGONIST]’s [PRIVATE TRAUMA]
-6. [UNDERGROUND GROUP] offers [PROTAGONIST] [ESCAPE/ENLIGHTENMENT]—for a price
+6. [UNDERGROUND GROUP] offers [PROTAGONIST] [ESCAPE/ENLIGHTENMENT], for a price
 
 ### 3. THE IDENTITY CRISIS
 1. [PROTAGONIST]’s [MANDATORY IMPLANT] malfunctions, revealing [ALTERNATE MEMORIES]
@@ -638,12 +638,12 @@ With any copyrighted material suitable renamed.
 3. [TIME LOOP] traps [PROTAGONIST] in a [FATED MOMENT OF FAILURE]
 4. [FALSE PROPHET] reveals [RELIGIOUS CULT] is a [CORPORATE PSYOP]
 5. [PROTAGONIST]’s [BODY/MIND] begins merging with [TECH/ALIEN ENTITY]
-6. [FINAL BROADCAST] announces [HUMANITY’S EXTINCTION]—but the signal loops
+6. [FINAL BROADCAST] announces [HUMANITY’S EXTINCTION], but the signal loops
 
 ### 5. THE RECKONING
 1. [PROTAGONIST] confronts [POWERFUL CEO/ARTIFICIAL GOD] in [VIRTUAL HELLSCAPE]
 2. [REBELLION FACTION] demands [PROTAGONIST] choose a side: [DESTROY/SAVE] the system
-3. [TRUTH BOMB]: The [APOCALYPSE] already happened—[EVERYONE IS A COPY]
+3. [TRUTH BOMB]: The [APOCALYPSE] already happened, [EVERYONE IS A COPY]
 4. [PROTAGONIST]’s [LAST ALLY] dies whispering [CRYPTO COORDINATES TO FREEDOM]
 5. [TIME/DIMENSIONS] fracture, forcing [PROTAGONIST] to [RELIVE THEIR WORST DECISION]
 6. [CHOIR OF SYNTH VOICES] sings a [HACKER’S LULLABY] that [ERASES ALL LAWS]
@@ -652,6 +652,6 @@ With any copyrighted material suitable renamed.
 1. [PROTAGONIST] wakes in a [NEW BODY/LAB], greeted by [FAMILIAR-YET-UNKNOWN FACE]
 2. [FINAL MESSAGE] from [DECEASED ALLY] plays: “[YOU ARE STILL IN THE SIMULATION]”
 3. [PROTAGONIST] walks into [MAELSTROM OF LIGHT], [MEMORIES RESETTING]
-4. [CHILD/CLONE] asks [PROTAGONIST] to explain [THE MEANING OF HUMAN]—screen cuts to static
+4. [CHILD/CLONE] asks [PROTAGONIST] to explain [THE MEANING OF HUMAN], screen cuts to static
 5. [CORPORATE LOGO] flickers, revealing [PROTAGONIST]’s name was [ALWAYS A PRODUCT CODE]
-6. [CREDITS ROLL] over [GLITCHING HOMEFOOTAGE]—audience hears [PROTAGONIST] scream
+6. [CREDITS ROLL] over [GLITCHING HOMEFOOTAGE], audience hears [PROTAGONIST] scream

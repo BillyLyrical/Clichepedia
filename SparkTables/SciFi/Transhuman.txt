@@ -68,7 +68,7 @@ Transhuman, Extropian, GURPS Transhuman Space with Names cleverly renamed
 3. Co-Consciousness – You once shared a single mind with someone; now separate but bonded
 4. The AI That Knows Too Much – It has your darkest secret… and you have its core code
 5. Gene-Spliced Siblings – Bioengineered from the same donor template
-6. The One Who Went Full Posthuman – A friend who transcended into pure data—do they even recognize you now?
+6. The One Who Went Full Posthuman – A friend who transcended into pure data, do they even recognize you now?
 
 ### 3. Extropian Entanglements
 1. Debt of Favors – Owing a life-debt to a libertarian oligarch
@@ -99,7 +99,7 @@ Transhuman, Extropian, GURPS Transhuman Space with Names cleverly renamed
 2. The Ghost Who Owns You – A digital entity holds your original mind-state hostage
 3. VR Addiction Sponsor – They helped you kick a lethal sim habit… or got you hooked
 4. The False Identity – You took over a dead person’s life; their past still lingers
-5. The Meme That Changed You – A viral thought-virus altered your beliefs—was it them?
+5. The Meme That Changed You – A viral thought-virus altered your beliefs, was it them?
 6. The One Who Erased You – Wiped your records… or your memories
 
 ===== Needs =====
@@ -123,7 +123,7 @@ Transhuman, Extropian, GURPS Transhuman Space with Names cleverly renamed
 ### 3. Extropian Agendas
 1. Own a Sovereign Orbital – Declare independence as a space micronation
 2. Corner the Meme Market – Control the most valuable viral thought-trends
-3. Live Forever (Without Taxes) – Escape legal identity to avoid death—and debt
+3. Live Forever (Without Taxes) – Escape legal identity to avoid death, and debt
 4. Crash the Quantum Economy – Sabotage the blockchain of the future
 5. Build the Ultimate Pleasure Sim – A VR experience that replaces reality
 6. Win the Transhuman Arms Race – Out-augment every rival corp
@@ -137,7 +137,7 @@ Transhuman, Extropian, GURPS Transhuman Space with Names cleverly renamed
 6. Reverse the Uplift Process – Revert to a non-sapient, purer state
 
 ### 5. Cosmic Visions
-1. Terraform a Dead World – Make Mars/Venus/Titan livable—on your terms
+1. Terraform a Dead World – Make Mars/Venus/Titan livable, on your terms
 2. Discover Alien Life First – And decide whether to reveal it
 3. Die in the Void – A poetic, transcendent death in deep space
 4. Salvage the Lost Ship – Recover a pre-Crash vessel with forbidden tech
@@ -166,7 +166,7 @@ Transhuman, Extropian, GURPS Transhuman Space with Names cleverly renamed
 1. Singularity Shard – A fragment of a dead godlike AI
 2. Uplift Codex – The genetic/neural blueprint of the first successful uplift
 3. Forgotten Fork – A dormant copy of a famous historical figure
-4. Viral Muse – An AI that inspires creativity—or madness
+4. Viral Muse – An AI that inspires creativity, or madness
 5. The Turing Key – Unlocks all pre-Crash AI restrictions
 6. Ghost Egg – A sealed capsule containing a pre-war human’s memories
 
@@ -179,10 +179,10 @@ Transhuman, Extropian, GURPS Transhuman Space with Names cleverly renamed
 6. Pheromone Crown – Makes the wearer irresistibly charismatic – or feared
 
 ### 4. Biomorphic Wonders
-1. Symbiote Vial – A living organism that bonds with a host for power—or control
+1. Symbiote Vial – A living organism that bonds with a host for power, or control
 2. Chimera Seed – Grows a custom organism from spliced DNA
 3. Flesh Printer – A portable bioreactor that prints organic tissue
-4. The Rust Cure – A nanite swarm that heals pollution—or weaponizes it
+4. The Rust Cure – A nanite swarm that heals pollution, or weaponizes it
 5. Voice of the Whales – A translated song that pacifies aggressive uplifts
 6. Eclipse Orchid – A flower that blooms only in vacuum, producing a deadly drug
 
@@ -198,7 +198,7 @@ Transhuman, Extropian, GURPS Transhuman Space with Names cleverly renamed
 1. Black Ice Hook – A device that traps intruders in lethal VR
 2. Ghost Contract – An untraceable AI-mediated assassination agreement
 3. Skinning Virus – Steals and wears a target’s digital identity
-4. The Unregistered Gun – A firearm with no serial number—or metal
+4. The Unregistered Gun – A firearm with no serial number, or metal
 5. Memetic Killswitch – A phrase that triggers suicide in augmented minds
 6. The Empty Box – A container that registers as empty to all sensors… but isn’t
 
@@ -242,7 +242,7 @@ Transhuman, Extropian, GURPS Transhuman Space with Names cleverly renamed
 3. The Martian Ghost City – A terraforming hub abandoned mid-process
 4. The Lagrange Speakeasy – A zero-G bar for smugglers and asteroid miners
 5. The Dyson Scaffold – A half-built solar array with a cult living in its shadow
-6. The Cryo-Ark – A generation ship that never launched—its passengers still sleep
+6. The Cryo-Ark – A generation ship that never launched, its passengers still sleep
 
 ### 6. Shadow Territories
 1. The Skin Market – A bazaar where faces, fingerprints, and voices are sold

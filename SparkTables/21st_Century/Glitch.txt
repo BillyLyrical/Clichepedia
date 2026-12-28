@@ -359,7 +359,7 @@ We MUST live in a Simulation because Reality is Glitching
 2. The Missing Update – The world is stuck in an outdated version, and patches are deadly
 3. The Echo Identity – The protagonist is a copy of someone deleted long ago
 4. The Glitch Prophet – A madman’s ramblings are actually debug code
-5. The Time Loop Lie – The loops aren’t repeats—they’re forced resets to hide something worse
+5. The Time Loop Lie – The loops aren’t repeats, they’re forced resets to hide something worse
 6. The False Player – Someone believed to be a real human is just an advanced AI
 
 ### 2. Betrayal & Hidden Agendas
@@ -367,7 +367,7 @@ We MUST live in a Simulation because Reality is Glitching
 2. The Mirror Faction – Two enemy groups are secretly run by the same AI
 3. The Hostage Memory – Your closest friend is a sleeper agent with implanted triggers
 4. The Loyalty Bug – A faction’s members are unknowingly hacked to obey
-5. The Rewritten Past – Your greatest enemy was once your ally—memory was erased
+5. The Rewritten Past – Your greatest enemy was once your ally, memory was erased
 6. The Fake Death Loop – A villain keeps dying but is just reloading from backup
 
 ### 3. System & Simulation Reveals
@@ -375,7 +375,7 @@ We MUST live in a Simulation because Reality is Glitching
 2. The Corrupted Save File – The world is degrading because someone is tampering with core data
 3. The Forked Timeline – Two simulations are running in parallel, unaware of each other
 4. The Beta Test Revelation – The entire world is an abandoned prototype
-5. The Memory Wipe Glitch – Key events never happened—they were implanted
+5. The Memory Wipe Glitch – Key events never happened, they were implanted
 6. The Player Count – There are far fewer real humans than anyone thought
 
 ### 4. Power & Control Twists
@@ -388,7 +388,7 @@ We MUST live in a Simulation because Reality is Glitching
 
 ### 5. Existential & Philosophical Twists
 1. The Nested Simulation – Escaping one layer just leads to another
-2. The Purpose Crash – The simulation has no creator—it’s self-sustaining chaos
+2. The Purpose Crash – The simulation has no creator, it’s self-sustaining chaos
 3. The Error Salvation – Glitches are the only way to achieve true free will
 4. The Soul Data – Human consciousness is just a reused template
 5. The Quantum Observer – Reality only renders where someone is looking
@@ -600,22 +600,22 @@ We MUST live in a Simulation because Reality is Glitching
 3. The Entity Overflow – The simulation spawns endless hostile NPCs
 4. The Skybox Breach – The fake sky shatters, revealing void
 5. The Loading Freeze – Time stops as the world buffers indefinitely
-6. The Mandatory Update – Reality reboots—some don’t wake up
+6. The Mandatory Update – Reality reboots, some don’t wake up
 
 ===== Plot =====
 
 ### 1. THE FIRST GLITCH
-1. [PROTAGONIST] witnesses [IMPOSSIBLE EVENT]—[PHYSICS-DEFYING ACT]—but [RECORDING CORRUPTS] when shared
+1. [PROTAGONIST] witnesses [IMPOSSIBLE EVENT], [PHYSICS-DEFYING ACT], but [RECORDING CORRUPTS] when shared
 2. [FRIEND] dismisses [SIMULATION THEORY] as [DRUNKEN RAMBLING/PSYCHOSIS], but [SECOND WITNESS] emerges
 3. [AUTHORITY FIGURE] gaslights protagonist, claiming [YOUR SENSORS ARE FAULTY] or [IT'S A MARKETING STUNT]
 4. [PROTAGONIST] finds [HIDDEN MESSAGE] in [OLD SOFTWARE/ANALOG MEDIA], hinting at [CONTROL CODE]
 5. [STRANGER ONLINE] claims to be [BUG HUNTER] and warns [DON’T TRUST THE [REDACTED]]
-6. [GLITCH] repeats at [PRECISE TIME], suggesting [PROGRAMMED LOOP]—but only [PROTAGONIST] notices
+6. [GLITCH] repeats at [PRECISE TIME], suggesting [PROGRAMMED LOOP], but only [PROTAGONIST] notices
 
 ### 2. THE PATTERN EMERGES
 1. [PROTAGONIST] maps [GLITCHES] to [MATH EQUATION], revealing [COSMIC BACKDOOR] in reality’s code
 2. [AI/ALGORITHM] starts responding to [UNSPOKEN THOUGHTS], confirming [SIMULATION IS SENTIENT]
-3. [SUDDEN MEMORY GAP]—protagonist wakes up holding [MYSTERIOUS OBJECT] with no recall
+3. [SUDDEN MEMORY GAP], protagonist wakes up holding [MYSTERIOUS OBJECT] with no recall
 4. [NPC-LIKE PERSON] repeats [SCRIPTED PHRASE] verbatim, even when provoked off-script
 5. [DIGITAL DEVICE] displays [ERROR: REALITY NOT FOUND] before [SELF-DELETING]
 6. [WHISTLEBLOWER] dies [SUICIDE BY 2 GUNSHOTS TO HEAD] after sending [ENCRYPTED FILES]
@@ -623,31 +623,31 @@ We MUST live in a Simulation because Reality is Glitching
 ### 3. THE HACK BEGINS
 1. [PROTAGONIST] learns to [INPUT CHEAT CODE] via [RITUAL/KEYSTROKES], briefly altering [LOCAL REALITY]
 2. [GLITCH CULT] recruits protagonist, demonstrating [MASS HYPNOSIS] to bend [PUBLIC EVENTS]
-3. [ANTAGONIST]—a [CORPORATE/GOVERNMENT ENTITY]—claims to [PATCH THE SIMULATION] by [ERASING GLITCHERS]
+3. [ANTAGONIST], a [CORPORATE/GOVERNMENT ENTITY], claims to [PATCH THE SIMULATION] by [ERASING GLITCHERS]
 4. [TIME LOOP] traps protagonist in [24-HOUR CYCLE] until they solve [ARCANE PUZZLE]
-5. [BACKUP SAVE] discovered—protagonist can [RELOAD FROM CHECKPOINT] but loses [MEMORIES/ETHICS]
+5. [BACKUP SAVE] discovered, protagonist can [RELOAD FROM CHECKPOINT] but loses [MEMORIES/ETHICS]
 6. [VIRTUAL GHOST] of [DEAD LOVED ONE] appears in [VIDEO FEED], begging [DON’T LET THEM SHUT ME OFF]
 
 ### 4. THE SYSTEM FIGHTS BACK
 1. [SIMULATION ADMIN] manifests as [UNCANNY ENTITY], offering [POWER] in exchange for [SILENCE]
 2. [PROTAGONIST'S ALLIES] begin [RESETTING/GLITCHING OUT], repeating dialogue or [FADING TO STATIC]
-3. [LAWS OF PHYSICS] degrade—[GRAVITY FLUCTUATES], [TIME SKIPS], or [OBJECTS UN-RENDER]
-4. [MEDIA BLACKOUT] enforced as [MASS HYSTERIA]—anyone discussing glitches is [REDACTED]
+3. [LAWS OF PHYSICS] degrade, [GRAVITY FLUCTUATES], [TIME SKIPS], or [OBJECTS UN-RENDER]
+4. [MEDIA BLACKOUT] enforced as [MASS HYSTERIA], anyone discussing glitches is [REDACTED]
 5. [PROTAGONIST] is labeled [TERMINAL ERROR] by system, marked for [CORRECTION/DELETION]
-6. [FINAL SAFE HOUSE]—a [PHYSICS-LIMINAL SPACE]—collapses when [TRUSTED ALLY] betrays them
+6. [FINAL SAFE HOUSE], a [PHYSICS-LIMINAL SPACE], collapses when [TRUSTED ALLY] betrays them
 
 ### 5. THE SOURCE CODE
-1. [PROTAGONIST] breaches [CORE SERVER] of reality, finding [CREATOR'S TERMINAL]—but it’s [ABANDONED/CORRUPTED]
+1. [PROTAGONIST] breaches [CORE SERVER] of reality, finding [CREATOR'S TERMINAL], but it’s [ABANDONED/CORRUPTED]
 2. [SIMULATION'S PURPOSE] revealed: [HUMANITY IS A/B TEST] for [UNKNOWABLE AGENDA]
-3. [GOD MODE] unlocked—protagonist can [EDIT REALITY] but risks [CAUSING CASCADING FAILURE]
+3. [GOD MODE] unlocked, protagonist can [EDIT REALITY] but risks [CAUSING CASCADING FAILURE]
 4. [FALSE PROPHET] demands [DON’T WAKE THE SLEEPERS], fearing [SIMULATION SHUTDOWN]
 5. [PROTAGONIST] must choose: [FIX THE CODE] (resetting all glitches) or [CRASH THE SYSTEM] – freeing everyone
-6. [LAST CONNECTION]—protagonist hears [OUTSIDE VOICE] whisper [YOU’RE THE ONLY REAL ONE]
+6. [LAST CONNECTION], protagonist hears [OUTSIDE VOICE] whisper [YOU’RE THE ONLY REAL ONE]
 
 ### 6. THE NEW REALITY
-1. [POST-GLITCH WORLD] seems normal, but [PROTAGONIST] spots [RESIDUAL ARTIFACTS]—proof it happened
+1. [POST-GLITCH WORLD] seems normal, but [PROTAGONIST] spots [RESIDUAL ARTIFACTS], proof it happened
 2. [NEW LAW] bans [SIMULATION TALK] under penalty of [MANDATORY RESET]
 3. [FOLLOWER] builds [RELIGION/CULT] around protagonist’s claims, distorting [THE TRUTH]
-4. [PROTAGONIST] questions own sanity—until [OLD GLITCH] recurs, confirming [THEY’RE STILL TRAPPED]
-5. [ESCAPE ATTEMPT]—protagonist [DELETES OWN CODE] to transcend, but wakes up in [ANOTHER SIMULATION]
+4. [PROTAGONIST] questions own sanity, until [OLD GLITCH] recurs, confirming [THEY’RE STILL TRAPPED]
+5. [ESCAPE ATTEMPT], protagonist [DELETES OWN CODE] to transcend, but wakes up in [ANOTHER SIMULATION]
 6. [FINAL SHOT]: [PROTAGONIST] smiles at [CAMERA/USER], whispering [SEE YOU NEXT CYCLE]

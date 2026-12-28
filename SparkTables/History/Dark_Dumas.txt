@@ -10,7 +10,7 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 3. Idealistic guard haunted by the ghosts of those they failed
 4. Broken veteran who sees premonitions in spilled wine
 5. Secret heretic using fencing schools to smuggle forbidden texts
-6. Cursed by a saint—their shadow acts independently at night
+6. Cursed by a saint, their shadow acts independently at night
 
 ### 2. The Courtesan
 1. Poison-taster for a decadent cardinal, addicted to toxins
@@ -18,7 +18,7 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 3. Fallen noble using seduction to fund an occult rebellion
 4. Bound to a parasitic jewel that feeds on emotional vulnerability
 5. Master forger whose face shifts with each new identity
-6. Virgin sacrifice who escaped—and now hungers for divine vengeance
+6. Virgin sacrifice who escaped, and now hungers for divine vengeance
 
 ### 3. The Scholar
 1. Heretic librarian hiding blasphemous grimoires in scripture
@@ -57,100 +57,100 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 ### 1. Sacred Oaths
 1. Sworn to protect a child who is the living vessel of a drowned saint
 2. Pledged in blood to a lover who is also your inquisitor’s favorite target
-3. Bound by a vow whispered during a mass exorcism—you now share their nightmares
+3. Bound by a vow whispered during a mass exorcism, you now share their nightmares
 4. Sworn to never speak the name of your patron… but your tongue forgets when you sleep
-5. Took an oath to die for a noble who died centuries ago—and still walks
+5. Took an oath to die for a noble who died centuries ago, and still walks
 6. Promised your voice to a choir of ghosts; silence is your penance
 
 ### 2. Forbidden Affections
-1. In love with your own reflection—the one that moves when you don’t
+1. In love with your own reflection, the one that moves when you don’t
 2. Married to a corpse whose heart still beats beneath your pillow
 3. Seduced by a demon posing as your late spouse… who remembers everything
-4. Obsessed with a rival who is immune to your charms—because they’re not human
+4. Obsessed with a rival who is immune to your charms, because they’re not human
 5. Your lover is a living fresco, slowly fading as you kiss them
 6. You fell for the statue in the chapel… it now whispers back in your voice
 
 ### 3. Blood Ties
-1. Sibling you thought dead—now leads the cult that slaughtered your family
+1. Sibling you thought dead, now leads the cult that slaughtered your family
 2. Father is a bishop; mother is a witch who birthed you with a blackened tongue
-3. Twin you never knew existed—your pain is their power, and vice versa
+3. Twin you never knew existed, your pain is their power, and vice versa
 4. Grandmother is the last living witch of the Inquisition’s first purge
-5. You share a heart with your enemy—each beat echoes in both chests
+5. You share a heart with your enemy, each beat echoes in both chests
 6. Your child was born without a soul… and the Church wants to baptize it anyway
 
 ### 4. Sacred Rivalries
 1. Your greatest foe is the only person who can hear the voices in your head
 2. Rival scholar who stole your research… and now speaks with your dead mentor’s voice
-3. Duelist who always wins—because they’re not fighting you, but your guilt
+3. Duelist who always wins, because they’re not fighting you, but your guilt
 4. Former mentor who turned apostate… and now wears your face when they sleep
-5. Your mirror image in the Church’s Hall of the Damned—only one of you is real
+5. Your mirror image in the Church’s Hall of the Damned, only one of you is real
 6. The person who betrayed you is the only one who knows how to save you
 
 ### 5. Cursed Alliances
-1. Partnered with a ghost who feeds on your regrets—each memory you lose, they grow stronger
-2. Bound to a mute servant who carries your sins in their skin—inked in holy scars
+1. Partnered with a ghost who feeds on your regrets, each memory you lose, they grow stronger
+2. Bound to a mute servant who carries your sins in their skin, inked in holy scars
 3. Shared a kiss with a heretic… now your dreams are theirs, and vice versa
 4. Your familiar is your ex-lover’s soul, trapped in a raven that sings in Latin
-5. You and your rival are both possessed by the same entity—fighting for control
+5. You and your rival are both possessed by the same entity, fighting for control
 6. You owe your life to a demon who now demands you seduce a cardinal to damn him
 
 ### 6. Sacramental Bonds
-1. Confessed your darkest sin to a priest—who is now your living confession
+1. Confessed your darkest sin to a priest, who is now your living confession
 2. Baptized your enemy in holy water… now their blood is your cure
-3. Shared communion with a cursed wafer—now you taste each other’s memories
+3. Shared communion with a cursed wafer, now you taste each other’s memories
 4. Married in a ruined chapel by a corpse-priest; your vows are still being written
-5. Your soul is stitched into the altar cloth—every prayer sung nearby heals or harms you
+5. Your soul is stitched into the altar cloth, every prayer sung nearby heals or harms you
 6. You and your partner are the last two people who remember God’s true name… and it’s killing you
 
 ===== Needs =====
 
 ### 1. Sacred Duty
-1. Deliver a dying pope’s last confession—written in blood that vanishes at dawn
+1. Deliver a dying pope’s last confession, written in blood that vanishes at dawn
 2. Guard the last relic of a saint whose bones whisper the future in screams
-3. Keep a hidden chapel lit through the night—its candles burn longer with sacrifice
+3. Keep a hidden chapel lit through the night, its candles burn longer with sacrifice
 4. Execute the heretic who once saved your life… before they complete their dark miracle
 5. Shepherd a flock of children born with third eyes during the Black Eclipse
-6. Maintain the Grand Lie: God is still listening—even though the heavens are silent
+6. Maintain the Grand Lie: God is still listening, even though the heavens are silent
 
 ### 2. Forbidden Love
 1. Reunite with your lover, whose soul is trapped in the bell of Notre-Dame
-2. Break the curse that turns your kisses into poison—but each attempt kills someone innocent
+2. Break the curse that turns your kisses into poison, but each attempt kills someone innocent
 3. Marry a noble of rival faith, knowing your union will birth a new kind of monster
 4. Find the one who left you at the altar… and learn why they’re now the Inquisitor General
-5. Love a creature that feeds on devotion—your affection keeps it alive, but hollows you
+5. Love a creature that feeds on devotion, your affection keeps it alive, but hollows you
 6. Convince your beloved they’re real… but they’re just a phantom conjured by your grief
 
 ### 3. Vengeance & Justice
-1. Unmask the cardinal who ordered your family flayed—and prove he’s something older
+1. Unmask the cardinal who ordered your family flayed, and prove he’s something older
 2. Avenge your mentor by completing the heresy they died for
 3. Burn the cathedral where you were betrayed… with the archbishop still inside
-4. Make your rival kneel—not in defeat, but in awe of the horror you’ve become
+4. Make your rival kneel, not in defeat, but in awe of the horror you’ve become
 5. Hunt the witch who cursed your bloodline… only to learn you are her final curse
-6. See your enemy crowned Pope—so you can be the hand that strangles him in confession
+6. See your enemy crowned Pope, so you can be the hand that strangles him in confession
 
 ### 4. Forbidden Knowledge
 1. Recover the Liber Damnatus, a book that rewrites itself with your sins as you read
-2. Decode the stars before they rearrange into the true face of God—and go mad
-3. Speak the name that shattered the old faith—before it’s forgotten forever
-4. Learn why the angels stopped singing—and whether they were ever real
+2. Decode the stars before they rearrange into the true face of God, and go mad
+3. Speak the name that shattered the old faith, before it’s forgotten forever
+4. Learn why the angels stopped singing, and whether they were ever real
 5. Prove the Church’s miracles are powered by captive elder spirits
 6. Map the labyrinth beneath Rome where the first apostles buried God’s corpse
 
 ### 5. Redemption & Penance
-1. Atone for a sin so great, no priest will hear your confession—only demons will listen
+1. Atone for a sin so great, no priest will hear your confession, only demons will listen
 2. Save the soul you damned in a moment of pride… even if it kills you twice
 3. Carry a dying saint’s final breath to a place that no longer exists on any map
 4. Become the weapon others fear… so no one else has to
-5. Confess every lie you’ve ever told—knowing the truth will unravel your mind
+5. Confess every lie you’ve ever told, knowing the truth will unravel your mind
 6. Let yourself be consumed by the thing you once summoned… as penance for calling it
 
 ### 6. Power & Ascension
-1. Become Pope—not for faith, but to tear the Vatican down from within
+1. Become Pope, not for faith, but to tear the Vatican down from within
 2. Ascend to sainthood by performing three impossible miracles… using unholy means
 3. Claim the throne of the Hollow King, whose crown drinks the dreams of kings
-4. Become the new vessel for the Angel of Silence—so the world never hears its scream
+4. Become the new vessel for the Angel of Silence, so the world never hears its scream
 5. Forge a covenant with the Deep Faith: worship what lies beneath the altar
-6. Replace God in the minds of the faithful—by becoming the answer to every prayer
+6. Replace God in the minds of the faithful, by becoming the answer to every prayer
 
 ===== Things =====
 
@@ -159,11 +159,11 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 2. Saint’s finger bone that glows near heresy
 3. Shattered monstrance leaking liquid shadow
 4. Wax-sealed papal bull that compels obedience when read aloud
-5. Veil of a vanished martyr—wearer dreams in tongues of the drowned
+5. Veil of a vanished martyr, wearer dreams in tongues of the drowned
 6. Iron crucifix that burns the unworthy… and sometimes the worthy
 
 ### 2. Romantic Tokens
-1. Locket with twin portraits—one alive, one screaming silently
+1. Locket with twin portraits, one alive, one screaming silently
 2. Perfumed glove that compels its owner to duel for your honor
 3. Love letter sealed with black wax; ink shifts to reveal hidden curses
 4. Broken engagement ring that summons jealous specters at midnight
@@ -173,33 +173,33 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 ### 3. Inquisitorial Instruments
 1. Brass ear trumpet that hears lies as dissonant chimes
 2. Iron maiden key that unlocks only after tasting blood
-3. Ledger of the Damned—names vanish as their owners repent… or die
+3. Ledger of the Damned, names vanish as their owners repent… or die
 4. Mirror that reflects your secret sin as a physical deformity
 5. Censer burning incense that repels demons but attracts worse
-6. Scalpel blessed by three popes—cuts truth from flesh
+6. Scalpel blessed by three popes, cuts truth from flesh
 
 ### 4. Swashbuckler’s Gear
 1. Rapier with a hilt carved from a hanged man’s femur
-2. Cloak lined with stolen theater masks—each grants a false identity
+2. Cloak lined with stolen theater masks, each grants a false identity
 3. Dueling glove stitched with silver thread from a comet’s tail
 4. Wine flask that never empties… but contents grow more hallucinogenic
 5. Boot dagger etched with a lover’s last words in cipher
 6. Hat feather that always points toward the nearest betrayal
 
 ### 5. Alchemical Oddities
-1. Vial of liquid moonlight—grants invisibility but drains warmth
+1. Vial of liquid moonlight, grants invisibility but drains warmth
 2. Caged firefly whose glow reveals invisible ink… and invisible horrors
-3. Powdered dreamroot—sniff to walk in another’s memories (they feel you)
+3. Powdered dreamroot, sniff to walk in another’s memories (they feel you)
 4. Philosopher’s mercury that transmutes lies into gold… briefly
-5. Inkwell filled with squid blood—writes prophecies that unravel sanity
-6. Sugar cube infused with ghost pepper—grants courage at cost of pain
+5. Inkwell filled with squid blood, writes prophecies that unravel sanity
+6. Sugar cube infused with ghost pepper, grants courage at cost of pain
 
 ### 6. Cursed Treasures
 1. Pearl that sings lullabies in a dead child’s voice
 2. Coin stamped with a king’s face… that changes to yours when flipped
-3. Chess set carved from black ice—loses pieces to another dimension
+3. Chess set carved from black ice, loses pieces to another dimension
 4. Mirror compact showing your reflection 20 years older… or deader
-5. Candelabra holding six eternal flames—each snuffed kills a memory
+5. Candelabra holding six eternal flames, each snuffed kills a memory
 6. Music box playing a waltz that compels dance until exhaustion… or death
 
 ===== Places =====
@@ -218,7 +218,7 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 3. Abandoned gondola moored in plague-ridden canal
 4. Submerged bell tower (tolling only at midnight)
 5. Smuggler’s dock beneath a fishmonger’s stall
-6. Drowned statue garden—paths only visible at low tide
+6. Drowned statue garden, paths only visible at low tide
 
 ### 3. The Cursed Estate
 1. Manor where all mirrors show past tragedies
@@ -242,7 +242,7 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 3. Pilgrim shrine housing a weeping saint-statue
 4. Reliquary garden sprouting fingerbone lilies
 5. Confessional booth used for smuggling souls
-6. Bell-ringer’s perch—bells forged from melted icons
+6. Bell-ringer’s perch, bells forged from melted icons
 
 ### 6. The Mobile Sanctuary
 1. Caravan with hidden alchemical still
@@ -264,7 +264,7 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 
 ### 2. The Church’s Shadow Arm
 1. Flagellant monk armed with iron-tipped scourges
-2. Inquisitor’s scribe—ink mixed with powdered bone
+2. Inquisitor’s scribe, ink mixed with powdered bone
 3. Penitent executioner who prays before each swing
 4. Relic-thief turned zealot enforcer
 5. Choirboy assassin trained in silent garroting
@@ -291,7 +291,7 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 2. Mad beggar who speaks in dead saints’ tongues
 3. War-widow driven to murder by holy visions
 4. Child soldier marked with stigmata and gunpowder burns
-5. Drowned sailor returned—skin bloated, eyes milky
+5. Drowned sailor returned, skin bloated, eyes milky
 6. Possessed acolyte whose fingers end in bone spurs
 
 ### 6. The Noble Rot
@@ -356,7 +356,7 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 
 ### 1. Romantic Betrayals
 1. Your beloved is the spy who framed your mentor
-2. The duel you fought was staged—both seconds were assassins
+2. The duel you fought was staged, both seconds were assassins
 3. Your secret paramour is your half-sibling, hidden by the Church
 4. The love letter you stole contains a coded excommunication
 5. Your rival for their heart is possessed by your dead lover’s ghost
@@ -364,7 +364,7 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 
 ### 2. Sacred Deceptions
 1. The relic you protected is a prison for a pre-Christian god
-2. Your confessor has been dead for weeks—still hearing sins
+2. Your confessor has been dead for weeks, still hearing sins
 3. The miracle you witnessed was staged using alchemical blood
 4. The saint’s tomb exhales visions… and something climbs out at dawn
 5. Your ordination was a rite to bind you as a vessel
@@ -372,19 +372,19 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 
 ### 3. Royal Lies
 1. The king you serve is an imposter wearing the true monarch’s skin
-2. Your noble title is forged—you’re the child of a regicide
+2. Your noble title is forged, you’re the child of a regicide
 3. The royal seal you carry is cursed to mark traitors with boils
 4. The treaty you signed unknowingly sold your soul to the Crown’s shadow pact
-5. The queen’s “stillborn” heir lives—hidden in a plague orphanage
+5. The queen’s “stillborn” heir lives, hidden in a plague orphanage
 6. Your family’s loyalty was bought with coins minted from martyr bones
 
 ### 4. Hidden Lineages
 1. You are the prophesied heir of a drowned antipope
 2. Your bloodline carries a pact with a drowned angel
-3. The sword you inherited is sentient—and hungers for your kin
+3. The sword you inherited is sentient, and hungers for your kin
 4. Your birthmark matches the sigil on a heretical cathedral floor
 5. You were switched at birth with a changeling raised by nuns
-6. Your “bastard” status is a cover—you’re the king’s legitimate weapon
+6. Your “bastard” status is a cover, you’re the king’s legitimate weapon
 
 ### 5. Conspiratorial Reversals
 1. The faction you destroyed was secretly protecting the realm
@@ -392,13 +392,13 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 3. The coded message you cracked was a trap to awaken a sleeper
 4. The “heretic” you hunted was exorcising a royal demon
 5. The secret society you infiltrated created you as their perfect agent
-6. Your mission was a ritual—the deaths you caused opened the way
+6. Your mission was a ritual, the deaths you caused opened the way
 
 ### 6. Cosmic Horrors Disguised as Grace
 1. The angel who blessed you has no face beneath its veil
 2. The cathedral’s foundation is built on a slumbering leviathan
 3. Every confession whispered in your ear feeds a thing in the walls
-4. The “plague” is a holy purge—and you’re immune because you’re marked
+4. The “plague” is a holy purge, and you’re immune because you’re marked
 5. The stars aligning over Paris are not stars at all
 6. Your dreams of love are echoes from a drowned timeline
 
@@ -408,49 +408,49 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 1. Gilded coach lined with mirrors that reflect the rider’s future sins
 2. Black-lacquered sedan chair carried by mute, scarred bearers who never speak
 3. Armored brougham with iron spikes that bleed when driven over holy ground
-4. Horse-drawn hearse repurposed as a noble’s private carriage—still smells of incense and rot
+4. Horse-drawn hearse repurposed as a noble’s private carriage, still smells of incense and rot
 5. Clockwork carriage powered by a trapped soul in a glass heart
 6. Carriage with doors that open only when the rider whispers a confession
 
 ### 2. The Phantom Steeds
 1. White stallion with hooves that leave smoldering saint’s ashes
 2. Jet-black charger whose breath turns to frost and whispers prayers
-3. Blind war-horse trained by exiled monks—sees ghosts, not terrain
+3. Blind war-horse trained by exiled monks, sees ghosts, not terrain
 4. Mare stitched together from the hides of three executed heretics
 5. A mare that only appears at midnight, tethered to a noose still hanging from a gallows
-6. Steed with a face like a crucifixion icon—eyes follow you, and weep oil
+6. Steed with a face like a crucifixion icon, eyes follow you, and weep oil
 
 ### 3. The Waterborne Wraiths
-1. Gondola carved from the hull of a sunken Inquisitor’s ship—still leaks saltwater that burns
+1. Gondola carved from the hull of a sunken Inquisitor’s ship, still leaks saltwater that burns
 2. Floating chapel-barge with stained glass that shows the sins of those aboard
 3. Smuggler’s lugger whose oars are made from the ribs of drowned confessors
 4. Ghost-prowed yacht crewed by spectral sailors who never age, never speak
 5. River barge with a hidden hold full of singing, petrified nuns
-6. Steam-powered dredger that drills into cathedral crypts—collects relics and souls
+6. Steam-powered dredger that drills into cathedral crypts, collects relics and souls
 
 ### 4. The Duelist’s Tools
 1. Balcony-drawn glider rigged with rope-ladders and poison darts
 2. Firework-propelled skiff used to escape across the Seine at dawn
-3. Rope-swing rig mounted on a cathedral belltower—used for silent assassinations
+3. Rope-swing rig mounted on a cathedral belltower, used for silent assassinations
 4. Dueling carriage with retractable blades along the axles
-5. Escalier de l’ombre — a retractable staircase that appears only when the moon is eclipsed
-6. Parachute cloak woven from the veils of executed nuns—falls silently
+5. Escalier de l’ombre, a retractable staircase that appears only when the moon is eclipsed
+6. Parachute cloak woven from the veils of executed nuns, falls silently
 
 ### 5. The Mobile Sanctuaries
 1. Pilgrim wagon with a hidden altar that bleeds when touched by the impure
-2. Bookmobile pulled by two donkeys—one holy, one possessed
-3. Traveling confessional on wheels—its curtain is stitched with human hair
+2. Bookmobile pulled by two donkeys, one holy, one possessed
+3. Traveling confessional on wheels, its curtain is stitched with human hair
 4. Floating confessional barge that docks only at places where suicides drowned
-5. Relic cart pulled by a goat with three eyes—each eye sees a different timeline
+5. Relic cart pulled by a goat with three eyes, each eye sees a different timeline
 6. Heretic’s pilgrimage train: a single railcar carrying a living saint’s corpse
 
 ### 6. The Cursed Cruisers
 1. Pirate brigantine whose sails are made from the skins of drowned priests
 2. Royal yacht with a hidden hold full of still-beating hearts in glass jars
-3. Fishing trawler that only catches drowned lovers—and they beg to be taken aboard
+3. Fishing trawler that only catches drowned lovers, and they beg to be taken aboard
 4. Submersible diving bell, built by a mad monk, to speak with the drowned saints
-5. Ballroom barge that appears on foggy nights—dances to music no one plays
-6. The Lumen Mortis — a funeral gondola that sails only when someone dies naming their true love
+5. Ballroom barge that appears on foggy nights, dances to music no one plays
+6. The Lumen Mortis, a funeral gondola that sails only when someone dies naming their true love
 
 ===== Politics =====
 
@@ -475,7 +475,7 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 2. The Bone Vote – citizens cast ballots using finger bones of executed nobles
 3. The Lovers’ Anarchy – all laws void between midnight and first kiss
 4. The Unburied Rights – the dead must be exhumed and given a voice in council
-5. Glass Justice – trials held inside shattering chandeliers—truth shatters lies
+5. Glass Justice – trials held inside shattering chandeliers, truth shatters lies
 6. The Rat Parliament – sewer-dwellers elect leaders by feeding them poisoned grain
 
 ### 4. Fashion as Weapon
@@ -506,24 +506,24 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 
 ### 1. Textures of the Sacred & Profane
 1. Velvet gloves lined with human hair that curls when touched by lies
-2. Lace that weeps saltwater—dries to crystalline scripture
+2. Lace that weeps saltwater, dries to crystalline scripture
 3. Silk embroidered with thread spun from funeral candles
 4. Boots stitched with the tendons of duelists who lost their honor
 5. Paper made from ground-up communion wafers and ash
 6. A mirror’s frame carved from the ribs of a saint who refused to die
 
 ### 2. Sensory Hauntings
-1. The scent of burnt rosemary in a royal chamber—where someone died whispering a name
+1. The scent of burnt rosemary in a royal chamber, where someone died whispering a name
 2. The sound of a distant violin playing backward in an empty ballroom
 3. The taste of honey that turns to bile on the tongue after a confession
 4. The chill that follows you only when you’re being watched by a relic
-5. The echo of a child’s laughter in a plague tomb—no child was ever buried there
+5. The echo of a child’s laughter in a plague tomb, no child was ever buried there
 6. The smell of wet parchment and incense after a ghost has read your diary
 
 ### 3. Decaying Grandeur
 1. Gilded chandeliers dripping wax shaped like weeping angels
 2. Marble floors cracked with moss growing in the shape of crucifixes
-3. Portraits whose eyes follow you—until you blink, then they blink first
+3. Portraits whose eyes follow you, until you blink, then they blink first
 4. A grand staircase where each step groans the name of a dead noble
 5. Tapestries that slowly unravel, revealing new scenes of your future sins
 6. A fountain that flows with clear water… until the moon rises, then it runs red
@@ -534,23 +534,23 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 3. Buttons carved from the teeth of drowned confessors
 4. Candle wax molded from the fat of those who died in prayer
 5. Quills dipped in the blood of poets who wrote too truthfully
-6. Coins minted from melted communion chalices—each bears a different sin
+6. Coins minted from melted communion chalices, each bears a different sin
 
 ### 5. Light & Shadow Play
-1. Lanterns lit with ghost-fire—casts no warmth, only memories
+1. Lanterns lit with ghost-fire, casts no warmth, only memories
 2. Sunbeams that fall only on those who have lied that day
-3. Shadows that move independently—sometimes reaching for your throat
+3. Shadows that move independently, sometimes reaching for your throat
 4. Candle flames that burn blue when a secret is near
 5. Moonlight that turns bloodstains into handwritten confessions
-6. A stained-glass window that shows not saints—but the viewer’s worst self
+6. A stained-glass window that shows not saints, but the viewer’s worst self
 
 ### 6. Ephemeral Rituals & Details
-1. Nobles leave perfumed handkerchiefs on graves—each fold a buried confession
+1. Nobles leave perfumed handkerchiefs on graves, each fold a buried confession
 2. Servants arrange flowers in the shape of last words spoken before death
 3. A single rose is placed on every chair at dinner… for the guest who never arrives
-4. Letters are sealed with wax shaped like lips—kissed only by the sender
+4. Letters are sealed with wax shaped like lips, kissed only by the sender
 5. Clocks in noble homes run backward during midnight mass
-6. Children are taught to whisper their dreams into hollow statues—so the saints may judge them
+6. Children are taught to whisper their dreams into hollow statues, so the saints may judge them
 
 ===== Events =====
 
@@ -609,47 +609,47 @@ The Books of Alexandre Dumas, Swashbuckling, Romance and Intrigue. But with a te
 1. [HERO] intercepts a love letter addressed to [LOVER] that contains coded orders from [SECRET FACTION]
 2. [HERO] witnesses [NOBLE] performing a blasphemous rite in [SACRED PLACE] under a blood moon
 3. [HERO] receives a relic from [DECEASED MENTOR] that whispers warnings in [DEAD LANGUAGE]
-4. [HERO] is challenged to a duel by [RIVAL] over [SLIGHT]—but the seconds are spies for [ENEMY COURT]
+4. [HERO] is challenged to a duel by [RIVAL] over [SLIGHT], but the seconds are spies for [ENEMY COURT]
 5. [HERO] discovers their family crest matches the sigil carved into [CURSED LOCATION]
-6. [HERO] is recruited by [SHADOW PATRON] during a masked ball at [ROYAL VENUE]—with a kiss and a dagger
+6. [HERO] is recruited by [SHADOW PATRON] during a masked ball at [ROYAL VENUE], with a kiss and a dagger
 
 ### 2. The Mask Slips – Rising Tension
 1. [HERO]’s [TRUSTED COMPANION] is revealed to be an agent of [HERETICAL ORDER] after [SACRED ARTIFACT] bleeds in their presence
-2. [LOVER] confesses they’re bound by oath to [DARK FACTION]—and must betray [HERO] by [NEXT FULL MOON]
+2. [LOVER] confesses they’re bound by oath to [DARK FACTION], and must betray [HERO] by [NEXT FULL MOON]
 3. [HERO] uncovers that [INNOCENT VICTIM] is actually the architect of [ONGOING CONSPIRACY]
 4. A public [RELIGIOUS CEREMONY] is hijacked by [CULT] to summon [UNNAMED PRESENCE] beneath [CITY LANDMARK]
-5. [HERO] finds their own name in a [BURNING INQUISITION DOSSIER]—listed as “already damned”
+5. [HERO] finds their own name in a [BURNING INQUISITION DOSSIER], listed as “already damned”
 6. [HERO]’s [SIGNATURE WEAPON] begins speaking in the voice of [DEAD FOE], demanding vengeance
 
 ### 3. The Heart’s Eclipse – Crisis of Faith & Love
 1. [HERO] must choose between saving [LOVER] or stopping [RITUAL] that would drown [CITY] in holy fire
-2. [HERO] learns their bloodline is tied to [ANCIENT SIN]—and every act of love accelerates [APOCALYPSE]
+2. [HERO] learns their bloodline is tied to [ANCIENT SIN], and every act of love accelerates [APOCALYPSE]
 3. [LOVER] willingly accepts possession by [DROWNED SAINT] to gain power against [COMMON ENEMY]
-4. [HERO] is excommunicated in [GRAND CATHEDRAL]—but the holy water burns everyone except them
+4. [HERO] is excommunicated in [GRAND CATHEDRAL], but the holy water burns everyone except them
 5. [TRUSTED ALLY] sacrifices themselves in a duel to protect [HERO]’s secret: [SHAMEFUL TRUTH]
-6. [HERO] dreams of a future where they rule [REALM] with [LOVER]—but the throne is made of bone and roses
+6. [HERO] dreams of a future where they rule [REALM] with [LOVER], but the throne is made of bone and roses
 
 ### 4. The Unmasking – Revelation & Reversal
 1. [HERO] discovers [PATRON] is actually [DECEASED ANCESTOR] preserved in [RELIC-FLESH]
-2. The true mastermind is [INNOCENT-LOOKING CHILD]—mouth sewn shut with thread from [SAINT’S SHROUD]
-3. [LOVER] was never real—they’re a [MIRROR DOPPELGÄNGER] created from [HERO]’s unconfessed sin
-4. The [SACRED TEXT] is a map—and [HERO]’s birthmark is the final key to open [GATE BELOW CATHEDRAL]
+2. The true mastermind is [INNOCENT-LOOKING CHILD], mouth sewn shut with thread from [SAINT’S SHROUD]
+3. [LOVER] was never real, they’re a [MIRROR DOPPELGÄNGER] created from [HERO]’s unconfessed sin
+4. The [SACRED TEXT] is a map, and [HERO]’s birthmark is the final key to open [GATE BELOW CATHEDRAL]
 5. [HERO]’s entire quest was orchestrated by [ENEMY] to make them the perfect vessel for [ELDRITCH SAINT]
-6. The war between [TWO FACTIONS] is a charade—both serve the same [SLEEPING GOD] beneath Paris
+6. The war between [TWO FACTIONS] is a charade, both serve the same [SLEEPING GOD] beneath Paris
 
 ### 5. The Final Masque – Climactic Confrontation
 1. [HERO] duels [RIVAL/LOVER] atop [COLLAPSING LANDMARK] as [COSMIC EVENT] begins above
-2. To stop the ritual, [HERO] must publicly confess [UNFORGIVABLE TRUTH] in [SACRED TONGUE]—losing all honor
-3. [HERO] offers their soul in exchange for [LOVER]’s freedom—but the devil is [DECEASED MENTOR]
+2. To stop the ritual, [HERO] must publicly confess [UNFORGIVABLE TRUTH] in [SACRED TONGUE], losing all honor
+3. [HERO] offers their soul in exchange for [LOVER]’s freedom, but the devil is [DECEASED MENTOR]
 4. The final battle occurs inside a [MIRROR REALM] where every wound appears on the real-world counterpart
-5. [HERO] must destroy [FAMILY HEIRLOOM] to banish [ANCIENT EVIL]—but it contains their last memory of [LOST PARENT]
-6. The only way to seal the [GATE] is for two lovers to die embracing—[HERO] and [LOVER] draw straws
+5. [HERO] must destroy [FAMILY HEIRLOOM] to banish [ANCIENT EVIL], but it contains their last memory of [LOST PARENT]
+6. The only way to seal the [GATE] is for two lovers to die embracing, [HERO] and [LOVER] draw straws
 
 ### 6. The Ashen Epilogue – Bittersweet Resolution
 1. [HERO] walks away from [RECONCILED LOVER], knowing their touch would awaken [DORMANT CURSE]
-2. [CITY] is saved—but all mirrors now show [HERO] as a monster, even to themselves
-3. [LOVER] becomes the new [SAINT/HERETIC]—worshipped in secret, forever just out of [HERO]’s reach
+2. [CITY] is saved, but all mirrors now show [HERO] as a monster, even to themselves
+3. [LOVER] becomes the new [SAINT/HERETIC], worshipped in secret, forever just out of [HERO]’s reach
 4. [HERO] takes a vow of silence in [ABANDONED CHAPEL], guarding the truth no one must know
-5. The world forgets the horror—but [HERO] still hears the whispers in [EVERY DROP OF RAIN]
-6. [HERO] and [LOVER] are immortalized in a [GILDED TAPESTRY]—forever dancing, forever apart
+5. The world forgets the horror, but [HERO] still hears the whispers in [EVERY DROP OF RAIN]
+6. [HERO] and [LOVER] are immortalized in a [GILDED TAPESTRY], forever dancing, forever apart
 

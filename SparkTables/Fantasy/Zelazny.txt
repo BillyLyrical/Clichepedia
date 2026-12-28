@@ -198,7 +198,7 @@ The Literary works of Roger Zelazny
 1. The Storm in a Jar – Unleash it, but it knows your name
 2. The Hungry Ring – Devours fingers, grants wishes
 3. The Bone Orchestra – Plays the songs of the dead
-4. The Mirrorborn Twin – Your reflection steps out—with ambitions
+4. The Mirrorborn Twin – Your reflection steps out, with ambitions
 5. The Book That Reads You – Its story changes based on your sins
 6. The Knife That Remembers – It recalls every kill… and misses them
 
@@ -284,7 +284,7 @@ The Literary works of Roger Zelazny
 3. The Black Iron Juggernaut – A siege engine with a furnace for a heart
 4. The Whisper Engine – A machine that speaks with the voices of those it has crushed
 5. The Clockwork Hound – Hunts by tracking the scent of fear
-6. The Glass Knight – Transparent armor reveals no flesh beneath—only gears
+6. The Glass Knight – Transparent armor reveals no flesh beneath, only gears
 
 ### 5. Alien & Otherworldly
 1. The Fractal Stalker – A being whose body folds into impossible angles
@@ -299,7 +299,7 @@ The Literary works of Roger Zelazny
 2. The Chain Apostle – Drags a length of cursed links, seeking to bind the unworthy
 3. The Silent Choir – A coven that sings in a tongue that unravels the mind
 4. The Bloodscribe – Writes scripture in their own veins
-5. The Hollow Prophet – Speaks with the voice of a dead deity—or so they claim
+5. The Hollow Prophet – Speaks with the voice of a dead deity, or so they claim
 6. The Final Disciple – The last follower of an extinct religion, still waiting for a sign
 
 ===== Sides =====

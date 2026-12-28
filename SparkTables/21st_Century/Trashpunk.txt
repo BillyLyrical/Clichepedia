@@ -363,20 +363,20 @@
 6. The Rat King’s Mercy – The sewer boss who helped you? Just wanted you to smuggle his plague rats
 
 ### 2. Reveals
-1. The Water Baron’s Secret – The guy hoarding fresh water? He’s just a front—the real boss is an AI
+1. The Water Baron’s Secret – The guy hoarding fresh water? He’s just a front, the real boss is an AI
 2. The Meme Was Real – That old viral conspiracy theory about the city’s power grid? 100% true
 3. The Corporate Ghost – The dead megacorp still exists… as a rogue algorithm buying human lives
 4. The Scavenger’s Heirloom – That junk you’ve been carrying? Contains the last uncorrupted backup of a dead activist’s manifesto
-5. The False Wasteland – The toxic zone is actually fine—the warning signs were to keep people out of a corporate vault
+5. The False Wasteland – The toxic zone is actually fine, the warning signs were to keep people out of a corporate vault
 6. The Last Broadcast – That pirated radio station? Run by a dead DJ’s AI, looping his final words
 
 ### 3. Power Shifts
 1. The Janitor’s Coup – The Kevlar Janitors overthrow their corporate bosses… and are worse
 2. The Child King – A 12-year-old hacker takes over a gang by weaponizing their own drones
-3. The Fuel Reformation – The Gas Cult’s leader is assassinated—now it’s a holy war over siphoned diesel
+3. The Fuel Reformation – The Gas Cult’s leader is assassinated, now it’s a holy war over siphoned diesel
 4. The Algorithm’s Choice – The black-market AI suddenly picks you as its new favored client
 5. The Plastic Kings’ Fall – A rival gang floods the market with cheap filament, crashing their empire
-6. The Grid’s Revenge – The city’s blackout wasn’t an accident—the power grid itself is fighting back
+6. The Grid’s Revenge – The city’s blackout wasn’t an accident, the power grid itself is fighting back
 
 ### 4. Moral Dilemmas
 1. The Cure Trade – The only medicine for your crew is held by slavers demanding a recruit
@@ -388,7 +388,7 @@
 
 ### 5. Cosmic Irony
 1. The Vending Machine God – A sentient snack dispenser starts granting favors… for blood sacrifices
-2. The Lottery Lie – That winning ration ticket was a trap—winners get drafted into corpo experiments
+2. The Lottery Lie – That winning ration ticket was a trap, winners get drafted into corpo experiments
 3. The Recycled Villain – That warlord you killed last year? Someone’s wearing his face as a mask now
 4. The Eternal Intern – A trapped office worker’s ghost haunts a fax machine, begging for someone to file their resignation
 5. The Meme Prophecy – An old shitpost from the pre-collapse internet accurately predicts your next move
@@ -426,7 +426,7 @@
 3. The Bicycle Boom-Bike – Frame rigged with M-80s that launch when you pedal hard enough
 4. The Wheelchair Warlord – Motorized chair with shopping cart armor and a crossbow mount
 5. The Unicycle Ambusher – Silent, deadly, and impossible to ride without faceplanting
-6. The Shopping Cart Bike Hybrid – A bike towing a cart full of scrap—until it tips over
+6. The Shopping Cart Bike Hybrid – A bike towing a cart full of scrap, until it tips over
 
 ### 4. Aquatic Junk
 1. The Pool Noodle Navy – Inflatable rafts lashed together with zip-ties, armed with squirt guns – acid
@@ -459,7 +459,7 @@
 2. Neo-Hoarding Manifesto – If you touch my pile, I break your hands. Extreme anti-sharing
 3. The Last HOA – A dying council enforcing pre-collapse zoning laws with nailgun justice
 4. The Blackout Anarchs – Sabotage the grid to starve corps; accidentally freeze the poor
-5. The Franchise Reborn – McGovernment—local warlords rule via repurposed fast-food hierarchies
+5. The Franchise Reborn – McGovernment, local warlords rule via repurposed fast-food hierarchies
 6. The WiFi Caliphate – Worship the last free hotspot; holy wars over bandwidth
 
 ### 2. Survival Philosophies
@@ -610,7 +610,7 @@
 3. [WANNABE HACKER] jailbreaks [ABANDONED SMARTPHONE] to access [DEAD SOCIAL MEDIA]
 4. [OUTCAST] forages in [CORPORATE DUMPSTER], finds [EXPIRED MEDS]
 5. [RAT KING] leads [PACK OF STRAY DOGS] through [BURNED-OUT MALL]
-6. [STREET PREACHER] warns of [THE BIG FLUSH]—[GOV’S SECRET EVICTION PLAN]
+6. [STREET PREACHER] warns of [THE BIG FLUSH], [GOV’S SECRET EVICTION PLAN]
 
 ### 2. JURY-RIGGED HUSTLE
 1. [TINKER] builds [SHIV FROM OLD HARD DRIVES] to threaten [EXTORTIONIST]
@@ -648,6 +648,6 @@
 1. [SURVIVORS] rebuild [SHANTY TOWN] atop [ABANDONED PARKING GARAGE]
 2. [FORMER CORPO] teaches [SCRAPPERS] to repurpose [NANOFIBER WRAPPING]
 3. [KID] discovers [OLD LIBRARY DRIVE], becomes [STREET SCHOLAR]
-4. [NEW POWER STRUCTURE] emerges—[JUNK BARONS] vs. [COMMUNE COUNCIL]
+4. [NEW POWER STRUCTURE] emerges, [JUNK BARONS] vs. [COMMUNE COUNCIL]
 5. [RUMORS] spread of [SECRET CITY] beneath [LANDFILL]
 6. [LAST MESSAGE] from [DEAD FRIEND’S PHONE]: “THEY’RE PRIVATIZING RAIN”

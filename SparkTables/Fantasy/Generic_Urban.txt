@@ -69,7 +69,7 @@ Simple default truths about the Cities and People, Places and Plots.
 3. Gambler’s Mark – Lost a bet? Now you’re their property
 4. Silent Partner – They funded your enterprise… with strings attached
 5. The Unpaid Guide – Led them through the Undercity; they never paid
-6. Oath-Broken – You swore a vow—and failed to keep it
+6. Oath-Broken – You swore a vow, and failed to keep it
 
 ### 3. Love & Hate
 1. Ex-Lovers – It ended badly. Now you’re stuck together
@@ -167,14 +167,14 @@ Simple default truths about the Cities and People, Places and Plots.
 1. Ghost-Lantern – Reveals hidden messages in blood or ink
 2. Lockpick of the Silent Sister – Opens any door, but whispers while it works
 3. Graverat’s Shovel – Digs through earth and memory alike
-4. Apothecary’s Last Needle – Can heal or poison—user’s choice
+4. Apothecary’s Last Needle – Can heal or poison, user’s choice
 5. The Blind Courier’s Map – Shows only the routes no one watches
 6. Soul-Scale – A balance that weighs sins against gold
 
 ### 3. Cursed Relics
 1. The Hungry Coin – Always returns to your pocket… but eats your luck
 2. Mourning Locket – Holds a portrait that changes to show your death
-3. The Rust Crown – Grants command over beggars—and their curses
+3. The Rust Crown – Grants command over beggars, and their curses
 4. Bone Flute – Summons rats, or worse, when played
 5. The Debt-Book – Names written inside must repay what they owe
 6. Dagger of Echoes – Kills silently, but the victim’s last words repeat forever
@@ -190,13 +190,13 @@ Simple default truths about the Cities and People, Places and Plots.
 ### 5. Strange Oddities
 1. Whisper-Box – Repeats conversations from nearby rooms
 2. The Drowning Locket – Always fills with water when danger nears
-3. Fingerbone Compass – Points to what you desire most—today
+3. Fingerbone Compass – Points to what you desire most, today
 4. The Ink That Sleeps – Writing disappears at dawn… unless it’s a lie
 5. Hollow Coin – Hides a single drop of poison or blessing
 6. The Skin-Diary – Tanned parchment that remembers its owner’s scars
 
 ### 6. Faction Treasures
-1. The Watch Captain’s Badge – Proof of authority—or a death sentence
+1. The Watch Captain’s Badge – Proof of authority, or a death sentence
 2. The Brewer’s Last Recipe – Makes ale so good it’s worth killing for
 3. The Chain of Office – Worn by mayors… and their assassins
 4. The Riot Drum – Beating it stirs the slums to violence
@@ -275,7 +275,7 @@ Simple default truths about the Cities and People, Places and Plots.
 1. The Chain-Hounds – Dogs fused with spiked metal, trained to hunt
 2. Plague Rats – Carry diseases that warp flesh as well as kill
 3. The Rooftop Stalkers – Giant, silent owls that steal people at night
-4. The Butcher’s Swine – Hogs fed on corpses—now they crave live meat
+4. The Butcher’s Swine – Hogs fed on corpses, now they crave live meat
 5. The Sewer Eels – Glowing, electric serpents that drag prey underwater
 6. The Crow-Kin – Murder of birds with human eyes and teeth
 
@@ -534,7 +534,7 @@ Simple default truths about the Cities and People, Places and Plots.
 2. Saint’s Hand – Heal wounds by taking the pain onto yourself
 3. The Unbroken Vow – Cannot speak lies, but truths burn like poison
 4. Hearthward’s Grace – Food you prepare never spoils and nourishes beyond its means
-5. The Martyr’s Shield – A visible aura turns blades—until it doesn’t
+5. The Martyr’s Shield – A visible aura turns blades, until it doesn’t
 6. The Pilgrim’s Coin – Always find your way home, but the journey grows longer each time
 
 ### 5. Binding Geases
@@ -548,7 +548,7 @@ Simple default truths about the Cities and People, Places and Plots.
 ### 6. Urban Witchcraft
 1. Cobweb Divination – Read fortunes in the patterns of street-corner spiders
 2. Brickdust Ward – A line of powdered mortar keeps spirits (or creditors) out
-3. The Beggar’s Blessing – A curse disguised as alms—take the coin, inherit their misfortune
+3. The Beggar’s Blessing – A curse disguised as alms, take the coin, inherit their misfortune
 4. Nightsoil Bloom – A flower grown from filth that reveals lies when burned
 5. The Chimney’s Whisper – Ask a question to a hearth’s smoke; the answer comes in soot-stains
 6. The Rat King’s Favor – Offerings to vermin grant safe passage through the underworld

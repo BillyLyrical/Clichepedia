@@ -76,7 +76,7 @@ SF urban youth culture, hover boards, starpunks
 3. The Mark Who Knew Too Much – Should’ve scammed someone else
 4. The Fixer – Gets you what you need, no questions – but many fees
 5. The Unpaid Debt – One favor left hanging, and they’re calling it in
-6. The Rival Grifter – Always one step ahead—or behind
+6. The Rival Grifter – Always one step ahead, or behind
 
 ### 4. Neon Family
 1. The Den Mother – Runs an illegal loft-space for drifters
@@ -372,17 +372,17 @@ SF urban youth culture, hover boards, starpunks
 
 ### 3. Sudden Chaos
 1. The Blackout – Every light, screen, and hoverboard dies at once
-2. The False Raid – Cops storm the wrong hideout—yours
+2. The False Raid – Cops storm the wrong hideout, yours
 3. The Glitch Storm – Reality flickers for 60 seconds. What’s real now?
 4. The Unregistered – A stranger claims to be your clone
 5. The Corporate Gift – A rival corp “gifts” you something catastrophically illegal
-6. The Phantom Shot – A sniper fires—but no one was there
+6. The Phantom Shot – A sniper fires, but no one was there
 
 ### 4. Personal Tensions
 1. The Stolen Heart – Your neural-romance backup was copied and sold
 2. The Unsaid Words – A dead friend’s final message plays… privately
 3. The Neon Jealousy – Your rival flaunts the life you wanted
-4. The Dripping Grudge – An old wound reopens—literally
+4. The Dripping Grudge – An old wound reopens, literally
 5. The Static Confession – A secret spills over open comms
 6. The Last Laugh – Your enemy dies smiling. Why?
 
@@ -400,7 +400,7 @@ SF urban youth culture, hover boards, starpunks
 3. The Static Savior – Your worst enemy is the only one who can help
 4. The Rewound Tape – Today is repeating. No one else notices
 5. The Forgotten Hero – You did something legendary… but it’s erased
-6. The Last Light – The city’s power core fails—permanently
+6. The Last Light – The city’s power core fails, permanently
 
 ===== Ships =====
 
@@ -507,7 +507,7 @@ SF urban youth culture, hover boards, starpunks
 ### 1. Neon Metropolis Worlds
 1. Neon Prime – A planet where cities cover the entire surface, blotting out the stars
 2. The Grid – A tidally locked world where one side is eternal day, the other endless slums
-3. Pulse – A planet with a heartbeat—its core emits rhythmic energy waves
+3. Pulse – A planet with a heartbeat, its core emits rhythmic energy waves
 4. The Ad Sphere – A corporate-owned world where every surface displays ads
 5. Echo – A ruined ecumenopolis where skyscrapers play back old broadcasts
 6. The Circuit – A planet crisscrossed with glowing energy canals like a microchip

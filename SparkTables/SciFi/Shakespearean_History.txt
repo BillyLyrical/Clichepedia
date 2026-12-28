@@ -114,11 +114,11 @@ gritty Shakespearean History in Space
 
 ### 2. Vengeance & Retribution
 1. Kill the Betrayer – They sold you out. Now you’ll make it slow
-2. Burn Their Legacy – Not just their life—their name, their works, their memory
+2. Burn Their Legacy – Not just their life, their name, their works, their memory
 3. Avenge the Fallen House – Your family’s blood cries out from the void
 4. Hunt the War Criminals – The siege, the massacre… justice is overdue
 5. Turn Their Triumph to Ash – Let them grasp victory, then rip it away
-6. Prove Your Honor – Slandered, disgraced—you’ll reclaim your name in blood
+6. Prove Your Honor – Slandered, disgraced, you’ll reclaim your name in blood
 
 ### 3. Knowledge & Forbidden Truth
 1. Decrypt the Lost Archives – The ancients hid something terrible in the data-streams
@@ -141,7 +141,7 @@ gritty Shakespearean History in Space
 2. Summon the Void-Entity – It slumbers between stars. You will wake it
 3. Purge the Heretics – Their blasphemy stains the cosmos. Cleanse it
 4. Transcend Flesh – Upload your mind. Become infinite
-5. Fulfill the Prophesy – You are the chosen one—or so you’ve been told
+5. Fulfill the Prophesy – You are the chosen one, or so you’ve been told
 6. Break the Cycle of War – The galaxy has bled enough. You’ll end it, even if it kills you
 
 ### 6. Love & Obsession
@@ -159,7 +159,7 @@ gritty Shakespearean History in Space
 2. The Shattered War-Mask – A battle-worn helm that shows the final moments of its slain wearers
 3. The Blood-Sigil Ring – Proof of royal lineage, but the bloodline is cursed
 4. The Void-Tapestry – A holographic weave depicting forgotten wars; changes to match the viewer’s sins
-5. The Cryo-Scepter – Freezes flesh with a touch—used in royal executions
+5. The Cryo-Scepter – Freezes flesh with a touch, used in royal executions
 6. The Ghost Charter – A document granting ownership of a dead noble’s fleet… if you dare claim it
 
 ### 2. Weapons of Legend
@@ -168,7 +168,7 @@ gritty Shakespearean History in Space
 3. The Neurotoxin Dagger Silent Confessor – Kills in seconds, but the victim’s last thoughts imprint on the blade
 4. The Gravity-Axe Eventide Cleaver – Its edge warps space, shearing through armor like paper
 5. The AI-Gun Oathkeeper – Only fires if it deems your cause just. It rarely does
-6. The Black Hole Grenade Abyss Kiss – Creates a localized singularity—devastating, unpredictable
+6. The Black Hole Grenade Abyss Kiss – Creates a localized singularity, devastating, unpredictable
 
 ### 3. Tools of Espionage & Deceit
 1. The Holographic Veil – Projects a perfect disguise, but glitches in radiation storms
@@ -197,7 +197,7 @@ gritty Shakespearean History in Space
 ### 6. Personal & Tragic Tokens
 1. The Last Love Letter – Written in radiation-proof ink; found on a corpse floating in the void
 2. The Child’s Holo-Toy – Projects a laughing ghost of a prince/princess long dead
-3. The Executioner’s Coin – Always lands on edge when flipped—used to decide fates
+3. The Executioner’s Coin – Always lands on edge when flipped, used to decide fates
 4. The Mourning Locket – Contains a strand of hair from a lover lost in warp-space
 5. The Deserted Medal – A war honor stripped from its owner, now a badge of shame
 6. The Broken Vow-Ring – Once bonded two souls; now it’s a tracking beacon for a vengeful ex
@@ -223,7 +223,7 @@ gritty Shakespearean History in Space
 ### 3. Battlefields & Ruins
 1. The Scorched Eclipse – A binary planet locked in eternal twilight, littered with the wreckage of a thousand ships
 2. The Bone Reef – A graveyard of warships fused together by a rogue nanite swarm, now a pirate haven
-3. The Ashen Forum – A dead world where warring factions once debated philosophy—now a gladiatorial pit
+3. The Ashen Forum – A dead world where warring factions once debated philosophy, now a gladiatorial pit
 4. The Siege Spire – A towering orbital gun, still operational but crewed by the ghosts of its last gunners
 5. The Fracture – A jagged rift in space-time where battles from different eras replay endlessly
 6. The Last Stand of House Veyne – A frozen battlefield where the corpses of soldiers remain mid-charge, preserved in ice
@@ -242,12 +242,12 @@ gritty Shakespearean History in Space
 3. The Ghost-Sail Tavern – A shipwreck converted into a drinking den, haunted by spectral patrons
 4. The Forgotten Drydock – A hidden shipyard where vessels are repaired with scavenged parts and lies
 5. The Oracle’s Den – A back-alley hideout where a drug-addled seer trades visions for pain
-6. The Black Mirage – A pleasure barge that exists only in augmented reality—enter at your own sanity’s risk
+6. The Black Mirage – A pleasure barge that exists only in augmented reality, enter at your own sanity’s risk
 
 ### 6. The Void’s Unknown
 1. The Howling Gate – A jump-point that drives pilots mad with its screams
 2. The Event Horizon Library – A repository of knowledge orbiting a singularity; reading costs time off your life
-3. The Maw of the Exiled – A rift where traitors are tossed—some come back changed
+3. The Maw of the Exiled – A rift where traitors are tossed, some come back changed
 4. The Siren’s Belt – An asteroid field that broadcasts the voices of lost loved ones to lure ships to their doom
 5. The Quantum Cathedral – A shifting structure that exists in multiple states of construction and decay
 6. The Edge of Silence – The point where all signals die, and the stars go dark
@@ -350,7 +350,7 @@ gritty Shakespearean History in Space
 3. The Quantum Exiles – Beings trapped between dimensions, flickering in and out of reality
 4. The Fractal Hive – A swarm intelligence that consumes data, leaving civilizations mentally blank
 5. The Event-Horizon Apostles – Suicidal zealots who dive into black holes, seeking the truth beyond
-6. The Silence – Not a faction, but an absence—a region of space where all factions mysteriously vanish
+6. The Silence – Not a faction, but an absence, a region of space where all factions mysteriously vanish
 
 ===== Twists =====
 
@@ -500,7 +500,7 @@ gritty Shakespearean History in Space
 3. The Shattered – Survivors of a time-loop catastrophe, forever reliving their deaths
 4. The Hollow Martyrs – Warriors who sold their souls to an ancient war-machine
 5. The Exiles of Keth – A people whose homeworld was swallowed by a black hole
-6. The Nameless – A species that willingly erased their own identity—why?
+6. The Nameless – A species that willingly erased their own identity, why?
 
 ===== Planets =====
 
@@ -523,7 +523,7 @@ gritty Shakespearean History in Space
 ### 3. Cosmic Monuments
 1. The Oathgate – A colossal ring of stone and steel, said to open only for true heirs
 2. The Silent Cathedral – A derelict space station where gravity shifts with whispered prayers
-3. The Obsidian Throne – A floating seat in the void, where many have sat—none have ruled
+3. The Obsidian Throne – A floating seat in the void, where many have sat, none have ruled
 4. The Engine of Sighs – A broken Dyson sphere, its mechanisms still humming a dirge
 5. The Hollow Titan – A dead war-mech the size of a moon, its halls now a scavenger kingdom
 6. The Last Verse – A nebula shaped like a screaming face, where ships vanish mid-transmission
@@ -647,7 +647,7 @@ gritty Shakespearean History in Space
 ### 6. THE AFTERMATH
 1. [SURVIVING HEIR] rejects [THRONE], choosing [EXILE] with [REMNANTS OF LOYALISTS]
 2. [CHRONICLER DRONE] writes [OFFICIAL HISTORY], erasing [TRUE VILLAIN’S ROLE]
-3. [CORONATION OF CHILD] under [REGRIC COUNCIL]—but [SHADOW REGENT] pulls strings
+3. [CORONATION OF CHILD] under [REGRIC COUNCIL], but [SHADOW REGENT] pulls strings
 4. [NEW EMPIRE] rises from [ASHES], repeating [OLD MISTAKES] with [DIFFERENT NAMES]
 5. [LAST WHISPER] of [DEAD MONARCH] becomes [FOLK SONG/REBEL ANTHEM]
 6. [CYCLIC PROPHECY] hints that [ALL THIS WILL HAPPEN AGAIN]

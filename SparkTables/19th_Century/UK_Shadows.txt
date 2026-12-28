@@ -64,7 +64,7 @@ Steam Urchins, the panto gas-lamp steampunk Victorian London of Charles Dickens,
 
 ### 2. Shadows & Secrets
 1. The Blackmail Pact – Two souls who know each other’s worst sins
-2. The False Witness – A partner in crime who will swear your alibi—for a price
+2. The False Witness – A partner in crime who will swear your alibi, for a price
 3. The Cipher Lovers – Romantics who communicate only in coded penny dreadfuls
 4. The Ghost Partner – A business associate who may not actually be alive
 5. The Lamplighter’s Confidant – The only one who sees what you bury in the dark
@@ -271,7 +271,7 @@ Steam Urchins, the panto gas-lamp steampunk Victorian London of Charles Dickens,
 6. Chimneyhaunts – Scuttling, soot-clogged constructs that drop from above to smother victims in blackened slag
 
 ### 3. The Unnaturalists’ Experiments
-1. Gaslight Ghasts – Human moths, their skin translucent from living in the glow of streetlamps, now addicted to devouring light—and eyes
+1. Gaslight Ghasts – Human moths, their skin translucent from living in the glow of streetlamps, now addicted to devouring light, and eyes
 2. The Sewer-Spliced – Fused corpses of cholera victims, writhing in a single mass of grasping limbs and weeping sores
 3. Hollowgrafts – Prisoners of Bedlam with their organs replaced by whirring gears, screaming in mechanical tongues
 4. The Glimmerhounds – Dogs with glass bones and mercury blood, hunting by the scent of fear
@@ -315,7 +315,7 @@ Steam Urchins, the panto gas-lamp steampunk Victorian London of Charles Dickens,
 ### 2. The Underworld
 1. The Chimney Guild – A brotherhood of soot-stained assassins and burglars who move through the city’s flues like smoke
 2. The Drowners – River pirates who control the Thames’ black market, smuggling corpses, cursed artifacts, and drowned secrets
-3. The Resurrection Men – Grave-robbers who sell cadavers to surgeons—and sometimes reanimate them for darker purposes
+3. The Resurrection Men – Grave-robbers who sell cadavers to surgeons, and sometimes reanimate them for darker purposes
 4. The Penny-Flicker Gang – Con artists and pickpockets who use magic-lantern illusions to fleece the rich
 5. The Iron Molly Syndicate – A network of anarchist saboteurs who target factories, believing the machines are alive and must be freed
 6. The Gutter Court – A mock monarchy of beggars, led by the self-styled King of Lice, ruling the slums with superstition and blade
@@ -333,7 +333,7 @@ Steam Urchins, the panto gas-lamp steampunk Victorian London of Charles Dickens,
 2. The Alchemists of Whitechapel – Apothecaries who brew potions from plague victims, seeking the Philosopher’s Stone in the city’s filth
 3. The Society of the Twice-Born – A cult that believes London is Hell, and only by dying and resurrecting can one escape its cycle
 4. The Knights of the Gaslit Table – A chivalric order dedicated to hunting rogue automatons and things that tick but have no soul
-5. The Midnight Postal Service – Couriers who deliver cursed letters, ensuring secrets—and their keepers—disappear by dawn
+5. The Midnight Postal Service – Couriers who deliver cursed letters, ensuring secrets, and their keepers, disappear by dawn
 6. The Whisperers in Brick – A sect that communicates through the city’s walls, convinced London itself is alive and speaking to them
 
 ### 5. Foreign Intrigues
@@ -347,7 +347,7 @@ Steam Urchins, the panto gas-lamp steampunk Victorian London of Charles Dickens,
 ### 6. The Unaligned
 1. The Wrecking Crew – Ex-navy engineers turned pirate-mechanics, salvaging sunken ships and selling the drowned tech inside
 2. The Soot-Sailors – A nomadic airship gang that drifts above the smog, trading in black-market aether and stolen blueprints
-3. The Blackwater Bargainers – A guild of freelance negotiators who broker deals between monsters and men—for a price
+3. The Blackwater Bargainers – A guild of freelance negotiators who broker deals between monsters and men, for a price
 4. The Chimera Cartel – Body-modification surgeons who sell improvements (grafts, replacements, and additions) to the desperate
 5. The Ghost-Eaters – Bounty hunters who specialize in capturing spectres, binding them into lanterns, and selling their screams
 6. The Mudlark Free-State – A squatter republic in the Thames’ tidal flats, where the law is whatever you can dig up or drown
@@ -356,48 +356,48 @@ Steam Urchins, the panto gas-lamp steampunk Victorian London of Charles Dickens,
 
 ### 1. Betrayals & Shifting Loyalties
 1. The Turncoat’s Gambit – A trusted ally is revealed to be a double agent, but who are they really working for?
-2. The Poisoned Favor – A gift or reward comes with hidden strings—debts, curses, or a slow-acting toxin
+2. The Poisoned Favor – A gift or reward comes with hidden strings, debts, curses, or a slow-acting toxin
 3. The Last Testament – A dying ally whispers a secret that implicates someone unexpected
-4. The False Flag – An attack blamed on one faction was actually staged by another—but proof is elusive
+4. The False Flag – An attack blamed on one faction was actually staged by another, but proof is elusive
 5. The Judas Contract – A deal was signed in blood, and now the fine print demands an unthinkable price
 6. The Bitter Inheritance – A will or title is bestowed… along with a deadly enemy who contests it
 
 ### 2. Secrets Unearthed
 1. The Buried Ledger – A lost document surfaces, exposing corruption that goes all the way to the top
-2. The Phantom Witness – A ghost, automaton, or recording accuses someone—but can the dead be trusted?
+2. The Phantom Witness – A ghost, automaton, or recording accuses someone, but can the dead be trusted?
 3. The Bloodstained Blueprint – A revolutionary invention exists… and someone has already killed for it
 4. The Missing Cipher – A codebook is stolen, and now every secret message is suspect
-5. The Anatomical Proof – A corpse bears unnatural modifications—who else has been altered?
+5. The Anatomical Proof – A corpse bears unnatural modifications, who else has been altered?
 6. The Lost Expedition – Explorers return from the sewers/abyss/void… but they’re not who they were
 
 ### 3. Disasters & Catastrophes
 1. The Smog Surge – A toxic fog rolls in, mutating those who breathe it or revealing hidden horrors
 2. The Boilerplate Revolt – Factory machines gain sentience and turn on their masters
 3. The Great Sewer Flood – The Thames bursts its banks, unleashing what was trapped below
-4. The Blackout Gambit – All gaslights fail at once—perfect cover for murder or theft
-5. The Chimney Collapse – A network of flues crumbles, exposing secret passages—or burying them forever
+4. The Blackout Gambit – All gaslights fail at once, perfect cover for murder or theft
+5. The Chimney Collapse – A network of flues crumbles, exposing secret passages, or burying them forever
 6. The Clock Strikes Thirteen – Time itself stutters, allowing ghosts to walk or erasing someone from history
 
 ### 4. Personal Downfalls
 1. The Debt Comes Due – A forgotten obligation resurfaces, demanding payment in flesh, memory, or soul
 2. The Mechanical Addiction – A steam-powered implant is too good to give up… but its creator controls it
-3. The Phossy-Jaw Curse – A factory worker’s affliction spreads—rotting bones, glowing wounds
-4. The Name That Wasn’t – Someone realizes they never had a past—their memories are implants
-5. The Gutterborn Prophecy – A street oracle’s prediction starts coming true—in the worst way
+3. The Phossy-Jaw Curse – A factory worker’s affliction spreads, rotting bones, glowing wounds
+4. The Name That Wasn’t – Someone realizes they never had a past, their memories are implants
+5. The Gutterborn Prophecy – A street oracle’s prediction starts coming true, in the worst way
 6. The Last Good Coat – A stolen overcoat contains something priceless… and its owner wants it back
 
 ### 5. Supernatural Intrusions
-1. The Hungry Reflection – Mirrors start showing something else—and it’s learning to step through
+1. The Hungry Reflection – Mirrors start showing something else, and it’s learning to step through
 2. The Ghostly Blackmail – A spirit offers secrets… for a favor that will damn the living
 3. The Possession Protocol – A machine houses a soul, and it wants a new body
 4. The Rat-King’s Demand – A swarm speaks with one voice, and it demands tribute
-5. The Candle That Won’t Light – A flame refuses to burn near someone—what does it know?
+5. The Candle That Won’t Light – A flame refuses to burn near someone, what does it know?
 6. The Drip-Man’s Whisper – A corpse reanimated by sewer water murmurs a name… why?
 
 ### 6. Power Shifts & Upheavals
-1. The Coup of Gears – A faction’s leadership is overthrown—by its own machines
+1. The Coup of Gears – A faction’s leadership is overthrown, by its own machines
 2. The Bastard’s Ascension – An illegitimate heir seizes power, backed by forces unknown
-3. The Silent Strike – A key figure is assassinated—but no one admits it happened
+3. The Silent Strike – A key figure is assassinated, but no one admits it happened
 4. The Currency Collapse – Coins are recalled, replaced with something… alive
 5. The Blackout Broadcast – A rogue aetheric signal hijacks all telegraphs, spreading lies or truths too dangerous to hear
 6. The Gutter Crown – A new ruler rises in the slums, claiming to be the true monarch of London
@@ -429,7 +429,7 @@ Steam Urchins, the panto gas-lamp steampunk Victorian London of Charles Dickens,
 6. The Phantom Wherry – A ghostly rowboat that only appears to those about to drown
 
 ### 4. The Smoggy Skies
-1. The Brass Phoenix – A luxury air-yacht with flapping, clockwork wings—and a tendency to eject unwanted guests
+1. The Brass Phoenix – A luxury air-yacht with flapping, clockwork wings, and a tendency to eject unwanted guests
 2. The Soot-Kite – A personal glider made from stolen umbrellas and corset ribs
 3. The Blackjack Balloon – A semi-rigid raider’s craft that drops grappling lines to loot rooftops
 4. The Aetheric Courier – A fragile, single-person pod propelled by bottled lightning
@@ -447,7 +447,7 @@ Steam Urchins, the panto gas-lamp steampunk Victorian London of Charles Dickens,
 ### 6. The Impossible & Cursed
 1. The Hearse of Saint Dunstan – A coffin-carriage that only moves when carrying a corpse destined to rise again
 2. The Drip-Goat – A hollow, wax-dripping construct that melts and reforms as it moves
-3. The Nightmare Omnibus – A passenger coach that travels through dreams—but sometimes leaves riders behind
+3. The Nightmare Omnibus – A passenger coach that travels through dreams, but sometimes leaves riders behind
 4. The Clockwork Centipede – A segmented, self-extending ladder that crawls up buildings… and sometimes into windows
 5. The Ghost Gharry – A spectral hansom that only the doomed can hail
 6. The Surgeon’s Chariot – A mobile operating theater where the donors are still screaming
@@ -455,7 +455,7 @@ Steam Urchins, the panto gas-lamp steampunk Victorian London of Charles Dickens,
 ===== Politics =====
 
 ### 1. Political Factions & Agendas
-1. The Pneumatic Parliament – A cabal of industrialists who believe laws should be as precise as clockwork—and just as unfeeling
+1. The Pneumatic Parliament – A cabal of industrialists who believe laws should be as precise as clockwork, and just as unfeeling
 2. The Anti-Soot League – Reformers who demand clean air, even if it means dismantling the Empire’s factories
 3. The Crown’s Shadow Cabinet – A secret government within the government, ruling through blackmail and assassination
 4. The New Luddites – Not just anti-machine, but anti-progress, seeking to return to a mythic agrarian past
@@ -466,16 +466,16 @@ Steam Urchins, the panto gas-lamp steampunk Victorian London of Charles Dickens,
 1. Mechanized Determinism – The belief that free will is an illusion; all actions are gears in a predestined machine
 2. The Hollow Enlightenment – A movement claiming that true knowledge can only be achieved by emptying the mind
 3. Soot Mysticism – The worship of smog as a divine force, with inhalations as sacraments
-4. The Doctrine of Cogs – The idea that society’s lowest are as vital as its highest—but just as replaceable
+4. The Doctrine of Cogs – The idea that society’s lowest are as vital as its highest, but just as replaceable
 5. Aetheric Nihilism – The conviction that reality is a shared hallucination fueled by London’s poisoned air
 6. The Ghost Economy – A philosophy that the dead are an untapped labor force, if only one could bind them properly
 
 ### 3. Social Movements & Uprisings
 1. The Chimney-Sweep Rebellion – Child laborers unionizing, armed with razor-tipped brushes and stolen blueprints
-2. The Great Corset Riots – Women burning restrictive garments—and the factories that make them
+2. The Great Corset Riots – Women burning restrictive garments, and the factories that make them
 3. The Pneumatic Uprising – Factory workers implanting themselves with steam-tech to fight their overseers on equal terms
 4. The Black Lung March – Miners with collapsing lungs marching on Parliament, exhaling coal dust as protest
-5. The Lamplighters’ Strike – The city plunged into darkness as those who light it demand better wages—or worse, secrets
+5. The Lamplighters’ Strike – The city plunged into darkness as those who light it demand better wages, or worse, secrets
 6. The Rat-King’s Revolution – The downtrodden declaring allegiance to a literal rat monarch, swarming the elite
 
 ### 4. Fashion Trends & Subcultures
@@ -491,13 +491,13 @@ Steam Urchins, the panto gas-lamp steampunk Victorian London of Charles Dickens,
 2. The Black Lotus Masquerade – A ball where every guest wears a mask… and someone isn’t human
 3. The Bitter Tea Scandal – A diplomat poisoned during a ceremony, with the antidote hidden in the tea leaves
 4. The Grand Illumination – A public lighting ceremony that will also activate a city-wide surveillance system
-5. The Orphan Auction – A high-society event where charity cases are bid on—for more sinister purposes
+5. The Orphan Auction – A high-society event where charity cases are bid on, for more sinister purposes
 6. The Last Waltz – A dance where every step is a coded message, and by dawn, a regime will fall
 
 ### 6. Underworld Schemes
 1. The Graveyard Shift – A plot to loot London’s cemeteries, selling corpses to both surgeons and cultists
 2. The Smugglers’ Opera – A theatrical performance where every aria is a coded smuggling instruction
-3. The Gutter Crown Heist – A plan to steal the fake regalia of the slum monarch—and with it, the loyalty of the poor
+3. The Gutter Crown Heist – A plan to steal the fake regalia of the slum monarch, and with it, the loyalty of the poor
 4. The Chimney Conspiracy – Assassins using the city’s flues as highways, murdering through ventilation
 5. The Drowned Ledger – A shipwreck’s manifest, revealing that a noble family’s fortune was built on stolen corpses
 6. The Clockwork Judas – A machine built to mimic a loved one… until it betrays its owner on a pre-set date
@@ -564,7 +564,7 @@ Steam Urchins, the panto gas-lamp steampunk Victorian London of Charles Dickens,
 
 ### 2. Political Upheavals
 1. The Pneumatic Parliament Purge – MPs found dead in their offices, their lungs replaced with steam valves
-2. The Blackcloak Betrayal – London’s secret police defect en masse—but to whom?
+2. The Blackcloak Betrayal – London’s secret police defect en masse, but to whom?
 3. The Gutter Crown Coronation – A beggar-king is crowned in the slums, backed by sewer-dwelling fanatics
 4. The East India Steam Company Coup – Board members seize control of Parliament, declaring commerce the new law
 5. The Lamplighters’ Strike – The city goes dark for three nights; when light returns, some streets stay missing
@@ -584,7 +584,7 @@ Steam Urchins, the panto gas-lamp steampunk Victorian London of Charles Dickens,
 3. The Grand Séance Massacre – A society medium channels something that possesses the entire audience
 4. The Rat-King’s Migration – A tidal wave of rodents floods the city, each whispering a different name
 5. The Ghost Train Derailment – A phantom locomotive crashes into King’s Cross, spilling spectral passengers
-6. The Great Smog Possession – Those who breathe the fog start speaking in tongues—the same one
+6. The Great Smog Possession – Those who breathe the fog start speaking in tongues, the same one
 
 ### 5. Scientific & Occult Breakthroughs
 1. The Flesh-Loom Revelation – A machine that weaves human skin into fabric is patented

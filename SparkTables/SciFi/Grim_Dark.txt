@@ -620,7 +620,7 @@ without using names
 3. [MUTANT UNDERCLASS] rises in revolt, wielding [SCRAP WEAPONS] and [WARP-TAINTED RAGE]
 4. [TECH-PRIEST] awakens [ANCIENT WAR MACHINE], only to realize it [HUNGERS FOR SOULS]
 5. [BROTHERHOOD OF KILLERS] arrives, clad in [BLACK ARMOR], speaking only in [BATTLE CANT]
-6. [SAINTLY FIGURE] emerges among refugees, performing [MIRACLES]—but their flesh is [WRITHING WITH SIGILS]
+6. [SAINTLY FIGURE] emerges among refugees, performing [MIRACLES], but their flesh is [WRITHING WITH SIGILS]
 
 ### 3. THE GRIND OF WAR
 1. [TRENCH WARFARE] on [TOXIC WORLD] devolves into [CANNIBALISM] as supplies run out
@@ -641,7 +641,7 @@ without using names
 ### 5. THE DESCENT INTO DAMNATION
 1. [LAST BASTION] falls, its defenders [SLAUGHTERED] or [DRIVEN MAD] by [WARP SCREAMS]
 2. [PSYCHIC HOLLOW] opens, swallowing [ENTIRE ARMIES] into a [REALM OF ETERNAL TORMENT]
-3. [HOLY MISSION] requires [SACRIFICING INNOCENTS]—refusal means [DOOM], acceptance means [LOST SOUL]
+3. [HOLY MISSION] requires [SACRIFICING INNOCENTS], refusal means [DOOM], acceptance means [LOST SOUL]
 4. [CHAPTER MASTER] embraces [CHAOS GIFTS] to save his brothers, becoming a [DAEMON PRINCE]
 5. [FINAL WEAPON] is activated, but its [COLLATERAL DAMAGE] is [GENOCIDE ON A PLANETARY SCALE]
 6. [WARP RIFT] consumes the [BATTLEFIELD], merging [MATTER] and [NIGHTMARE] into [HELLSCAPE]
@@ -650,6 +650,6 @@ without using names
 1. [SOLE SURVIVOR] crawls from the [RUINS], only to be [EXECUTED] for [COWARDICE]
 2. [VICTORY] is declared, but the [COST] was [ENTIRE GENERATIONS], and the [ENEMY STILL LIVES]
 3. [HERO] is [ENTOMBED IN A WAR MACHINE], their mind [TRAPPED FOREVER] in [AGONIZING SERVICE]
-4. [PLANET] is [EXTERMINATUS'D], erasing [ALL EVIDENCE]—including [TRUTH]
+4. [PLANET] is [EXTERMINATUS'D], erasing [ALL EVIDENCE], including [TRUTH]
 5. [WARLORD] ascends to [LEGEND], but their [NAME] is cursed by [THOSE WHO KNOW]
 6. [NEW THREAT] emerges from the [CORPSES], ensuring the [WAR NEVER ENDS]

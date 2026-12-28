@@ -76,7 +76,7 @@ Disney Princess Movies
 3. Partners in Crime – A duo who thrives on mischief and adventure
 4. Mentor & Protégé – A wise teacher and their eager (or reluctant) student
 5. Sworn Siblings – Not by blood, but by oath and shared trials
-6. The Betrayed Friend – Trust was broken—can it be repaired?
+6. The Betrayed Friend – Trust was broken, can it be repaired?
 
 ### 4. Rivalries & Conflicts
 1. Throne Claimants – Both believe they are the rightful ruler
@@ -142,7 +142,7 @@ Disney Princess Movies
 3. Outrun a Threat – A hunter, curse, or natural disaster
 4. Win a Competition – A tournament, artistic contest, or trial by ordeal
 5. Repay a Life Debt – Owed to a rescuer – or villain who spared them
-6. Escape Poverty – Rise from rags to respect—by any means
+6. Escape Poverty – Rise from rags to respect, by any means
 
 ### 6. Wonder & Myth
 1. Retrieve a Lost Artifact – A stolen crown, enchanted rose, or god’s relic
@@ -216,7 +216,7 @@ Disney Princess Movies
 1. The Glowing Glen – Mushrooms pulse with light, revealing hidden paths
 2. The Singing Waterfall – Its melodies grant visions to those who listen
 3. The Beast’s Hollow – A cave where wounded creatures go to heal or fade
-4. The Everbloom Garden – Flowers bloom in eternal spring—but why?
+4. The Everbloom Garden – Flowers bloom in eternal spring, but why?
 5. The Thief’s Canopy – A treetop city of rope bridges and stolen treasures
 6. The Cursed Orchard – Fruit grants wishes… with unintended consequences
 
@@ -234,7 +234,7 @@ Disney Princess Movies
 3. The Bridge of Sighs – Crossers hear the regrets of those who jumped
 4. The Ashen Conservatory – A greenhouse frozen in the moment of its burning
 5. The Drowned Cathedral – Bells still toll beneath the lake’s surface
-6. The Weeping Gallery – Portraits cry real tears—each a memory stolen
+6. The Weeping Gallery – Portraits cry real tears, each a memory stolen
 
 ### 5. Villainous Lairs
 1. The Onyx Fortress – A black-stone citadel that drinks in sunlight
@@ -247,7 +247,7 @@ Disney Princess Movies
 ### 6. Liminal Spaces
 1. The Staircase to Nowhere – Its steps shift destinations with each climb
 2. The Inn Between – A tavern where travelers from all timelines mingle
-3. The Painting’s Edge – Step into the canvas—but don’t touch the brushstrokes
+3. The Painting’s Edge – Step into the canvas, but don’t touch the brushstrokes
 4. The Clockwork Crossroads – A mechanical maze where paths rewind at dawn
 5. The Dreamer’s Balcony – Overlooks a different realm each night
 6. The Silent Market – Goods are traded for memories, not gold
@@ -399,7 +399,7 @@ Disney Princess Movies
 2. The Traitor’s Gambit – A trusted advisor is leaking secrets… but for a noble cause
 3. The Secret Treaty – Two enemy nations are secretly allied against a common foe
 4. The Staged Invasion – The attacking army is fleeing something worse
-5. The Bloodless Coup – The ruler willingly surrendered power—why?
+5. The Bloodless Coup – The ruler willingly surrendered power, why?
 6. The Last Bargain – Peace was bought with a terrible, hidden price
 
 ===== Rides =====

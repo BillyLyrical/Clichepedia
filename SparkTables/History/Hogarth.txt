@@ -37,7 +37,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 6. The Duelist-Countess – A deadly woman who settles slights with pistol or rapier
 
 ### 5. The Law & Its Corruptors
-1. The Bribe-Taking Constable – A lawman who turns a blind eye—for the right price
+1. The Bribe-Taking Constable – A lawman who turns a blind eye, for the right price
 2. The Hanging Judge – A merciless magistrate who loves sentencing almost as much as his bribes
 3. The Jailor-Torturer – A sadist running a private dungeon for special prisoners
 4. The Thief-Taker General – A bounty hunter who may just frame you if rewards are low
@@ -56,16 +56,16 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 
 ### 1. Debts & Obligations
 1. You owe me a life. – They saved you from the noose, and now they call in the favor
-2. I know about the forgery. – A hidden crime binds you to their silence—or exposure
+2. I know about the forgery. – A hidden crime binds you to their silence, or exposure
 3. Your debt is to my master. – A shadowy figure owns your marker, not the person before you
 4. One last job, and we’re even. – Spoiler: It’s never the last.
-5. I paid your bail—now you work for me. – Freedom has strings attached
+5. I paid your bail, now you work for me. – Freedom has strings attached
 6. Your father’s sins are yours to repay. – A generational debt demands blood or gold
 
 ### 2. Blood & Betrayal
 1. We share a father, but not a name. – An illegitimate sibling seeks recognition… or revenge
 2. You married into the family that ruined mine. – A wedding ring is a shackle of resentment
-3. I was the spare heir—until the firstborn ‘disappeared.’ – Suspicion lingers like poison
+3. I was the spare heir, until the firstborn ‘disappeared.’ – Suspicion lingers like poison
 4. Our parents were rivals; we were forced to be friends. – A bond built on lies
 5. You took the inheritance that should’ve been mine. – A smiling face hides a dagger
 6. We were sold to different masters as children. – A fractured kinship, now strangers or enemies
@@ -73,7 +73,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 ### 3. Crime & Complicity
 1. We buried the body together. – A shared grave binds you in silence
 2. You were my lookout the night it all went wrong. – Trust is the only thing keeping you free
-3. I stole it, you fenced it—now they’re hunting us both. – Mutual survival depends on loyalty
+3. I stole it, you fenced it, now they’re hunting us both. – Mutual survival depends on loyalty
 4. We swore an oath in blood… and you broke it. – A pact violated demands vengeance
 5. You taught me the trade, now I’ve surpassed you. – Resentment simmers beneath gratitude
 6. We were rivals, until the law made us allies. – A truce forged in desperation
@@ -81,24 +81,24 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 ### 4. Love & Ruin
 1. You left me at the altar for a title. – Scorned love festers into obsession
 2. We were lovers before you took holy orders. – A vow to God can’t erase the past
-3. You’re the only one who knows my real name. – A secret identity kept out of love—or fear
+3. You’re the only one who knows my real name. – A secret identity kept out of love, or fear
 4. I sold your letters to a blackmailer. – Romance turned into a weapon
 5. We share a child, but not a future. – Illegitimacy is a shadow over both your lives
 6. You burned down my theatre for another’s affection. – Jealousy leaves only ashes
 
 ### 5. Art & Obsession
-1. I was your masterpiece—until you abandoned the canvas. – A discarded subject seeks revenge
+1. I was your masterpiece, until you abandoned the canvas. – A discarded subject seeks revenge
 2. You plagiarized my life for your novel. – Fiction has stolen your truth
 3. I ruined my sight illuminating your manuscripts. – Blind devotion demands repayment
 4. You stole my play and claimed it as your own. – A stolen legacy festers in the wings
 5. I sculpted your likeness… then smashed it in rage. – Art and love both lie in ruins
-6. You were my patron—until you demanded more than money could buy. – Patronage has a dark price
+6. You were my patron, until you demanded more than money could buy. – Patronage has a dark price
 
 ### 6. Secrets & Shadows
 1. I know what really happened at the masquerade. – A hidden crime binds you in silence
 2. We were both initiates… but you betrayed the lodge. – Secret societies have long memories
 3. You wear a mask, but I’ve seen your face. – Identity is a currency of power
-4. I was your confessor—now your sins are my leverage. – Spiritual trust turned to blackmail
+4. I was your confessor, now your sins are my leverage. – Spiritual trust turned to blackmail
 5. We were cellmates before the prison burned down. – Only you know what they did to escape
 6. You were supposed to die that night. Why didn’t you? – A ghost from the past returns
 
@@ -108,48 +108,48 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 1. The man who ruined my family will watch his own burn
 2. I will expose the aristocrat who had me falsely imprisoned
 3. The duelist who scarred me will die by my blade
-4. My sister was sold into servitude—I will find her, no matter the cost
+4. My sister was sold into servitude, I will find her, no matter the cost
 5. The gang that left me for dead will drown in their own gin
 6. The judge who hanged my lover will choke on his own wig
 
 ### 2. Power & Influence
 1. I will buy my way into nobility, even if it takes forged deeds
-2. This tavern will be mine—by coin or by corpse
+2. This tavern will be mine, by coin or by corpse
 3. I will become the new Thief-Taker General, and rule the underworld
-4. The secret society rejected me—now I’ll destroy them from within
+4. The secret society rejected me, now I’ll destroy them from within
 5. I will seduce the Duke’s heir and control the estate from the shadows
-6. The printing press is my weapon—I’ll turn public opinion to my favor
+6. The printing press is my weapon, I’ll turn public opinion to my favor
 
 ### 3. Wealth & Greed
 1. I will recover the stolen gem, even if I must cut through every thief in London
-2. The sunken Spanish galleon’s treasure is mine—I just need a diver… and a ship
-3. The gambling den took my fortune—I’ll cheat my way back to riches
+2. The sunken Spanish galleon’s treasure is mine, I just need a diver… and a ship
+3. The gambling den took my fortune, I’ll cheat my way back to riches
 4. I will monopolize the gin trade, no matter how many rivals I bury
-5. The alchemist’s formula for fake gold is real—I just need the last page
-6. The widow’s inheritance is my ticket out of the gutter—by marriage or murder
+5. The alchemist’s formula for fake gold is real, I just need the last page
+6. The widow’s inheritance is my ticket out of the gutter, by marriage or murder
 
 ### 4. Art & Madness
 1. I will finish my masterpiece… even if I must paint with blood
 2. The critics who mocked me will hang in my next exhibition
 3. I will steal the Mona Lisa and replace it with my own face
-4. My magnum opus requires a living skeleton—volunteers preferred
-5. The opera house rejected my libretto—now I’ll burn it down during their premiere
+4. My magnum opus requires a living skeleton, volunteers preferred
+5. The opera house rejected my libretto, now I’ll burn it down during their premiere
 6. I will sculpt a perfect likeness of the Devil… from the bones of sinners
 
 ### 5. Truth & Secrets
 1. I will prove the Prime Minister is a bastard born of a courtesan
 2. The Freemasons’ hidden texts contain a secret I will claim for myself
 3. The anatomist’s stolen journal reveals where the soul truly resides
-4. My predecessor at the newspaper died investigating this—I’ll finish the story
+4. My predecessor at the newspaper died investigating this, I’ll finish the story
 5. The missing pages of Da Vinci’s notebook hold the key to flight
 6. I will find out who really killed Marlowe… and why
 
 ### 6. Escape & Redemption
 1. I will flee London before my debts get me killed
-2. The press gang took my brother—I’ll free him or die trying
-3. I must atone for the man I framed—even if it means confessing
+2. The press gang took my brother, I’ll free him or die trying
+3. I must atone for the man I framed, even if it means confessing
 4. The opium has me in its grip… but I will break free
-5. I deserted the army—if they find me, it’s the gallows
+5. I deserted the army, if they find me, it’s the gallows
 6. I swore to leave the criminal life… but the life won’t leave me
 
 ===== Things =====
@@ -159,7 +159,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 2. The Devil’s Dice – Ivory cubes that always roll in your favor… until they demand a life in payment
 3. The Anatomist’s Silver Scalpel – Cuts without pain, but the wounds never heal
 4. The Bishop’s Forbidden Sermon – A parchment that drives readers to heresy or madness
-5. The Glass Eye of Nostradamus – When placed in an empty socket, it shows glimpses of the future—in riddles
+5. The Glass Eye of Nostradamus – When placed in an empty socket, it shows glimpses of the future, in riddles
 6. The Mummy’s Hand – A dried Egyptian relic that points to buried treasure… or strangles thieves in their sleep
 
 ### 2. Weapons of Vice & Villainy
@@ -174,7 +174,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 1. The Duchess’ Missing Pearl Necklace – Stolen during a masquerade, now hidden in a brothel’s floorboards
 2. The Counterfeit Crown Jewels – A near-perfect replica… but which set is the fake?
 3. The Lost Shakespeare Folio – Contains a handwritten play about a king’s bastard heir
-4. The Gambler’s Last IOUs – A bundle of debts owed by powerful men—worth more than gold
+4. The Gambler’s Last IOUs – A bundle of debts owed by powerful men, worth more than gold
 5. The Silk Road Opium Map – Shows hidden routes through the city’s underground
 6. The Stolen Naval Ship Blueprints – Sold to the French, if the spy can deliver them
 
@@ -183,11 +183,11 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 2. The Grub Street Printing Press – Churns out libelous pamphlets and seditious ballads
 3. The Apothecary’s Ledger – Lists poisons sold to nobles, with names and dates
 4. The Grave-Robber’s Silent Shovel – Wrapped in cloth to muffle the sound of digging
-5. The Actor’s Reversible Costume – One side noble, the other beggar—perfect for escapes
+5. The Actor’s Reversible Costume – One side noble, the other beggar, perfect for escapes
 6. The Spy’s Hollow Chess Set – Holds ciphers, poisons, or a single-shot pistol
 
 ### 5. Art & Infamy
-1. The Scandalous Portrait of Lady W—— – Painted in her boudoir, now used for blackmail
+1. The Scandalous Portrait of Lady W, , – Painted in her boudoir, now used for blackmail
 2. The Censored Play Script – Banned for mocking the king, but whispered in taverns
 3. The Engraver’s Original Copper Plate – Used to print illegal caricatures of Parliament
 4. The Composer’s Unfinished Symphony – Said to summon spirits when played at midnight
@@ -260,12 +260,12 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 3. The Rat-Tooth Knifers – Orphaned urchins who strike from sewers, slashing tendons before vanishing
 4. The Blackfriars Butchers – Meat-cutters by day, contract killers by night, skilled in making bodies disappear
 5. The Wherryman’s Crew – River thieves who drown victims with weighted sacks, then loot the floating dead
-6. The Nightsoil Collectors – A guild of cleaners who dispose of corpses—unless paid not to
+6. The Nightsoil Collectors – A guild of cleaners who dispose of corpses, unless paid not to
 
 ### 2. Corrupt Law & Brutal Enforcers
 1. The Thief-Taker General – A mercenary bounty hunter who frames innocents when real criminals pay better
 2. The Bailiff’s Hounds – Debt collectors with legal impunity, breaking bones as easily as doors
-3. The Watch Captain on the Take – A constable who turns a blind eye—for a cut of the loot
+3. The Watch Captain on the Take – A constable who turns a blind eye, for a cut of the loot
 4. The Press-Gang Sergeants – Naval recruiters who kidnap drunkards and sell exemptions to the highest bidder
 5. The Informer’s Blade – A spy posing as a beggar, selling secrets to both gangs and magistrates
 6. The Gaolers of Newgate – Jailers who torture prisoners for bribes or sheer amusement
@@ -274,17 +274,17 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 1. The Debtor’s Shadow – A noble’s personal enforcer, skilled in persuading creditors to forget what they’re owed
 2. The Silken Strangler – A lady’s maid who murders with a garrote disguised as a necklace
 3. The Gambling Baron’s Muscle – A ex-prizefighter who breaks legs over unpaid wagers
-4. The Blackmailer’s Clerk – A scribe who compiles damning secrets, then sells silence—or ruin
+4. The Blackmailer’s Clerk – A scribe who compiles damning secrets, then sells silence, or ruin
 5. The Highwayman in Lace – A disgraced gentleman who robs coaches with theatrical flair
 6. The Poisonous Heir – A young lord who eliminates rivals with tragic illnesses
 
 ### 4. Organized Crime Syndicates
 1. The Quill & Dagger Syndicate – Forgery experts who also deal in blackmail and assassination
 2. The Smugglers of Wapping – River pirates who move everything from silk to slaves
-3. The Coin-Clippers – A counterfeiting ring that shaves edges off currency—and throats if caught
+3. The Coin-Clippers – A counterfeiting ring that shaves edges off currency, and throats if caught
 4. The Resurrection Men – Grave-robbers who sell fresh corpses to surgeons… or make their own supply
 5. The Chimney Sweep Gang – Child thieves who climb in through windows, stealing and silencing witnesses
-6. The Black Candle Crew – Arsonists-for-hire who leave no witnesses—just ash
+6. The Black Candle Crew – Arsonists-for-hire who leave no witnesses, just ash
 
 ### 5. Foreign & Unusual Threats
 1. The Dutch Pistoleers – Mercenaries hired to settle disputes with flintlock precision
@@ -296,7 +296,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 
 ### 6. Fallen Professionals & Monstrous Experts
 1. The Apothecary of Agonies – A disgraced doctor selling poisons and cures that worsen ailments
-2. The Hangman’s Apprentice – A young executioner who practices on stray dogs—and the occasional drunk
+2. The Hangman’s Apprentice – A young executioner who practices on stray dogs, and the occasional drunk
 3. The Mad Bell-Ringer – A deaf churchman who uses his tower as a sniper’s perch
 4. The Butcher of Smithfield – A slaughterman who knows how to carve more than beef
 5. The Lamplighter Assassin – A killer who uses darkness and gaslight to stage accidents
@@ -308,7 +308,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 1. The Black Rat Brotherhood – A guild of thieves controlling the sewers, led by a disgraced surgeon
 2. The Wherrymen’s Union – River smugglers who know every dock, bribing customs officers with threats and coin
 3. The Coin-Shavers’ Guild – A counterfeiting ring that also adjusts ledgers for the right price
-4. The Gallows Pact – Highwaymen who sell stolen goods back to their victims—for a fee
+4. The Gallows Pact – Highwaymen who sell stolen goods back to their victims, for a fee
 5. The Soot-Skin Syndicate – Chimney sweeps turned burglars, using children to slip into locked homes
 6. The Nightsoil Cartel – The only people who can make a body disappear without a trace
 
@@ -340,7 +340,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 1. The Apothecaries of Agony – A guild selling poisons disguised as remedies
 2. The Butchers’ Covenant – Meat traders who know how to dispose of more than livestock
 3. The Quill & Dagger Club – Pamphleteers who trade in libel and revolution
-4. The Lamplighters’ League – They control the streets after dark—for a price
+4. The Lamplighters’ League – They control the streets after dark, for a price
 5. The Clockmakers’ Conspiracy – Engineers building illicit devices for the highest bidder
 6. The Printers of Sedition – Underground presses churning out treasonous broadsheets
 
@@ -348,7 +348,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 1. The King’s Ruin – Deserted soldiers turned bandits, preying on the rich
 2. The Beggar’s Brigade – A mob of the desperate, led by a charismatic ex-highwayman
 3. The Wicker Men – Pagan revivalists burning symbols of the church in the countryside
-4. The Chains of Labour – Dockworkers and weavers organizing strikes—by any means necessary
+4. The Chains of Labour – Dockworkers and weavers organizing strikes, by any means necessary
 5. The Newgate Martyrs – Escaped prisoners waging war on the justice system
 6. The Ghost Regiment – A militia of dead soldiers, seeking vengeance on those who betrayed them
 
@@ -358,7 +358,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 1. The Informant Was the Target – The snitch you’ve been protecting is actually the criminal mastermind’s pawn, meant to mislead you
 2. The Patron is the Villain – The noble funding your investigation is the one covering up the crime
 3. The Dead Man Talks – A corpse you’ve been hiding suddenly “wakes up” – wrong body, staged death, or something worse
-4. The Rival Joins You – Your most hated enemy offers an alliance—and they’re sincere
+4. The Rival Joins You – Your most hated enemy offers an alliance, and they’re sincere
 5. The Innocent is Guilty – The weeping widow you’ve been helping poisoned her own husband
 6. The Hero’s Hands Are Dirty – A flashback reveals you caused the disaster you’re trying to stop
 
@@ -371,7 +371,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 6. The Child is the Mastermind – The orphan you pity is running the whole criminal operation
 
 ### 3. Dark Revelations & Bloody Truths
-1. The Crime Never Happened – The murder was staged, the victim is alive—and furious
+1. The Crime Never Happened – The murder was staged, the victim is alive, and furious
 2. The Treasure is a Trap – The vault you’ve been hired to rob is a sacrificial chamber
 3. The Ghost is Real – The “haunting” is a living person, but they’re far worse than a specter
 4. The War is a Sham – The rebellion you’re fighting for was fabricated to justify a purge
@@ -390,7 +390,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 1. The Gin is the Gateway – The cheap liquor is laced with a drug that opens minds to things beyond
 2. The Plague is Sentient – The disease is whispering to its victims, driving them to spread it
 3. The Hangman’s Noose is Cursed – Anyone executed by it comes back… wrong
-4. The Mirror Lies – Reflections show the truth—your ally’s face is a stranger’s
+4. The Mirror Lies – Reflections show the truth, your ally’s face is a stranger’s
 5. The Rats are Spies – The vermin are familiars for a witch-hunting magistrate
 6. The Madman is Sane – The asylum’s most raving patient is the only one who sees the truth
 
@@ -406,14 +406,14 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 
 ### 1. Street-Level Rides & Urban Transport
 1. The Black Maria – A prison wagon with a false bottom for smuggling contraband – or people
-2. The Gin-Seller’s Cart – A mobile tavern dispensing cheap rotgut—and eavesdropping for blackmail
+2. The Gin-Seller’s Cart – A mobile tavern dispensing cheap rotgut, and eavesdropping for blackmail
 3. The Nightsoil Wagon – A reeking waste cart used to discreetly move stolen goods – or bodies
-4. The Lamplighter’s Ladder-Trike – A three-wheeled contraption for reaching street lamps—also handy for burglaries
+4. The Lamplighter’s Ladder-Trike – A three-wheeled contraption for reaching street lamps, also handy for burglaries
 5. The Quack Doctor’s Stagecoach – A garish wagon selling miracle cures, hiding an opium den inside
 6. The Rat-Catcher’s Dogcart – A cage-filled cart pulled by terriers trained to hunt more than vermin
 
 ### 2. Noble & Aristocratic Conveyances
-1. The Phantom Chariot – A noble’s black-lacquered carriage rumored to never stop for anyone—alive or dead
+1. The Phantom Chariot – A noble’s black-lacquered carriage rumored to never stop for anyone, alive or dead
 2. The Gambler’s Landau – A convertible coach where high-stakes card games happen while rolling through the city
 3. The Mourning Coach – A hearse repurposed by a widow for her secret rendezvous with revolutionaries
 4. The Duelist’s Cabriolet – A lightweight carriage designed for quick escapes after illegal pistol duels
@@ -422,15 +422,15 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 
 ### 3. Criminal & Smuggler Transports
 1. The Wherryman’s Ghost Barge – A smuggling boat painted to look like a fog-shrouded phantom
-2. The Coffin Cutter – A fast riverboat with hidden compartments for contraband—or escapees
+2. The Coffin Cutter – A fast riverboat with hidden compartments for contraband, or escapees
 3. The Chimney Sweep’s Sledge – A child-sized sled for sliding down rooftops with stolen silver
 4. The Highwayman’s Horse – A stolen racehorse trained to rear and distract during robberies
 5. The Resurrection Cart – A medical wagon used to transport fresh corpses – some not quite dead
-6. The Chain-Gang Oxcart – Prisoners are hauled to work sites—but some are breaking out, not in
+6. The Chain-Gang Oxcart – Prisoners are hauled to work sites, but some are breaking out, not in
 
 ### 4. Rural & Outlandish Mounts
 1. The Mudlark’s Donkey – A stubborn beast that knows every smuggler’s path through the marshes
-2. The Hedge-Witch’s Goat – A sharp-horned creature that finds herbs—and unmarked graves
+2. The Hedge-Witch’s Goat – A sharp-horned creature that finds herbs, and unmarked graves
 3. The Poacher’s Stag – A half-tamed deer used to lure game into traps… or distract gamekeepers
 4. The Gypsy’s Dancing Bear – A tamed beast that mauls on command
 5. The Plowman’s Warhorse – A retired cavalry charger that still remembers battlefield signals
@@ -439,7 +439,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 ### 5. Ships & Rivercraft
 1. The Sewer King’s Gondola – A flat-bottomed punt for navigating London’s filth-choked tunnels
 2. The Lottery Brig – A decommissioned warship turned floating gambling den
-3. The Quarantine Hulk – A plague ship left to rot—except someone’s still lighting lanterns aboard
+3. The Quarantine Hulk – A plague ship left to rot, except someone’s still lighting lanterns aboard
 4. The Press-Gang’s Longboat – A vessel that rescues drunkards… into naval servitude
 5. The Witch’s Coracle – A leather boat that glows where the water’s most polluted
 6. The Tide-Mill Barge – A floating grain grinder hiding a counterfeit coin operation belowdecks
@@ -456,7 +456,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 
 ### 1. Political Factions & Power Struggles
 1. The Silk Purse Party – Nobles pretending to care about the poor while raising taxes on bread
-2. The Wherrymen’s Liberty Front – Dockworkers demanding fair wages—by sabotaging shipments
+2. The Wherrymen’s Liberty Front – Dockworkers demanding fair wages, by sabotaging shipments
 3. The Black Ribbon Jacobites – Secret Stuart loyalists sewing rebellion into high-fashion garments
 4. The Newgate Reformists – Prisoners who’ve turned the gaol into their own corrupt democracy
 5. The Gin Lane Vanguard – Paupers who believe intoxication is the only true freedom
@@ -465,14 +465,14 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 ### 2. Radical Philosophies & Heresies
 1. The Bleak Enlightenment – A cult that worships reason by burning churches
 2. The Flesh Democracy – Butchers and surgeons who argue all men are equal because we’re all meat
-3. The Naked Truth Society – Philosophers who reject all property—and clothing
+3. The Naked Truth Society – Philosophers who reject all property, and clothing
 4. The Second Deluge – Doomsayers who claim London’s sins will drown it like Sodom
-5. The Coin-Soul Doctrine – The belief that currency has a spirit—and debt is damnation
+5. The Coin-Soul Doctrine – The belief that currency has a spirit, and debt is damnation
 6. The Hollow Crown Theory – The idea that monarchy is just a hat anyone could wear
 
 ### 3. Revolutionary Movements & Uprisings
 1. The Lamplighters’ Revolt – Streetlight saboteurs plunging the city into darkness for their crimes
-2. The Beggar’s Brigade – An army of the homeless demanding bread—or blood
+2. The Beggar’s Brigade – An army of the homeless demanding bread, or blood
 3. The Chimney Sweep Uprising – Child laborers unionizing via arson
 4. The Midnight Pitchfork Gang – Rural rioters smearing animal blood on manor doors
 5. The Quill & Pistol Club – Pamphleteers who’ve traded ink for gunpowder
@@ -555,12 +555,12 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 ===== Events =====
 
 ### 1. Political Upheavals & Scandals
-1. The Great Gin Act Betrayal – The Crown bans gin, sparking riots—while secretly selling licenses to smugglers
+1. The Great Gin Act Betrayal – The Crown bans gin, sparking riots, while secretly selling licenses to smugglers
 2. The Rotten Election – Ballots found stuffed with corpses’ names; the winner is assassinated at their victory party
 3. The Lord Mayor’s Disgrace – Caught in a brothel with a rival nation’s spy, hanged with his own ceremonial chain
 4. The Coin-Clip Revolt – The Mint accuses nobles of shaving currency; they retaliate by burning tax records
 5. The Silk Purse Purge – A cabal of reformers is exposed as puppets of the criminal underworld
-6. The Puppet King’s Edict – The monarch signs a law written by his mistress—who’s a foreign agent
+6. The Puppet King’s Edict – The monarch signs a law written by his mistress, who’s a foreign agent
 
 ### 2. Violent Conflicts & Gang Wars
 1. The Chimney Sweep Uprising – Child laborers set fire to mansions, demanding wages instead of beatings
@@ -591,7 +591,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 2. The Dutch Tulip Terror – A flower shipment hides assassins’ blades in the stems
 3. The Spanish Silver Plot – A galleon sinks in the Thames, and divers vanish retrieving its cargo
 4. The Highland Phantom Army – Scots rebels seen marching… but no footprints are left
-5. The Ottoman Poison Gift – Diplomats present the king with a ruby-studded cup—lined with arsenic
+5. The Ottoman Poison Gift – Diplomats present the king with a ruby-studded cup, lined with arsenic
 6. The Barbary Press-Gang – Corsairs raid London’s docks, kidnapping sailors in plain sight
 
 ### 6. Supernatural Panics & Witch Trials
@@ -614,7 +614,7 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 
 ### 2. The Complication
 1. [TRUSTED ALLY] is caught [WEARING A RIVAL’S COLORS] at [SECRET SOCIETY MEETING]
-2. [SMUGGLER’S SHIP] sinks in [THAMES], spilling [NOT JUST CONTRABAND—BODIES]
+2. [SMUGGLER’S SHIP] sinks in [THAMES], spilling [NOT JUST CONTRABAND, BODIES]
 3. [DUELIST] wins [ILLEGAL FIGHT], but their [OPPONENT’S SECOND] swears [BLOOD FEUD]
 4. [PRINTED PAMPHLET] exposes [HERO’S CRIME], turning [MOB] against them
 5. [PLAGUE DOCTOR] realizes [DISEASE IS MAN-MADE], traced to [APOTHECARY’S SHOP]
@@ -641,14 +641,14 @@ The "Rakes Progress" by Hogarth, and the gin-swilling depraved London of the ear
 2. [MOB] storms [PRISON], forcing [HERO] to [SAY THE HANGMAN OR JOIN THE RIOT]
 3. [FINAL CONFESSION] is scrawled in [GIN] on [TAVERN FLOOR] before [WITNESS IS SILENCED]
 4. [BROKEN ALLY] returns with [MERCENARIES], but [HERO] has already [BURNED THE EVIDENCE]
-5. [CURSE] is lifted by [SACRIFICING WHAT YOU LOVE MOST]—[HERO CHOOSES THEMSELVES]
+5. [CURSE] is lifted by [SACRIFICING WHAT YOU LOVE MOST], [HERO CHOOSES THEMSELVES]
 6. [CORONATION] is interrupted by [REVOLUTIONARIES], crowning [A CHILD KING] instead
 
 ### 6. The Aftermath
 1. [SURVIVING VILLAIN] flees to [FOREIGN COURT], vowing to [RETURN WITH AN ARMY]
 2. [HERO’S NAME] is [ERASED FROM RECORDS], their [FATE] whispered only in [BROTHELS]
 3. [NEW LAW] is passed, but [UNDERGROUND] thrives, selling [LOOPHOLE PERMITS]
-4. [CHURCH BELLS] ring for [FUNERAL], but the [COFFIN IS EMPTY]—[THE DEAD WALK]
+4. [CHURCH BELLS] ring for [FUNERAL], but the [COFFIN IS EMPTY], [THE DEAD WALK]
 5. [ORPHANED CHILD] inherits [CRIME EMPIRE], tutored by [HERO’S GHOST]
 6. [GIN ACT REPEALED] sparks [CELEBRATION], but the [DISTILLERIES ARE STILL POISONED]
 

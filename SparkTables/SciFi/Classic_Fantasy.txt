@@ -150,7 +150,7 @@ Classic DnD in SPAAAACE - Orcs and Elves and Dwarves and Magic Users and Dragons
 3. Find the Last Living Star – A celestial entity that sings prophecies
 4. Break the Time Loop – You’ve relived this era a thousand times
 5. Become a Living Wormhole – Bind space itself to your will
-6. Answer the First Question – Who—or what—created reality?
+6. Answer the First Question – Who, or what, created reality?
 
 ===== Things =====
 
@@ -190,7 +190,7 @@ Classic DnD in SPAAAACE - Orcs and Elves and Dwarves and Magic Users and Dragons
 1. The Last Seed – Can regrow an extinct biosphere – or create a new one
 2. The Prison Cube – Contains an entity that begs to be freed
 3. The Symphony of Annihilation – A musical score that unravels reality
-4. The God Contract – A signed pact with a dead deity—still binding
+4. The God Contract – A signed pact with a dead deity, still binding
 5. The Forgotten Equation – Solves entropy… or accelerates it
 6. The Empty Throne – Whoever sits here becomes ruler of the void
 
@@ -1033,15 +1033,15 @@ Classic DnD in SPAAAACE - Orcs and Elves and Dwarves and Magic Users and Dragons
 2. [CREWMATE] steals [MACGUFFIN] to sell to [SHADY BROKER], leaving a [TRACKER BEACON]
 3. [CAPTAIN] is mind-controlled by [PSIONIC PARASITE], turning against [CREW]
 4. [FACTION LEADER] betrays the party, siding with [GREAT EVIL] for [PROMISED POWER]
-5. [HERO’S PAST] resurfaces—their [MENTOR] is actually [ARCHFOE’S LIEUTENANT]
+5. [HERO’S PAST] resurfaces, their [MENTOR] is actually [ARCHFOE’S LIEUTENANT]
 6. [LAWFUL CREWMATE] must choose: obey [OATH] or help [CREW] commit [ILLEGAL BUT NECESSARY ACT]
 
 ### 5. DESCENT
 1. [SHIP] is crippled by [FOE’S ARMADA], drifting toward [BLACK HOLE/SUPERNOVA]
-2. [KEY ITEM] is destroyed, and [LAST HOPE] seems lost—until [UNEXPECTED TWIST]
+2. [KEY ITEM] is destroyed, and [LAST HOPE] seems lost, until [UNEXPECTED TWIST]
 3. [HERO] is captured and tortured in [ENEMY STRONGHOLD], forced to confront [DARKEST FEAR]
 4. [PLANET] begins collapsing into [DIMENSIONAL RIFT], while [FOE] activates [DOOMSDAY DEVICE]
-5. [CREW] is split—half stranded on [WAR-TORN MOON], other half imprisoned by [FANATICAL INQUISITION]
+5. [CREW] is split, half stranded on [WAR-TORN MOON], other half imprisoned by [FANATICAL INQUISITION]
 6. [GREAT EVIL] awakens, and [LAST ALLY] sacrifices themselves to buy [ONE FINAL CHANCE]
 
 ### 6. ASCENT
@@ -1050,4 +1050,4 @@ Classic DnD in SPAAAACE - Orcs and Elves and Dwarves and Magic Users and Dragons
 3. [SACRIFICE] unlocks [ANCIENT POWER], allowing [PARTY] to [SEAL RIFT/DESTROY THREAT]
 4. [TWO FOES] (e.g., [DRAGON & SPACE LICH]) turn on each other, giving [HERO] an opening
 5. [CLIMACTIC DUEL] aboard [CRUMBLING SPACE STATION] as [PLANET EXPLODES BELOW]
-6. [NEW ORDER RISES]—crew must decide: claim [THRONE], found [GUILD], or return to [WANDERER’S LIFE]
+6. [NEW ORDER RISES], crew must decide: claim [THRONE], found [GUILD], or return to [WANDERER’S LIFE]
