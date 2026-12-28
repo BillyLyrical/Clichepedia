@@ -1,5 +1,4 @@
 .mimocode/
 *.cron-lock
-_REF/
 _HTML/
-REF/
+__pycache__/
