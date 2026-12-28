@@ -2,7 +2,7 @@
 
 Blood is the currency of life and the medium through which fate is written. This grimoire collects the rites of the Sanguine Path, a tradition practised by those who understand that every wound tells a story and every drop carries memory. Its magic operates on transaction: harm exchanged for healing, vitality spent for power, the self diminished to elevate another or strike down an enemy. The blood mage tracks through scent, binds agreements with shared cuts, animates the fallen, and draws upon ancestral lines to glimpse truths hidden from ordinary sight. At its height, this art can blight settlements with pestilence or drain the vital force of entire strongholds, but such power demands sacrifice measured in flesh and spirit alike. The tradition is followed by solitary practitioners, battlefield surgeons, and dark alchemists who refine magical essences into elixirs; all share the conviction that life flows in cycles of giving and taking, and that those willing to spill blood can command its current.
 
-# Cantrips
+Cantrips:
 - You taste the air and detect fresh blood within arm's reach.
 - A cut on your palm seals a minor agreement between two parties.
 - Your weapon gleams red for a moment as if freshly sharpened.
@@ -10,7 +10,7 @@ Blood is the currency of life and the medium through which fate is written. This
 - A drop of your blood mends a small tear or superficial scratch.
 - You trace a sigil in spilled blood that lingers for one minute.
 
-# Spells
+Spells
 
 1) Sanguine Scent (I, Blood/Exploration, WIS)
 When you taste or smell a drop of fresh blood to track its source:
@@ -83,4 +83,3 @@ When you perform an epic ritual to drain the vital magical ley lines feeding a r
  WIN: You permanently siphon the region's magical nexus, granting yourself and your allies godlike vitality while blighting the enemy's territory into barren waste.
  HIT: The realm bleeds and power flows to you, but choose 1: the land permanently turns into a dead wasteland that no one can inhabit, a cosmic entity awakes to punish the transgression, or the drained faction's leader gains desperate, unhinged power in response.
  MISS: The ley line backfires catastrophically, tearing your physical body apart and shattering local reality around you. Mark XP.
-

@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 
 The Witch is a practitioner of kitchen-sink sorcery, brewing power from junk and misfortune alike. She sees what others miss, speaks truths that twist into prophecy, and moves through shadows with her moody broomstick as faithful companion. Her magic is real but unreliable - every triumph carries the seed of ironic misfire, and her greatest strength (improvisation) is also her greatest weakness. She thrives on chaos, turning side effects into features and hexes meant for enemies into lessons for herself.
 
-Cantrips: Flicker a candle into blue smokeless flame; make a dropped coin land heads up every time; whisper so it sounds like someone else's voice; turn spilled water back into its cup; cause a door latch to rattle without opening; summon a single black feather from empty air.
+Cantrips:
+- Flicker a candle into blue smokeless flame.
+- Make a dropped coin land heads up every time.
+- Whisper so it sounds like someone else's voice.
+- Turn spilled water back into its cup.
+- Cause a door latch to rattle without opening.
+- Summon a single black feather from empty air.
 
 1) Third Eye Glare (Magic +WIS)
 When you peer into someone's soul or aura, roll+WIS.
@@ -41,4 +47,3 @@ When you melt into darkness to slip away unseen, roll+CON.
  WIN: You vanish completely, leaving no trace behind.
  HIT: You disappear but leave a clue - a cackle, a black cat, or your hat.
  MISS: The shadow rejects you; you're exposed and take Harm 1 from the backlash.
-

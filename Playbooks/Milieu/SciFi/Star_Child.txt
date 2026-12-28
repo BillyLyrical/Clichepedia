@@ -3,13 +3,13 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Improvised
 
 A cosmic visitor wrapped in childlike wonder, the Star Child perceives Earth through fresh, unclouded eyes while harbouring immense otherworldly power. Their innocence disarms adults and exposes uncomfortable truths, yet their abilities spiral unpredictably when emotions run high. They form deep bonds quickly, see the best in everyone, and marvel at mundane things - all while accidentally floating furniture or drawing the attention of entities from beyond the stars. The tragedy lies in their growing awareness: as they learn more about humanity's darkness, their wonder dims and their power becomes more dangerous to themselves and those they love.
 
-Cantrips (learn one per level):
-- Make small objects float briefly
-- Glow with soft starlight in darkness
-- Heal minor wounds with a touch
-- Create brief illusion of distant stars
-- Sense nearby living things' emotions
-- Speak in echoing, otherworldly voice
+Cantrips:
+- Make small objects float briefly.
+- Glow with soft starlight in darkness.
+- Heal minor wounds with a touch.
+- Create brief illusion of distant stars.
+- Sense nearby living things' emotions.
+- Speak in echoing, otherworldly voice.
 
 1) Cosmic Innocence (Social +CHA)
 When you use your childlike wonder to disarm or charm someone, roll+CHA.
@@ -43,4 +43,3 @@ When you connect with another being on a deep cosmic level, roll+WIS.
  WIN: You forge a profound bond; they're willing to help or protect you unconditionally.
  HIT: Connection forms but requires risky compromise or leaves you vulnerable to their emotions.
  MISS: The connection overwhelms you; you're lost in their mind and suffer Harm 1.
-

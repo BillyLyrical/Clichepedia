@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Academic) Drive(Curiosity) Weapon(Exotic) 
 The OG Thanaturge channels the purple wind of Shyish, drawing power from mortality itself. Where others fear death, you court it - siphoning its energy, binding its denizens, and wearing its chill as a cloak. Each spell cast pulls you closer to the grave; each victory over death leaves you more corpse-like in return. You are both master of mortality and its willing victim, trading your own vitality for power that no living thing should wield.
 
 Cantrips:
-- Wither a plant or food item instantly into dust and decay
-- Make your shadow briefly detach and move independently of you
-- Chill an area until breath becomes visible as pale vapour
-- Cause a wound to bleed black ichor instead of red blood
-- Make bones rattle audibly within the flesh of the living
-- Summon a momentary wisp of grave mist that obscures vision
+- Wither a plant or food item instantly into dust and decay.
+- Make your shadow briefly detach and move independently of you.
+- Chill an area until breath becomes visible as pale vapour.
+- Cause a wound to bleed black ichor instead of red blood.
+- Make bones rattle audibly within the flesh of the living.
+- Summon a momentary wisp of grave mist that obscures vision.
 
 1) Siphon Vitality (Risk +CON)
 When you draw life force from a dying or recently dead creature to sustain yourself, roll+CON.
@@ -47,4 +47,3 @@ When you are reduced to zero Heart and face death itself, roll+INT.
  WIN: You return from the brink with 1 Heart remaining and a grim resolve that steadies your hand against all who would finish you.
  HIT: You return, but death leaves its mark - choose one: you lose a memory of someone important, spirits that only you can see haunt your waking hours, or your body shows visible signs of decay that no medicine can reverse.
  MISS: Death claims something from you permanently; the GM chooses what vital aspect of your life slips away forever, and you feel it go as you gasp back into existence.
-

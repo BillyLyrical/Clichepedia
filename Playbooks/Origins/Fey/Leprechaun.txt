@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised)
 Small, cunning fey creatures who hoard gold and weave binding deals. They appear as ragged old men in buckled shoes but are ancient, greedy, and dangerously clever. Their promises are double-edged, their gifts cursed, and their laughter carries the weight of centuries of outwitting those larger than themselves. To deal with a leprechaun is to dance on the edge of ruin or fortune - never both at once, but always one or the other.
 
 Cantrips:
-- Make a coin appear in your palm from thin air
-- Cause a small object to vanish into mist
-- Create a puff of green smoke that obscures briefly
-- Make a lock click open as if by magic
-- Cause a person's shoes to feel suddenly heavy or light
-- Produce the sound of distant laughter or tinkling bells
+- Make a coin appear in your palm from thin air.
+- Cause a small object to vanish into mist.
+- Create a puff of green smoke that obscures briefly.
+- Make a lock click open as if by magic.
+- Cause a person's shoes to feel suddenly heavy or light.
+- Produce the sound of distant laughter or tinkling bells.
 
 1) Gold-Bound Oath (Social +CHA)
 When you extract a promise from someone, binding it to your hidden gold, roll+CHA.
@@ -44,4 +44,3 @@ When you draw on the accumulated magic of your gold hoard to affect something be
  WIN: Your effect succeeds fully as described.
  HIT: It works but your hoard visibly diminishes or attracts unwanted attention.
  MISS: The magic twists, affecting you or someone else instead of your target.
-

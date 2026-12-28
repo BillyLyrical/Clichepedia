@@ -5,12 +5,12 @@ Signature: Looks(Imposing, Exotic) Background(Clerical, Outsider) Drive(Ambition
 You are a minor deity of immense stature and even greater ego, standing ten feet tall with six arms that never cease their restless motion. Your power is raw and unrefined, manifesting in spectacular displays of strength and speed that often leave more wreckage than victory. You believe yourself destined for greatness, though your plans frequently unravel due to your own hubris or simple miscalculation. Yet, when all seems lost, your divine resilience and knack for turning blunders into triumphs keep you standing where lesser beings would have fallen.
 
 Cantrips:
-- Extra-Handy: Grow a seventh arm temporarily; it is clumsy and drops things.
-- Tower Toppler: Tap the ground to make a structure wobble precariously.
-- Cloud Stepper: Walk on air for three steps before gravity remembers you.
-- Divine Fumble: Drop something so it lands perfectly where needed by chance.
-- Thunder Clap: Slam hands together to create a deafening boom that startles foes.
-- Festive Hue: Change the colour of your skin or clothes for an hour.
+- Grow a seventh arm temporarily; it is clumsy and drops things.
+- Tap the ground to make a structure wobble precariously.
+- Walk on air for three steps before gravity remembers you.
+- Drop something so it lands perfectly where needed by chance.
+- Slam hands together to create a deafening boom that startles foes.
+- Change the colour of your skin or clothes for an hour.
 
 1) Six-Fisted Fury (Combat +STR)
 When you unleash a whirlwind of blows upon your foes, roll+STR.
@@ -47,4 +47,3 @@ When you turn a humiliating failure into a seeming victory, roll+INT.
  WIN: Your blunder becomes a legendary feat in the eyes of all who witness it.
  HIT: It is convincing, but someone isn't fooled and won't let you forget it.
  MISS: Your explanation insults everyone's intelligence; take Harm 1 from their reaction or forfeit your next action.
-

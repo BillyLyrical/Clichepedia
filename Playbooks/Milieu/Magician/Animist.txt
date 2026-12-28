@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Rural) Drive(Devotion) Weapon(Improvised)
 The OG Animist channels the Wind of Life itself, drawing power from Ghyran's endless green. They commune with nature spirits, coax growth into wounds, and command beasts and plants alike - but each act of magic pulls them further from humanity. Their hair turns to vines, their skin to bark, their thoughts slow like roots sinking deep. The more life they give, the less human they remain; the verdant world embraces them even as it consumes what was once flesh and blood.
 
 Cantrips:
-- Entangling Vines: Summon creeping vines that restrain one target for a short time.
-- Healing Blossom: A flower blooms, restoring Harm 1 to a nearby creature.
-- Thorn Barrier: Create a wall of thorns blocking passage; crossing deals Harm 1.
-- Verdant Growth: Cause plants to surge upward, creating cover or hindering movement.
-- Purify Water: Cleanse contaminated water so it is safe to drink.
-- Summon Swarm: Call insects that harass and distract all nearby foes for a moment.
+- Summon creeping vines that restrain one target for a short time.
+- A flower blooms, restoring Harm 1 to a nearby creature.
+- Create a wall of thorns blocking passage; crossing deals Harm 1.
+- Cause plants to surge upward, creating cover or hindering movement.
+- Cleanse contaminated water so it is safe to drink.
+- Call insects that harass and distract all nearby foes for a moment.
 
 1) Commune with the Green (Magic +WIS)
 When you seek guidance from nature spirits or project your spirit into the natural world to scout ahead, roll+WIS.
@@ -47,4 +47,3 @@ When you invoke the power of a totem - animal, plant, or natural force - for you
  WIN: The totem grants its full blessing without cost, empowering you as promised.
  HIT: The boon comes with a price - choose one: the recipient becomes more like the totem (plant-like growths, beast features); the totem demands a sacrifice of blood or memory; the power fades quickly and must be renewed constantly; an enemy nearby senses the totem's presence and is drawn toward you.
  MISS: The totem rejects your invocation and strikes back. Take Harm 2 from its wrath - thorns, claws, roots, or whatever form it takes.
-

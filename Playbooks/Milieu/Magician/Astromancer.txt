@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The OG Astromancer reads the language of Azyr, the Heavens, and bends fate's threads through celestial alignment. Their power grows with each ritual, but proximity to cosmic winds warps body and mind - starlight pools in their eyes, gravity stumbles around them, and whispers from distant constellations never cease. They seek truth written in the sky while slowly becoming something no longer entirely of this world.
 
 Cantrips:
-- Light a candle with focused starlight from your fingertip
-- Make small objects float briefly as if gravity forgot them
-- Cast no shadow during daylight hours
-- Whisper to someone miles away through a silver coin
-- Cause a mirror to show last night's sky instead of reflection
-- Bend light around yourself for momentary invisibility
+- Light a candle with focused starlight from your fingertip.
+- Make small objects float briefly as if gravity forgot them.
+- Cast no shadow during daylight hours.
+- Whisper to someone miles away through a silver coin.
+- Cause a mirror to show last night's sky instead of reflection.
+- Bend light around yourself for momentary invisibility.
 
 1) Read the Stars (Exploration +WIS)
 When you gaze at the night sky to seek guidance about a specific question or path, roll+WIS.
@@ -47,4 +47,3 @@ When you create a barrier of starlight to protect someone or something, roll+INT
  WIN: Complete protection - nothing harms the warded target until the scene ends.
  HIT: Protection holds but flickers - the ward fails at one critical moment chosen by the GM during the scene.
  MISS: Ward forms but attracts attention - an otherworldly being takes notice and moves toward you with hostile intent.
-

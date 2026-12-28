@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Light) Ar
 The Invoker stands as a mortal conduit for divine will, yet their patron's responses are rarely what they expect. They move through the world performing rituals and pronouncements with solemn gravity, even when the sacred power answers in ways that seem petty, ironic, or inconvenient. Their devotion is genuine but their comprehension of the divine mind remains frustratingly limited - a gap that produces both wonder and exasperation in equal measure.
 
 Cantrips:
-- Produce a small light that flickers like a candle flame
-- Cause water to taste faintly of iron or salt
-- Make an object feel warm or cold to the touch
-- Create a brief sound like distant bells or chanting
-- Cause a surface to briefly shimmer as if wet
-- Make a minor wound stop bleeding immediately
+- Produce a small light that flickers like a candle flame.
+- Cause water to taste faintly of iron or salt.
+- Make an object feel warm or cold to the touch.
+- Create a brief sound like distant bells or chanting.
+- Cause a surface to briefly shimmer as if wet.
+- Make a minor wound stop bleeding immediately.
 
 1) Invoke Your Patron's Power (Magic +WIS)
 When you call upon your patron to act through you in a moment of need, roll+WIS.
@@ -44,4 +44,3 @@ When you are in dire need and formally petition your patron for aid, roll+WIS.
  WIN: Your patron grants exactly what you need at this moment.
  HIT: Aid arrives but with a string attached - an obligation you must fulfil later, or it comes in a form you did not anticipate that requires ingenuity to use.
  MISS: Your patron sends something that seems like help but proves to be a burden or test; you gain nothing practical and may lose faith momentarily.
-

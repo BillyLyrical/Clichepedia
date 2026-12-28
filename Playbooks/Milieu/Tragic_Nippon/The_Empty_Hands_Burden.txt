@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvi
 Your fists have crushed stone and caught arrows - yet cannot hold water or love. The monastery walls taught you perfection, but the world demands compromise. Every battle won through discipline is a step closer to breaking. When you finally shatter, will the pieces reveal enlightenment... or just another broken man?
 
 Cantrips:
-- Stand perfectly still for an hour without fatigue or shivering
-- Catch a falling object before it touches the ground
-- Move across waterlogged ground without sinking or making sound
-- Sense when someone nearby is lying by their breathing alone
-- Heal a fresh cut with focused pressure and breath
-- Balance on a single finger for as long as needed
+- Stand perfectly still for an hour without fatigue or shivering.
+- Catch a falling object before it touches the ground.
+- Move across waterlogged ground without sinking or making sound.
+- Sense when someone nearby is lying by their breathing alone.
+- Heal a fresh cut with focused pressure and breath.
+- Balance on a single finger for as long as needed.
 
 1) Falling Petal Strike (COMBAT +WIS)
 When you attack with absolute focus on a single target, roll+WIS.
@@ -44,4 +44,3 @@ Mark this suffering permanently; it never truly leaves your body.
 
 6) The Final Kata (NARRATIVE +ALL STATS)
 When you perform your martial arts masterpiece knowing it will kill you, describe each movement's meaning. Roll all six stats. For each 6+: a witness achieves enlightenment, your technique becomes immortal legend, or nature pauses in reverence. For each 3-: your body disintegrates mid-motion, a rival steals part of your form, or the kata becomes a cursed dance. You die standing - a statue of flesh and will.
-

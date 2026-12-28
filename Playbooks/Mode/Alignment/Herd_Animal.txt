@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Military) Drive(Protection) Weapon(Light
 You are a creature of the group, drawing strength from your bonds with others. You are at your best when surrounded by your herd, pack, or community, and you will do whatever it takes to protect and strengthen those ties. Your instincts guide you, and your loyalty is unwavering - even when that loyalty costs you everything.
 
 Cantrips:
-- Whistle to summon nearby allies within earshot
-- Share a meal to restore Heart 1 to an ally
-- Howl to warn of danger within line of sight
-- Nudge an ally's attention to something important
-- Form a protective circle around the weak
-- Pass word silently through touch
+- Whistle to summon nearby allies within earshot.
+- Share a meal to restore Heart 1 to an ally.
+- Howl to warn of danger within line of sight.
+- Nudge an ally's attention to something important.
+- Form a protective circle around the weak.
+- Pass word silently through touch.
 
 1) Safety in Numbers (RISK +WIS)
 When you stick close to your allies in a dangerous situation, roll+WIS.
@@ -46,4 +46,3 @@ When you sacrifice yourself for the good of the group, roll+CHA.
  WIN: Your sacrifice ensures their survival; your name lives on in herd lore.
  HIT: You save them but they are left scarred or divided by your loss.
  MISS: Your sacrifice is wasted; the group still suffers and blames themselves.
-

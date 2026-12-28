@@ -4,7 +4,13 @@ Signature: Looks(Imposing) Background(Outsider) Drive(Ambition) Weapon(Exotic) A
 
 A creature of infernal origin or pact-bound corruption, the Demonic thrives on temptation, decay, and the slow unraveling of order. They bargain in souls, brand their victims with curses that fester like wounds, and unleash hellfire when words fail. Patient hunters who enjoy watching mortals choose their own ruin, they pose as grand architects of fate while remaining bound by Hell's petty hierarchies - middle-management demons whose elaborate schemes often collapse due to mortal stubbornness or divine interference at the worst possible moment.
 
-Cantrips: Summon a small flame that burns cold; whisper directly into someone's ear from across the room; make your shadow move independently for an instant; cause a fresh wound to fester slightly; briefly appear as something else (glamour); smell fear on those nearby.
+Cantrips:
+- Summon a small flame that burns cold.
+- Whisper directly into someone's ear from across the room.
+- Make your shadow move independently for an instant.
+- Cause a fresh wound to fester slightly.
+- Glamour.
+- Smell fear on those nearby.
 
 1) Infernal Pact (Social +CHA)
 When you offer a deal or bargain in exchange for someone's soul or service, roll+CHA.
@@ -38,4 +44,3 @@ When you unleash your full demonic power in a catastrophic display, roll+CON.
  WIN: Devastate the area - all foes take Harm 3, and you gain control of the situation.
  HIT: Foes take Harm 2, but choose one: allies or innocents also take Harm 1; you are left weakened (take Harm 1); powerful enemies are drawn to the display.
  MISS: Your fury spirals out of control - you become the target of the chaos and take Harm 3.
-

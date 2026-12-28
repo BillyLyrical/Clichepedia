@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Curiosity) Weapon(Improv
 The temple expelled you for seeing too clearly. The world is an empty joke, and you are the only one laughing. You trade in wisdom and lies with equal grace, your tongue sharper than any katana. Nobles call you heretic; peasants call you saint. Both are wrong. Enlightenment is just another con - but who is conning whom?
 
 Cantrips:
-- Produce a single lotus petal from empty air
-- Make tea taste like childhood memories
-- Cause a coin to land on its edge
-- Whisper so only one person hears over any noise
-- Make ink appear as if written by another hand
-- Create the sound of distant temple bells
+- Produce a single lotus petal from empty air.
+- Make tea taste like childhood memories.
+- Cause a coin to land on its edge.
+- Whisper so only one person hears over any noise.
+- Make ink appear as if written by another hand.
+- Create the sound of distant temple bells.
 
 1) Empty Palm Deception (Social +CHA)
 When you offer profound wisdom or perfect bullshit, roll+CHA.
@@ -43,4 +43,3 @@ When you use someone's faith against them to breaking point, roll+WIS.
  WIN: Gain 1 Clue about their deepest truth; the Bodhisattvas smile but say nothing.
  HIT: Gain the Clue but establish a karmic debt - the GM names who or what will eventually collect from you.
  MISS: The exploitation backfires with karmic irony, dealing Harm 2 to you and revealing your deception to everyone present.
-

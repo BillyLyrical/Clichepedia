@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Light) 
 A groovy, psychedelic flower child who has expanded their mind to perceive the interconnected web of all existence. They seek peace through love and understanding, often with hilariously impractical results. Their flowing garments and serene expression belie a genuine cosmic awareness that can heal wounds, charm enemies into friendship, or accidentally cause someone to sprout roots.
 
 Cantrips:
-- Grow a vine to trip foes or create improvised rope
-- Make flowers bloom instantly for poultices and salves
-- Cause small objects to float weightlessly in the air
-- Sing so beautifully listeners forget their troubles briefly
-- Amplify your voice as if echoed by nature itself
-- Turn any liquid into mildly alcoholic mead
+- Grow a vine to trip foes or create improvised rope.
+- Make flowers bloom instantly for poultices and salves.
+- Cause small objects to float weightlessly in the air.
+- Sing so beautifully listeners forget their troubles briefly.
+- Amplify your voice as if echoed by nature itself.
+- Turn any liquid into mildly alcoholic mead.
 
 1) Bloom Where Planted (Recovery +WIS)
 When you commune with nearby plants or flowers to heal yourself or an ally, roll+WIS.
@@ -41,4 +41,3 @@ When you attune yourself to cosmic vibrations to communicate telepathically or g
  WIN: You can read surface thoughts of any creature within 30 feet and send simple mental messages back; they know something is in their mind but not what it says.
  HIT: You learn what you need, but the creature also receives a fragment of your most embarrassing memory.
  MISS: A cosmic entity notices your attempt to tap into universal vibrations and sends you a message - one you're not ready to understand. It haunts your dreams for a week, causing Harm 1 each night until you seek help or accept the vision.
-

@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Elite) Drive(Ambition) Weapon(Improvised
 You don't rule - you whisper in the ear of the beast. The Republic is a puppet show, and you write the scripts the puppets never see. Truth is a weapon too sharp for the masses; better to let them chew on noble lies. After all, if they knew the real game, they'd burn it all down.
 
 Cantrips:
-- Make any document appear more official or aged than it is
-- Cause someone to misremember a minor detail of your conversation
-- Give your voice the echo of authority from higher up
-- Make a room feel suddenly stuffy and uncomfortable for all present
-- Cause a pen to run out exactly when important signatures are needed
-- Your words carry unintended weight - people take them seriously when you want casual
+- Make any document appear more official or aged than it is.
+- Cause someone to misremember a minor detail of your conversation.
+- Give your voice the echo of authority from higher up.
+- Make a room feel suddenly stuffy and uncomfortable for all present.
+- Cause a pen to run out exactly when important signatures are needed.
+- People take them seriously when you want casual.
 
 1) Noble Lie, Ignoble Truth (Narrative +INT)
 When you craft a myth to justify raw power, roll+INT.
@@ -44,4 +44,3 @@ When you replace debate with esoteric nonsense, roll+CHA.
 6) The Silent Coup (Thematic)
 When you reshape institutions from the shadows over time, no roll needed.
 The change happens so slowly no one notices until it's too late. But name the unforeseen consequence: a rival faction adapts better to the new system, or the institution breaks in ways even you cannot control.
-

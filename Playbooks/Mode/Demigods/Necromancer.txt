@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised)
 You have stared into the abyss so long that it stares back with recognition, not malice. Bound to the fabric of the afterlife, you command legions of the dead not as tyrant but shepherd - a demigod of the in-between who pays for every defiance of death in flesh, memory, or time. The dead are your creditors and your flock; you owe them everything and they remember every debt.
 
 Cantrips:
-- Pale Candle: Your fingertips glow with cold, unwavering corpse-light.
-- Grave's Embrace: A willing corpse moves as if alive for moments, then crumbles.
-- Soul's Echo: You mimic the voice of someone deceased perfectly, once only.
-- Bone-Tracker: Your shadow stretches toward the nearest unquiet dead.
-- Whispering Shroud: The wind carries murmurs of the recently departed to you.
-- Ashen Kiss: Your breath carries graveyard scent that calms or unnerves listeners.
+- Your fingertips glow with cold, unwavering corpse-light.
+- A willing corpse moves as if alive for moments, then crumbles.
+- You mimic the voice of someone deceased perfectly, once only.
+- Your shadow stretches toward the nearest unquiet dead.
+- The wind carries murmurs of the recently departed to you.
+- Your breath carries graveyard scent that calms or unnerves listeners.
 
 1) Grave-Stepped Sovereign (Exploration +WIS)
 When you walk the line between life and death, roll+WIS. On a hit, choose 2; on a 10+, choose 3:
@@ -47,4 +47,3 @@ When you halt death's claim on a creature to keep it from passing, roll+CON.
  WIN: Their passing is suspended for the scene. You take on one minor wound or memory of their dying moments - Harm 1 or a haunting image that lingers.
  HIT: Passing is suspended but you must take on a piece of their fate. Choose: Harm 2, a curse described by the GM, or vivid memory of their death that haunts you until you share it with another.
  MISS: Death's claim transfers to you partially. The creature lives but you begin to wither - Harm 3 and one spirit nearby notices your vulnerability, circling like carrion bird waiting for you to fall.
-

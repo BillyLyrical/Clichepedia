@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Martial) 
 A conqueror crowned in blood and madness, this godling embodies the divine folly of empire - a tyrant who won immortality through mass murder but lost his humanity to PTSD, drunken debauchery, and the weight of endless conquest. He leads armies into doomed campaigns for ego alone, demands worship as a living god while blacking out with wine, and calls on companions to die for him with the same casual cruelty he shows messengers bearing bad news. His grand ambition collides constantly with petty reality: the crown cuts his flesh, his dead lover whispers accusations, and his empire fractures through the rivalries he encourages.
 
 Cantrips:
-1) Sackcloth and Purple - Shift between rags and regalia to manipulate perceptions.
-2) Bacchanal's Vigor - Push past exhaustion with wine; take Harm 1 but act immediately.
-3) Horse-Lord's Whispers - Calm or incite steeds with a glance.
-4) Misericorde - A hidden blade, always drawn at the perfect moment.
-5) The King's Face - Wear the likeness of the dead for an hour.
-6) Phalanx Dream - Briefly animate fallen soldiers to hold a line.
+- Shift between rags and regalia to manipulate perceptions.
+- Push past exhaustion with wine; take Harm 1 but act immediately.
+- Calm or incite steeds with a glance.
+- A hidden blade, always drawn at the perfect moment.
+- Wear the likeness of the dead for an hour.
+- Briefly animate fallen soldiers to hold a line.
 
 1) The March of Folly (Risk +CHA)
 When you lead your forces into a doomed or reckless campaign, roll+CHA.
@@ -47,4 +47,3 @@ When you push beyond all sane limits in pursuit of glory, roll+CON.
  WIN: You find something terrible and glorious; gain a powerful Clue or position that reshapes the entire situation in your favour.
  HIT: The cost is steep; take Harm 2 and suffer one permanent affliction - blindness, madness, or a cursed wound that never heals.
  MISS: Choose which fate befalls you - you are lost forever in uncharted wastes, driven mad by what you witnessed, or killed outright by forces beyond comprehension.
-

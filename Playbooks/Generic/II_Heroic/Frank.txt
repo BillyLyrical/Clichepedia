@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 A mad tinkerer of flesh and brass who speaks in lilting Victorian cadence while stitching nightmares into motion. The Frank walks the line between genius and abomination, driven by an insatiable curiosity about what animates life and how to replicate it. Their workshop hums with voltaic energy, and their creations - patchwork, hissing, weeping things - shamble with borrowed life that remembers its former owners. Every act of creation demands sacrifice; every spark of animation carries the echo of death.
 
 Cantrips:
-- Stitch a wound shut with copper wire
-- Make a dead clock tick again briefly
-- Cause a corpse's fingers to twitch
-- Ignite a spark of static electricity
-- Make a broken gear turn once more
-- Fill an empty jar with the smell of ozone
+- Stitch a wound shut with copper wire.
+- Make a dead clock tick again briefly.
+- Cause a corpse's fingers to twitch.
+- Ignite a spark of static electricity.
+- Make a broken gear turn once more.
+- Fill an empty jar with the smell of ozone.
 
 1) Scavenge for Parts (Exploration +INT)
 When you examine a corpse, broken machine, or ruined structure for usable components, roll+INT.
@@ -47,4 +47,3 @@ When cornered in your workshop, you call upon your creations to defend you, roll
  WIN: Constructs rise and fight for you until destroyed or dismissed.
  HIT: They obey but only until the fight ends - then they watch you with something like hunger, waiting for your next command.
  MISS: They rise, remember every cut and suture, and turn on you first, dealing Harm 2 before anyone can react.
-

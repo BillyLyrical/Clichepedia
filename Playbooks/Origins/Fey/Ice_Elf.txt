@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Survival) Weapon(Light) Ar
 Ice Elves are ancient, cold-hearted survivors of the frozen wastes who view warmth as both a vulnerability and a weapon. They move with glacial precision, speak in measured tones that chill rooms, and calculate every interaction as a transaction of heat and loss. Their magic draws from deep winter itself - not mere temperature but the entropy of endings, the slow freeze that preserves and destroys simultaneously. They are elegant, ruthless, and fundamentally alien to warmer-blooded folk, seeing emotion as a metabolic waste product. Yet their own isolation gnaws at them; they covet the very warmth they despise.
 
 Cantrips:
-- Form a small ice shard for throwing or use as a tool
-- Chill a drink or preserve food briefly against spoilage
-- Make your breath visible in a dramatic, cold plume
-- Create a thin layer of ice on any flat surface
-- Slow the growth of a plant or the healing of a wound slightly
-- Make an object feel unnaturally cold to anyone who touches it
+- Form a small ice shard for throwing or use as a tool.
+- Chill a drink or preserve food briefly against spoilage.
+- Make your breath visible in a dramatic, cold plume.
+- Create a thin layer of ice on any flat surface.
+- Slow the growth of a plant or the healing of a wound slightly.
+- Make an object feel unnaturally cold to anyone who touches it.
 
 1) Chill Assessment (Risk +INT)
 When you pause to analyse a situation for its most efficient, least wasteful solution, roll+INT.
@@ -47,4 +47,3 @@ When you sacrifice your own warmth and vitality to amplify your frost magic beyo
  WIN: Your next frost spell or attack deals double its usual Harm; you feel invigorated by the cold flowing through you.
  HIT: The amplified magic succeeds but leaves you shivering and weakened; take Harm 1 and you cannot use this move again until you rest.
  MISS: The cold overwhelms your body; you freeze partially in place, taking Harm 2 and becoming vulnerable to attack until someone warms you or you struggle free.
-

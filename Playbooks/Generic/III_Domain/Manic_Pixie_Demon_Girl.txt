@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Improvise
 She enters a room and the temperature drops while everyone suddenly remembers their deepest regrets. Part fairy, part fiend, she weaponises whimsy into binding contracts and turns emotional vulnerability into leverage. Her laughter precedes ruin; her affection carries fine print written in blood. She does not merely participate in stories - she hijacks them, rewrites endings with glitter pens, and leaves a trail of broken hearts and fulfilled prophecies in equal measure.
 
 Cantrips:
-- Summon a giggling imp that distracts enemies for one turn
-- Write magically binding contracts on any scrap of paper
-- Make objects sparkle with illusory glamour until dawn
-- Curse someone so their shoes untie at critical moments
-- Create a pocket party atmosphere that calms tensions briefly
-- Read the emotional undercurrents of any room or person
+- Summon a giggling imp that distracts enemies for one turn.
+- Write magically binding contracts on any scrap of paper.
+- Make objects sparkle with illusory glamour until dawn.
+- Curse someone so their shoes untie at critical moments.
+- Create a pocket party atmosphere that calms tensions briefly.
+- Read the emotional undercurrents of any room or person.
 
 1) Oops, Did I Break Your Heart? (Social +CHA)
 When you playfully push someone's boundaries - emotionally, physically, or magically - roll+CHA.
@@ -47,4 +47,3 @@ When you forcibly edit someone's fate using demonic contract magic and sheer cha
  WIN: You rewrite their destiny - choose a new class, alignment, or core motivation for them.
  HIT: It works but you must take on a piece of their old fate as your own (gain their curse, enemy, or tragic flaw).
  MISS: You have torn the narrative itself - now the Story is hunting you to restore balance.
-

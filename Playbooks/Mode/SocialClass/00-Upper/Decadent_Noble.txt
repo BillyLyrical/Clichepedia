@@ -4,12 +4,12 @@ Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armou
 A fallen house's last heir or a rising pretender, you wield patronage, scandal, and spectacle as weapons. Your power lies not in arms but in perception - who owes whom, what is whispered behind fans, which debts can be called in at the right moment. You host, you scheme, you indulge, and you always maintain the appearance of effortless superiority even as your coffers empty and rivals close in.
 
 Cantrips:
-- You detect lies told to your face within five minutes
-- Your compliments erase minor grudges for one hour
-- You identify any fabric, wine, or jewel by inspection alone
-- Servants anticipate and provide what you need unasked
-- Your signature convinces anyone of document authenticity
-- You recall every name and title mentioned in conversation
+- You detect lies told to your face within five minutes.
+- Your compliments erase minor grudges for one hour.
+- You identify any fabric, wine, or jewel by inspection alone.
+- Servants anticipate and provide what you need unasked.
+- Your signature convinces anyone of document authenticity.
+- You recall every name and title mentioned in conversation.
 
 1) Command the Room (Social +CHA)
 When you enter a gathering and assert your presence through grand gesture, declaration, or display of wealth:
@@ -40,4 +40,3 @@ When your schemes are exposed, debts come due at once, or you must flee a gather
  WIN: You escape with dignity intact and leave behind a distraction that occupies your pursuers for hours.
  HIT: You escape but choose 1: you abandon something valuable behind you; your departure is witnessed by someone who will report it; you arrive at your destination dishevelled or missing an important item.
  MISS: Your exit becomes a spectacle of panic. Harm 1 from the scramble, and whoever was pursuing you now knows exactly where you fled to and why.
-

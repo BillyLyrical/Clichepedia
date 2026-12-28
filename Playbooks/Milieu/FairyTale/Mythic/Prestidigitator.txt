@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improv
 The Prestidigitator is a master of minor magic wielded with major flair. Their power lies not in raw force but in clever application - sleight of hand, misdirection, and illusions that exploit the gap between appearance and reality. They carry themselves as grand magicians while performing parlor tricks, convinced their small-scale art conceals vast potential. Their greatest weakness is taking themselves too seriously; their greatest strength is making others take their deceptions seriously.
 
 Cantrips:
-- Create or extinguish a small flame
-- Make objects appear dirty or clean
-- Produce harmless sounds from your hands
-- Chill, warm, or flavor food and drink
-- Create simple illusions of light and color
-- Make minor objects float briefly
+- Create or extinguish a small flame.
+- Make objects appear dirty or clean.
+- Produce harmless sounds from your hands.
+- Chill, warm, or flavor food and drink.
+- Create simple illusions of light and color.
+- Make minor objects float briefly.
 
 1) Misdirection (Social +CHA)
 When you create a distraction to shift attention away from what truly matters, roll+CHA.
@@ -51,4 +51,3 @@ When you set up a magical trap, prank, or elaborate scheme designed to fool some
  WIN: Your trap springs perfectly; they fall for it completely and suffer the consequence you intended.
  HIT: They take the bait but something goes slightly wrong - perhaps the trap affects you too, or they escape with minor harm.
  MISS: Your scheme backfires spectacularly; they see through it and turn your own trick against you.
-

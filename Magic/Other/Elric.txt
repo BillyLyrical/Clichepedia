@@ -2,7 +2,7 @@
 
 A slim volume bound in black sharkskin, its pages brittle as old bone. Within lie the invocation formulae, drug recipes, and pact-terms passed down through the sorcerer-emperors of Melniboné. Magic here is never free: it demands silver tokens dropped into the deep, blood pledges to chaos queens, or the slow erosion of one's own vitality. The elemental lords Straasha, Groomsheet, and Kakatal answer only when properly bribed; the Dead Gods' hounds hunger for living flesh; and the actor-demons will warp any who mispronounce their names. To wield these arts is to trade with forces older than humanity itself - and they always collect what is owed.
 
-## Cantrips
+Cantrips:
 - Flick a coin so it spins forever on its edge, never falling.
 - Make your shadow detach and creep ahead of you by a few paces.
 - Whisper into a flame until it speaks back in a child's voice.
@@ -10,7 +10,7 @@ A slim volume bound in black sharkskin, its pages brittle as old bone. Within li
 - Bind a wound shut with a thread of silver light from your fingertip.
 - Make an enemy's weapon feel suddenly heavy and cold in their grip.
 
-## Spells
+Spells
 
 1) Call of Straasha (I, Elemental/Exploration, WIS)
 When you whisper the ancient pact-words of Melniboné over open water to invoke the Lord of the Water Elementals:
@@ -83,4 +83,3 @@ When you draw the black runesword to feast upon the souls of an entire enemy for
  WIN: You slay a titan, god, or entire regiment in a single sweeping scene. You gain endless temporary vitality, but the blade reshapes the outcome of the campaign map completely.
  HIT: The black blade feasts, but choose 1: the sword slays a beloved companion in the chaos, the blade grows temporarily uncontrollable in your grip, or the cosmic Balance is shattered (bringing about an apocalyptic era).
  MISS: The daemon blade turns in your hand. Stormbringer drinks your own soul, ending your mortal existence instantly. Mark XP.
-

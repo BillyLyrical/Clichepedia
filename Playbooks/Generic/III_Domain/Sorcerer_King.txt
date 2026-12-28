@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Heavy) Armou
 You are an ancient sorcerer who has ruled your city-state for centuries, drawing power from the land itself and paying the price in its gradual decay. Your spellbook contains knowledge older than nations, and your body - though mortal in origin - has been sustained by magic so potent that death has become a mere inconvenience. You command armies, spies, and temples, yet you know that true power lies not in subjects but in secrets: the forbidden arts that let you transform into a colossal dragon, defy mortality itself, and bend lesser minds to your will. Your dominion is absolute, but it rests on a foundation of stolen life force, and one day the land may rise up against its master.
 
 Cantrips:
-- Withering Touch: Your target ages visibly and suffers Harm 1.
-- Ashen Breath: You exhale magical ash that blinds or chokes nearby foes.
-- Stone Skin: Your skin hardens like rock, granting Light Armour until the scene ends.
-- Mind Snare: A creature must roll+WIS or be charmed by you for a moment.
-- Ley Line Sight: You perceive magical currents and hidden enchantments in the area.
-- Puppet String: An object or small creature moves as if pulled by invisible strings.
+- Your target ages visibly and suffers Harm 1.
+- You exhale magical ash that blinds or chokes nearby foes.
+- Your skin hardens like rock, granting Light Armour until the scene ends.
+- A creature must roll+WIS or be charmed by you for a moment.
+- You perceive magical currents and hidden enchantments in the area.
+- An object or small creature moves as if pulled by invisible strings.
 
 1) Defile and Cast (Magic +INT)
 When you cast a spell by draining the life force from the land around you, roll+INT.
@@ -47,4 +47,3 @@ When you enchant, corrupt, or dominate someone through your sorcery, roll+WIS.
  WIN: They become bound to your will for a time. You can command them as a pawn in your schemes.
  HIT: They're influenced but retain some autonomy - they'll follow your lead unless it conflicts with their deepest desire, which the GM reveals to you.
  MISS: Your magic backfires on them or you. They become immune to your charms, turn your own enchantment against you, or attract a rival sorcerer's attention.
-

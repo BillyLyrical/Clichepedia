@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Survival) Weapon(Exotic) 
 You were taken by the Fae, altered in Arcadia, and forced to serve a True Fae lord. You escaped back to Earth only to discover your life had been usurped by a Fetch doppelganger. Now you exist between worlds, wielding Contracts - magical pacts with reality itself - while haunted by memories of your abduction. Every power you wield carries a price; every bargain binds you as much as it empowers you. You are both human and Fae-touched, forever caught in the tension between reclaiming what was stolen and succumbing to the strangeness that now lives within you.
 
 Cantrips:
-- Fae Glamour: Weave illusions to disguise yourself or alter your appearance briefly.
-- Hedge Step: Blink into the Hedge and reappear a short distance away.
-- Mirror Walk: Slip through any reflective surface to travel unseen.
-- Wyrd Sense: Detect nearby Fae, Glamour, or supernatural forces within sight.
-- Goblin Contract: Make a quick deal with a minor Hedge creature for temporary aid.
-- Changeling's Mark: Brand someone with a minor Fae blessing or curse lasting one day.
+- Weave illusions to disguise yourself or alter your appearance briefly.
+- Blink into the Hedge and reappear a short distance away.
+- Slip through any reflective surface to travel unseen.
+- Detect nearby Fae, Glamour, or supernatural forces within sight.
+- Make a quick deal with a minor Hedge creature for temporary aid.
+- Brand someone with a minor Fae blessing or curse lasting one day.
 
 1) The Mask and the Mien (Performance +CHA)
 When you use your Fae nature to deceive or intimidate someone, roll+CHA.
@@ -47,4 +47,3 @@ When you use your tragic story to gain sympathy or manipulate others, roll+CHA.
  WIN: They are moved to help you or forgive you without reservation.
  HIT: They are swayed but see through the manipulation; they demand a price for their aid.
  MISS: They mock your tale or turn away in disgust; your reputation suffers.
-

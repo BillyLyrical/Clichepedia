@@ -47,4 +47,3 @@ When you share your paganism with someone curious or sympathetic, roll+CHA.
  WIN: They embrace your faith and become a committed ally who will aid you at personal cost.
  HIT: They're intrigued but challenged - name what about your beliefs confuses, offends, or tests them in some specific way.
  MISS: They reject your faith harshly, perhaps converting others against you or revealing your beliefs to those who would persecute you for them.
-

@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Academic) Drive(Survival) Weapon(Improvi
 A bitter cynic trapped in an endless loop of the same day, forced to confront their shadow and grow through repetition until they can finally break free. Each cycle offers another chance to master skills, face flaws, and sacrifice for others - but also another opportunity to wallow in despair or selfishness. The tragedy lies in knowing everything yet changing nothing; the comedy in attempting grand transformations within twenty-four hours.
 
 Cantrips:
-- Rewind a dropped object back into your hand
-- Hear echoes of yesterday's conversations nearby
-- See faint traces of what happened here before dawn
-- Make a coin flip land as you wish it had
-- Recall one forgotten detail from earlier today
-- Sense when someone is repeating themselves
+- Rewind a dropped object back into your hand.
+- Hear echoes of yesterday's conversations nearby.
+- See faint traces of what happened here before dawn.
+- Make a coin flip land as you wish it had.
+- Recall one forgotten detail from earlier today.
+- Sense when someone is repeating themselves.
 
 1) Waking to the Same Morning (Narrative +WIS)
 When you wake up and recognise the day has begun again, roll+WIS.
@@ -40,4 +40,3 @@ Once per session, when you perform a truly selfless act of great significance, r
 
 6) Wisdom Earned (Social +CHA)
 You can mentor another character through their struggles based on your experience of eternal return. They gain a Clue about their situation or succeed at their next attempt despite complications, but you must relive one of your own past failures - describe it briefly and accept its emotional weight as Harm 1 to yourself.
-

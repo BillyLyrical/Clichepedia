@@ -2,7 +2,7 @@
 
 This spellbook belongs to practitioners of the old Mesoamerican arts, those who maintain covenant with the gods through blood, breath, and burning resin. Its pages are bound in deerskin and stained with copal smoke; each spell requires a transaction - an offering of flesh, tears, or sacred substance exchanged for divine attention. The magic operates on reciprocity: Tezcatlipoca grants visions but demands disorientation as payment; Huitzilopochtli lends solar speed to blades but expects the cut of sacrifice first. Practitioners navigate a pantheon of capricious deities - Quetzalcoatl's wisdom, Tlaloc's storms, Mictlantecuhtli's underworld legions - each requiring specific rituals and payments. The atmosphere is one of solemn ceremony mixed with visceral risk; every spell carries the weight of cosmic balance, where failure means not merely missed effect but active backlash from offended gods or unleashed spirits.
 
-# Cantrips
+Cantrips:
 - You light a stick of copal incense with your bare fingers.
 - A small obsidian shard floats briefly before dropping back down.
 - You whisper to a hummingbird and it flies in your direction.
@@ -10,7 +10,7 @@ This spellbook belongs to practitioners of the old Mesoamerican arts, those who 
 - A drop of water turns into a tiny jade bead.
 - You snap your fingers and hear distant thunder rumble once.
 
-# Spells
+Spells
 
 1) Smoking Mirror Vision (I, Aztec/Exploration, WIS)
 When you gaze into a polished obsidian mirror smeared with soot:
@@ -83,4 +83,3 @@ When you perform a monumental ritual sacrifice to feed the cosmic sun god Tonati
  WIN: You prevent a cosmic cataclysm affecting your region, restore light to dying lands, and grant your allies divine solar favour for an age.
  HIT: The sun rises victorious, but choose 1: the ritual permanently drains your mortality transforming you into a golden celestial statue, a rival pantheon of dark gods marks you for eternal execution, or the sun's favour demands constant future tribute from your people.
  MISS: The sun god rejects the tribute; darkness swallows the sky as star-demons (Tzitzimime) descend upon your domain. Mark XP.
-

@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Exotic) A
 The midnight devil at the crossroads, offering power and temptation at a price. You appear when mortals stand at their most desperate, whispering deals that promise everything while binding both parties to consequences neither fully understands. Your music stirs souls, your contracts are law, and every debt you collect brings you closer to something ancient and hungry within yourself.
 
 Cantrips:
-- Summon a flame that burns without heat or light
-- make your voice carry as if from great distance
-- create the illusion of a crossroads at any location
-- play a single haunting note on an unseen instrument
-- cause shadows to move independently for a moment
-- make a coin always land on its edge when flipped
+- Summon a flame that burns without heat or light.
+- Make your voice carry as if from great distance.
+- Create the illusion of a crossroads at any location.
+- Play a single haunting note on an unseen instrument.
+- Cause shadows to move independently for a moment.
+- Make a coin always land on its edge when flipped.
 
 1) What'll You Give Me? (Social +CHA)
 When you offer a deal to someone desperate, roll+CHA.
@@ -47,4 +47,3 @@ When you appear at a pivotal moment of choice, roll+DEX.
  WIN: You arrive perfectly timed and those present seek your aid or bargain with you.
  HIT: You arrive but find multiple parties already making their own competing deals.
  MISS: You're late or misplaced; someone else claims the opportunity while you watch.
-

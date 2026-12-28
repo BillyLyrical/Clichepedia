@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Rural) Drive(Duty) Weapon(Improvised) Ar
 You don't wave wands or cackle at the moon. You mend bones, brew sensible tea, and stare down fools with a look that could curdle milk. Magic? Pah. You just pay attention - and do what needs doing. But sometimes the edges of the world get thin, and someone's got to hold them together. Your power lies not in flashy spells but in headology, practical wisdom, and the stubborn common sense that makes ancient powers blink first.
 
 Cantrips:
-- Calm a frightened child with a pinch of lavender and firm words
-- Make a cup of tea taste like home no matter where you are
-- Sense when someone nearby is lying to themselves
-- Mend a small tear in cloth or skin with a stitch of thread
-- Find your way back by following the smell of woodsmoke
-- Make a lock stick or click open with a drop of oil and patience
+- Calm a frightened child with a pinch of lavender and firm words.
+- Make a cup of tea taste like home no matter where you are.
+- Sense when someone nearby is lying to themselves.
+- Mend a small tear in cloth or skin with a stitch of thread.
+- Find your way back by following the smell of woodsmoke.
+- Make a lock stick or click open with a drop of oil and patience.
 
 1) Borrow a Head (Social +WIS)
 When you use headology to see through someone's eyes, understand their fear, or nudge their choice, roll+WIS.
@@ -47,4 +47,3 @@ When you take on the pain, fear, or sin of your community to keep them whole, ch
 - Bear it yourself: They heal but you mark a permanent scar (physical or spiritual) that others can see.
 - Share it out: The weight leaks; someone innocent nearby begins suffering in your place - name who and how.
 This move can be used once per session.
-

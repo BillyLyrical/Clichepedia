@@ -4,7 +4,13 @@ Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armo
 
 You carry the seal of a sorcerer-king and wield their authority across distant provinces. Your power is immense yet borrowed; you command others while remaining utterly dependent on your liege's favour. Every decree you issue, every judgement you pass, echoes back to the throne - for better or worse. You are both enforcer and supplicant, imposing order while constantly petitioning for the strength to maintain it.
 
-Cantrips: Brand with sigil of authority; summon minor chains of light to bind; speak in amplified voice carrying across crowd; reveal hidden writing or forgeries; create brief blinding flash of holy light; sense presence of magic within line of sight.
+Cantrips:
+- Brand with sigil of authority.
+- Summon minor chains of light to bind.
+- Speak in amplified voice carrying across crowd.
+- Reveal hidden writing or forgeries.
+- Create brief blinding flash of holy light.
+- Sense presence of magic within line of sight.
 
 1) Royal Decree (Social +CHA)
 When you invoke the authority of your sorcerer-king to command someone, roll+CHA.
@@ -35,4 +41,3 @@ When you query your web of informants, contacts, and royal agents about a person
 
 6) Seal and Sigil (Permission)
 Your badge, seal, and documents authenticate you as an agent of the crown. You may enter restricted areas, inspect ledgers and records, verify forgeries, and demand audience with local officials. When your authority is questioned by someone without royal backing, they must produce their own credentials or yield.
-

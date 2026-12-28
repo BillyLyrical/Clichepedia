@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Milieu Magician blends genuine arcane talent with theatrical presentation, understanding that magic demands both skill and spectacle. They maintain collections of tomes, artifacts, and familiar creatures while following prophecies they half-believe. Their hubris often leads to spectacular backfires - dangerous yet undignified failures that reveal the gap between their self-image as masters of cosmic forces and their actual precarious relationship with the power they wield.
 
 Cantrips:
-- Produce or extinguish a small flame with a gesture
-- Make an object appear heavier or lighter than it is
-- Cause a brief, loud noise from nowhere in particular
-- Temporarily make yourself invisible to one person's sight
-- Heal a minor wound on yourself or another instantly
-- Speak in a voice that echoes as if from far away
+- Produce or extinguish a small flame with a gesture.
+- Make an object appear heavier or lighter than it is.
+- Cause a brief, loud noise from nowhere in particular.
+- Temporarily make yourself invisible to one person's sight.
+- Heal a minor wound on yourself or another instantly.
+- Speak in a voice that echoes as if from far away.
 
 1) Grand Gesture (Magic +INT)
 When you improvise a dramatic magical feat beyond your prepared spells, roll+INT.
@@ -48,4 +48,3 @@ When a moment arrives that matches an old prophecy or destiny you've foreseen, r
  WIN: You act in perfect harmony with fate; the situation resolves in your favour and you gain insight into what comes next - choose one Clue about future events unfolding around you.
  HIT: Fate works through you but demands a price - choose one: sacrifice something precious to you, accept an obligation to someone or something greater than yourself, or endure Harm 2 as destiny takes its toll on your mortal body.
  MISS: You misread the signs; what seemed like destiny was merely coincidence. You waste your effort and expose yourself to danger you could have avoided - take Harm 1 and lose any advantage you thought you had secured.
-

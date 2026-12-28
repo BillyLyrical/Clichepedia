@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Exotic) 
 
 A faerie lord is an agent of the unseen court, wielding glamour and ancient bargains to shape mortal affairs. They move between worlds with polished manners but alien priorities, always aware that their sovereign watches and that every display of power risks petty complications from offended superiors or twisted consequences. Their authority is real but fragile - maintained through ritual, reputation, and the constant performance of grandeur against a backdrop of mortal pettiness.
 
-Cantrips: Summon a floating light; make an object appear as another similar thing briefly; produce distant music or laughter; cause flowers to bloom or wilt on touch; create momentary fog in a small area; make your voice echo or seem to come from elsewhere.
+Cantrips:
+- Summon a floating light.
+- Make an object appear as another similar thing briefly.
+- Produce distant music or laughter.
+- Cause flowers to bloom or wilt on touch.
+- Create momentary fog in a small area.
+- Make your voice echo or seem to come from elsewhere.
 
 1) Invoke Sovereign Authority (THEMATIC +CHA)
 When you invoke the name of your sovereign, the Faerie Queene, to command attention or aid, roll+CHA.
@@ -41,4 +47,3 @@ When you make a deal with someone using faerie legal formalities, roll+CHA.
  WIN: They agree to your terms and will honour them faithfully without trickery.
  HIT: They agree but will try to twist the terms to their advantage later - the GM notes how.
  MISS: They refuse your offer and demand something more from you first.
-

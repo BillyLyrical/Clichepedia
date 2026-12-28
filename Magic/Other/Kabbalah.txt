@@ -2,7 +2,7 @@
 
 A worn leather grimoire bound in silver clasps, its pages filled with intricate Hebrew lettering and geometric diagrams. This spellbook channels the ancient Kabbalistic arts - the manipulation of divine names, sacred geometry, and spiritual ascent to bend reality through intention and holy utterance. Its magic demands precision; a misplaced letter or wandering thought can turn blessing into curse. Practitioners study the Sephirotic tree, meditate upon the 72 Names, and fashion clay guardians to walk beside them in peril.
 
-Cantrips
+Cantrips:
 - Trace a protective sigil that glows faintly for an hour.
 - Whisper a name that makes small objects tremble briefly.
 - Fold parchment into a shape that reveals hidden writing.
@@ -81,4 +81,3 @@ When you enact a focused ritual to contract divine energy and repair something b
  WIN: You mend the fabric of what is damaged, restoring it to its original state as if nothing had gone wrong.
  HIT: The repair takes hold, but choose 1: the divine contraction leaves a small dead-magic spot where your hands touched, you must sacrifice something of equal value to complete the work, or the mended thing bears a visible scar of light.
  MISS: The vessels shatter under the pressure, making the damage worse than before and scattering fragments in all directions. Mark XP.
-

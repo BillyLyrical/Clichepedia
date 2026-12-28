@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvis
 A maestro of flesh and scholar of suffering, the Doctor wears their brilliance like a top hat - tall, imposing, and slightly askew. They heal with one hand and dissect with the other, never quite deciding which act pleases them more. Every cure they administer carries the seed of a greater malady; every patient becomes both beneficiary and experiment. Their arrogance is absolute: death itself is merely an unskilled surgeon making crude cuts where precision should reign.
 
 Cantrips:
-- Sterile Field: A gesture banishes filth and infection from any surface within arm's reach.
-- Bone's Whisper: Tap a rib or skull to learn the cause of death of whoever it belonged to.
-- Leech's Pact: Place a leech that absorbs poison or disease, transferring it into itself.
-- Hysteria's Visage: Flash your surgical tools to make the weak-willed faint or flee in terror.
-- Clockwork Pulse: Wind a key inserted in a patient's chest to restart their failing heart.
-- The Lancet's Lullaby: A scalpel's cut sings, soothing all pain into numbness for one hour.
+- A gesture banishes filth and infection from any surface within arm's reach.
+- Tap a rib or skull to learn the cause of death of whoever it belonged to.
+- Place a leech that absorbs poison or disease, transferring it into itself.
+- Flash your surgical tools to make the weak-willed faint or flee in terror.
+- Wind a key inserted in a patient's chest to restart their failing heart.
+- A scalpel's cut sings, soothing all pain into numbness for one hour.
 
 1) The Chirurgeon's Sovereign Hand (Risk +INT)
 When you perform a medical procedure beyond mortal skill on a living subject, roll+INT.
@@ -47,4 +47,3 @@ When you turn a space into your surgical domain for an extended procedure or exp
  WIN: The room obeys your will; tools appear as needed, light bends to illuminate perfectly, pain is optional for subjects, and time seems to slow.
  HIT: The room cooperates but hungers for more; after the procedure it demands another subject or it will decay.
  MISS: The space rejects you; instruments fail, lights flicker out, and your patient suffers unnecessarily while you fumble.
-

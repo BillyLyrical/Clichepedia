@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Exotic)
 The Force Mage treats magic as applied physics, channeling the fundamental forces that underlie all matter - gravity, electromagnetism, the strong and weak nuclear bonds. Armed with a rod or staff that extends their will into the world, they calculate trajectories, measure pressures, and impose order through precise application of raw power. Their ambition is grand: to comprehend reality's architecture so thoroughly that nothing can resist them. Yet force, once unleashed, obeys no one - least of all its caster. The Force Mage walks a tightrope between intellectual mastery and chaotic destruction, forever balancing precision against the petty, unpredictable consequences of bending nature itself.
 
 Cantrips:
-- Make an object weightless for a moment
-- Cause metal objects to cling together magnetically
-- Create a brief spark or static discharge
-- Nudge a small object without touching it
-- Make something feel heavier or lighter
-- Generate a faint hum or vibration in the air
+- Make an object weightless for a moment.
+- Cause metal objects to cling together magnetically.
+- Create a brief spark or static discharge.
+- Nudge a small object without touching it.
+- Make something feel heavier or lighter.
+- Generate a faint hum or vibration in the air.
 
 1) Channel Force (COMBAT +INT)
 When you unleash a blast of pure force at an enemy or obstacle, roll+INT.
@@ -41,4 +41,3 @@ Choose one fundamental force as your speciality: gravity, electromagnetism, stro
 
 6) Rod as Extension (THEMATIC)
 Your rod or staff is an extension of yourself. When holding it, choose one benefit: cast touch-range spells at 10 feet distance, or maintain concentration-based effects without needing to concentrate. The rod must be within reach for this to function; if disarmed or separated from your focus, you lose this advantage until you retrieve it.
-

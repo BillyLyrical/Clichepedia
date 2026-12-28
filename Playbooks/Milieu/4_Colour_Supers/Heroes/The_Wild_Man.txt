@@ -4,12 +4,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised)
 Half-human, half-beast - an urban legend who howls from fire escapes and strikes from shadows. A warning that civilisation is thinner than people think. Perfect for a vigilante who fights like a feral thing because maybe they are. Each use of primal power draws the animal closer to the surface; victories feed street myths rather than headlines, and one day you might not change back at all.
 
 Cantrips:
-- Improvised Claws: Bottle shards or filed nails deal Harm 1 when you scratch.
-- Sewer Pathways: You know underground shortcuts and hiding places better than any map.
-- Throat-Rattling Mimicry: Perfect imitation of snarling dog, hissing cat, or something worse.
-- Gutter Alchemy: Crude stimulants from adrenaline and bitter roots grant temporary vigour.
-- Fear of the Dark: You vanish into shadows too quickly - man or stray animal?
-- Pack Tactics: Stray animals sometimes follow you; they may help when called upon.
+- Bottle shards or filed nails deal Harm 1 when you scratch.
+- You know underground shortcuts and hiding places better than any map.
+- Perfect imitation of snarling dog, hissing cat, or something worse.
+- Crude stimulants from adrenaline and bitter roots grant temporary vigour.
+- You vanish into shadows too quickly - man or stray animal?
+- Stray animals sometimes follow you; they may help when called upon.
 
 1) Stalk Through Concrete Jungle (Stealth +DEX)
 When you move through alleys, rooftops, or sewers as if your natural habitat, roll+DEX.
@@ -46,4 +46,3 @@ When you resist slipping fully into the wild after using bestial abilities, roll
  WIN: You keep the beast in check - for now. Body returns to human form; retain full reason.
  HIT: You cling to reason but body betrays you. Choose one: claws unsheathe, teeth lengthen, or voice becomes permanent growl until rest.
  MISS: The animal takes over completely. Act on pure instinct next scene - friend and foe judged by smell and movement alone.
-

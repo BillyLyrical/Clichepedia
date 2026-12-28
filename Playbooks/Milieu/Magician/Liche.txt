@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Academic) Drive(Survival) Weapon(Exotic) A
 An ancient undead sorcerer who has cheated death through forbidden ritual. The Liche commands necrotic magic, raises and controls the dead, and sustains itself through a hidden phylactery. Its presence withers life and inspires dread; its ambition is boundless but its humanity erodes with each century of undeath.
 
 Cantrips:
-- Animate a corpse as a shambling servant for one hour
-- See in magical or natural darkness up to sixty feet
-- Cause a wound to fester, inflicting Harm 1 over time
-- Chill the air within ten feet, slowing movement
-- Speak with the recently dead for brief answers
-- Turn your eyes into hollow sockets that frighten mortals
+- Animate a corpse as a shambling servant for one hour.
+- See in magical or natural darkness up to sixty feet.
+- Cause a wound to fester, inflicting Harm 1 over time.
+- Chill the air within ten feet, slowing movement.
+- Speak with the recently dead for brief answers.
+- Turn your eyes into hollow sockets that frighten mortals.
 
 1) Aura of Dread (Social +CHA)
 When you stand revealed and let your undead nature wash over those nearby, roll+CHA.
@@ -44,4 +44,3 @@ When you trap a dying soul in an artefact to fuel your power or interrogate it, 
  WIN: The soul is bound; gain one Clue from its knowledge or use its essence to empower one future magic Move this session.
  HIT: The soul is trapped but screams ceaselessly, disturbing nearby mortals and drawing scrutiny.
  MISS: The soul escapes into your phylactery instead - it now whispers to you constantly, knowing secrets you would prefer forgotten.
-

@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Curiosity) Weapon(Improvis
 A goblin bard is a ragged, sharp-eyed performer who carries the weight of underfolk history in their croaking voice and bent spine. They sing songs that work too well, revealing truths nobody wanted to hear at prices nobody expected to pay. Their art is genuine magic wrapped in petty irony - every ballad succeeds but always costs something small and real: a forgotten name, an exposed shame, an awakened hunger in the dark.
 
 Cantrips:
-- Hum a tune that makes small objects rattle or vibrate
-- Sing a note so high it cracks thin glass or pottery
-- Whistle to attract the attention of birds or small animals
-- Croak out words that echo unnaturally far into darkness
-- Throat-sing two tones at once, confusing listeners' sense of direction
-- Belt a chord that momentarily silences all other sound nearby
+- Hum a tune that makes small objects rattle or vibrate.
+- Sing a note so high it cracks thin glass or pottery.
+- Whistle to attract the attention of birds or small animals.
+- Croak out words that echo unnaturally far into darkness.
+- Throat-sing two tones at once, confusing listeners' sense of direction.
+- Belt a chord that momentarily silences all other sound nearby.
 
 1) Cacophonous Ballad (Performance +CHA)
 When you sing a song of goblin lore to inspire your companions in danger, roll+CHA.
@@ -41,4 +41,3 @@ When you lead a drinking song among companions after hardship, choose one:
 
 6) Chaos-Chant of the Laughing Moon (Thematic)
 When you sing under moonlight while already wounded or desperate, the moon's madness flows through your song. Your next attack deals Harm 2 instead of Harm 1, but after it lands you must choose: flee in panic for a moment, or reveal a private shame to everyone nearby.
-

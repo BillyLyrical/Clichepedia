@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Survival) Weapon(Exotic) A
 An ancient undead fey who chose immortality over life and now maintains a court of preserved curiosities while slowly consuming everything around them. They speak in riddles about time, treat death as an aesthetic choice, and view mortals as ephemeral treasures to be collected or consumed. Their beauty is artifice; their wisdom is loneliness stretched across centuries into something vast and hungry.
 
 Cantrips:
-- Cause a flower to bloom or wither instantly
-- Speak briefly with a corpse or skeleton
-- Create a brief illusion of yourself elsewhere
-- Make objects seem heavier or lighter at will
-- Summon a small swarm of insects or moths
-- Temporarily halt decay in something small
+- Cause a flower to bloom or wither instantly.
+- Speak briefly with a corpse or skeleton.
+- Create a brief illusion of yourself elsewhere.
+- Make objects seem heavier or lighter at will.
+- Summon a small swarm of insects or moths.
+- Temporarily halt decay in something small.
 
 1) Garden of the Unchanging (Magic +INT)
 When you cast a spell drawing on your undead fey essence, roll+INT. Your magic works through preservation and decay simultaneously.
@@ -47,4 +47,3 @@ When you confront the truth about yourself, your situation, or your path forward
  WIN: Clear vision; gain 2 Clues about what is truly at stake and what must be done.
  HIT: Truth revealed but painful; describe one harsh reality you now cannot unsee about yourself or your quest.
  MISS: The mirror shows not truth but your deepest delusion as fact; you become convinced of something false that will guide your actions disastrously.
-

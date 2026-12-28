@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Trade) Drive(Curiosity) Weapon(Improvised
 The Artificer is a master craftsman who solves problems not with spells or swords but with clever devices and gadgets. They carry a kit of tools and inventions, constantly tinkering and improving their creations. Where others see broken objects, they see potential; where magic users cast spells, the Artificer builds something that does the job better - usually. Their workshop is their sanctuary, and their latest invention is always just one more tweak away from perfection... or catastrophic failure.
 
 Cantrips:
-- Spark a small flame with a flint device
-- Create a brief flash of light to blind momentarily
-- Produce a loud mechanical clatter to distract
-- Generate static electricity for a mild shock
-- Emit a whistling sound at various pitches
-- Cause small metal objects to vibrate or rattle
+- Spark a small flame with a flint device.
+- Create a brief flash of light to blind momentarily.
+- Produce a loud mechanical clatter to distract.
+- Generate static electricity for a mild shock.
+- Emit a whistling sound at various pitches.
+- Cause small metal objects to vibrate or rattle.
 
 1) Craft a Device (Crafting +INT)
 When you spend time and materials in your workshop creating or repairing something, roll+INT.
@@ -47,4 +47,3 @@ When you present a new invention to an audience, patron, or potential buyer, rol
  WIN: They're thrilled and offer you exactly what you hoped for - funding, contract, or acclaim.
  HIT: They like it but choose one: want changes before committing, offer less than expected, or a rival is watching and takes notes.
  MISS: The demonstration goes wrong in front of everyone - your invention malfunctions publicly and you lose face with your audience.
-

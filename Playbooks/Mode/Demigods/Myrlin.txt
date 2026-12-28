@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 The Norse Merlin walks the line between sage and fool, god and pawn. The weird clings to you - fate's threads tangle around your fingers whether you grasp them willingly or not. You carve runes that whisper madness, chant at gallows where the dead still murmur, and pose riddles older than the gods themselves. Each spell bends wyrd a little more, but each bending costs something: a memory, a mark on your body, the attention of jealous powers who notice when mortals meddle with destiny. You see doom clearly - perhaps too clearly - and must decide whether to warn others or simply watch the threads play out. The comedy lies in your grand prophetic postures collapsing under petty physical costs; the tragedy in knowing what's coming and being powerless, or choosing not to act, to stop it.
 
 Cantrips:
-- Raven's Tongue: Your words come out as croaks and prophecy.
-- Mead-Memory: Drink a thing's name to forget it - yours or another's.
-- Fenrir's Grin: Your shadow snarls when someone lies near you.
-- Frost-Fingered: Touch metal to make it weep with morning dew.
-- Bone-Rattle: Shake a tooth or knuckle to summon its owner's ghost for one question.
-- Skald's Curse: Hum a tune that sticks in the mind; next sleep they dream your choice.
+- Your words come out as croaks and prophecy.
+- Drink a thing's name to forget it - yours or another's.
+- Your shadow snarls when someone lies near you.
+- Touch metal to make it weep with morning dew.
+- Shake a tooth or knuckle to summon its owner's ghost for one question.
+- Hum a tune that sticks in the mind; next sleep they dream your choice.
 
 1) Wyrd-Weaver's Gambit (Magic +INT)
 When you twist fate with a reckless spell, roll+INT.
@@ -47,4 +47,3 @@ When you chant spells where a man has died, roll+CON.
  WIN: The dead lend their voice - the spell is stronger than normal and affects all within earshot equally.
  HIT: The spell works but the dead also whisper secrets you didn't want to hear. You gain one unwanted Clue about someone's death or betrayal.
  MISS: Something in the grave stirs and takes notice of you. A corpse, root, or bone shifts toward your position.
-

@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Ar
 The Mythic Irish Hero is a larger-than-life figure who lives by the old codes of honour, boasting before battle and paying for every word with blood or glory. They lead bands of warriors, wield legendary weapons passed down through ages, and make deals with gods whose promises are as dangerous as their curses. Their rage can shake mountains but also consume their friends; their wisdom comes wrapped in riddles that may doom them. Every feat they accomplish adds to the song sung about them - and every failure becomes a cautionary tale told by firelight for generations.
 
 Cantrips:
-- Speak to any animal or bird for one minute of conversation
-- Make your voice carry across a battlefield without shouting
-- Light a fire that burns cold and smokeless through the night
-- Cause a fresh wound to close as if by time, not magic
-- See the path someone took within the last hour by their footprints
-- Make yourself appear ten years older or younger at will
+- Speak to any animal or bird for one minute of conversation.
+- Make your voice carry across a battlefield without shouting.
+- Light a fire that burns cold and smokeless through the night.
+- Cause a fresh wound to close as if by time, not magic.
+- See the path someone took within the last hour by their footprints.
+- Make yourself appear ten years older or younger at will.
 
 1) Ríastrad (COMBAT +CON)
 When you let your fury boil over into berserk rage, roll+CON.
@@ -44,4 +44,3 @@ When you strike a deal with gods, spirits, or otherworldly powers for aid beyond
  WIN: The pact holds; you gain the boon promised and the terms remain clear to both parties forever after.
  HIT: You receive the boon but the price is hidden in fine print - a future obligation you cannot yet foresee or refuse.
  MISS: The other party takes your words literally or twists them; you gain something unwanted while they claim what you truly needed.
-

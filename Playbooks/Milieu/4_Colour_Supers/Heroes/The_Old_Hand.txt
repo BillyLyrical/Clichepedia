@@ -4,12 +4,12 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvise
 Grizzled, aching, and somehow still standing - the city won't let you quit. The Old Hand is a relic with bite, a walking archive of the city's sins who knows every shortcut, contact, and dirty trick from decades on the job. Too tired to retire, too stubborn to die, they survive on experience, painkillers, and the knowledge that everyone underestimates them until it's too late.
 
 Cantrips:
-- Retirement Plan: One named bullet kept for a specific target over years.
-- Cane Sword: Walking stick conceals a blade sharp enough to end most fights.
-- Pocket Flask: Contains whiskey or medicine - both ease pain, neither legal.
-- Denture Lockpick: False teeth hide a tool that opens any old lock.
-- Ten-Minute Nap: Sleep anywhere briefly and wake refreshed enough to fight.
-- Old Badge: Tarnished badge from past job still commands respect in some circles.
+- One named bullet kept for a specific target over years.
+- Walking stick conceals a blade sharp enough to end most fights.
+- Contains whiskey or medicine - both ease pain, neither legal.
+- False teeth hide a tool that opens any old lock.
+- Sleep anywhere briefly and wake refreshed enough to fight.
+- Tarnished badge from past job still commands respect in some circles.
 
 1) Seen It All Before (Thematic +WIS)
 When you recognise a situation from your long career, roll+WIS.
@@ -42,4 +42,3 @@ When you call in a favour from your tangled past - an old contact, former collea
 When you lament your choices in the middle of chaos - when everything is going wrong and you wonder why you bother - make a choice:
 - Push through the pain one more time. You gain a moment of clarity that gives you one Clue about how to win, but take Harm 1 from exhaustion.
 - Finally walk away. You can retreat safely from any immediate danger, but whatever you were protecting or pursuing is lost.
-

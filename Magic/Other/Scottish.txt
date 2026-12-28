@@ -2,7 +2,7 @@
 
 A weathered volume bound in stag leather, its pages thick with the scent of dried herbs and sea salt. Within lie the folk magics of the Scottish highlands and islands - not the grand sorcery of courts or academies, but the older arts passed down through generations of crofters, fishermen, and hill-folk who learned to bargain with the unseen neighbours that share their world. The spells here require no elaborate components beyond what grows wild or washes ashore; they demand instead courage, proper timing, and an understanding that every favour from the fae carries its price. Those who wield these arts walk between two worlds - the mortal realm of hearth and home, and the timeless land where the Sidhe dance and ancient powers still hunger.
 
-## Cantrips
+Cantrips:
 - Snap your fingers to light a candle or tinderbox without match or flint.
 - Make a small stone float an inch above your open palm for a moment.
 - Whisper a word that reaches only one chosen ear across a crowded room.
@@ -10,7 +10,7 @@ A weathered volume bound in stag leather, its pages thick with the scent of drie
 - Produce a single copper coin from empty air, warm as if just dropped.
 - Create a brief puff of smoke smelling of peat fire or brine at will.
 
-## Spells
+Spells
 
 1) The Second Sight (I, Divination/Exploration, WIS)
 When you wash your eyes with morning dew gathered from a hazel leaf to peer beyond the mortal veil:
@@ -83,4 +83,3 @@ When you blow a horn of wild bone at midnight to unleash the Wild Hunt across th
  WIN: Spectral hounds and dark rider fae sweep across the countryside, decimating an entire enemy army or tearing down a fortress over the course of a single night.
  HIT: The Hunt rides, but choose 1: the hounds do not distinguish friend from foe once blood is spilled, the riders demand the soul of a fallen commander as payment, or the landscape is left blighted for years to come.
  MISS: The Wild Hunt turns on the horn-blower. You become the quarry for the night's chase. Mark XP.
-

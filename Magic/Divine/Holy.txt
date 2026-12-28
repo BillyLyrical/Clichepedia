@@ -2,7 +2,7 @@
 
 A grimoire of sanctified rites and luminous workings, bound in pale leather and stamped with the sigil of the Sun God. Its pages detail the channeling of holy radiance for combat, cleansing, and consecration - magic that demands faith, focus, and often a price paid in flesh or relic. The spells within draw upon divine authority to blind foes, purge corruption, ward thresholds, and project an aura of sacred command. Each working carries risk: misdirected light, backlash from the filth expelled, or the attention of profane entities stirred by the ritual. Practitioners must maintain unwavering conviction, for doubt weakens the wards and invites judgment.
 
-## Cantrips
+Cantrips:
 - Trace a holy sigil that glows faintly for one minute.
 - Warm cold hands with a pocket of gentle radiance.
 - Reveal hidden writing or symbols in dim light.
@@ -10,9 +10,9 @@ A grimoire of sanctified rites and luminous workings, bound in pale leather and 
 - Make a bell ring once without touching it.
 - Illuminate a single page of text in darkness.
 
-## Spells
+Spells
 
-### Tier I
+Tier I
 
 1) Radiant Spark (I, Holy/Combat, WIS)
 When you channel holy light to blind or strike a small group of foes in a room:
@@ -50,7 +50,7 @@ When you cleanse a small chamber, plot of earth, or burial niche of profane blig
  HIT: The land is cleansed, but choose 1: the corruption condenses into a desperate physical remnant that attacks, the process leaves the soil barren for a time, or it requires a sacrifice of a valuable holy relic.
  MISS: The deep-rooted corruption rejects the blessing, surging back to contaminate you. Mark XP.
 
-### Tier II
+Tier II
 
 7) Aura of Sanctity (II, Holy/Social, CHA)
 When you project the overwhelming presence of divine authority to a gathering or local community:
@@ -76,7 +76,7 @@ When you erect an impenetrable holy dome over a city sector or major military en
  HIT: The dome stands, but choose 1: occupants cannot leave without breaking the seal, the brightness prevents sleep and rest inside, or maintaining it drains your life force continuously.
  MISS: The dome shatters upon creation, releasing a shockwave of holy feedback. Mark XP.
 
-### Tier III
+Tier III
 
 11) Crusade of Consecration (III, Holy/Narrative, CHA)
 When you hallow an entire stronghold, faction territory, or regional domain in divine light:
@@ -89,4 +89,3 @@ When you channel the ultimate purifying light to banish all rot, profane magic, 
  WIN: All dark entities, corrupt gods, and lingering blights across the territory are permanently dissolved into pure light.
  HIT: Evil is extinguished throughout the domain, but choose 1: mortal free will is heavily constrained by divine order, your mortal form burns away into an immortal spirit, or a cosmic void opens to replace the lost darkness.
  MISS: The holy light judges and condemns all life within the region, unmaking it in a flash of blinding radiant fire. Mark XP.
-

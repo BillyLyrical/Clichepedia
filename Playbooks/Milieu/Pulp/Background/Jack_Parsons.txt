@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvis
 
 A visionary who fuses rocket science with ceremonial magic, convinced that technology and the occult are two paths to the same transcendent destination. Brilliant but reckless, they inspire followers with grand visions of colonizing Mars or achieving apotheosis through explosive innovation - often literally. Their experiments walk the razor's edge between breakthrough and catastrophe, attracting both admiration and ancient malevolent attention.
 
-Cantrips: Ignite fuel without spark; calculate trajectory by instinct; sense nearby explosives; charm a machine into working; glimpse one possible future outcome; make smoke signal carry message miles.
+Cantrips:
+- Ignite fuel without spark.
+- Calculate trajectory by instinct.
+- Sense nearby explosives.
+- Charm a machine into working.
+- Glimpse one possible future outcome.
+- Make smoke signal carry message miles.
 
 1) Rocket Equation Revelation (Risk +INT)
 When you spend time calculating the trajectory of a rocket or occult ritual, roll+INT.
@@ -40,4 +46,3 @@ When you dabble in forbidden knowledge or test an occult hypothesis, roll+CON.
 When you throw caution to the wind and unleash an untested invention or ritual at a critical moment, choose one effect and one cost:
 Effect: massive explosion destroying everything in range; open temporary portal; summon powerful but brief entity; accelerate time for yourself; reverse gravity locally.
 Cost: device destroyed; take Harm 2; attracts attention from beyond this world; works too well and cannot be stopped; someone nearby permanently changed.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Exotic) 
 A defiler draws power from degradation itself, corrupting land, life, and law to fuel spells that transcend ordinary limits. Where others preserve, the defiler consumes; where others seek balance, they embrace decay as a source of strength. Their magic leaves scars on the world - withered fields, sickened beasts, uneasy hearts - but those scars are also their power, their protection, and their price.
 
 Cantrips:
-- Wither a plant or small creature instantly
-- Create a patch of barren, cracked earth
-- Summon a foul stench that lingers for minutes
-- Cause minor decay in an object (rust, rot, brittleness)
-- Make your eyes glow with sickly green light briefly
-- Produce a burst of cold, damp mist from your hands
+- Wither a plant or small creature instantly.
+- Create a patch of barren, cracked earth.
+- Summon a foul stench that lingers for minutes.
+- Rust, rot, brittleness.
+- Make your eyes glow with sickly green light briefly.
+- Produce a burst of cold, damp mist from your hands.
 
 1) Defile and Cast (Magic +INT)
 When you cast a spell by defiling the surrounding area, roll+INT. On a 10+, choose 2. On a 7-9, choose 1. On a 6-, the GM chooses 1 for you.
@@ -64,4 +64,3 @@ When you research magical secrets, ancient history, or forbidden knowledge, roll
 
 6) Dark Arts Specialization (Permission)
 You have mastered one branch of dark arts: Enchantment, Illusion, Necromancy, or Transmutation. Once per session, when using your chosen art in an unconventional way beyond standard spells - enchanting an object permanently, creating a long-lasting illusion, binding a spirit to a location, transmuting materials on the fly - describe what you want and the GM will tell you if it's possible and at what cost based on the fiction.
-

@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(None) Arm
 A being of transcendent beauty and ancient power whose love destroys what it touches. Once light among the Eldar, now sovereign of shadowed grace - you bend reality through your gaze, offer gifts that curse as they bless, and command with a voice like silver chain. Your wisdom isolates, your sorrow becomes storm, and all who see you are changed forever. You pursue dominion not through force but through unbearable allure, knowing that to be loved by you is to despair.
 
 Cantrips:
-- Whisper a truth into someone's ear that they cannot forget
-- Make shadows briefly thicken to hide one small object
-- Cause a single tear to fall that heals a minor wound
-- Speak in a voice that echoes as if from far away
-- Touch something broken and make it appear whole for an instant
-- Gaze at the stars and know one thing they have forgotten
+- Whisper a truth into someone's ear that they cannot forget.
+- Make shadows briefly thicken to hide one small object.
+- Cause a single tear to fall that heals a minor wound.
+- Speak in a voice that echoes as if from far away.
+- Touch something broken and make it appear whole for an instant.
+- Gaze at the stars and know one thing they have forgotten.
 
 1) My Voice is a Silver Chain (Social +CHA)
 When you speak a promise or command in a soft voice to someone who already wants to believe you, roll+CHA.
@@ -47,4 +47,3 @@ When you claim dominion over a place - forest, tower, or city - roll+INT.
  WIN: The land answers to you; it hides your enemies, reveals their paths, and withers those who defy you for one scene.
  HIT: The land obeys but hungers; name one thing you must sacrifice soon (a memory, a loved one, or a piece of your light).
  MISS: The land rejects you and becomes a prison; you are its first captive until someone breaks in to free you.
-

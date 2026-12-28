@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Justice) Weapon(Improvis
 A progressive spiritual leader who blends ancient faith with modern social conscience. You preach equality, challenge unjust authority, and offer radical hospitality to all - especially those society has discarded. Your words carry weight beyond mere speech; they stir hearts, expose truths, and sometimes bend reality itself toward compassion. But your gentle methods draw the ire of entrenched powers, and your boundless empathy risks consuming you.
 
 Cantrips:
-- Speak in tongues briefly to confuse or comfort
-- Make water taste like fine wine (or mud)
-- Cause a small light to appear in your palm
-- Heal a minor cut with a touch and prayer
-- Make an object slightly warmer or cooler
-- Whisper so only one person can hear, across any distance
+- Speak in tongues briefly to confuse or comfort.
+- Or mud.
+- Cause a small light to appear in your palm.
+- Heal a minor cut with a touch and prayer.
+- Make an object slightly warmer or cooler.
+- Whisper so only one person can hear, across any distance.
 
 1) Preach the Good Word (Performance +CHA)
 When you deliver a passionate sermon about justice, equality, or compassion to a gathered crowd, roll+CHA.
@@ -44,4 +44,3 @@ When you listen deeply to someone's pain or trauma, truly hearing their story wi
  WIN: Choose 2. They recover from Harm 1-2. They share a useful secret or truth with you. Their despair lifts; they find purpose again. You understand the root cause of their suffering (Clue).
  HIT: Choose 1, but you absorb some of their pain yourself (Harm 1).
  MISS: Your empathy overwhelms you; you take on their full burden (Harm 2) and they lash out at you in confusion.
-

@@ -4,7 +4,13 @@ Signature: Looks(Striking) Background(Outsider) Drive(Revenge) Weapon(Exotic) Ar
 
 Birthed from sorrow and wrath, you are the mother of horrors, a spectre of vengeance and tragic love. Your children are monsters born of grief, your heart a battlefield where fury wars with weeping. The world fears your name yet you mourn every soul you have devoured in your endless hunger for meaning. Will you drown the land in blood, or let your own heart be the final sacrifice?
 
-Cantrips: Summon cold mist to obscure sight; make voice echo unnaturally; wilt flowers instantly; produce a tear that burns like acid; deepen shadows so they move independently; whisper directly into one mind as their own thought.
+Cantrips:
+- Summon cold mist to obscure sight.
+- Make voice echo unnaturally.
+- Wilt flowers instantly.
+- Produce a tear that burns like acid.
+- Deepen shadows so they move independently.
+- Whisper directly into one mind as their own thought.
 
 1) Womb of the Damned (Magic +CHA)
 When you birth a new horror into the world from your grief, roll+CHA.
@@ -41,4 +47,3 @@ When you sing a dirge for the dying, roll+WIS.
  WIN: The departed's soul answers one question truthfully or grants you a boon of their choosing before passing on peacefully.
  HIT: They answer your question, but their voice is twisted with anguish. You learn the truth along with a harrowing detail that troubles you deeply.
  MISS: Something else hears your song from beyond - not the departed, but something hungry and ancient that now knows where you are.
-

@@ -3,7 +3,13 @@ Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Impro
 
 The Sneaky Creeper lives in the gaps between people's attention, gathering secrets and betraying trust with equal skill. They want to know everything while revealing nothing, to be indispensable yet replaceable at will. Their tragic flaw is a compulsive need to test loyalty - their own and others' - through constant betrayal and redemption cycles that leave everyone exhausted and suspicious.
 
-Cantrips: Pick any lock with a hairpin; forge signatures or documents; alter posture and gait to blend into crowds; make yourself look older or younger by several years; disguise your voice completely; leave no footprints in soft ground.
+Cantrips:
+- Pick any lock with a hairpin.
+- Forge signatures or documents.
+- Alter posture and gait to blend into crowds.
+- Make yourself look older or younger by several years.
+- Disguise your voice completely.
+- Leave no footprints in soft ground.
 
 1) Listen at Keyholes (Stealth +DEX)
 When you eavesdrop on private conversations or search for secrets in someone's belongings, roll+DEX.
@@ -37,4 +43,3 @@ When you genuinely attempt to stick by someone despite your nature, roll+CON.
  WIN: For once, you don't betray them. You stand firm when it would be easier to switch sides. They notice and trust you - truly trust you.
  HIT: You hold out but at a cost. Take Harm 1 from the strain of fighting your instincts, or reveal one of their secrets to someone else (your nature wins partially).
  MISS: Your loyalty breaks exactly as expected. But this time it's worse - you betray them in front of everyone, making it impossible for either of you to pretend otherwise.
-

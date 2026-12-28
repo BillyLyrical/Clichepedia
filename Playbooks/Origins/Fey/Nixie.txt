@@ -4,7 +4,13 @@ Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(Improvis
 
 Nixies are water fey of Northern European folklore, as haunting as they are beautiful. These enigmatic beings dwell in rivers, lakes, and mist-shrouded ponds, their forms shimmering like reflections on the water's surface. Nixies are both alluring and treacherous, their songs capable of enchanting the unwary and their gifts often carrying hidden curses. They are guardians of their watery domains, but their sense of loyalty is as fluid as the currents they command. Nixies embody the duality of water - life-giving and life-taking, serene and tempestuous. To encounter a Nixie is to step into a world of riddles and peril, where beauty masks danger and every promise has a price.
 
-Cantrips: Create distracting ripples; echo your voice as if from underwater; gather mist briefly around you; heal minor wounds with cool clean water; make objects float on water's surface; speak the language of fish and frogs.
+Cantrips:
+- Create distracting ripples.
+- Echo your voice as if from underwater.
+- Gather mist briefly around you.
+- Heal minor wounds with cool clean water.
+- Make objects float on water's surface.
+- Speak the language of fish and frogs.
 
 1) Siren's Lure (Social +CHA)
 When you sing or speak to enchant a listener, roll+CHA.
@@ -35,4 +41,3 @@ When you summon the water's wrath against an enemy, roll+STR.
  WIN: Water rises to crush or drown your foe - they take Harm 3.
  HIT: The water lashes out at them (Harm 2) but its fury is indiscriminate; choose one ally or nearby object that also takes Harm 1.
  MISS: The water turns on you, dragging you into its depths; you take Harm 2 and your enemy gains the upper hand.
-

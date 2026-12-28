@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Underworld) Drive(Survival) Weapon(Improv
 A warpstone-addled spellcaster from the warrens beneath the world, equal parts sorcerer and schemer. You channel the Horned Rat's chaotic favour through rituals of plague, shadow, and unstable technology, always sacrificing others to climb one rung higher in the endless rat race for power. Your magic works, but at a price you never pay yourself.
 
 Cantrips:
-- Flicker into brief invisibility among shadows
-- Cause a wound to fester with unnatural speed
-- Make a small object burst into green warpfire
-- Summon a cloud of choking, stinking smoke
-- Teleport a short distance in a skittering blur
-- Infuse a weapon with crackling static charge
+- Flicker into brief invisibility among shadows.
+- Cause a wound to fester with unnatural speed.
+- Make a small object burst into green warpfire.
+- Summon a cloud of choking, stinking smoke.
+- Teleport a short distance in a skittering blur.
+- Infuse a weapon with crackling static charge.
 
 1) Warpstone Surge (Magic +INT)
 When you crush and consume warpstone to power a spell beyond its normal limits, roll+INT.
@@ -44,4 +44,3 @@ When you are reduced to Harm 4 or more and refuse to fall, roll+CON.
  WIN: Your body erupts into a temporary monstrous form; for the rest of the scene you deal Harm 2 with unarmed attacks and may make one additional attack each turn, but when it ends you collapse unconscious.
  HIT: You surge forward with desperate strength; gain one extra attack this turn and ignore all Harm until the end of the scene, then take Harm 3 as your body fails.
  MISS: The transformation goes wrong; you become something even the Horned Rat does not recognise, and the GM describes what happens to you for the rest of the session.
-

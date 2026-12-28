@@ -2,7 +2,7 @@
 
 A leather-bound book of dried herbs, iron filings, and blood-written sigils passed between witches of the old coven. Its pages smell of woodsmoke and mandrake root; its spells are bargains struck with forces older than Christendom. Every working demands a price - a drop of blood, a whispered name, a debt to the Old Ones who wait in the dark woods beyond the village boundary.
 
-## Cantrips
+Cantrips:
 - Snap your fingers to light a candle or lantern without match or flint.
 - Make a cup of water taste like wine for one brief sip.
 - Cause an iron door latch to stick fast or release at will.
@@ -10,7 +10,7 @@ A leather-bound book of dried herbs, iron filings, and blood-written sigils pass
 - Whisper so that only one chosen person can hear your words.
 - Make herbs sprout and grow quickly within your garden plot.
 
-## Spells
+Spells
 
 1) Witch's Mark (I, Stealth / Magic, DEX)
 When you press your thumb or a simple token against a surface to leave a hidden sigil:
@@ -83,4 +83,3 @@ When you brew a poison-wind from the bones of a man, the gallows-rope, and the t
  WIN: A plague of madness, blight, and misfortune descends upon the target community. Crops blacken, children sicken, livestock waste, and the people turn on one another with suspicion and violence. The curse lasts until someone correctly names the witch and burns her at the stake - or until a year and a day has passed.
  HIT: The curse descends, but choose 2: it only affects a specific family or bloodline, the curse is obvious (a red mist hangs over the town), the witch-hunters come within a week, or the curse drains your own vitality - you age ten years overnight.
  MISS: The curse turns back on you. Your own hearth is struck. Your neighbors know. The bonfire is being built for you. Mark XP.
-

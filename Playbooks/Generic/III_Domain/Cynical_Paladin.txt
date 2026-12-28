@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Clerical) Drive(Duty) Weapon(Heavy) Armour(S
 The world keeps demanding a hero and you keep showing up in dented plate with whiskey breath. Your order fell, your god stopped answering prayers, but the light still flickers when you swing your sword - unfortunately for everyone who needs saving. You complain about every quest, mock every prophecy, and drink to forget the faces of those you failed. Yet when someone bleeds out at your feet, you find yourself kneeling in prayer again, muttering curses at the heavens while hoping they hear. Your cynicism is a shield against hope, because hope means expecting something that might not come. And you are very tired of disappointment.
 
 Cantrips:
-- Smell divine presence within thirty yards
-- Make wounds stop bleeding with a touch and a muttered oath
-- Turn stale bread into fresh for one meal
-- See through minor illusions or glamours
-- Warm yourself and others against cold
-- Speak clearly over noise as if in silence
+- Smell divine presence within thirty yards.
+- Make wounds stop bleeding with a touch and a muttered oath.
+- Turn stale bread into fresh for one meal.
+- See through minor illusions or glamours.
+- Warm yourself and others against cold.
+- Speak clearly over noise as if in silence.
 
 1) I Ve Seen This Script Before (Risk +CON)
 When you push through exhaustion, injury, or despair to keep standing and fighting: roll+CON.
@@ -41,4 +41,3 @@ When you throw yourself into danger to protect someone who doesn't deserve it or
 
 6) I Am the Heresy They Warned About (Thematic)
 When you fully embrace your fall and turn broken faith into a weapon against divine authority, choose one: disrupt all holy magic within reach for the scene but take Harm 1 from backlash, or permanently scar one divine entity's influence in this region but become marked by them forever as their enemy.
-

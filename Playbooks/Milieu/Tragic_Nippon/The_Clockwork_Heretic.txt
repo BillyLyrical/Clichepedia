@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 They arrive from across the western sea with brass lungs and a mind full of forbidden gears. The shogunate calls their work blasphemy, the peasants call it magic, and the machines whisper in a language only they understand. Every invention is a prayer to progress, and progress cares nothing for tradition - or for the flesh that builds it.
 
 Cantrips:
-- Wind up a clockwork device to run twice as long
-- Calm a malfunctioning machine with a few taps
-- Make a brass component shine like new gold
-- Hear the faint ticking of hidden mechanisms
-- Temporarily seal a leak in steam pipes
-- Disguise a machine part as an ordinary object
+- Wind up a clockwork device to run twice as long.
+- Calm a malfunctioning machine with a few taps.
+- Make a brass component shine like new gold.
+- Hear the faint ticking of hidden mechanisms.
+- Temporarily seal a leak in steam pipes.
+- Disguise a machine part as an ordinary object.
 
 1) Breath of the Fire Rat (Risk +INT)
 When you unleash an experimental invention in a critical moment, roll+INT.
@@ -40,4 +40,3 @@ When you destroy one of your own creations, roll+CHA.
 
 6) Last Equation (Recovery)
 When facing death, your machines must choose for you. Pick one: carry your consciousness into a new machine body, losing something human each time; execute your final protocol whether you want it to or not, whatever you programmed years ago; let the shogunate break them down and learn too much about your work, seeding future heresies beyond your control.
-

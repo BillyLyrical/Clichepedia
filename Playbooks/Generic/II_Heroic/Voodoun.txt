@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 The Voodoun is a theatrical practitioner of dark arts who commands spirits, animates corpses, and weaves curses through ritual objects. They treat magic as performance - every invocation demands audience, props, and dramatic flair. Their power comes from bargaining with capricious entities who delight in twisting requests and collecting debts. The Voodoun walks between worlds: the living see their elaborate costumes and strange tools, while the dead recognise them as a fellow traveller who understands the price of existence.
 
 Cantrips:
-- Pinch a doll to make someone sneeze or stumble momentarily
-- Draw a tiny veve that glows faintly in darkness for one minute
-- Make a corpse's finger twitch or its jaw clack once audibly
-- Whisper to an empty room and hear a spirit's echo answer
-- Tie a knot in string that binds a minor annoyance for an hour
-- Sprinkle salt that forms temporary protective lines on the ground
+- Pinch a doll to make someone sneeze or stumble momentarily.
+- Draw a tiny veve that glows faintly in darkness for one minute.
+- Make a corpse's finger twitch or its jaw clack once audibly.
+- Whisper to an empty room and hear a spirit's echo answer.
+- Tie a knot in string that binds a minor annoyance for an hour.
+- Sprinkle salt that forms temporary protective lines on the ground.
 
 1) Summon The Loa (Magic +WIS)
 When you call upon a loa for aid or guidance in a moment of need, roll+WIS.
@@ -47,4 +47,3 @@ When you perform a forbidden ritual under moonless skies to achieve something be
  WIN: The ritual succeeds completely and achieves your goal. Choose 2: you gain immense temporary power or knowledge that lasts until the next full moon, you summon or control a powerful entity for one scene, you alter reality in a small but significant way that persists indefinitely, the ritual leaves no trace of your involvement for anyone to discover later.
  HIT: The ritual works but choose 1: the effect is unstable and may fade or warp over time in unpredictable ways, performing the ritual scars you physically or mentally - take Harm 2, the ritual attracts the attention of something ancient that now knows you exist and what you are capable of doing.
  MISS: The ritual goes horribly wrong. You unleash chaos upon yourself and everyone nearby - all participants take Harm 3 and describe a catastrophic supernatural event that transforms your immediate surroundings in an unpredictable way that benefits no one present.
-

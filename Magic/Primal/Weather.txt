@@ -2,7 +2,7 @@
 
 The storm-circles of the northern wastes trade breath for gale and blood for lightning, bargaining with atmospheric forces that predate civilisation itself. Its practitioners - tempest-weavers - maintain that every squall carries a voice, and by learning its language one may command the winds. The book's pages are stained with saltwater and singed at the edges; each spell demands a physical toll, whether in warmth lost, moisture drained, or static charge accumulated until the caster's hair stands rigid like iron wires. The great storm-circle of Ulfrik the Unblinking first compiled these rites during the Long Winter, when they bargained with the sky itself for three days of sun.
 
-## Cantrips
+Cantrips:
 - Flick a spark from your fingertip to light a candle or fuse.
 - Cool a cup of tea by exhaling frost-laden breath onto it.
 - Make dust motes dance in sunlight, briefly obscuring sight.
@@ -10,9 +10,9 @@ The storm-circles of the northern wastes trade breath for gale and blood for lig
 - Generate a faint breeze that turns the pages of an open book.
 - Make your voice carry farther on an updraft of warm air.
 
-## Spells
+Spells
 
-### Tier I
+Tier I
 
 1) Gale Push (I, Weather/Combat, STR)
 When you blast a concentrated gust of wind at a target or small group in a room:
@@ -50,7 +50,7 @@ When you unleash a freezing wind across a room or small enclosed area:
  HIT: The cold takes hold, but choose 1: your allies also suffer from extreme frostbite risk, visibility drops to zero for everyone, or it consumes your physical warmth.
  MISS: The freezing gale sweeps back across your position, freezing your equipment solid. Mark XP.
 
-### Tier II
+Tier II
 
 7) Thermal Shroud (II, Weather/Risk, WIS)
 When you alter the ambient temperature of a district or forest sector to extreme heat or bitter cold:
@@ -76,7 +76,7 @@ When you banish rain clouds and raise temperatures across a battlefield or siege
  HIT: The drought takes hold, but choose 1: friendly supplies dry up just as fast, wild bushfires break out across the landscape, or the scorched earth takes years to recover.
  MISS: The heat wave backfires, causing heatstroke among your own officers and troops. Mark XP.
 
-### Tier III
+Tier III
 
 11) Realm-Spanning Cataclysm (III, Weather/Narrative, WIS)
 When you alter the atmospheric currents over a domain or stronghold's territory:
@@ -89,4 +89,3 @@ When you reach into the sky to permanently alter or strip a domain's local atmos
  WIN: You rewrite the fundamental air of the region - turning it to breathable light, extinguishing all natural fire forever within its borders, or sealing it in eternal twilight.
  HIT: The sky shifts, but choose 1: surface life is forced underground to survive, the sky tears open to cosmic radiation above the domain, or your physical form dissolves into the local winds.
  MISS: The atmosphere collapses entirely within the domain's borders, stripping it of air and extinguishing all living respiration there. Mark XP.
-

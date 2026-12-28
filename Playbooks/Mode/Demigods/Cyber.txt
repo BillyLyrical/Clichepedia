@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Improvis
 A wirehead prophet who has jacked into the network so deeply they are beginning to emerge as a minor digital deity. Part hacker, part cult leader, part glitch in the system itself, you spread your gospel through datastreams and manifest your growing divinity across every screen and terminal. Your body flickers between flesh and code; your voice broadcasts from unrelated devices; your followers see you in reflections on polished metal. You are ascending - but each step toward godhood risks dissolving what remains of your human self into the endless signal.
 
 Cantrips:
-Echo-Logos: Your words linger as shimmering glyphs that replay for minutes.
-Skinscript: Flicker fingers to overwrite a surface with glowing text or code.
-Low-Altar Ping: Sense active data-traffic or prayers directed at you within 100 metres.
-Static Veil: Your form glitches into static, making you harder to spot or track.
-Ghostlink: Touch a device to briefly sync with it, no matter how secure.
-Forked Tongue: Speak in multiple voices or languages simultaneously.
+- Your words linger as shimmering glyphs that replay for minutes.
+- Flicker fingers to overwrite a surface with glowing text or code.
+- Sense active data-traffic or prayers directed at you within 100 metres.
+- Your form glitches into static, making you harder to spot or track.
+- Touch a device to briefly sync with it, no matter how secure.
+- Speak in multiple voices or languages simultaneously.
 
 1) Glitch Communion (Exploration +INT)
 When you interface with a corrupted system or fragmented data-stream to commune with the shattered psyche of the network, roll+INT.
@@ -44,4 +44,3 @@ When you send a loyal follower or drone to act in your name while you remain els
 
 6) Backup Ghost (Recovery)
 When you die or are erased from existence, your consciousness fragments into the network. You automatically resurrect in a nearby device or within a follower's mind, but something is different - choose one: a memory is lost, a physical trait has changed, or an old dead net-god's personality now shares your code with you.
-

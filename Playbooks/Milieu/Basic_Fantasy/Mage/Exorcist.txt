@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Light) Armour
 The Exorcist stands at the boundary between the mundane world and the realm of spirits, demons, and ancient evils that seep through cracks in reality. Armed with faith, ritual knowledge, and blessed artifacts, they confront possessions, banish entities, and protect the innocent from corruption beyond their comprehension. Yet for all their spiritual authority, an Exorcist remains painfully mortal - their grand pronouncements echo hollowly when a demon laughs back, and every miracle exacts its toll in blood, doubt, or sacrifice. They must maintain unwavering conviction while confronting evidence that might shatter any lesser mind's faith. Their power grows not from training or talent but from the depth of their belief - and the willingness to pay whatever price the divine demands.
 
 Cantrips:
-- Create a small flame that burns cold and blue
-- Make water taste faintly of iron or salt
-- Cause a bell to ring without being struck
-- Produce the scent of frankincense or myrrh
-- Make a surface briefly glow with pale light
-- Speak in a voice that echoes as if from far away
+- Create a small flame that burns cold and blue.
+- Make water taste faintly of iron or salt.
+- Cause a bell to ring without being struck.
+- Produce the scent of frankincense or myrrh.
+- Make a surface briefly glow with pale light.
+- Speak in a voice that echoes as if from far away.
 
 1) Banish the Unholy (Magic +WIS)
 When you perform an exorcism to expel a demon, spirit, or possession from a person, place, or object, roll+WIS.
@@ -47,4 +47,3 @@ When all else fails - when you are at your lowest point, wounded or desperate, w
  WIN: Your patron answers with unmistakable power. Choose one: all unholy creatures within sight are banished instantly; everyone present is healed of all Harm; or a single target of your choice is destroyed utterly.
  HIT: Your patron answers but demands payment. The intervention occurs as you chose, but immediately after, something of value to you is taken - an ally's loyalty, a treasured possession, or years of your life (you age visibly).
  MISS: Silence from your patron. Instead, another presence answers - not divine, not demonic, but older. It offers help, but the terms are unclear and everyone present feels dread.
-

@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Exotic) A
 A wildfire—beautiful, destructive, and impossible to contain. The stage is their altar, the crowd their congregation, and the encore never truly ends. Rockgods channel raw emotion into sonic power, bending reality with every riff and commanding devotion from all who hear them sing. Their legend grows with each performance, warping history itself until they become more myth than man.
 
 Cantrips:
-- Smoke & Mirrors: A stage trick that becomes real—fake blood turns to actual wounds, pyrotechnics summon genuine fire.
-- The Devil's Microphone: A mic that makes every word hypnotic, whether lie or truth.
-- Echo of Immortality: Your voice lingers in a room long after you have left.
-- Groupie Familiars: Followers who feed on your aura, growing younger as you play.
-- The Rider's Contract: A backstage list of demands that warp reality when fulfilled.
-- The Never-Ending Tour Bus: A vehicle that travels further than geography allows.
+- A stage trick that becomes real—fake blood turns to actual wounds, pyrotechnics summon genuine fire.
+- A mic that makes every word hypnotic, whether lie or truth.
+- Your voice lingers in a room long after you have left.
+- Followers who feed on your aura, growing younger as you play.
+- A backstage list of demands that warp reality when fulfilled.
+- A vehicle that travels further than geography allows.
 
 1) Eternal Encore (Performance +CHA)
 When you command the stage with divine presence, roll+CHA.
@@ -44,4 +44,3 @@ When you go out in a blaze of glory, name your finale and roll+CHA.
  WIN: You burn eternal. Your legend is cemented; future generations will remember this moment as the pinnacle of rock music.
  HIT: You fade instead of falling. Your body dies, but your spirit lingers on the airwaves, heard only by those who tune in at midnight.
  MISS: You are just another dead rockstar. Your death is forgotten within a week, replaced by the next big sensation.
-

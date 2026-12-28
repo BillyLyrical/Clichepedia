@@ -38,4 +38,3 @@ When you face death with blade in hand, perform a technique so sublime it defies
  WIN: Your name becomes legend; your death inspires seismic shift - rebellion, rival's redemption, or divine intervention.
  HIT: Your strike lands true but your body fails; you live long enough to see the consequences, for good or ill.
  MISS: Your blade breaks and so does the world's memory of you; you die forgotten in the dust.
-

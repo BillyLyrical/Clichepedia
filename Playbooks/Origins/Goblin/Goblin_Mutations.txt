@@ -44,4 +44,3 @@ When you deliberately push your body to mutate further in a crisis, roll+INT.
  WIN: Your body adapts perfectly - describe the new mutation and its specific benefit.
  HIT: You gain a useful mutation but it comes with an unexpected drawback; describe both.
  MISS: The mutation goes wrong; take Harm 2 and your body changes in a way that hinders you significantly.
-

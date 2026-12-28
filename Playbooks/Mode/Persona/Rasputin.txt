@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Improvis
 A peasant mystic who rose to manipulate emperors and empresses alike. Rasputin combines genuine spiritual gifts with cynical scheming, healing the sick while plotting in shadows, delivering prophecies that terrify those who hear them. His extraordinary vitality borders on the supernatural - he has survived poison, drowning, and bullets through a combination of faith, cunning, and something darker that even he barely understands.
 
 Cantrips:
-- A cup of tea becomes impossibly hot or cold at will
-- Your shadow moves independently for brief moments
-- You can make any wound seem more gruesome than it is
-- Animals grow quiet and watch you when you enter their presence
-- You can speak in a voice that seems to come from everywhere at once
-- Coins, dice, or cards always land showing your preferred side
+- A cup of tea becomes impossibly hot or cold at will.
+- Your shadow moves independently for brief moments.
+- You can make any wound seem more gruesome than it is.
+- Animals grow quiet and watch you when you enter their presence.
+- You can speak in a voice that seems to come from everywhere at once.
+- Coins, dice, or cards always land showing your preferred side.
 
 1) Mystic Mending (Recovery +WIS)
 When you channel your gift to heal wounds or cure disease...
@@ -47,4 +47,3 @@ When you deploy your dark charisma to sway or disarm...
  WIN: They're captivated. You may ask one question they must answer truthfully, or make one request they'll grant without hesitation.
  HIT: They're drawn in but notice the artifice - choose: they suspect you of manipulation, their attention attracts a rival's jealousy, or your charm works but reveals too much about yourself (GM chooses what).
  MISS: Your performance falters. You appear desperate rather than enigmatic, and someone present calls you out on it publicly.
-

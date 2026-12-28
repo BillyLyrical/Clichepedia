@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Light) Ar
 A druid is bound to a specific land - its forests, mountains, coasts, or wastes - and draws power from the spirits that inhabit it. They can shift into animal forms native to their territory, speak with beasts and plants, and command elemental forces when necessary. But nature's gifts come with costs: every spell demands payment, every transformation risks losing oneself in another creature's instincts, and disrupting the balance of life invites retaliation. A druid walks between worlds - human enough to understand ambition and fear, yet wild enough to be feared by those who know what they can become.
 
 Cantrips:
-- Spark a flame or extinguish it with a gesture
-- Cause a seed to sprout into a vine in seconds
-- Make your voice carry like wind across open ground
-- Turn water fresh or brackish at will
-- Summon a small breeze to cool or chill
-- Make leaves rustle as if whispering secrets
+- Spark a flame or extinguish it with a gesture.
+- Cause a seed to sprout into a vine in seconds.
+- Make your voice carry like wind across open ground.
+- Turn water fresh or brackish at will.
+- Summon a small breeze to cool or chill.
+- Make leaves rustle as if whispering secrets.
 
 1) Shapeshift (Risk +WIS)
 When you call upon spirits of nature to change your shape into an animal from your land, roll+WIS.
@@ -45,4 +45,3 @@ When you prepare a remedy, poison, or draught from natural ingredients, roll+CON
 
 6) Ritual of the Land (Permission)
 When you perform a ritual in your attuned land, describe what you seek and the GM tells you the price - ingredients, time, sacrifice, or favour owed to a spirit. Pay the price and the effect comes to pass as described. Nature always collects its due eventually; the GM will remind you when that day arrives.
-

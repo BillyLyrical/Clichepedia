@@ -4,7 +4,13 @@ Signature: Looks(Unassuming) Background(Rural) Drive(Survival) Weapon(Light) Arm
 
 The patient hunter who reads the world through signs and tracks, working with animal instincts to survive and strike when the moment is right. You move between civilization and wilderness like a ghost, always scouting ahead, always watching for what lurks beyond the trail. Your bond with your animal companion makes you more than human - but also something else entirely, something that belongs to neither world fully.
 
-Cantrips: Speak with beasts; create minor camouflage from natural materials; sense nearby predators within 100 yards; heal a small wound on yourself or your companion (Harm 1); track any creature by scent for one hour; summon a brief gust of wind or rustle of leaves to mask sound.
+Cantrips:
+- Speak with beasts.
+- Create minor camouflage from natural materials.
+- Sense nearby predators within 100 yards.
+- Harm 1.
+- Track any creature by scent for one hour.
+- Summon a brief gust of wind or rustle of leaves to mask sound.
 
 1) Read the Signs (Exploration +WIS)
 When you follow a trail of clues left by passing creatures or study tracks and signs of passage, roll+WIS.
@@ -37,4 +43,3 @@ When you use your skills and resources to endure or overcome a natural wildernes
  WIN: You endure or overcome it with ease and grit, taking no harm.
  HIT: You endure or overcome it but it is painful or exhausting - take Harm 1.
  MISS: You survive but in a humiliating way - perhaps covered in mud, tangled in vines, or with an animal biting your leg. Take Harm 2.
-

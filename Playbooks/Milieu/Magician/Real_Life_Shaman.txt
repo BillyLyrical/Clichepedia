@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Protection) Weapon(Improv
 The OG Real Life Shaman bridges the physical and spiritual worlds through ritual, trance, and communion with unseen forces. They heal the wounded, ward against supernatural threats, and strike pacts with spirits who have their own agendas. Their power comes from connection to forces beyond human understanding - a gift that makes them indispensable but perpetually vulnerable to being overwhelmed by what they channel.
 
 Cantrips:
-- Kindle a sacred flame that reveals hidden spirits nearby
-- Brew a tea that calms troubled minds or unsettles restless ghosts
-- Speak in tongues understood by animals and lesser spirits alike
-- Trace protective sigils in dust, ash, or blood that last until dawn
-- Call forth a brief gust of wind to scatter enemies or carry messages
-- Bind a small wound shut with a whispered prayer and a pinch of salt
+- Kindle a sacred flame that reveals hidden spirits nearby.
+- Brew a tea that calms troubled minds or unsettles restless ghosts.
+- Speak in tongues understood by animals and lesser spirits alike.
+- Trace protective sigils in dust, ash, or blood that last until dawn.
+- Call forth a brief gust of wind to scatter enemies or carry messages.
+- Bind a small wound shut with a whispered prayer and a pinch of salt.
 
 1) Spirit Pact (Social +CHA)
 When you strike a deal with a spirit for aid in your quest, roll+CHA.
@@ -44,4 +44,3 @@ When you bind a captured spirit to an object, person, or place for ongoing power
 - The spirit aids you when called but demands regular offerings.
 - The object gains power but corrupts those who use it.
 - The person grows empowered but increasingly alien to others.
-

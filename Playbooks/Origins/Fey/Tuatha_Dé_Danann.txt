@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Duty) Weapon(Exotic) Armou
 The Tuatha De Danann are ancient beings of immense power who dwell in the sidhe mounds beneath Ireland's hills. Once worshipped as gods, they now walk between worlds, guardians of forgotten magic and oaths older than memory. Beautiful beyond mortal comprehension yet alien in their ways, they wield legendary treasures and shape reality through song, oath, and fury. But their power is bound by ritual and obligation; every intervention carries weight, every gift demands return. They remember when the world was young and will not forget until it grows old again.
 
 Cantrips:
-- Whisper to stones and hear echoes of past conversations
-- Cause flowers to bloom or wither at your touch
-- Make yourself appear taller, more radiant, or ageless for a moment
-- Summon a brief mist that obscures sight but not sound
-- Bend light so you seem in two places at once
-- Speak in the voice of wind through grass or water over rocks
+- Whisper to stones and hear echoes of past conversations.
+- Cause flowers to bloom or wither at your touch.
+- Make yourself appear taller, more radiant, or ageless for a moment.
+- Summon a brief mist that obscures sight but not sound.
+- Bend light so you seem in two places at once.
+- Speak in the voice of wind through grass or water over rocks.
 
 1) Gift Of The Four Treasures (MAGIC +WIS)
 When you call upon one of the legendary treasures of Ireland - sword, spear, stone, or cauldron - roll+WIS.
@@ -44,4 +44,3 @@ When you play a melody that weaves magic into the air, roll+CHA. Choose what eff
  WIN: The song works perfectly as intended.
  HIT: The music achieves its purpose but draws unwanted attention from those who know such old arts - name who hears and their reaction.
  MISS: The melody backfires; instead of the effect you sought, it stirs up what was dormant - fear where there should be calm, pain where there should be healing, or waking rage where there should be sleep.
-

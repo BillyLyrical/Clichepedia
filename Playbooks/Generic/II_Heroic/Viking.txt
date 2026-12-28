@@ -4,7 +4,13 @@ Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Ar
 
 A warrior from the northern shores who measures life by deeds worth singing about. You raid, you fight in berserk fury, and you carve runes to bend fate itself. Death is not your enemy - being forgotten is. Every wound, every plundered hall, every tale told at mead-hall fires builds toward one purpose: a name that outlives the bones.
 
-Cantrips: Ward with protective rune; call storm winds briefly; bind wound with herbs and spit; read omens in animal bones; charm small animal to follow you; ignite torch without flint or spark.
+Cantrips:
+- Ward with protective rune.
+- Call storm winds briefly.
+- Bind wound with herbs and spit.
+- Read omens in animal bones.
+- Charm small animal to follow you.
+- Ignite torch without flint or spark.
 
 1) Raid (COMBAT +STR)
 When you attack or plunder a settlement or ship, roll+STR.
@@ -41,4 +47,3 @@ When you face certain death in battle and choose your manner of dying, roll+STR.
  WIN: You die gloriously - deal Harm 3 to enemies as you fall, leaving legacy sung about for generations by skalds and bards.
  HIT: You die bravely but without fanfare - deal Harm 2 to enemies and leave memory those present will honour in quiet remembrance.
  MISS: You die ignominiously - captured first, killed while fleeing, or collapsing without striking back. No glory here; shame falls on your kin instead.
-

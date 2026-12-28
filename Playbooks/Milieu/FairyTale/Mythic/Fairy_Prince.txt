@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Light) Ar
 The Fairy Prince is a creature of glamour and contract, descended from fey nobility but bound by its petty rules. You charm mortals into friendship, teleport through mist, and open doors to other worlds - but every enchantment carries a debt, every bargain hides a catch. Your presence warps reality in small ways: flowers bloom out of season near you, your shadow flickers with fey music, and your promises become binding magic whether you intend them to or not. You are graceful, mischievous, and dangerously literal - a prince who can enchant an army but cannot break a contract he signed.
 
 Cantrips:
-- Dancing Lights: Create small floating lights to illuminate or confuse.
-- Minor Illusion: Create a sound or image to distract or deceive.
-- Faerie Fire: Outline a creature in magical light for easier targeting.
-- Sleep: Cause creatures in an area to fall into magical slumber.
-- Invisibility: Become invisible for a short time.
-- Suggestion: Plant a magical suggestion in a creature's mind.
+- Create small floating lights to illuminate or confuse.
+- Create a sound or image to distract or deceive.
+- Outline a creature in magical light for easier targeting.
+- Cause creatures in an area to fall into magical slumber.
+- Become invisible for a short time.
+- Plant a magical suggestion in a creature's mind.
 
 1) Fey Charm (Social +CHA)
 When you use your fey magic to charm or beguile a creature, roll+CHA.
@@ -44,4 +44,3 @@ When you open a portal to the Feywild, roll+INT.
 
 6) Fey Revelation (Exploration)
 You may spend a Clue to unveil one hidden truth or secret using your fey magic. The GM tells you the truth clearly and usefully. If you want to know more than one thing, each additional truth costs another Clue and comes with a cryptic warning or disturbing image that haunts you for the rest of the session.
-

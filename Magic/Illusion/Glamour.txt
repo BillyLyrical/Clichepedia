@@ -2,7 +2,7 @@
 
 A slim volume bound in pale leather that seems to shift hue depending on the angle of light. Its pages contain not ink but faint silver traceries that rearrange themselves when read, each spell a carefully notated formula for bending perception. Practitioners of this art - often called glamourists or weavers - work by layering false sensory data over reality: misdirected light, phantom sounds, constructed identities. The magic demands constant attention; an abandoned illusion collapses into obvious artifice. Costs are paid in focus and presence rather than components, though some practitioners carry polished mirrors or lenses as foci to anchor their work. The tradition favours those who understand the value of appearance over substance - spies, courtiers, forgers, and entertainers among them.
 
-## Cantrips
+Cantrips:
 - Create a brief flash of coloured light at arm's reach.
 - Make an object appear slightly larger or smaller than it is.
 - Produce the sound of footsteps from an empty corridor.
@@ -10,9 +10,9 @@ A slim volume bound in pale leather that seems to shift hue depending on the ang
 - Cause a surface to ripple like water for a moment.
 - Make a small item seem heavier or lighter when lifted.
 
-## Spells
+Spells
 
-### Tier I
+Tier I
 
 1) Flickering Mirror (I, Glamour/Combat, DEX)
 When you project duplicate visual images of yourself to evade an attack in a room or small skirmish:
@@ -50,7 +50,7 @@ When you adopt the appearance and manner of a specific person for a brief encoun
  HIT: The deception holds, but choose 1: they ask a question that requires knowledge your persona would have, you must maintain perfect posture and speech patterns, or someone familiar with the real person is nearby.
  MISS: A crucial detail - a scar, accent, or gesture - betrays you as an impostor. Mark XP.
 
-### Tier II
+Tier II
 
 7) Mirage Terrain (II, Glamour/Exploration, INT)
 When you transform the appearance of a landscape, road, or settlement square to look like entirely different terrain:
@@ -76,7 +76,7 @@ When you saturate a courtyard, hall, or enclosed area with disorienting visual a
  HIT: They are trapped in the maze, but choose 1: your allies also struggle to navigate, the chaos spills into non-combatant areas, or it wears off rapidly.
  MISS: You become caught in your own disorienting phantasm, losing sight of your objectives. Mark XP.
 
-### Tier III
+Tier III
 
 11) Sky-Loom Legend (III, Glamour/Narrative, CHA)
 When you rewrite the visual and sensory sky, geography, or landmarks across an entire domain or stronghold's territory:
@@ -89,4 +89,3 @@ When you overlay a secondary sensory layer across an entire estate or manor - al
  WIN: All within the domain perceive the world exactly as you dictate, their reality completely remade.
  HIT: Reality shifts globally within the bounds, but choose 1: reality begins to fray at the edges into cosmic horror, your senses permanently merge with the global illusion, or an ancient celestial entity awakens to tear down the lie.
  MISS: The illusion collapses inward, erasing your true form from existence. Mark XP.
-

@@ -4,7 +4,13 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Rebellion) Weapon(Improvised
 
 The ancient wind demon who preys on the faithful. Pazuzu does not merely kill; he corrupts, possessing mortal bodies to whisper despair into the ears of those who pray. He is the rot beneath the altar, the doubt that unravels faith thread by thread. Wherever he goes, sacred things become unholy and the pure are made unclean. Yet for all his cosmic malice, he remains trapped in fragile human flesh - a king reduced to hiding in borrowed skin, forever one ritual away from being cast back into the void.
 
-Cantrips: Summon foul wind that snuffs flames; make your voice echo as if from far off; cause a wound to fester slightly; darken an area briefly; instil sudden unexplained dread; turn water brackish and undrinkable.
+Cantrips:
+- Summon foul wind that snuffs flames.
+- Make your voice echo as if from far off.
+- Cause a wound to fester slightly.
+- Darken an area briefly.
+- Instil sudden unexplained dread.
+- Turn water brackish and undrinkable.
 
 1) Possess A Mortal (Magic +INT)
 When you attempt to enter and control a mortal body, roll+INT.
@@ -45,4 +51,3 @@ When you defile a holy place, object, or ritual, choose 1:
 - Turn a sacred symbol into a conduit for your power (you may cast spells through it)
 - Corrupt everyone present; they must roll+CHA or fall to despair (Harm 1)
 But divine forces take notice. Within three days, a priest, angel, or holy artefact will seek you out with intent to banish or destroy you.
-

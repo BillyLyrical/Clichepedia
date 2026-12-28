@@ -47,4 +47,3 @@ When you channel raw death-energy into a single devastating act, roll+STR.
  WIN: You unleash a wave of necrotic force that inflicts 3 Harm on all enemies within reach. The air smells of grave-dirt and old bones crack audibly.
  HIT: The surge is powerful but uncontrolled - it inflicts 2 Harm on enemies but also 1 Harm to you or an ally caught in the blast radius. Your nose bleeds black fluid.
  MISS: The death-energy rebounds entirely onto you. You suffer 3 Harm and your body begins to decay at the edges; fingers blacken, hair falls out in clumps. Recovery will take days of rest.
-

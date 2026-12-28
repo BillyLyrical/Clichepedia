@@ -5,12 +5,12 @@ Signature: Looks(Polished) Background(Outsider) Drive(Ambition) Weapon(Improvise
 The Disney Satanist is a Lawful Evil mastermind who understands that evil must be performed to be believed. They deal in Faustian bargains wrapped in theatrical generosity, curse with poetic flourish, and scheme through elaborate displays of campy villainy. Their power lies not in brute force but in making the dramatic seem real - until someone notices the seams. The tragedy: they may be genuine evil wearing a costume, or merely a performer who has convinced themselves. Either way, their deals are binding, their curses stick, and their schemes reshape fortunes across entire districts.
 
 Cantrips:
-- Make a coin vanish into smoke that smells of brimstone
-- Summon a brief, dramatic thunderclap indoors
-- Write a contract in blood that glows faintly red
-- Make your shadow move independently for a moment
-- Produce a small, perfectly preserved rose from thin air
-- Speak so your voice echoes as if from a vast empty hall
+- Make a coin vanish into smoke that smells of brimstone.
+- Summon a brief, dramatic thunderclap indoors.
+- Write a contract in blood that glows faintly red.
+- Make your shadow move independently for a moment.
+- Produce a small, perfectly preserved rose from thin air.
+- Speak so your voice echoes as if from a vast empty hall.
 
 1) Faustian Bargain (Social +CHA)
 When you offer someone desperate a deal with dramatic terms and theatrical presentation, roll+CHA.
@@ -51,4 +51,3 @@ When you abandon theatricality entirely and confront someone with raw, unadorned
  WIN: They are genuinely terrified; they must flee or submit immediately.
  HIT: They tremble but hold their ground; however, they now know your power is real, not performance.
  MISS: The silence stretches too long; you feel the weight of genuine evil pressing down on yourself and take Harm 2.
-

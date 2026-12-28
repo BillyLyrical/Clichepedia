@@ -2,7 +2,7 @@
 
 A weathered volume bound in dark leather and sealed with sacred ash, its pages filled with mantras, yantra diagrams, and instructions for awakening the siddhis - supernatural powers latent within every living being through disciplined practice of prana control, tapasya, and meditation. This grimoire belongs to the tradition of the rishis and gurus who walk between the mundane world and the subtle realms, drawing on ascetic heat, spiritual lineage, and cosmic law itself as sources of power.
 
-## Cantrips
+Cantrips:
 - Warm your hands with a small flame of inner tapasya.
 - Speak in a voice that carries across a crowded hall.
 - Leave behind a faint scent of sandalwood incense.
@@ -10,7 +10,7 @@ A weathered volume bound in dark leather and sealed with sacred ash, its pages f
 - Cause a single drop of water to appear on demand.
 - Whisper words directly into another person's mind.
 
-## Spells
+Spells
 
 1) Pranic Alignment (I, Guru/Recovery, CON)
 When you regulate your breath and channel prana into a wounded or exhausted body:
@@ -83,4 +83,3 @@ When you expand your consciousness to merge with ultimate reality and reshape th
  WIN: You restore cosmic balance across the land, erasing corruption, ending a long war, or resurrecting a fallen stronghold.
  HIT: Reality bends to your cosmic will, but choose 1: your physical body permanently dissolves into pure light, a cosmic entity awakes to challenge your divine hubris, or the transformation leaves the domain changed in ways you cannot fully predict.
  MISS: Your ego shatters against the infinite, scattering your soul across the astral void. Mark XP.
-

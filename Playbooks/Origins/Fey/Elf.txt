@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Light) 
 An elf of ancient lineage, proud and graceful beyond mortal comprehension. You remember when forests covered the world and humans were still learning to speak. Your haughty superiority offends mortals but commands awe; your magic draws on elder arts older than their gods. Yet for all your wisdom, you remain isolated by your own pride, creating resentment wherever you go until forced to reveal the true power of your kind.
 
 Cantrips:
-- Light or snuff a flame with a gesture
-- Make a small object float briefly
-- Create a puff of smoke or spark
-- Whisper unheard to someone nearby
-- Cause a plant to grow or wilt slightly
-- Produce a brief, clear musical tone
+- Light or snuff a flame with a gesture.
+- Make a small object float briefly.
+- Create a puff of smoke or spark.
+- Whisper unheard to someone nearby.
+- Cause a plant to grow or wilt slightly.
+- Produce a brief, clear musical tone.
 
 1) Graceful Step (Risk +DEX)
 When you evade danger or move with elven grace under pressure, roll+DEX.
@@ -47,4 +47,3 @@ When you sing an elven song to stir a specific emotion in those who hear you, ro
  WIN: All who hear you feel that emotion powerfully and choose two: they must act on it right now, you are not left drained by singing, or you may exclude up to your level people from its effect.
  HIT: They feel the emotion but choose one: you are left emotionally drained and weak, everyone's attention focuses on you while you sing, or some nearby creatures resist and remain unaffected.
  MISS: Your song backfires - those who hear you feel a contrary emotion or turn their attention hostilely toward you.
-

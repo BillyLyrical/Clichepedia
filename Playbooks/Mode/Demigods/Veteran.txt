@@ -4,12 +4,12 @@ Signature: Looks(Ragged) Background(Military) Drive(Duty) Weapon(Martial) Armour
 The Forever Soldier is a godling of the eternal grunt - the dour front-line infantryman who outlived their own story and became part of war's fabric. They shrug off pain that would break others, charge into hopeless odds with grim determination, and refuse to fall even when death has already claimed them. But eternity in the trenches takes its toll: ghosts of fallen comrades march beside them, terrain shifts into battlefields from wars they never fought, and their hard-won instincts sometimes belong to conflicts that ended centuries ago or never happened at all. They lead with a thousand-yard stare, giving orders in voices that remind survivors of dead commanders, forever digging in against an enemy that may have surrendered long before they did.
 
 Cantrips:
-- Last Cigarette: Smoke a phantom rollie to steady shaking hands for one task.
-- Trench Prayer: Whispered words keep your weapon from jamming or misfiring once.
-- Boots of the March: Your footsteps make no sound when you need them not to, for one approach.
-- Helmet's Glint: The sun catches your helmet at just the right angle to blind a watcher momentarily.
-- Ration Alchemy: Turn stale bread and water into something almost edible for yourself or one ally.
-- Bayonet Blessing: Your blade never dulls, but it thirsts - it must taste blood each day or it grows heavy.
+- Smoke a phantom rollie to steady shaking hands for one task.
+- Whispered words keep your weapon from jamming or misfiring once.
+- Your footsteps make no sound when you need them not to, for one approach.
+- The sun catches your helmet at just the right angle to blind a watcher momentarily.
+- Turn stale bread and water into something almost edible for yourself or one ally.
+- Your blade never dulls, but it thirsts - it must taste blood each day or it grows heavy.
 
 1) I've Seen Worse (Risk +CON)
 When you shrug off pain, terror, or madness that would break others, roll+CON.
@@ -46,4 +46,3 @@ When you should be dead but refuse to fall, roll+CON.
  WIN: You stand despite wounds that should have felled you; describe your specific injuries and how you function despite them.
  HIT: You rise but a fallen comrade rises too, or one of your wounds reopens elsewhere on your body.
  MISS: Someone else who was already dead stirs, or your refusal to die draws the attention of something that feeds on those between life and death.
-

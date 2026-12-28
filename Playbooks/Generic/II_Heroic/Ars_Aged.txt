@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 You are the last keeper of forgotten truths. Your body is brittle as old parchment but your mind spans centuries of accumulated knowledge. You trade vitality for wisdom, memory for power, and always pay in full. Time bends around your stooped shoulders because you have read too much of it.
 
 Cantrips:
-- Trace a sigil that glows faintly blue for one minute
-- Make a dropped object float back to your hand
-- Speak clearly enough to be heard over any noise
-- Warm cold hands with a small circle of heat
-- Cause ink to flow from an empty pen
-- Make a locked door creak open an inch
+- Trace a sigil that glows faintly blue for one minute.
+- Make a dropped object float back to your hand.
+- Speak clearly enough to be heard over any noise.
+- Warm cold hands with a small circle of heat.
+- Cause ink to flow from an empty pen.
+- Make a locked door creak open an inch.
 
 1) Consult Ancient Texts (Exploration +INT)
 When you pore over ancient texts, deciphering footnotes or the scribbles of long-dead hands, roll+INT.
@@ -47,4 +47,3 @@ When you reach the end of your life and choose how your knowledge is passed on, 
  WIN: Your legacy endures - your books survive, your student rises, your warning is heeded.
  HIT: Your knowledge lives but twisted. Choose who inherits it and what they misunderstand.
  MISS: Everything you learned dies with you. The world forgets what you knew.
-

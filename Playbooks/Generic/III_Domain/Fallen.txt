@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Devotion) Weapon(Improvise
 A Fallen Angel walks between damnation and grace, each step a prayer, each wound a sacrament. Once you sang in the Choir of Light; now your wings are clipped and your name is smudged in the books above and below. You carry relics of both realms - holy water that burns like acid, chains that sing hymns, tarot cards printed with faces of the dead. Mortals see only a ragged stranger with too-old eyes, but the unseen world knows you: angels flinch when you pass, demons debate whether to worship or devour you. Every ritual, every word in tongues, every moment of penance pushes you toward one end or the other. Redemption waits at the Gates of Mercy. Damnation yawns open in the Abyss. And you are still walking.
 
 Cantrips:
-- Whisper of Wings: A faint sound of great wings stirs fear in one creature for a moment.
-- Sigil of Binding: Draw a mark that holds a minor spirit or object in place briefly.
-- Ash and Incense: Fill an area with choking smoke that obscures sight and scent.
-- Tongue of Serpent: Speak one sentence in any language, mortal or otherwise.
-- Cold Light: Produce a pale glow that reveals hidden writing or runes.
-- Feather's Descent: Slow the fall of yourself or one object you touch.
+- A faint sound of great wings stirs fear in one creature for a moment.
+- Draw a mark that holds a minor spirit or object in place briefly.
+- Fill an area with choking smoke that obscures sight and scent.
+- Speak one sentence in any language, mortal or otherwise.
+- Produce a pale glow that reveals hidden writing or runes.
+- Slow the fall of yourself or one object you touch.
 
 1) Speak in Tongues (Social +CHA)
 When you speak in tongues of Heaven or Hell to command or reveal truth, roll+CHA.
@@ -47,4 +47,3 @@ When you defy a celestial edict or infernal pact, roll+CHA.
  WIN: You break the chain; that law no longer binds you but Heaven or Hell marks you as renegade.
  HIT: You defy it at great cost; choose: lose an ally, gain a permanent flaw, or awaken a sleeping archon or demon lord.
  MISS: The edict enforces itself through someone close to you; they must obey in your place and suffer the consequence.
-

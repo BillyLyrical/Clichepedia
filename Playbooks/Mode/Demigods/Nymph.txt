@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Rural) Drive(Protection) Weapon(Improvised
 A nymph is a mortal who has poured their essence into a natural place - forest, river, mountain, or grove - becoming its guardian spirit and prisoner. They draw power from the land they protect but are slowly consumed by it, trading memories, years, and bodily traits for the ability to command growth, weather, and beast. Their tragedy is that every gift from nature carries a seed of loss; their comedy lies in growing leaves at inopportune moments or being bound by pacts they half-understood.
 
 Cantrips:
-- Moss-Step: Walk silently on natural surfaces, leaving no trace.
-- Bloom Speech: Make flowers briefly form words or symbols.
-- River's Embrace: Water parts slightly for you, easing passage.
-- Beast Tongue: Understand the rudimentary thoughts of animals.
-- Root Binding: Cause plants to gently entangle a target momentarily.
-- Mist Veil: Summon a thin, fleeting mist to obscure yourself.
+- Walk silently on natural surfaces, leaving no trace.
+- Make flowers briefly form words or symbols.
+- Water parts slightly for you, easing passage.
+- Understand the rudimentary thoughts of animals.
+- Cause plants to gently entangle a target momentarily.
+- Summon a thin, fleeting mist to obscure yourself.
 
 1) Bind to Place (Narrative +WIS)
 When you pour your essence into a natural place to become its guardian spirit, roll+WIS.
@@ -47,4 +47,3 @@ When you press your ear to earth or water to learn what it knows, roll+WIS.
  WIN: The land speaks clearly of hidden paths, dangers, and truths within a mile.
  HIT: You hear but also feel - the land's ancient sorrows flood into you alongside its knowledge; gain 1 Clue but suffer Harm 1 from emotional weight.
  MISS: The memories overwhelm; you relive another's death as if your own, losing hours to it while vulnerable and unaware of present dangers.
-

@@ -2,15 +2,15 @@
 
 A weathered leather-bound volume inscribed with wax tablets bound by iron clasps, its pages filled with the ritual formulae and omen-reading techniques passed down through generations of Roman haruspices and augurs. This grimoire encodes the transactional magic of the old religion - do ut des, I give so that you may give in return. Each spell requires proper observance: the correct words spoken at the right moment, offerings made to appease the divine attention, and careful interpretation of signs from birds, entrails, and lightning. The magic here is not wild or spontaneous; it is formal, legalistic, and bound by ancient precedent. Those who wield these arts understand that the gods are always watching for breaches in protocol, and that every favour extracted carries a price yet to be named.
 
-## Cantrips
-- Trace protective sigils in dust on doorframes
-- Call forth a brief gust of wind from empty air
-- Make coins rattle as if tossed by invisible hands
-- Cause a single candle flame to burn blue for an instant
-- Whisper words that echo as if spoken by many voices
-- Make water in a cup ripple without touch
+Cantrips:
+- Trace protective sigils in dust on doorframes.
+- Call forth a brief gust of wind from empty air.
+- Make coins rattle as if tossed by invisible hands.
+- Cause a single candle flame to burn blue for an instant.
+- Whisper words that echo as if spoken by many voices.
+- Make water in a cup ripple without touch.
 
-## Spells
+Spells
 
 1) Augury of the Flight (I, Divination/Exploration, WIS)
 When you observe the flight of birds or pattern of entrails to read the will of the gods before taking action:
@@ -83,4 +83,3 @@ When you open the mystical double gates of war to shift the battlefield across r
  WIN: You alter reality to swap two massive locations across the world (e.g., placing an entire enemy legion into an active volcano, or bringing your home citadel to reinforce a siege).
  HIT: The spatial shift succeeds, but choose 1: a rift to the Void remains open between the two locations, the environmental shock damages both armies equally, or the gates freeze open, allowing entities from beyond to spill through.
  MISS: The gates collapse inward, trapping you and your squad in a dimensional pocket between worlds. Mark XP.
-

@@ -5,12 +5,12 @@ Signature: Looks(Unassuming, Striking) Background(Underworld, Elite) Drive(Loyal
 A royal bastard trained as an assassin, wielding both the Skill to touch minds and the Wit to bond with beasts. He moves between court and wilderness, tool and man, always loyal to someone he loves while knowing his gifts isolate him from everyone else. His animal companions are extensions of himself; when he calls on the Wit, he becomes part wolf.
 
 Cantrips:
-- Speak briefly through a nearby bird or rodent
-- Sense emotions within arm's reach via the Skill
-- Move silently for one minute as if unseen
-- Heal a minor wound with a poultice of herbs and spittle
-- Command a small animal to fetch, guard, or lead
-- Mask your presence from casual observation
+- Speak briefly through a nearby bird or rodent.
+- Sense emotions within arm's reach via the Skill.
+- Move silently for one minute as if unseen.
+- Heal a minor wound with a poultice of herbs and spittle.
+- Command a small animal to fetch, guard, or lead.
+- Mask your presence from casual observation.
 
 1) The Skill's Reach (Magic +INT)
 When you reach into another's mind to influence, read, or communicate, roll+INT.
@@ -47,4 +47,3 @@ When you embrace the primal aspect of the Wit to protect someone you love in a m
  WIN: Your body becomes part beast; you act with terrifying speed and strength, saving them without losing yourself.
  HIT: You save them but choose one: for a time afterward you see the world through animal senses only - smells, sounds, instincts override reason; you injure yourself (Harm 2) in the frenzy; those who witnessed it now fear you as much as they are grateful.
  MISS: The wolf takes over completely. You save them but do something to or near them that they will remember with dread.
-

@@ -3,7 +3,13 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 
 A goblin inventor sees not objects but potential, a world of parts waiting to be recombined into something magnificent or at least explosive. They scavenge, tinker, and dream in gears, convinced that the next prototype will finally prove goblin ingenuity superior to all human craftsmanship. Their workshop is a graveyard of failed experiments, each one a lesson paid for in burns, shrapnel wounds, and the occasional sentient bolt of wood that wanders off at night.
 
-Cantrips: Make small object float briefly; create puff of coloured smoke; make something squeak loudly; temporarily make metal sticky; produce burst of sparks; make object roll on its own.
+Cantrips:
+- Make small object float briefly.
+- Create puff of coloured smoke.
+- Make something squeak loudly.
+- Temporarily make metal sticky.
+- Produce burst of sparks.
+- Make object roll on its own.
 
 1) Scrapheap Alchemy (Exploration +WIS)
 When you rummage through a pile of junk searching for useful parts, roll+WIS.
@@ -34,4 +40,3 @@ When you test an unproven invention in combat, roll+INT.
 
 6) Runaway Contraption (Thematic +STR)
 When you build a large complex machine, choose: rush it for speed or take time for stability. If rushed, roll+STR - on a WIN it works perfectly; on a HIT it functions but is uncontrollable; on a MISS it immediately falls apart catastrophically. If taking time, it works reliably but takes twice as long and attracts attention from anyone nearby.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 The Fairy Godmother is not a kindly old lady but an ancient weaver of fate who deals in enchantments that always carry a price. Her magic transforms and elevates, yet every gift conceals a hidden cost - time limits, fragile illusions, wishes granted with ironic twists. She sees mortals as children playing with forces they cannot comprehend, doling out tests and trials disguised as blessings. Beneath her benevolent smile lies the cold wisdom of one who has watched countless stories unfold and knows that beauty and truth are rarely the same thing. Her wand does not create; it rearranges, trading one problem for another more elegant one.
 
 Cantrips:
-- Sparkle of Hope: Create a momentary burst of joy or inspiration that fades into longing.
-- Charm of the Ball: Enchant clothing to draw attention, but also unwanted scrutiny and jealousy.
-- Dust of Dreams: Induce a vision or dream that is unsettling and hard to interpret.
-- Song of the Nightingale: Summon a beautiful melody carrying an undercurrent of sadness.
-- Light of the Moon: Provide magical illumination that reveals hidden dangers or secrets.
-- Thread of Fate: Mend a torn object or bind a wound with faintly glowing thread.
+- Create a momentary burst of joy or inspiration that fades into longing.
+- Enchant clothing to draw attention, but also unwanted scrutiny and jealousy.
+- Induce a vision or dream that is unsettling and hard to interpret.
+- Summon a beautiful melody carrying an undercurrent of sadness.
+- Provide magical illumination that reveals hidden dangers or secrets.
+- Mend a torn object or bind a wound with faintly glowing thread.
 
 1) Wand of Wishes (Narrative +CHA)
 When you grant a wish with a wave of your wand, roll+CHA.
@@ -41,4 +41,3 @@ When you cloak someone or something in an illusion of beauty or grandeur, roll+C
 
 6) Whispers of the Stars (Exploration)
 When you consult the heavens for guidance or insight, choose your price: a memory you forget forever; a truth about yourself you must accept; or a favour owed to fate that will be called in later. The stars speak clearly and give you one specific Clue about what you asked, but their wisdom is always tinged with melancholy - they know how all stories end.
-

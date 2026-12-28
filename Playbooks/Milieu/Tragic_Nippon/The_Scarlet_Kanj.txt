@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Martial) 
 Your robes are dyed in battlefield carnage. Your prayers come in arterial spurts. The kami whisper secrets only the bleeding may hear. You walk the razor's edge between divine vessel and heretic butcher - for what is more sacred than life, and more powerful than its ending? The gods hunger... and you are their crimson sacrament.
 
 Cantrips:
-- Draw a sigil in blood that glows faintly for one hour
-- Cause a wound to weep black ichor that repels insects
-- Make your own blood drip upward from a cut
-- Bind two objects together with dried blood clots
-- Speak so your voice carries the sound of dripping water
-- Leave footprints filled with fresh blood wherever you walk
+- Draw a sigil in blood that glows faintly for one hour.
+- Cause a wound to weep black ichor that repels insects.
+- Make your own blood drip upward from a cut.
+- Bind two objects together with dried blood clots.
+- Speak so your voice carries the sound of dripping water.
+- Leave footprints filled with fresh blood wherever you walk.
 
 1) Blood Calligraphy Invocation (Magic +WIS)
 When you paint a prayer in your own blood on skin, stone, or air, roll+WIS.
@@ -47,4 +47,3 @@ When you preach while mortally wounded, roll+WIS.
  WIN: You convert witnesses to your bloody faith - they adopt your cause, abandon their previous allegiance, or take a vow in your name.
  HIT: Choose one: you inspire religious awe but also terror; half the listeners are convinced while others flee; or your words carry weight but attract unwanted scrutiny from rival clergy.
  MISS: You accidentally summon a blood-hungry goryo that attacks the nearest living creature, friend or foe alike.
-

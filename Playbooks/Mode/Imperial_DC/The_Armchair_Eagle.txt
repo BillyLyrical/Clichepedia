@@ -4,12 +4,12 @@ Signature: Looks(Polished) Background(Academic, Elite) Drive(Ambition) Weapon(No
 You don't just play the game - you rewrite the rules mid-war. Democracy is a debating society; real power comes from think tanks, black budgets, and "humanitarian interventions." You're not a warmonger - you're a visionary. And if a few empires burn along the way? History's written by the victors, and you intend to write it yourself.
 
 Cantrips:
-- Access any government database for ten minutes
-- Summon a sympathetic journalist to your location
-- Have a document "lost" from public record for one day
-- Arrange an urgent meeting with any mid-level bureaucrat
-- Get a favourable editorial written within the hour
-- Have a rival's speech interrupted by technical difficulties
+- Access any government database for ten minutes.
+- Summon a sympathetic journalist to your location.
+- Have a document "lost" from public record for one day.
+- Arrange an urgent meeting with any mid-level bureaucrat.
+- Get a favourable editorial written within the hour.
+- Have a rival's speech interrupted by technical difficulties.
 
 1) The Neo-Consul's Gambit (Social +INT)
 When you justify military action with abstract ideals like freedom or stability, roll+INT.
@@ -46,4 +46,3 @@ When you reshape your reputation after scandal or war, roll+CON.
  WIN: The narrative shifts - you're misunderstood or ahead of your time. All existing Clues against you are spent.
  HIT: It mostly works but one reporter or bitter ex-aide keeps the truth alive, retaining one Clue about what really happened.
  MISS: Your revisionist history is exposed as fabrication. Enemies publish original documents and your reputation collapses further.
-

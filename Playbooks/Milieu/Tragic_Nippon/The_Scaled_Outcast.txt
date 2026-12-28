@@ -4,12 +4,12 @@ Signature: Looks(Exotic) Background(Underworld) Drive(Survival) Weapon(Light) Ar
 The villagers whisper of a dragon that once took human form. They are half-right. You are no shapeshifter, just a bandit cursed with stolen divinity. Your fire burns villages but cannot warm your hollow chest. Every coin you steal is an offering to gods who abandoned you. One day, you will either become the monster they fear... or die proving you never were.
 
 Cantrips:
-Your breath carries faint smoke that obscures your face for an instant.
-A single scale falls from your skin and glows like an ember in darkness.
-You can taste fear on the wind within arm's reach of any living thing.
-Your claws leave scorch marks on wood, stone, or parchment as you scratch.
-Heat radiates from your palms enough to warm cold tea or melt thin wax seals.
-When you lie, a tiny spark jumps between your teeth - visible only in dim light.
+- Your breath carries faint smoke that obscures your face for an instant.
+- A single scale falls from your skin and glows like an ember in darkness.
+- You can taste fear on the wind within arm's reach of any living thing.
+- Your claws leave scorch marks on wood, stone, or parchment as you scratch.
+- Heat radiates from your palms enough to warm cold tea or melt thin wax seals.
+- When you lie, a tiny spark jumps between your teeth - visible only in dim light.
 
 1) Ember Theft (Stealth +DEX)
 When you steal from someone weaker than you, roll+DEX.
@@ -46,4 +46,3 @@ When you steal something no mortal should touch, describe what you take and choo
  Become something greater - a true dragon rises from the ashes, but you lose yourself forever in the transformation.
  Break the curse - return to human form, but karma strikes hard; everything you have built collapses at once.
  Die mid-heist - your last act is so defiant that legends never agree whether you were hero or villain.
-

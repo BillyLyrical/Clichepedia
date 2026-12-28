@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 A divine agent of glorious nonsense who ascended through the sacred art of fucking around and finding out. This godling treats cosmic power as a prank, reality as a joke waiting to be told, and authority as a target for humiliation. Their ascension was accidental - they trolled the universe into submission without meaning to become a deity. Now they wield genuine divine force through rubber chickens, whoopee cushions, and lethal punchlines, forever caught between childish playfulness and terrifying cosmic weight.
 
 Cantrips:
-- Hot Potato Curse: Throw a glowing potato that curses whoever catches it
-- Infinite Confetti: Pull an endless stream of confetti from your sleeve
-- Squirt Flower of Truth: Spray someone to force them to blurt out a secret
-- Rubber Chicken of Doom: A floppy chicken that honks ominously before disaster strikes
-- Mime Trap: Create an invisible box that traps someone for 10 seconds
-- Sacred Doodle: Draw a face on something, giving it a silly personality
+- Throw a glowing potato that curses whoever catches it.
+- Pull an endless stream of confetti from your sleeve.
+- Spray someone to force them to blurt out a secret.
+- A floppy chicken that honks ominously before disaster strikes.
+- Create an invisible box that traps someone for 10 seconds.
+- Draw a face on something, giving it a silly personality.
 
 1) Divine Absurdity (Magic +CHA)
 When you declare something ridiculous to be true in a situation where it matters, roll+CHA.
@@ -47,4 +47,3 @@ When you do something suicidally stupid because it might work, roll+CON.
  WIN: The universe rewards your audacity - sheer luck saves you and it works better than expected; gain 2 Clues from the outcome.
  HIT: You survive, but with a lasting physical reminder of your idiocy that everyone can see for the rest of this session.
  MISS: You die or are captured; the stupidity was justified after all.
-

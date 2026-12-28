@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Justice) Weapon(Martial) A
 The Eternal Blade walks the razor's edge between savior and zealot. Rain curves away from their shoulders as if avoiding royalty; at midnight, their armour whispers the names of everyone they have failed to save. They lead holy war against the abyss with unbreakable will, storming gates that should bar even gods - but each victory leaves a trail of golden vines on their weapons and sigil-birthmarks on children born near battlefields. Their divine purpose demands sacrifice from self and others alike; the crusade never ends, only escalates into something older and hungrier than justice.
 
 Cantrips:
-- Sigil's Light: Your touch leaves glowing holy symbols that repel minor spirits.
-- Doubt's Bane: Lies spoken near you manifest as faint smoke in the air.
-- Unseen Herald: Birds and winds spread word of your coming before arrival.
-- Bloodbound Oath: A drop of your blood seals promises; breaking them causes Harm 1.
-- Dawn's Edge: Your weapon glows with first light even underground, revealing hidden paths.
-- Guilt's Mirror: Your armour reflects sinners' faces as monstrous visages in conversation.
+- Your touch leaves glowing holy symbols that repel minor spirits.
+- Lies spoken near you manifest as faint smoke in the air.
+- Birds and winds spread word of your coming before arrival.
+- A drop of your blood seals promises; breaking them causes Harm 1.
+- Your weapon glows with first light even underground, revealing hidden paths.
+- Your armour reflects sinners' faces as monstrous visages in conversation.
 
 1) The Unbroken Vow (Social +CHA)
 When you declare a holy cause to those around you, roll+CHA.
@@ -44,4 +44,3 @@ When you ride knowingly to your doom, roll+DEX.
  WIN: Death itself hesitates. You fight unimpeded for one glorious hour; if you fall, your body cannot be corrupted and your ghost returns once to finish unfinished business.
  HIT: Same as WIN but the charge leaves a trail of devastation - Harm 1 to all nearby allies and enemies alike from the force of your passage.
  MISS: Death does not hesitate - it meets you halfway. You reach your destination but find yourself facing not the enemy you sought but something older that feeds on crusaders' certainty. The GM reveals what it wants from you.
-

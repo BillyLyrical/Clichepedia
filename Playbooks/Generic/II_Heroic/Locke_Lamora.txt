@@ -5,12 +5,12 @@ Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvi
 The Gentleman Bastard lives by a simple creed: style matters more than substance, and every man has a price if you can find it. You move between the polished drawing rooms of Camorr's elite and its grimy underbelly with equal ease, maintaining your gentlemanly facade while pulling off cons that would make a street thief blush. But each success breeds new enemies among those too proud to admit they've been played, and the line between mark and conner grows ever blurrier. Your crew is family - until it isn't.
 
 Cantrips:
-- Create a convincing fake document or seal
-- Make an object appear more valuable than it is
-- Produce a brief, distracting flash of light or sound
-- Alter your appearance slightly (hair colour, facial hair)
-- Make someone forget a minor detail for a moment
-- Create the illusion of a locked door or barrier
+- Create a convincing fake document or seal.
+- Make an object appear more valuable than it is.
+- Produce a brief, distracting flash of light or sound.
+- Hair colour, facial hair.
+- Make someone forget a minor detail for a moment.
+- Create the illusion of a locked door or barrier.
 
 1) The Perfect Alias (Social +CHA)
 When you use your reputation, alias, or social standing to intimidate or impress someone, roll+CHA.
@@ -44,4 +44,3 @@ When you use your wit, humor, or charm to get what you want in a tense situation
  WIN: They do what you want and genuinely like you for it
  HIT: They agree but demand something in return or attach a condition
  MISS: They see through the performance and turn your own words against you
-

@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Rural) Drive(Revenge) Weapon(Heavy) Armour
 The Savage Elf is a creature of raw emotion and untamed fury, their wild hair and woad tattoos marking them as beings of chaos and vengeance. They are tribal and berserk, their emotions ruling them in a visceral and tangible sense. They feel no emotion in moderation: strong elation immediately turns into terrible rage, volatile disgust, or deep depression at the drop of a hat. To encounter a Savage Elf is to face the storm of their heart, a being as unpredictable as they are dangerous.
 
 Cantrips:
-- Summon a gust of wind to scatter foes or carry your voice far
-- Cause plants to grow rapidly, entangling enemies or creating cover
-- Speak briefly with animals and birds in your vicinity
-- Create a small flame that burns cold and never goes out
-- Sense the presence of living creatures within a short distance
-- Heal minor wounds by pressing moss and herbs against them
+- Summon a gust of wind to scatter foes or carry your voice far.
+- Cause plants to grow rapidly, entangling enemies or creating cover.
+- Speak briefly with animals and birds in your vicinity.
+- Create a small flame that burns cold and never goes out.
+- Sense the presence of living creatures within a short distance.
+- Heal minor wounds by pressing moss and herbs against them.
 
 1) Berserker's Fury (COMBAT +STR)
 When you fly into a rage in battle, roll+STR.
@@ -47,4 +47,3 @@ When you perform a tribal ritual to commune with the spirits, roll+CON.
  WIN: The spirits grant you a powerful boon - choose one: visions of the future, strength equal to two men for an hour, or protection from one specific danger.
  HIT: The spirits respond but their aid comes with a condition - they name something you must do or sacrifice.
  MISS: The spirits are angered and unleash their wrath; something wild and terrible appears to hunt you or your tribe.
-

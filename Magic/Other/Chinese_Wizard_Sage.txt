@@ -6,7 +6,7 @@ Practitioners must maintain internal harmony; misdirected Qi rebounds upon the c
 
 The sage traditions trace their lineage to ancient mountain hermits who first learned to channel Qi through breath control and martial movement. Their teachings spread through monasteries, imperial courts, and wandering sects, each preserving fragments of the complete art. Those who master these spells walk between the mundane world and the celestial realms, drawing power from both while belonging fully to neither.
 
-Cantrips
+Cantrips:
 - Ignite a candle with a flick of your fingers.
 - Cause a small stone to float briefly in the air.
 - Make a faint bell sound without any physical object.
@@ -87,4 +87,3 @@ When you dissolve the boundary between your mortal body and the infinite flow of
  WIN: You achieve true enlightenment - ascending above mortality, becoming immune to death, and reshaping the fate of the domain with a single thought.
  HIT: You ascend to the Tao, but choose 1: your physical form becomes purely ethereal, severing your ability to interact normally with mortal loved ones; mortal emotions dissolve into cold cosmic harmony; or celestial guardians descend to challenge your ascension.
  MISS: The cosmic order rejects your hubris, unspooling your physical Qi and erasing your soul into the eternal void. Mark XP.
-

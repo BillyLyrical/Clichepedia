@@ -4,12 +4,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Exotic) A
 You were mortal once. You loved, aged, and feared the end. Now divinity has found you - not as a gift but as a slow erosion. Each day you outlive those you care about; each act of power severs another thread to your humanity. The crown of godhood is heavy, and it does not fit well on a mortal head. You will become a legend, then a deity, then perhaps a cautionary tale whispered in the dark. The question is not whether you will ascend - it is what remains of you when you reach the top.
 
 Cantrips:
-- Ageless Face: Shift your appearance between youthful and ancient at will.
-- Harvest's Breath: Make crops ripen instantly or wither to dust with a touch.
-- Oathmark: Brand a promise into flesh; if broken, the wound opens again.
-- Death's Door: Stand at a mortal's bedside and delay their passing by one day.
-- Fountain's Gift: Turn water into wine, blood, or venom as you choose.
-- Echo of the Past: Briefly wear the face of someone dead to comfort or deceive.
+- Shift your appearance between youthful and ancient at will.
+- Make crops ripen instantly or wither to dust with a touch.
+- Brand a promise into flesh; if broken, the wound opens again.
+- Stand at a mortal's bedside and delay their passing by one day.
+- Turn water into wine, blood, or venom as you choose.
+- Briefly wear the face of someone dead to comfort or deceive.
 
 1) The Weight of Eternity (Thematic +WIS)
 When you outlive someone you loved, roll+WIS.
@@ -43,4 +43,3 @@ When you accept worship from a mortal, roll+CHA.
  WIN: Their faith empowers you; gain a Clue about their deepest need or fear.
  HIT: Their devotion becomes obsession - they will kill for you or demand miracles, and if disappointed they may turn on you.
  MISS: They worship the wrong thing in you - not your divinity but some petty aspect (your appearance, your wealth, your cruelty) - and this distorts how others perceive you too.
-

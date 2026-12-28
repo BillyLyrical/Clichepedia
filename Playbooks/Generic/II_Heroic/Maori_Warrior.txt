@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Rural) Drive(Honour) Weapon(Exotic) Armour
 A warrior who carries the weight of whakapapa into every encounter, proving worth through bold display and ancestral connection. Power is validated through witness - the haka performed for an audience, combat as ritual, the invocation of legendary figures like Maui. The gap between mortal reality and ancestral glory drives both their greatest triumphs and most humiliating failures.
 
 Cantrips:
-- Call forth distant drum sounds to mask noise
-- Make your voice carry like wind through trees
-- Cause a small flame to appear in your palm
-- Sense the presence of nearby spirits
-- Make an object briefly glow with ancestral light
-- Cause a chill to pass over those who doubt you
+- Call forth distant drum sounds to mask noise.
+- Make your voice carry like wind through trees.
+- Cause a small flame to appear in your palm.
+- Sense the presence of nearby spirits.
+- Make an object briefly glow with ancestral light.
+- Cause a chill to pass over those who doubt you.
 
 1) Haka (Performance +CHA)
 When you perform a haka to intimidate enemies or rally allies, roll+CHA.
@@ -46,4 +46,3 @@ When you perform a formal welcome haka for guests or newcomers, roll+CHA.
  WIN: Guests are put at ease and regard you with deep respect; they owe you a favour of their choosing.
  HIT: They're impressed but find your intensity slightly off-putting; one guest remains wary despite outward courtesy.
  MISS: Your display comes across as aggressive; a guest feels insulted, withdraws their goodwill, and may speak ill of you to others.
-

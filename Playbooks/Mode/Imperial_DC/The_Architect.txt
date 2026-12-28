@@ -4,12 +4,12 @@ Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Improvised) 
 You did not climb to power; you rebuilt the ladder so no one else could follow. The system is broken? Excellent. Now you get to redesign it with yourself as the keystone. Efficiency over democracy, control over chaos, and if a few careers must be buried in the foundation - that is merely good engineering. Your enemies will never see the trap because you built it into the floor they walk on every day.
 
 Cantrips:
-- Stamp of Approval: your signature authenticates any document as genuine
-- Red Tape Snare: produce endless required forms before action may proceed
-- Filing Cabinet Memory: recall any detail from documents ever reviewed
-- Emergency Session: convene an urgent meeting anywhere, at any hour
-- Official Seal: make agreements binding and difficult to break later
-- Memo Storm: flood inboxes with memos demanding immediate attention
+- Your signature authenticates any document as genuine.
+- Produce endless required forms before action may proceed.
+- Recall any detail from documents ever reviewed.
+- Convene an urgent meeting anywhere, at any hour.
+- Make agreements binding and difficult to break later.
+- Flood inboxes with memos demanding immediate attention.
 
 1) Tetrarchy Reorganized (Social +INT)
 When you divide authority among rival factions or appoint competing officials to check one another, roll+INT.
@@ -40,4 +40,3 @@ When you impose strict draconian measures to force order on a chaotic situation,
  WIN: The chaos stops immediately and completely. Order is restored through sheer force of will and authority. However, resentment builds - the GM will introduce its consequences later when it matters most.
  HIT: Order is imposed, but at a cost you must pay now: either take Harm 1 from the personal toll of being hated by everyone affected, or sacrifice something valuable to you as a scapegoat. Name it.
  MISS: Your draconian measures backfire spectacularly. The situation becomes more chaotic than before, and you are personally blamed for making things worse. Take Harm 2 and lose whatever authority you had over the situation.
-

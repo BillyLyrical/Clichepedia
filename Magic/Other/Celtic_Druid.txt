@@ -81,4 +81,3 @@ When you channel the cold destructive fire of the night constellations through a
  WIN: A blinding pillar of silvery celestial fire crashes down from the sky onto your chosen location. It incinerates stone walls, wooden palisades, and flesh alike in an area large enough to destroy an entire encampment or breach a castle's defenses.
  HIT: The starfire strikes with terrifying power as intended, but choose 1: the shockwave leaves you stunned and blind for several moments afterwards making you vulnerable, the heat ignites surrounding forests or structures beyond your target, or the strike attracts the attention of celestial beings who now watch your domain with interest.
  MISS: The channeling backfires; the starfire arcs upward from the stone and strikes you instead, searing your flesh with cold that burns deeper than any flame. Mark XP.
-

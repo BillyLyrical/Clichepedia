@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Exotic) Armou
 A demigod descended from ancient Chinese celestial pantheons, wielding authority over elements, spirits, and mortal fate. You carry heaven's mandate but answer to its bureaucracy; your miracles require paperwork, your boons attract hungry ghosts, and your divine visage terrifies even those you mean to bless. Every act of power risks upsetting the cosmic balance - rivers dry, fires rage, zodiac animals vanish - yet without your intervention, mortals drift into oblivion. You are both judge and petitioner, rising from ashes while something always follows you back from the spirit world.
 
 Cantrips:
-- Paper Talisman's Might: A written charm ignites, sticks to surfaces, or repels nearby spirits briefly.
-- Tea of Forgotten Memories: A sip makes a mortal forget the last hour entirely.
-- Shadow Puppetry: Your hands cast living shadows that whisper secrets or mimic gestures silently.
-- Lotus Step: You tread on water or delicate surfaces without ripples or breaking them.
-- Eight Trigrams Glimpse: Toss coins or bones to receive a clear yes/no omen about one question.
-- Dragon Scale Ward: A touch grants temporary resistance, reducing the next Harm you take by 1.
+- A written charm ignites, sticks to surfaces, or repels nearby spirits briefly.
+- A sip makes a mortal forget the last hour entirely.
+- Your hands cast living shadows that whisper secrets or mimic gestures silently.
+- You tread on water or delicate surfaces without ripples or breaking them.
+- Toss coins or bones to receive a clear yes/no omen about one question.
+- A touch grants temporary resistance, reducing the next Harm you take by 1.
 
 1) Mandate of Heaven (Social +CHA)
 When you invoke divine authority to judge a mortal's worth or settle a dispute by heavenly decree, roll+CHA.
@@ -47,4 +47,3 @@ When you sacrifice something precious to rise from failure, defeat, or near-deat
  WIN: You return stronger with a boon from the ashes - recover all Harm and gain one Clue about your path forward.
  HIT: You return but part of you is still burning; take Harm 1 that cannot be healed until you complete a significant task.
  MISS: What you sacrificed was more important than you realised; it is gone forever and something else takes its place.
-

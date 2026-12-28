@@ -3,7 +3,7 @@ Signature: Looks(Ragged) Background(Clerical) Drive(Devotion) Weapon(Heavy) Armo
 
 You are the zealous inquisitor of a plague-ridden dark age, draped in rags smelling of sulphur and spoiled cabbage. You see witches in every shadow, devils in every sneeze, heresy in every unlicensed loaf of bread. Armed with a rusted iron mace and dubious theology, you wield authority that is real only because people are too afraid to question it. The common folk fear you; the nobles tolerate you; the rats follow you - not out of loyalty, but because you drop mouldy communion wafers. Your descent from paranoid functionary to apocalyptic zealot is already underway.
 
-Cantrips
+Cantrips:
 - Smell heresy on any person or object within arm's reach.
 - Make your voice boom like a church bell for one sentence.
 - Produce a handful of mouldy communion wafers from thin air.
@@ -46,4 +46,3 @@ When you're about to take Harm or suffer a mental break, you may instead lean in
  WIN: You shrug it off - the blow "was an illusion" or bounced off your sanctified filth. No Harm taken.
  HIT: Take Harm 1, but believe something new and terrible is true; GM tells you what.
  MISS: You fully break; the GM takes control of your actions for the next scene while you're lost in delusion.
-

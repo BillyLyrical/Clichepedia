@@ -47,4 +47,3 @@ When you perform a twisted sacrament requiring sacrifice, roll+WIS.
  WIN: The ritual succeeds; choose one powerful effect: temporary invincibility for yourself or an ally; control over a creature or spirit; a burst of dark energy that deals Harm 3 to all enemies nearby.
  HIT: The ritual works but the sacrifice demands more than expected. Choose one: you lose a piece of your humanity (describe how); an innocent life is taken instead of the intended victim; the boon comes with a lingering curse affecting you or your ally.
  MISS: The sacrament backfires. Harm 2 to yourself, and the sacrificed offering is consumed without granting power. Something hungers now that it has tasted.
-

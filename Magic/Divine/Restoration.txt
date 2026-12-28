@@ -2,7 +2,7 @@
 
 This grimoire contains the accumulated knowledge of battlefield surgeons, temple healers, and wilderness guides who have spent lifetimes studying the art of restoration. Its pages detail techniques for knitting flesh, purging toxins, and drawing wandering spirits back from the brink - practical magic born not in ivory towers but in the mud and blood where men fall. The spells within demand a transactional understanding of healing: vitality flows like water, always moving from source to need, and nothing is restored without something being spent. Curses linger as scars, poisons manifest as foul residues, and even resurrection carries its price in memory, time, or the caster's own life force. Those who wield this grimoire serve as anchors for their communities - the steady hands that stitch wounds under fire, the voices that calm panicked minds, and ultimately the ones who speak to death itself when all else fails.
 
-Cantrips
+Cantrips:
 - Close a small cut with a touch and whispered prayer.
 - Warm chilled hands by channeling ambient heat into them.
 - Clear fog from eyes or lenses with focused exhalation.
@@ -84,4 +84,3 @@ When you channel the full weight of your divine authority to reverse death itsel
  WIN: The graves open and the departed rise restored - soldiers, civilians, and leaders alike return to walk among the living once more.
  HIT: Life returns to the dead, but choose 1: some return with gaps in their memory or personality altered by whatever they encountered below, the sudden population surge strains food and shelter supplies beyond breaking point, or you age decades in a single moment as the cost of such power is exacted from your own body.
  MISS: The boundary between life and death shatters; things emerge from the graves that were never human to begin with. Mark XP.
-

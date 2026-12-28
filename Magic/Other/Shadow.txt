@@ -2,7 +2,7 @@
 
 "The Penumbra Grimoire" is a collection of shadow workings passed down through practitioners who understand that darkness is not merely the absence of light but a substance with its own weight, temperature, and hunger. The spells within draw upon ambient gloom - the shade cast by walls at noon, the deep black beneath floorboards, the void between stars - condensing it into tools of concealment, communication, and destruction. Each working demands a transaction: shadows give freely but exact their price in cold, distortion, or the attention of things that dwell where light cannot reach. Practitioners speak of the Penumbra as a realm adjacent to our own, populated by shades that remember being alive and entities older than memory. The grimoire's pages are said to be perpetually cool to the touch, and those who study it late at night report seeing their own shadow move independently in the margins.
 
-Cantrips
+Cantrips:
 - Flicker a candle into cold blue flame without fuel or wick.
 - Make your footsteps silent on any surface for a moment.
 - Cast a small object's shadow to move independently of it.
@@ -10,7 +10,7 @@ Cantrips
 - Chill the air around you until frost forms on nearby surfaces.
 - Slip through a keyhole by briefly turning your body into mist.
 
-Tier I Spells
+Tier I
 
 1) Umbral Cloak (I, Shadow/Stealth, DEX)
 When you wrap nearby darkness around yourself or an ally to hide:
@@ -48,7 +48,7 @@ When you command a single foe's own shadow to rise up and pin them where they st
  HIT: The target is pinned, but choose 1: they can still cast spells or attack at close range, maintaining the bind requires your continuous concentration, or the shadow struggles against you, weakening its grip over time.
  MISS: The foe's shadow breaks free and lashes out to pin you instead. Mark XP.
 
-Tier II Spells
+Tier II
 
 7) Umbral Forging (II, Shadow/Crafting, INT)
 When you condense ambient dark into tangible tools, weapons, or barriers for your party on the battlefield:
@@ -74,7 +74,7 @@ When you cast a thick, suffocating blanket of shadow over a battlefield or forti
  HIT: Darkness falls, but choose 1: it blinds your allies just as effectively, it draws an unwanted extra-planar shade into the open, or the despair affects everyone equally, including those you meant to protect.
  MISS: The magical gloom backfires, plunging your own mind into a pit of overwhelming despair that clouds all your judgement. Mark XP.
 
-Tier III Spells
+Tier III
 
 11) Pocket Void (III, Shadow/Risk, CHA)
 When you drag an entire stronghold, garrison, or landmark into an isolated shadow pocket under your control:
@@ -87,4 +87,3 @@ When you perform an epic ritual to blot out the sun across a domain or region, p
  WIN: Endless night descends on the land, empowering dark magic while crops wither and sunlight creatures fade from the landscape.
  HIT: The eclipse takes hold, but choose 1: monstrous entities from the shadow realm invade reality permanently, your own soul binds to the shadow and slowly turns your flesh to ash, or the region's climate shifts catastrophically, bringing bitter cold and blight to all living things.
  MISS: The sun flares violently in defiance, immolating your body and blinding all ritual participants. Mark XP.
-

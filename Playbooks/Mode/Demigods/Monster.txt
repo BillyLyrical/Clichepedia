@@ -4,12 +4,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Revenge) Weapon(Heavy) Arm
 You fight monsters by becoming one. Each victory against the darkness costs a piece of your humanity, and the abyss you stare into stares back with growing hunger. Your allies watch in fear as the hero they knew erodes into something older and more terrible - yet without you, nothing stands between them and the void.
 
 Cantrips:
-- Shadow's Embrace: Your presence dims light and muffles sound when you wish.
-- Fangs of Regret: Your words leave wounds that fester with guilt.
-- Bloodhound's Nose: You can track by the scent of fear alone.
-- Hollow Laughter: Your mirth chills the air, unsettling those who hear it.
-- Rust and Rot: With a touch, you corrode metal or sour wine.
-- Echo of the Fallen: You can mimic the voice of someone you've killed.
+- Your presence dims light and muffles sound when you wish.
+- Your words leave wounds that fester with guilt.
+- You can track by the scent of fear alone.
+- Your mirth chills the air, unsettling those who hear it.
+- With a touch, you corrode metal or sour wine.
+- You can mimic the voice of someone you've killed.
 
 1) The Mirror's Gaze (Thematic +WIS)
 When you confront a foe who reflects your darkest self, roll+WIS.
@@ -43,4 +43,3 @@ When you reject mercy for the sake of victory, roll+STR.
  WIN: The battle ends decisively; deal Harm 5 and your enemy falls forever.
  HIT: You win but the taste is ashes - deal Harm 4 and gain a permanent mark of what you've done as the GM describes.
  MISS: Victory comes at a cost you didn't expect; deal Harm 3 but something precious to you is destroyed or lost.
-

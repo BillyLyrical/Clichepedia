@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Trade) Drive(Justice) Weapon(Improvised)
 The Journalist is a hero armed with truth - but in a world of masks and lies, the truth might be the most dangerous thing of all. They crusade against corruption through investigation, documentation, and publication, knowing that every exposé paints a target on their back while sources dry up when bullets fly. Their pen is mightier than most swords until they need one.
 
 Cantrips:
-- Burner phones linked to anonymous tipsters, destroyed after use
-- Voice mimicry device for short phrases and distractions
-- Hidden lapel camera with limited battery life
-- Encrypted blackmail dossier of secrets and leverage
-- Forged press credentials that somehow always work
-- Fake ticking bomb device to force confessions under pressure
+- Burner phones linked to anonymous tipsters, destroyed after use.
+- Voice mimicry device for short phrases and distractions.
+- Hidden lapel camera with limited battery life.
+- Encrypted blackmail dossier of secrets and leverage.
+- Forged press credentials that somehow always work.
+- Fake ticking bomb device to force confessions under pressure.
 
 1) Press a Contact (Social +CHA)
 When you press a contact for information about corruption or crime, roll+CHA.
@@ -43,4 +43,3 @@ When you interrogate someone who does not want to talk, using physical presence 
  WIN: They break. You get the truth and they will not cross you again.
  HIT: They talk but will seek revenge or warn others before you leave.
  MISS: They clam up, lie brilliantly, or someone intervenes violently on their behalf.
-

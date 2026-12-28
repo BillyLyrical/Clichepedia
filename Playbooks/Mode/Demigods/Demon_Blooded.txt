@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Exotic) A
 A scion of infernal power ascending toward divinity, whether by choice or cursed fate. Every gift carries a curse; every pact exacts a price that accumulates in your blood. You channel hellfire and command fiends through True Names, but each surge risks mutation, exposure, or the attention of older hungrier things. Your path to godhood is paved with visible costs - scars, traits, marks that betray your descent even as you climb. The shadows whisper to you, the dead recognise you, and something in your blood remembers every deal ever made.
 
 Cantrips:
-Ember Eyes: Your gaze ignites flammable objects; small fires obey your whims.
-Bloodhound's Nose: Track anyone whose blood you have tasted across any distance.
-Hollow Voice: Whispers carry through shadows, reaching ears miles away.
-Ashen Step: Teleport 10 feet in a burst of cinders, leaving charred footprints.
-Fleshcraft: Reshape your own features for an hour; painful but useful.
-Soul Coin: Extract a fragment of a soul as a glowing tradable token.
+- Your gaze ignites flammable objects; small fires obey your whims.
+- Track anyone whose blood you have tasted across any distance.
+- Whispers carry through shadows, reaching ears miles away.
+- Teleport 10 feet in a burst of cinders, leaving charred footprints.
+- Reshape your own features for an hour; painful but useful.
+- Extract a fragment of a soul as a glowing tradable token.
 
 1) Hell's Echo (Magic +CHA)
 When you unleash a surge of demonic power, roll+CHA.
@@ -41,4 +41,3 @@ When you speak the True Names of fiends to command or dismiss them, roll+INT.
 
 6) Apotheosis Tremors (Risk)
 Once per session when you push your limits toward godhood, declare your ambition. The GM offers three strange boons reflecting that ambition. Take one but accept a visible irreversible cost the GM names. If you refuse all three, the universe resists: take Harm 2 and your body rejects the ascent.
-

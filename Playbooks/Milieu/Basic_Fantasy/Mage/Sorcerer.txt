@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(None) Ar
 The Sorcerer commands reality through sheer force of will, needing no charms, runes, or learned incantations - their magic flows from within like a second heartbeat. But this innate power carries a terrible price: each spell cast adds to an ever-growing instability that threatens to consume them along with everything around them. They descend from dragons, bearing ancient blood that grants both resilience and a hunger for greater power. Their gift of seeing souls isolates them from ordinary human connection, while their wild magic turns every casting into a gamble between triumph and catastrophe. The Sorcerer stands at the edge of control, forever pushing further, knowing that the moment they stop is the moment something else takes over.
 
 Cantrips:
-- Light a candle or snuff it out with a gesture
-- Make your voice echo or whisper across a room
-- Warm cold hands or chill warm ones
-- Cause a small object to float briefly
-- Create a puff of smoke in any colour
-- Make a lock click open or shut
+- Light a candle or snuff it out with a gesture.
+- Make your voice echo or whisper across a room.
+- Warm cold hands or chill warm ones.
+- Cause a small object to float briefly.
+- Create a puff of smoke in any colour.
+- Make a lock click open or shut.
 
 1) Wild Casting (Magic +CHA)
 When you cast a spell through sheer force of will rather than learned formulae, roll+CHA.
@@ -39,4 +39,3 @@ When magical harm strikes at you, your innate power flares defensively. Reduce a
 
 6) Instability Peak (Narrative)
 When you've cast three or more spells this scene without resting, your control frays dangerously. The next spell you cast automatically triggers a wild magic surge in addition to its normal effect. You may choose the nature of the surge if you accept Harm 1 from the strain of forcing it.
-

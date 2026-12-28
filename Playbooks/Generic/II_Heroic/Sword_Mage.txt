@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Academic) Drive(Ambition) Weapon(Martial) 
 The Sword Mage treats combat as art, blending martial skill with arcane power in dramatic displays of force and elegance. They channel magic through their blade, turning each strike into a spell and each spell into a weapon. Their style draws from ancient traditions where swordsmanship and sorcery were one discipline - the path of the warrior-scholar who proves their mastery not just by killing but by how beautifully they do it.
 
 Cantrips:
-- Spark: Create a small flame or light on your fingertip.
-- Gust: Blow away dust, papers, or small objects with a puff of air.
-- Chill: Make something briefly cold to the touch.
-- Hum: Cause an object to vibrate and make a low sound.
-- Gleam: Make something shine brightly for a moment.
-- Ward: Create a brief shimmering barrier that stops small projectiles.
+- Create a small flame or light on your fingertip.
+- Blow away dust, papers, or small objects with a puff of air.
+- Make something briefly cold to the touch.
+- Cause an object to vibrate and make a low sound.
+- Make something shine brightly for a moment.
+- Create a brief shimmering barrier that stops small projectiles.
 
 1) Blade of Arcane Might (COMBAT +INT)
 When you channel magic into your blade to strike, roll+INT.
@@ -48,4 +48,3 @@ When you summon draconic energy into your sword for a devastating strike, roll+C
  WIN: Your blade becomes a conduit of dragon-fire. Deal Harm 4 and all enemies within sight must make eye contact or flee in terror.
  HIT: The power is overwhelming. Deal Harm 3 but choose: allies take Harm 1 from the blast, you're left scorched (take Harm 2), or the dragon's spirit lingers, demanding a tribute later.
  MISS: The dragon's spirit turns on you - or rather, it appears briefly, sneezes in your face, and vanishes. Take Harm 4 and your sword is fused to your hand until it cools.
-

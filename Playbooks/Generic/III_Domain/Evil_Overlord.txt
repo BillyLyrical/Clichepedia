@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Heavy) Armou
 The Evil Overlord is a megalomaniacal mastermind who seeks to dominate the world through cunning, cruelty, and sheer force of will. Their moves are all about asserting control, crushing opposition, and reveling in their own villainy. But even the most powerful overlords have their weaknesses, and their hubris often leads to their downfall.
 
 Cantrips:
-- Summon a flickering candle of black flame that never burns out
-- Make your voice echo as if from vast, empty halls
-- Cause a single tear to fall from any eye you touch
-- Bend metal objects slightly with a gesture (keys, locks, chains)
-- Produce the smell of ozone and ancient dust around you
-- Make shadows move independently for a brief moment
+- Summon a flickering candle of black flame that never burns out.
+- Make your voice echo as if from vast, empty halls.
+- Cause a single tear to fall from any eye you touch.
+- Keys, locks, chains.
+- Produce the smell of ozone and ancient dust around you.
+- Make shadows move independently for a brief moment.
 
 1) Bow Before Me (Social +CHA)
 When you demand absolute submission from subjects, rivals, or anyone foolish enough to stand before your throne...
@@ -49,4 +49,3 @@ When you declare yourself beyond mortal limits or dismiss a threat as beneath yo
  WIN: Your confidence proves justified; the threat is trivial and your reputation for wisdom grows.
  HIT: You survive but choose one: the threat was more real than you thought, costing you something precious; your declaration invites greater challenges from bolder, hungrier foes; you must admit error publicly, losing face before your court.
  MISS: Your dismissal proves fatal - the overlooked threat strikes at your heart (Harm 3) and your enemies see their opening to end your reign.
-

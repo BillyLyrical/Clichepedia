@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Rural) Drive(Duty) Weapon(Heavy) Armour(Su
 The Green Knight is an ancient, immortal warrior who serves as nature's creditor and tester of mortal worth. Every gift he gives creates a debt; every challenge he issues reveals true character beneath the surface. He moves between the human world and the wild wood with equal authority, demanding payment for favours and honour from those who boast. His presence turns simple encounters into tests of virtue, where oaths bind irrevocably and pride invites ruin.
 
 Cantrips:
-- Cause a seed to sprout instantly into a small plant
-- Make a wound close as if by natural healing
-- Speak briefly through the voice of any nearby bird
-- Turn your skin bark-like for brief protection
-- Sense the direction of the nearest ancient tree
-- Command insects to swarm or disperse at will
+- Cause a seed to sprout instantly into a small plant.
+- Make a wound close as if by natural healing.
+- Speak briefly through the voice of any nearby bird.
+- Turn your skin bark-like for brief protection.
+- Sense the direction of the nearest ancient tree.
+- Command insects to swarm or disperse at will.
 
 1) Gift of the Green (Magic +WIS)
 When you place your hands on a living tree and ask the forest for aid, roll+WIS. The wood always grants - but always demands payment in return.
@@ -47,4 +47,3 @@ When you mount or befriend a wild creature of notable size or power, roll+DEX. T
  WIN: The creature obeys your commands fully for the duration of the scene, moving with grace and purpose under your direction.
  HIT: The creature obeys, but rebels at a critical moment - it stops, turns back, or demands something from you before continuing forward.
  MISS: You fall or provoke it into hostility. The creature becomes an enemy that remembers your insolence; deal Harm 1 to yourself as it strikes.
-

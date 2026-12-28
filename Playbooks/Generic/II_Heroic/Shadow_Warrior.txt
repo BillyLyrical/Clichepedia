@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Curiosity) Weapon(Heavy) Arm
 The Shadow Warrior broods over a dark past and grim destiny, wielding shadow magic and a great sword while wallowing in self-pity that somehow makes them dangerous. Their grand existential despair collides with petty emotional fragility - they can devastate enemies yet crumble at painful memories, offering depressing philosophy that either inspires mass melancholy or earns mockery. They linger in darkness where people forget them, striking from shadows when trauma flips their switch into relentless combat fury.
 
 Cantrips:
-- Whisper words of binding to make deep shadows writhe and reach
-- Douse a light source with a gesture, plunging an area into gloom
-- Step briefly into shadow to avoid a single blow or glance
-- Make your eyes glow faintly purple in darkness to unnerve foes
-- Cause shadows to momentarily lengthen and distort around you
-- Slip a small object into shadow to hide it from plain sight
+- Whisper words of binding to make deep shadows writhe and reach.
+- Douse a light source with a gesture, plunging an area into gloom.
+- Step briefly into shadow to avoid a single blow or glance.
+- Make your eyes glow faintly purple in darkness to unnerve foes.
+- Cause shadows to momentarily lengthen and distort around you.
+- Slip a small object into shadow to hide it from plain sight.
 
 1) Depressing Philosophy (Social +WIS)
 When you tell people about what you consider to be the true nature of the world, roll+WIS.
@@ -49,4 +49,3 @@ When someone is supposed to be paying attention to you and there is a distractio
  WIN: Even enemies actively searching forget about you until you do something overt and offensive.
  HIT: Your friends and normal people forget about you; enemies still notice.
  MISS: The distraction draws more attention to you instead.
-

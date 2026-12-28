@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Curiosity) Weapon(Improvi
 
 The spirits whisper secrets that would break mortal minds. You walk the razor's edge between cosmic order and chaos, your spells written in the blood of stars. Every divination unravels fate, including your own. The kami respect you, fear you, and wait for you to stumble so they may feast on your ambition.
 
-Cantrips: Read tea leaves for minor omens; conjure a brief spark or chill; ward a doorway against small spirits; calm troubled waters; make paper talismans that flutter away from danger; sense the nearest source of magic within sight.
+Cantrips:
+- Read tea leaves for minor omens.
+- Conjure a brief spark or chill.
+- Ward a doorway against small spirits.
+- Calm troubled waters.
+- Make paper talismans that flutter away from danger.
+- Sense the nearest source of magic within sight.
 
 1) Five Elements Sutra (Magic +INT)
 When you channel elemental forces to reshape your surroundings, roll+INT. Choose two elements and their effects: Wood binds foes or creates bridges; Fire purifies or consumes; Earth shapes stone for a short time; Metal forges a temporary weapon; Water summons rain, mist, or a single perfect wave.
@@ -38,4 +44,3 @@ When you shift fortune from one target to another, name both and roll+INT. You c
 
 6) The Final Calculation (Narrative)
 When you attempt magic that defies cosmic law - resurrecting the dead, stilling time, commanding a kami - name your hubris and choose one price to pay: lose all memory of why you cast it; become permanently bound to the location where you cast it; or give up your next opportunity to use any other Move. The magic works, but the cost arrives worse than promised.
-

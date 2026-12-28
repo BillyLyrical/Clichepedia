@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Light) A
 A goblin who has decided that life is a stage and he must be its most dashing player. He swings from chandeliers, proposes toasts in the face of death, and challenges ogres to formal duels with rapiers made from bent spoons. His gallantry is genuine even when his grace is not; he risks everything for the gesture because the performance IS the substance. Where other goblins scuttle, he struts - and the world, amused or annoyed, must watch.
 
 Cantrips:
-- Make a coin vanish into your sleeve
-- Produce a single red rose from empty air
-- Cause candles to flare bright then gutter
-- Make your voice echo as if in a grand hall
-- Summon a brief shower of confetti
-- Make a glass clink without touching it
+- Make a coin vanish into your sleeve.
+- Produce a single red rose from empty air.
+- Cause candles to flare bright then gutter.
+- Make your voice echo as if in a grand hall.
+- Summon a brief shower of confetti.
+- Make a glass clink without touching it.
 
 1) Swaggering Lunge (COMBAT +DEX)
 When you leap dramatically into combat with a flourish, roll+DEX.
@@ -46,4 +46,3 @@ When you propose a toast in a tense or dangerous situation, roll+CHA.
  WIN: Your charm diffuses the tension; hostilities pause and all present must listen to your words.
  HIT: The toast works but it emboldens your enemies who now feel entitled to speak their minds.
  MISS: Your toast backfires causing a fight or revealing a secret that changes everyone's allegiance.
-

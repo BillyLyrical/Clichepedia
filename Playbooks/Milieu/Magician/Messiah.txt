@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(None) Arm
 The chosen one who bears the weight of divine purpose on mortal shoulders. You perform miracles that cost you something each time, deliver prophecies that haunt you, and inspire devotion while growing ever more isolated by your calling. Your destiny is inescapable, and every step toward salvation exacts a personal toll that only you must endure.
 
 Cantrips:
-- turn water into wine for those around you.
-- heal minor wounds with a touch of your hand.
-- make bread multiply to feed the hungry.
-- calm storms or stir them up at will.
-- speak in tongues that all present understand.
-- walk briefly on water or other unstable surfaces.
+- Turn water into wine for those around you.
+- Heal minor wounds with a touch of your hand.
+- Make bread multiply to feed the hungry.
+- Calm storms or stir them up at will.
+- Speak in tongues that all present understand.
+- Walk briefly on water or other unstable surfaces.
 
 1) The Chosen One (Social +CHA)
 When you declare your divine purpose to inspire others in a moment of despair, roll+CHA.
@@ -44,4 +44,3 @@ When you call upon a higher power to intervene in a dire situation, roll+CHA.
 
 6) Ascension (Narrative)
 When you have sacrificed everything of personal value and stand alone against an overwhelming threat, you may transcend your mortal form. You become a beacon of divine light that all can see; the immediate crisis ends in your favour. However, you are drawn toward a higher plane - describe what you leave behind as you begin to fade from this world. This move may be used once per campaign.
-

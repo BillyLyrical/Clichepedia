@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Light) A
 You walk the fragile path between mortal and divine. Your breath is prayer, your blood ink for sacred seals, your body a reed through which kami winds blow. But when the gods speak through you, what remains of who you were? Each communion grants power and costs identity - until one day only the vessel endures, hollow and holy.
 
 Cantrips:
-- Trace a ward in salt that repels minor spirits for an hour
-- Call a gust of wind to snuff candles or stir embers
-- Bind a scrap of cloth as a temporary charm against fear
-- Speak a name aloud so it echoes from every direction at once
-- Make water taste of iron, blood, or mountain spring
-- Write a character in the air that glows briefly before fading
+- Trace a ward in salt that repels minor spirits for an hour.
+- Call a gust of wind to snuff candles or stir embers.
+- Bind a scrap of cloth as a temporary charm against fear.
+- Speak a name aloud so it echoes from every direction at once.
+- Make water taste of iron, blood, or mountain spring.
+- Write a character in the air that glows briefly before fading.
 
 1) Blood Calligraphy (Magic +CON)
 When you draw sacred seals with your own blood to invoke immediate divine attention, roll+CON.
@@ -44,4 +44,3 @@ When you let a kami temporarily possess you, name the spirit and describe what y
 
 6) Broken Torii (Narrative)
 When you deliberately sever your connection to the kami forever, roll all your dice at once. For each die showing 4 or lower, a catastrophe befalls the world - name it with the GM. For each die showing 5+, a profound blessing manifests instead. Either way, you become just a mortal: haunted by echoes of voices you can no longer hear, carrying the weight of what your choice wrought upon all living things.
-

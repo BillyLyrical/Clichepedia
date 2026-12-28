@@ -3,13 +3,13 @@ Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armou
 
 Centuries of intermarriage have left the Inbred Aristocracy physically frail and mentally peculiar, yet they maintain power through elaborate social rituals, strategic marriages, and ruthless plotting. Their world is one of lavish parties where deals are made over poisoned wine, duels fought with ceremonial weapons by men too weak to wield real swords, and inheritance disputes that could topple governments. They compensate for biological decline with cunning, charm, and an almost supernatural ability to exploit tradition and precedent against those who underestimate them.
 
-Cantrips (learn 1 per level in this Class):
-- Bloodwine: Drink heals Harm 1 but leaves copper taste for an hour.
-- Gilded Tongue: One sentence sounds like it comes from someone respected.
-- Family Portrait: Painting shows current scene at another family location.
-- Velvet Noose: Fabric tightens around target, dealing Harm 1 if not cut free.
-- Heirloom's Weight: Object you own becomes crushing heavy for one moment.
-- Inheritance Curse: Gift brings minor misfortune to recipient for a day.
+Cantrips:
+- Drink heals Harm 1 but leaves copper taste for an hour.
+- One sentence sounds like it comes from someone respected.
+- Painting shows current scene at another family location.
+- Fabric tightens around target, dealing Harm 1 if not cut free.
+- Object you own becomes crushing heavy for one moment.
+- Gift brings minor misfortune to recipient for a day.
 
 1) Bloodright (Social +CHA)
 When you invoke your noble blood or heritage to get what you want from someone of lower or equal station, roll+CHA.
@@ -46,4 +46,3 @@ When you scheme against someone who threatens your status or interests, roll+INT
  WIN: Your plan succeeds perfectly; no one suspects you and the target is ruined without knowing why.
  HIT: Your plan works but choose one: an innocent gets hurt in the process; someone becomes suspicious of foul play; a rival takes advantage of the resulting chaos.
  MISS: The plot is exposed as yours - everyone knows who orchestrated it and they are furious, mobilising against you openly.
-

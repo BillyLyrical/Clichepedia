@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Military, Elite) Drive(Ambition) Weapon(Ma
 The Julius Caesar godling walks the razor's edge between mortal ambition and divine destiny. You declare victory before the battle begins, defy sacred law to seize power, and sense betrayal in every shadow. Your boldness inspires allies and terrifies enemies alike, but each triumph invites fate's correction through treachery or overreach. You are first among men yet surrounded by those who would make you last - a living legend marching toward immortality or assassination, never knowing which until the knife finds its mark.
 
 Cantrips:
-- Golden Tongue: Your words carry unnatural weight; a minor lie is believed unless disproven.
-- Eagle's Omen: A bird delivers a cryptic message about the near future to you alone.
-- Bloodstained Ghost: The spirit of a slain enemy whispers advice or mockery in your ear.
-- Triumphal Aura: For a moment, crowds adore you and guards hesitate at your approach.
-- Coin of Destiny: Flip a coin to decide a fateful choice; it lands as you will it once per day.
-- Legion's Echo: Distant war-drums or marching boots unnerve your foes without visible source.
+- Your words carry unnatural weight; a minor lie is believed unless disproven.
+- A bird delivers a cryptic message about the near future to you alone.
+- The spirit of a slain enemy whispers advice or mockery in your ear.
+- For a moment, crowds adore you and guards hesitate at your approach.
+- Flip a coin to decide a fateful choice; it lands as you will it once per day.
+- Distant war-drums or marching boots unnerve your foes without visible source.
 
 1) Veni Vidi Vici (Social +CHA)
 When you boldly declare victory before the fight begins, roll+CHA.
@@ -45,4 +45,3 @@ When you commit to a gamble with everything at stake, roll+INT.
  WIN: Fortune bends to your will; the outcome favours you beyond reason and your enemies cannot comprehend it.
  HIT: You succeed but the cost is bloody - someone close to you pays the price in Harm or sacrifice.
  MISS: The die falls against you and you lose more than you wagered, including something you did not intend to risk.
-

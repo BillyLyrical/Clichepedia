@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Elementalist commands primal forces that predate civilisation itself - fire, water, earth, and air bend to their will through study, ritual, and sheer force of personality. They understand these powers are not tools but living entities with their own desires; every act of elemental magic is a negotiation with forces older than memory. The price of wielding such power is never trivial: nature always collects its due, whether in environmental disruption, personal exhaustion, or the attention of jealous spirits who resent mortal presumption.
 
 Cantrips:
-- Spark: Create a small flame or light source at will
-- Gust: Generate a brief burst of wind to move objects or cool yourself
-- Pebble: Summon a small stone to throw, use as a tool, or examine
-- Droplet: Condense moisture into a drinkable amount of water
-- Warmth: Radiate gentle heat to comfort others or dry wet items
-- Chill: Produce a cooling effect to preserve food or soothe burns
+- Create a small flame or light source at will.
+- Generate a brief burst of wind to move objects or cool yourself.
+- Summon a small stone to throw, use as a tool, or examine.
+- Condense moisture into a drinkable amount of water.
+- Radiate gentle heat to comfort others or dry wet items.
+- Produce a cooling effect to preserve food or soothe burns.
 
 1) Shape the Primal Forces (Magic +WIS)
 When you call on elemental spirits to perform a task for you, describe what you wish and roll+WIS.
@@ -47,4 +47,3 @@ When you spend time attuned to an element, meditating on its nature and flow, ro
  WIN: You gain clear insight - a practical application of that element's properties, a weakness in your enemies' defences, or knowledge of how the environment can be exploited.
  HIT: Your insight is vague or comes as a riddle that may take time to decipher.
  MISS: The element reveals its indifference to your plight. You gain no useful insight and take Harm 1 from exposure as time passes.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Protection) Weapon(Light)
 The Abjurer stands between the world and what lurks beyond it, wielding forbidden knowledge to erect wards, banish entities, and bind forces that would otherwise consume all. Their magic is protective yet corrupting; every shield they raise draws them closer to the abyss they fight. They are scholars of the occult who have read too deeply into texts best left sealed, gaining power at the price of their own soul's integrity. Noble in purpose but stained by method, they inspire both gratitude and unease in those they protect.
 
 Cantrips:
-- Trace a chalk circle that repels small spirits for an hour
-- Speak a word that silences all sound within arm's reach
-- Bind a door shut with spectral chains until you release it
-- Curse a lock to jam, requiring force or skill to open
-- Ward yourself against one surprise attack this day
-- Banish a minor pest or vermin from your immediate vicinity
+- Trace a chalk circle that repels small spirits for an hour.
+- Speak a word that silences all sound within arm's reach.
+- Bind a door shut with spectral chains until you release it.
+- Curse a lock to jam, requiring force or skill to open.
+- Ward yourself against one surprise attack this day.
+- Banish a minor pest or vermin from your immediate vicinity.
 
 1) Erect a Ward (MAGIC +INT)
 When you draw on forbidden knowledge to create a protective ward around a person, place, or object, roll+INT.
@@ -49,4 +49,3 @@ When you have paid a price through Pay the Price this session and face a moment 
  WIN: Forbidden knowledge floods your mind; you perceive the true nature of one thing present and may act on that insight immediately.
  HIT: You gain the insight but it drives something in you mad; describe how your behaviour changes for the rest of the scene.
  MISS: The abyss sees you clearly now. An entity beyond this world takes notice and will seek contact soon.
-

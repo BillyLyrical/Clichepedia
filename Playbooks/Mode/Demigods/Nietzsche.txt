@@ -5,12 +5,12 @@ Signature: Looks(Imposing, Eccentric) Background(Academic, Outsider) Drive(Ambit
 A demi-god of self-overcoming who believes every limitation is a lie waiting to be shattered. You declare new truths into existence through sheer force of will, embracing suffering as fuel for transcendence. The tragedy: each victory over human frailty risks losing what made you worth transcending in the first place. Your grand proclamations often backfire into petty embarrassments, yet you persist - because stopping would mean admitting the old order was right after all.
 
 Cantrips:
-- Your stare makes the weak-willed confess their deepest fears
-- Your laughter sparks brief, radiant light that reveals hidden things
-- A shout from you silences crowds and animals within earshot
-- You tread on fragile surfaces without breaking them or leaving marks
-- Your words carry further when spoken as absolute truths
-- In certain light, you cast no reflection or shadow
+- Your stare makes the weak-willed confess their deepest fears.
+- Your laughter sparks brief, radiant light that reveals hidden things.
+- A shout from you silences crowds and animals within earshot.
+- You tread on fragile surfaces without breaking them or leaving marks.
+- Your words carry further when spoken as absolute truths.
+- In certain light, you cast no reflection or shadow.
 
 1) Become Who You Are (Thematic +CHA)
 When you reject a limitation imposed upon you by others or circumstance, roll+CHA.
@@ -44,4 +44,3 @@ When you deliberately walk the edge of disaster to prove your mastery, roll+DEX.
  WIN: Your balance defies reason - navigate any peril flawlessly and gain a Clue about what lies beyond it.
  HIT: You make it across, but the abyss gazes back; something notices you from below.
  MISS: You fall, but not far - Harm 2, and whatever lurked in the abyss now knows your name.
-

@@ -4,7 +4,13 @@ Signature: Looks(Ragged) Background(Rural) Drive(Survival) Weapon(Improvised) Ar
 
 A village outcast who trades with devils for petty power and grand illusions. She flies on a broomstick at midnight, brews potions from grave dirt and menstrual blood, and curses the crops of anyone who crosses her. The Church hunts her, but she vanishes into smoke and swamp, leaving only greasy trails and sour milk behind. Her familiar watches with hungry eyes as she bargains away pieces of herself for knowledge that twists everything it touches.
 
-Cantrips: Sour a cup of milk; make candles burn blue; cause a child to wet the bed; summon a puff of foul-smelling smoke; make a lock rust shut; cause a dog to howl at nothing.
+Cantrips:
+- Sour a cup of milk.
+- Make candles burn blue.
+- Cause a child to wet the bed.
+- Summon a puff of foul-smelling smoke.
+- Make a lock rust shut.
+- Cause a dog to howl at nothing.
 
 1) Ride the Night Wind (Risk +CHA)
 When you smear yourself with unguent and fly on your broomstick under cover of darkness, roll+CHA.
@@ -38,4 +44,3 @@ When you brew a potion from strange ingredients - grave dirt, eye of newt, menst
  WIN: The potion works perfectly and has one bonus effect: it heals madness, grants invisibility for an hour, or summons thick fog that hides all within it.
  HIT: It works, but with a side effect: the drinker becomes addicted; they temporarily mutate (grow scales, extra fingers); or it attracts a hungry spirit to their location.
  MISS: The potion explodes, curses the drinker permanently, or summons something ancient and ravenous that hungers for witches first.
-

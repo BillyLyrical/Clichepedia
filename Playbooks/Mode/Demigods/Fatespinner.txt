@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 You pluck at the threads of destiny, but risk unraveling yourself. A dance with inevitability - you tug the threads, but the loom decides when they snap. Will you weave a better future, or become another frayed end in the tapestry? Every manipulation costs something; every prophecy carries its own weight.
 
 Cantrips:
-Knot of Holding - tie a loop to keep an object from falling or being lost
-Threadbare - briefly fade from sight as you step between weaves
-Needle's Whisper - a silver needle points toward destiny's pressure points
-Fateslip - redirect a minor misfortune onto someone else
-Silk Tongue - your words carry the weight of prophecy for a moment
-Golden Scissors - snip a minor thread cleanly away
+- Tie a loop to keep an object from falling or being lost.
+- Briefly fade from sight as you step between weaves.
+- A silver needle points toward destiny's pressure points.
+- Redirect a minor misfortune onto someone else.
+- Your words carry the weight of prophecy for a moment.
+- Snip a minor thread cleanly away.
 
 1) Pull the Thread (Risk +WIS)
 When you tug at a visible strand of fate to alter an outcome, roll+WIS.
@@ -47,4 +47,3 @@ When you speak a fate into being before an audience, roll+CHA.
  WIN: Your words take root in reality as intended; the prophecy unfolds exactly as spoken.
  HIT: The prophecy manifests but not as you intended - it comes true in a twisted way that still matters.
  MISS: The prophecy latches onto the wrong subject entirely and begins unfolding for them instead.
-

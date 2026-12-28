@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Revenge) Weapon(Exotic) Armo
 A burned child-murderer reborn as a dream-stalking monster, Freddy Krueger toys with his victims before killing them. He speaks in jokes and rhymes, taunts with paternal menace, and leaves claw marks that bridge the gap between sleep and waking life. His power grows when feared; he withers when forgotten.
 
 Cantrips:
-- Appear suddenly from walls, floors, or ceilings within dreams
-- Make objects animate or move on their own in the dreamscape
-- Create illusory duplicates of yourself to confuse victims
-- Whisper directly into someone's ear regardless of distance
-- Extend and retract your clawed glove at will
-- Leave a trail of ash or soot wherever you walk
+- Appear suddenly from walls, floors, or ceilings within dreams.
+- Make objects animate or move on their own in the dreamscape.
+- Create illusory duplicates of yourself to confuse victims.
+- Whisper directly into someone's ear regardless of distance.
+- Extend and retract your clawed glove at will.
+- Leave a trail of ash or soot wherever you walk.
 
 1) Come Into My Dreams, Wendy (Social +CHA)
 When you slip into someone's sleeping mind and make yourself known to them, roll+CHA.
@@ -41,4 +41,3 @@ When you spread fear among multiple sleeping victims or make them paranoid about
 
 6) The Boy with the Burn Scar (Thematic +WIS)
 When you blur the boundary between dream and waking world, choose one: transfer Harm 1 from your victim's dream body to their waking body; pull an object from the waking world into the dream for use as a weapon or tool; or leave a physical mark of your presence in the real world that persists after they wake.
-

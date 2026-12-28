@@ -44,4 +44,3 @@ When you declare that your current situation follows a familiar story pattern - 
  WIN: The fiction bends to match your declared trope; describe how and gain one Clue about what comes next in the story.
  HIT: It works but introduces an unexpected twist from the story archetype; the GM names it and you must adapt.
  MISS: You're wrong about the pattern; the situation takes on its own darker narrative logic against you, and someone gains leverage over you through your misreading.
-

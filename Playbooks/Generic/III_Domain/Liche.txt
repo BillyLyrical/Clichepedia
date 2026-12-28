@@ -4,7 +4,13 @@ Signature: Looks(Imposing) Background(Academic) Drive(Survival) Weapon(Improvise
 
 Once a scholar who feared the dark, now a sovereign of undeath whose soul is bound to fractured relics and whispered names. You command legions of the dead yet still fumble with sigils; you eclipse the sun but cannot stop your own jaw from unhinging in conversation. Every spell is a dirge, every breath stolen, every victory tasting of ash and forgotten names. The living pity you even as they flee.
 
-Cantrips: Chill Touch (Harm 1 by touch), Speak with Dead (one question to corpse), Skeleton Key (bone opens any lock once), Withering Word (rot plants/wood), Phantasmal Light (cold candle-light, one hour), Bone Mending (heal Harm 1 injury)
+Cantrips:
+- Harm 1 by touch.
+- One question to corpse.
+- Bone opens any lock once.
+- Rot plants/wood.
+- Cold candle-light, one hour.
+- Heal Harm 1 injury.
 
 1) Conceal the Rot (Social +CHA)
 When you disguise your decaying form to pass among the living, roll+CHA.
@@ -41,4 +47,3 @@ When you shatter your own skeleton to reassemble in a new form, roll+CON.
  WIN: Transform for the scene. Gain claws, rib-spikes, or other bone weapons at no cost.
  HIT: Transform, but it hurts. Take Harm 1. You cannot revert until you rest.
  MISS: Your bones rebel. You collapse, taking Harm 2 and becoming Helpless as they grind back into place.
-

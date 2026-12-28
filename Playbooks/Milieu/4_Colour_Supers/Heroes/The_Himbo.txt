@@ -4,12 +4,12 @@ Signature: Looks(Striking) Background(Underworld) Drive(Protection) Weapon(Impro
 The Himbo is the big, dumb, good-looking guy with great hair who solves problems through sheer physical presence and instinctive courage rather than intellect or planning. Strong and silent, he charges in first, absorbs damage for his friends, and occasionally stumbles onto profound truths through gut feeling alone. His heroic posturing often collides with petty reality - broken walls, forgotten plans, accidental flirtations - but when everything else fails, there is nothing like a well-timed sucker punch delivered by someone who genuinely believes he can bench-press a tank.
 
 Cantrips:
-The Distracting Flex - flash a winning smile and flex to break someone's focus
-Improvised Melee Tool - any nearby object becomes a serviceable weapon in your hands
-Human Shield Mode - plant yourself in harm's way, relying on sheer bulk to absorb damage
-The Himbo Head Tilt - a confused, endearing look that makes people second-guess if you're a threat
-Unshakeable Confidence - act like you totally belong here, even when you clearly don't
-The Friendly Lift - need to get over something? You'll just toss them up there
+- Flash a winning smile and flex to break someone's focus.
+- Any nearby object becomes a serviceable weapon in your hands.
+- Plant yourself in harm's way, relying on sheer bulk to absorb damage.
+- A confused, endearing look that makes people second-guess if you're a threat.
+- Act like you totally belong here, even when you clearly don't.
+- Need to get over something? You'll just toss them up there.
 
 1) I Got You, Buddy! (COMBAT +CON)
 When you intercept an attack meant for an ally, roll+CON.
@@ -44,4 +44,3 @@ When you accidentally cause collateral damage, roll+CHA.
  WIN: You charm everyone involved; they forget about the damage and even thank you for your heroism.
  HIT: They forgive you but expect repayment or a favour soon - GM notes what they want.
  MISS: Someone holds onto their grudge; they'll bring this up again at an inconvenient moment, and you take Harm 1 from the stress.
-

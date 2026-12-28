@@ -4,7 +4,7 @@ Signature: Looks(Imposing, Polished) Background(Elite) Drive(Duty, Ambition) Wea
 
 You rule by right of blood or conquest, bearing the weight of a kingdom on your shoulders while navigating the petty intrigues of court. Your word is law within your domain, yet you depend entirely on the loyalty of those beneath you - loyalty that can evaporate in an instant. You command, judge, scheme, and survive, always aware that your throne rests on sand. The crown grants you authority but also makes you a target; every decision creates allies and enemies alike. You may become a legendary ruler remembered for centuries or a tyrant overthrown in blood - the path is yours to choose, but the cost will be paid either way.
 
-Cantrips (learn one per level):
+Cantrips:
 - Radiate divine light that reveals hidden creatures within 30 feet.
 - Bless a weapon so it strikes true against evil creatures for one hour.
 - Inspire courage in one ally, letting them ignore fear for ten minutes.
@@ -47,4 +47,3 @@ When you assert your royal lineage or divine right to rule before others, roll+C
  WIN: Those present are awed into recognition of your authority. You gain their respect and a Clue about hidden loyalties among them.
  HIT: They acknowledge your claim but some secretly doubt it - the GM names who harbours doubts.
  MISS: Your claim is challenged openly or mocked in this place. Your authority is weakened here for now.
-

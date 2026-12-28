@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Trade) Drive(Curiosity) Weapon(Improvised
 The Cook sees the world as a kitchen waiting to be used. Every encounter is an opportunity for creation or destruction through flavour, texture, and heat. They carry their artistry in wooden spoons and secret spices, turning fights into food fights and conversations into tasting menus. Their grand artistic pretensions constantly collide with slapstick reality - they dream of Michelin stars while slipping on banana skins.
 
 Cantrips:
-- Warm a cold meal to perfect temperature instantly
-- Make stale bread taste fresh for one hour
-- Cause a single drop of sauce to splatter at will
-- Identify if food is poisoned by one sniff
-- Make a small dish appear slightly larger
-- Remove the burnt smell from anything
+- Warm a cold meal to perfect temperature instantly.
+- Make stale bread taste fresh for one hour.
+- Cause a single drop of sauce to splatter at will.
+- Identify if food is poisoned by one sniff.
+- Make a small dish appear slightly larger.
+- Remove the burnt smell from anything.
 
 1) The Nose Knows (Exploration +WIS)
 When you identify ingredients, poisons, or hidden flavours by smell alone, roll+WIS.
@@ -47,4 +47,3 @@ When you sprint while overloaded with ingredients, dishes, or supplies, roll+INT
  WIN: Perfect balance maintained; you arrive intact even with twelve eggs balanced on your head.
  HIT: You reach your destination but trail pasta, confetti, or broken crockery behind you as evidence.
  MISS: Your load topples; everything breaks or spoils and you face Harm 1 from falling debris.
-

@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Exotic) Armou
 You walk with hell at your back and prayer beads in your fist. Your body is a prison for things that should not be - captured oni bound by sacred seals, their screams muffled beneath layers of ritual and iron. The villagers bow when you pass, not in respect but to hide their trembling hands. Every binding holds a scream; every victory tastes of ashes. You are both jailer and prisoner, growing more demon with each creature you cage. When the last seal fails... will you kneel beside the oni, or stand against what you've become?
 
 Cantrips:
-- Trace salt lines that burn supernatural feet
-- Whisper a prayer that makes nearby demons flinch
-- Flick prayer beads to create a momentary ward of light
-- Snap your fingers to produce the sound of breaking chains
-- Blow on a wound to make it smell of incense and old blood
-- Hum a sutra that causes possessed objects to tremble
+- Trace salt lines that burn supernatural feet.
+- Whisper a prayer that makes nearby demons flinch.
+- Flick prayer beads to create a momentary ward of light.
+- Snap your fingers to produce the sound of breaking chains.
+- Blow on a wound to make it smell of incense and old blood.
+- Hum a sutra that causes possessed objects to tremble.
 
 1) Blood-Seal Sutra (Magic +WIS)
 When you trap a wounded supernatural being, roll+WIS.
@@ -38,4 +38,3 @@ When you provoke a possessed creature into focusing on you, roll+CHA.
 
 6) The Last Binding (Recovery)
 When mortally wounded, you may seal the wound with a trapped demon (losing its powers forever), let it possess you fully (becoming an NPC controlled by the GM until freed), or send all your captives screaming into the afterlife together (they die; you survive with Harm 1).
-

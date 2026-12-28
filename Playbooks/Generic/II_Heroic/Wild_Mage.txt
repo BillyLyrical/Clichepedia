@@ -43,4 +43,3 @@ When a wild surge erupts around you, you may channel it rather than resist. Desc
 
 6) Arcane Experimentation (CRAFTING)
 When you have time to experiment with magical effects, describe what you attempt and its intended purpose. The GM tells you whether your experiment succeeds, fails, or produces an unexpected result. If it succeeds, note the new effect for future use. If it fails spectacularly, everyone nearby learns something about magic - gain a Clue about arcane workings in this area.
-

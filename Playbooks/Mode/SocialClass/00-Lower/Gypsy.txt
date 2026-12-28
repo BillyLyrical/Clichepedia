@@ -4,7 +4,13 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Survival) Weapon(Improvised)
 
 You read the world through performance and presence. Fortune-telling, dancing, singing, gifting - every interaction is a show where you weave others into obligations they happily accept. You project mastery over fate while remaining perpetually unsettled yourself, dependent on the next patron, the next bond, the next con. Your power lies in making people believe in what you create: curses that bite, gifts that bind, fortunes that foretell. The tragedy is simple - you can divine everyone's path but your own remains foggy, and every debt you collect brings you closer to owing one yourself.
 
-Cantrips: Make a coin vanish or reappear in someone's palm; read cards to reveal one true fact about the querent; sing a tune that makes listeners remember a forgotten detail; tie a knot that will not untie until spoken over three times; smell the wind and know if someone lies ahead on the path; make your voice carry twice as far or drop to a whisper heard by only one.
+Cantrips:
+- Make a coin vanish or reappear in someone's palm.
+- Read cards to reveal one true fact about the querent.
+- Sing a tune that makes listeners remember a forgotten detail.
+- Tie a knot that will not untie until spoken over three times.
+- Smell the wind and know if someone lies ahead on the path.
+- Make your voice carry twice as far or drop to a whisper heard by only one.
 
 1) Read Their Fate (Social +CHA)
 When you read someone's fortune, gaze into their eyes, or divine their path through cards or tea leaves, roll+CHA.
@@ -38,4 +44,3 @@ When you need to know the customs, history, taboos, or hidden ways of any people
  WIN: The GM tells you something true and useful that will help you navigate among them without offence.
  HIT: You learn something true but it is not immediately useful; you must figure out how to apply this knowledge to your situation.
  MISS: You learn something that sounds right but is wrong - a false custom, a made-up taboo, an invented history. You will not know until it causes trouble.
-

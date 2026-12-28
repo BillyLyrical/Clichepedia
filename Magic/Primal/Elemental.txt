@@ -2,7 +2,7 @@
 
 This grimoire records the art of speaking directly to the four classical elements - fire, earth, water, and air - not as metaphors or symbols but as living forces that can be commanded. The magic within these pages is immediate and physical; it does not rely on incantations or components but on the caster's ability to impose their will upon matter itself. Each spell carries inherent risk: the elements obey reluctantly, and failure often means suffering the very force one sought to wield. Practitioners of this tradition learn through direct experience, marking each setback as a lesson etched into memory. The spells grow in scope from small tactical manipulations to domain-shaping upheavals, but at every tier the fundamental truth remains - you are borrowing power that could easily consume you.
 
-Cantrips
+Cantrips:
 - Spark a flame with a snap of your fingers to light a candle or torch.
 - Cool a cup of tea by drawing heat from it into your palm.
 - Make a small stone float briefly before dropping it back down.
@@ -10,7 +10,7 @@ Cantrips
 - Condense moisture from the air into a few drops on your fingertip.
 - Warm your hands by drawing ambient heat into them momentarily.
 
-Tier I Spells
+Tier I
 
 1) Ignite Flare (I, Elemental/Combat, DEX)
 When you hurl a concentrated spark of flame at a target or object in a room:
@@ -48,7 +48,7 @@ When you raise a crushing wave of water across a corridor, chamber, or small enc
  HIT: The wave crashes, but choose 1: friendly gear and supplies are swept away, flooding damages nearby property, or maintaining the surge exhausts you.
  MISS: The current pulls you under, dragging you into deep or turbulent water. Mark XP.
 
-Tier II Spells
+Tier II
 
 7) Wall of Granite (II, Elemental/Combat, WIS)
 When you raise a thick rampart of solid rock from the earth across an environment or breach:
@@ -74,7 +74,7 @@ When you drain all thermal energy from an entire courtyard, lake, or battlefield
  HIT: The freeze takes hold, but choose 1: friendly troops suffer severe frostbite, structures crack under ice pressure, or the ice melts rapidly into a muddy mire.
  MISS: The flash freeze strikes your own body first, trapping you in a block of ice. Mark XP.
 
-Tier III Spells
+Tier III
 
 11) Primal Awakening (III, Elemental/Narrative, WIS)
 When you rouse the primordial spirits of earth, air, fire, and water across an entire domain or stronghold region:
@@ -87,4 +87,3 @@ When you command raw matter and energy to unmake and remold the physical structu
  WIN: You reshape the very bedrock of your realm; mountains rise as natural fortresses, rivers are diverted to irrigate farmland, and barren wastes bloom into fertile soil.
  HIT: The land is remoulded, but choose 1: geological instability plagues the region for generations, your mortal form permanently dissolves into raw energy, or ancient primordial titans awaken beneath the surface to reclaim what you have taken.
  MISS: The raw forces collapse into chaos, unmaking matter and dissolving your domain into an ocean of noise and void. Mark XP.
-

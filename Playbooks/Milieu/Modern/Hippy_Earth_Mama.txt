@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Protection) Weapon(None) 
 The Hippy Earth Mama heals with herbs, crystals, and deep empathy, drawing on ancient earth wisdom filtered through counterculture. She knows which plants cure what ailments, how to channel healing energy through stones, and where to find solace in yoga or tai chi. Her network of rock stars, roadies, and showbiz contacts owes her favors - she's traded remedies for backstage passes and spiritual advice for concert tickets. But her empathy makes her vulnerable; she absorbs others' pain as readily as she dispenses healing. Her remedies work, but they come with side effects; her wisdom is genuine, but sometimes leads astray. She moves between the sacred and the profane, offering transcendence while trading gossip about famous musicians' love lives.
 
 Cantrips:
-- Brew tea that calms or invigorates one person
-- Make a small plant grow rapidly or bloom
-- Sense someone's emotional state through their aura
-- Create a soothing scent that eases tension in a room
-- Find fresh water or edible plants in barren areas
-- Bind a small wound with leaf or natural fiber
+- Brew tea that calms or invigorates one person.
+- Make a small plant grow rapidly or bloom.
+- Sense someone's emotional state through their aura.
+- Create a soothing scent that eases tension in a room.
+- Find fresh water or edible plants in barren areas.
+- Bind a small wound with leaf or natural fiber.
 
 1) Herbal Remedy (Recovery +WIS)
 When you prepare and administer an herbal remedy or natural cure to someone, roll+WIS.
@@ -44,4 +44,3 @@ When you're outdoors or connected to natural surroundings and face a problem tha
  WIN: You perceive the solution clearly - the right path, the safe crossing, the edible plants, the coming storm. Describe it concretely.
  HIT: You understand what's needed but it requires a risky compromise or has unintended consequences (describe them).
  MISS: Your connection to the earth leads you astray. You misread signs and make the situation worse in a specific way (GM describes how).
-

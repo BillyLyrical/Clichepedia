@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Rural) Drive(Connection) Weapon(Heavy) Arm
 A giant is a creature of immense appetite, both for food and for connection. They move through a world built for smaller things, constantly at risk of breaking what they touch or overwhelming those they mean to help. Their strength is undeniable but their gentleness is harder to prove; every careful gesture risks becoming another demonstration of power. Giants are lonely not because they lack friends but because friendship requires equality, and nothing stands equal to a giant. They seek companionship while terrified of their own shadow - literally and figuratively.
 
 Cantrips:
-- Speak so your voice carries over great distances
-- Stomp to crack stone or create tremors in the ground
-- Clap hands together to generate a gust of wind
-- Roar loudly enough to startle creatures within earshot
-- Laugh with such force that objects rattle and shake
-- Hum deeply to vibrate through walls and sense movement
+- Speak so your voice carries over great distances.
+- Stomp to crack stone or create tremors in the ground.
+- Clap hands together to generate a gust of wind.
+- Roar loudly enough to startle creatures within earshot.
+- Laugh with such force that objects rattle and shake.
+- Hum deeply to vibrate through walls and sense movement.
 
 1) Bottomless Appetite (Recovery +CON)
 When you eat or drink to recover from harm, roll+CON.
@@ -46,4 +46,3 @@ When you confront an enemy bigger or stronger than yourself, roll+WIS.
  WIN: You find their weakness and deal Harm 2 to them while avoiding their best attack entirely.
  HIT: You exploit their weakness for Harm 1 but take Harm 1 from their counterattack in response.
  MISS: They overwhelm your strategy completely. Take Harm 2 and they gain the advantage in the fight.
-

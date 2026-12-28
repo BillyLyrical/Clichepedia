@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Curiosity) Weapon(Improvi
 The Hierophant of Tentacles communes with ancient powers that slumber beyond the veil of reality. Through forbidden rituals and sacrificial offerings, they channel eldritch energy into tangible form - writhing tendrils of power that grant insight, impose will, and tear at the fabric of the mundane world. Each communion brings enlightenment but also corruption; the Hierophant grows wiser while their body and mind bear the marks of what they have contacted. They seek knowledge from entities that do not understand human concerns, trading fragments of themselves for glimpses of cosmic truth.
 
 Cantrips:
-- Briefly make your fingers like small tentacles
-- Briefly make your eyes glow with void-light
-- Cause ink to writhe and form shapes on paper
-- Produce the sound of distant, wet breathing
-- Make shadows stretch into tendril-like forms
-- Whisper words that echo from an unseen source
+- Briefly make your fingers like small tentacles.
+- Briefly make your eyes glow with void-light.
+- Cause ink to writhe and form shapes on paper.
+- Produce the sound of distant, wet breathing.
+- Make shadows stretch into tendril-like forms.
+- Whisper words that echo from an unseen source.
 
 1) Invoke the Abyss (Risk +CHA)
 When you call upon an ancient power by name, roll+CHA.
@@ -47,4 +47,3 @@ When you impose your will on another through occult means, roll+CHA.
  WIN: They submit to your influence completely but retain their dignity; they comply without knowing why.
  HIT: They comply but are marked or corrupted in some way; describe the mark and how it might affect them later.
  MISS: Your attempt backfires; the target becomes a temporary vessel for an otherworldly force that acts through them against you.
-

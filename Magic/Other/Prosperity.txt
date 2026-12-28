@@ -2,7 +2,7 @@
 
 This grimoire channels the bold, transactional magic of faith-based abundance, where divine favour is claimed through declaration, anointing, and spiritual warfare against lack. Its spells operate on the principle that wealth flows to those who speak it into existence, sow seeds of value, and bind the forces of debt in holy authority. Practitioners wield olive oil from the Holy Land, slap followers with healing vigour, and decree prosperity over crowds with unshakeable conviction. The magic carries risk: mispronounced confessions expose doubt, rancid anointing attracts thieves, and failed bindings trigger foreclosures. Yet when wielded correctly, it transforms wallets, heals ailments through touch, casts out generational poverty, and transfers the riches of the unrighteous into faithful hands. This is magic for televangelists, faith healers, and empire builders who proclaim themselves children of the King, immune to earthly criticism while their domains expand under divine favour.
 
-Cantrips
+Cantrips:
 - You snap your fingers and a single coin materialises in your palm.
 - You whisper over a ledger and the numbers seem less daunting.
 - You touch a locked door and it clicks open without a key.
@@ -83,4 +83,3 @@ When you deck yourself in high luxury and proclaim your domain a child of the Ki
  WIN: Your domain attains absolute immunity to legal prosecution, social disgrace, and financial loss; bad news rolls off completely while your empire expands.
  HIT: You remain untouched, but choose 1: you become entirely alienated from ordinary people, the spirit of greed demands ever-larger sacrifices to stay satisfied, or your inner circle begins plotting succession behind your back.
  MISS: A catastrophic public exposure shatters the illusion of favour, driving your followers away and bringing total ruin. Mark XP.
-

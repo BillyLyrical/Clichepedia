@@ -4,7 +4,13 @@ Signature: Looks(Striking) Background(Elite) Drive(Survival) Weapon(Improvised) 
 
 The Elf Jekyll & Hyde walks the razor's edge between nobility and monstrosity, a godling apotheosis torn between refined gentlemanly manners and the raw hunger of the beast beneath. Each indulgence of one half strengthens the other's claim, warping their surroundings and blurring the line until neither man nor monster remains - only something new, beautiful and terrible alike.
 
-Cantrips: Silver Claws (nails sharpen into blades when angered); Hound's Tongue (taste lies as copper and rot in the air); Veil of Roses (scent of perfume or blood lingers where you stand); Shadow's Whisper (your reflection speaks when you do not); Flickering Form (face shifts between beauty and horror for a heartbeat); Moon's Madness (eyes glow gold or crimson in darkness).
+Cantrips:
+- Nails sharpen into blades when angered.
+- Taste lies as copper and rot in the air.
+- Scent of perfume or blood lingers where you stand.
+- Your reflection speaks when you do not.
+- Face shifts between beauty and horror for a heartbeat.
+- Moon's Madness (eyes glow gold or crimson in darkness).
 
 1) Indulge the Beast Within (Risk +CON)
 When you surrender to your monstrous nature, roll+CON. On a hit, choose 2; on a 10+, choose 3:
@@ -38,4 +44,3 @@ When you resist your darker nature at a crucial moment, roll+CHA.
  WIN: You cling to your humanity and act with grace, mercy, or restraint that surprises even yourself. Gain a Clue about how to better control the beast in future.
  HIT: You hold back the monster, but it leaves its mark - Harm 1 to you as your body rebels against the suppression, or someone nearby witnesses your struggle and knows something is wrong with you.
  MISS: The beast takes over at exactly the worst moment. Someone you care about pays the price - they suffer Harm 2, learn a terrible truth about you, or are driven away by what they see.
-

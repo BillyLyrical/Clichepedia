@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Sanguine Illuminated Genius is a brilliant, unstable visionary who perceives reality as malleable clay waiting for the right insight to reshape it. They pursue truth through increasingly audacious experiments that blur the line between discovery and delusion. Their grand theories inspire awe in followers and terror in critics alike, but each breakthrough exacts a toll - on their sanity, their body, or the fabric of the world itself. They are simultaneously prophet and madman, creating new possibilities while unraveling old certainties.
 
 Cantrips:
-- Make a coin vanish and reappear inside someone's closed fist
-- Cause all clocks in the room to run backwards for ten seconds
-- Write a note that reads differently depending on who holds it
-- Make your shadow move independently for brief moments
-- Cause spilled ink to rearrange into meaningful patterns
-- Make a door appear where there was only wall (for sixty seconds)
+- Make a coin vanish and reappear inside someone's closed fist.
+- Cause all clocks in the room to run backwards for ten seconds.
+- Write a note that reads differently depending on who holds it.
+- Make your shadow move independently for brief moments.
+- Cause spilled ink to rearrange into meaningful patterns.
+- For sixty seconds.
 
 1) Insight Fracture (Magic +INT)
 When you have a breakthrough understanding that should be impossible, roll+INT.
@@ -38,4 +38,3 @@ When you present your grand theory to others, roll+CHA.
 
 6) Reality's Reckoning (Narrative +DEX)
 When you have bent reality too far in one direction, something must give - roll+DEX to choose what breaks first. On 7+, pick: your gear, your position, or a nearby object. On a miss, the GM picks and it is personal to you.
-

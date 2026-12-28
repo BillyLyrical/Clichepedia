@@ -4,7 +4,13 @@ Signature: Looks(Unassuming) Background(Academic) Drive(Ambition) Weapon(Improvi
 
 You were never meant to know these secrets. But you watched, listened, and stole pages from the grimoire when your master slept. Now magic stirs in your bones along with dread of discovery. Every spell you cast is theft; every triumph risks exposure. You hunger for power while pretending incompetence, building a foundation of stolen knowledge that could make you equal to - or greater than - those who taught you nothing but how to serve.
 
-Cantrips: Light a candle without match; mend torn paper with whispered word; chill spilled wine back to liquid; make your shadow briefly detach and wave; cause ink to write one line on its own; summon faint smell of ozone when lying.
+Cantrips:
+- Light a candle without match.
+- Mend torn paper with whispered word.
+- Chill spilled wine back to liquid.
+- Make your shadow briefly detach and wave.
+- Cause ink to write one line on its own.
+- Summon faint smell of ozone when lying.
 
 1) Mimic A Master's Spell (Magic +INT)
 When you cast a spell you have only seen your master perform, roll+INT.
@@ -38,4 +44,3 @@ When you cast a spell far beyond your formal education, roll+CON.
 
 6) The Grimoire's Price (Permission)
 When you possess a stolen grimoire or artifact, you may consult it for arcane knowledge beyond your training once per session. Each consultation requires time alone with the item and leaves you vulnerable - if discovered during this study, take Harm 2 and the item is confiscated by whoever finds you.
-

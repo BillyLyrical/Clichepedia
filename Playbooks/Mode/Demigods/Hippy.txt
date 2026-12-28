@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 The Cosmic Groovemaster is a blissed-out seeker whose third eye opened a little too wide during an ill-advised acid trip, accidentally tuning into the correct frequency for apotheosis. Now ascending into divinity as an embodiment of peace, love, and far-out cosmic weirdness, they wield genuine godlike power with the unprepared enthusiasm of a space cadet who just discovered the universe is real. Their enlightenment is authentic but their control is questionable - grand cosmic forces flow through someone fundamentally unready to handle them, creating situations where profound truth collides with hippy incompetence in ways that are simultaneously transcendent and embarrassing.
 
 Cantrips:
-- Mandalic Projection: draw glowing sigils in the air that hover and pulse for a few moments
-- Starlight Hair: your hair floats and shimmers like strands of nebula, catching impossible light
-- Guru Glide: walk slightly above the ground when at peace, leaving no footprints behind you
-- Karmic Deja Vu: make someone briefly relive a past mistake as if it is happening now
-- Third Eye Wink: your forehead eye blinks open, dispensing one word of wisdom to whoever you choose
-- Cosmic Decor: rooms you stay in develop fractal patterns and strange geometries overnight
+- Draw glowing sigils in the air that hover and pulse for a few moments.
+- Your hair floats and shimmers like strands of nebula, catching impossible light.
+- Walk slightly above the ground when at peace, leaving no footprints behind you.
+- Make someone briefly relive a past mistake as if it is happening now.
+- Your forehead eye blinks open, dispensing one word of wisdom to whoever you choose.
+- Rooms you stay in develop fractal patterns and strange geometries overnight.
 
 1) Universal Vibrations (Magic +WIS)
 When you tune into the cosmic frequency to ask the universe for guidance, roll+WIS.
@@ -47,4 +47,3 @@ When you radiate unconditional love in a charged moment, roll+CHA.
  WIN: Even the coldest hearts thaw - enemies lower their weapons, grudges fade, and genuine connection forms between those present.
  HIT: The vibe is too strong for some to handle. People become clingy or emotions spiral out of control - describe how relationships shift awkwardly.
  MISS: Your love feels invasive or mocking to those who have learned not to trust it. They withdraw further into themselves, and one takes aggressive action against you.
-

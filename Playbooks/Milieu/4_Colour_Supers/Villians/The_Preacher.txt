@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Improvise
 A fire-and-brimstone evangelist who claims divine authority while staging miracles with hidden tricks and manufactured faith. They exploit desperation for salvation, blackmail confessors, and demand tests of devotion from their flock - all while their own guilt manifests as unsettling visions that blur the line between fraud and genuine prophet.
 
 Cantrips:
-- The Burning Verse: scripture read aloud sears a target's skin like branding iron
-- Sanctified Handcuffs: rusted manacles grow heavier as prisoner resists confession
-- Hymn of the Fallen: whispered dirge makes weak-willed relive worst regrets trembling
-- The Shepherd's Crook: gnarled staff trips guilty with uncanny precision when swung
-- Oil of Penitence: anointing compels truth spoken in agonized screams from brow
-- The Last Rope: noose placed but not tightened shows visions of own hanging
+- Scripture read aloud sears a target's skin like branding iron.
+- Rusted manacles grow heavier as prisoner resists confession.
+- Whispered dirge makes weak-willed relive worst regrets trembling.
+- Gnarled staff trips guilty with uncanny precision when swung.
+- Anointing compels truth spoken in agonized screams from brow.
+- Noose placed but not tightened shows visions of own hanging.
 
 1) Sermon of Conviction (Social +CHA)
 When you deliver a fiery speech to sway a crowd or group, roll+CHA.
@@ -44,4 +44,3 @@ When you place a noose around a foe's neck without tightening it, roll+WIS.
  WIN: They are filled with visions of their own hanging and yield to your demands or flee in terror.
  HIT: The visions come but they cling to life - however, the GM reveals one fear that will haunt them going forward.
  MISS: The noose slips or they break free; take Harm 1 as they struggle against you in panic.
-

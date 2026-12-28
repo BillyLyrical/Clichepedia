@@ -2,7 +2,7 @@
 
 This grimoire collects the old ways - the salt lines drawn across doorways at dusk, the hazel forks carried through misty fields, the whispered curses muttered when no one else is listening. Folk magic does not command; it bargains. You leave bread and milk for the hedge spirits, you bury witch-bottles beneath porch steps, you stitch poppets from straw and stolen hair. The spirits take their due in strange currencies: a personal token dropped along your path, an uncomfortable sacrifice buried with the jar, a decade of your life spent channeling the earth's burden. Those who practice these arts know that every ward has a price, every hex rebounds if misjudged, and the boundary between protection and invitation is as thin as red thread.
 
-Cantrips
+Cantrips:
 - Light a candle that burns steady without consuming its wax.
 - Make spilled salt taste like honey on the tongue.
 - Cause an iron latch to stick for just a moment.
@@ -83,4 +83,3 @@ When you lead an ancient communal ritual on your domain's land to force the natu
  WIN: Winter turns instantly to full spring bloom across your estate, or summer collapses into a deep frost - reshaping the harvest and survival of all within your walls.
  HIT: The season shifts rapidly, but choose 1: the sudden climate shock permanently blights the soil for years to come, you age a decade from channeling the earth's burden, or animals within your domain give birth to unusual offspring during the transition.
  MISS: The natural order shatters across your lands, trapping everything in an unending, unnatural dead winter. Mark XP.
-

@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Devotion) Weapon(Exotic) Arm
 They come from where the pines grow sideways from the wind, where bear-gods still speak to mortals, and where the snow remembers every footprint ever made. The southern lords call them barbarians; the monks fear their old gods. But the land is dying, and with it their world - yet they walk on, carrying what remains of both.
 
 Cantrips:
-- Call a wolf to howl in your direction when lost
-- Make your footprints vanish in fresh snow
-- Warm yourself with breath of a remembered fire
-- Bind a wound with spider-silk from the old woods
-- Speak one word understood by any bird or beast
-- Leave an offering that satisfies a minor kami
+- Call a wolf to howl in your direction when lost.
+- Make your footprints vanish in fresh snow.
+- Warm yourself with breath of a remembered fire.
+- Bind a wound with spider-silk from the old woods.
+- Speak one word understood by any bird or beast.
+- Leave an offering that satisfies a minor kami.
 
 1) Blood Pact with Kamuy (RISK +WIS)
 When you call upon a beast-spirit or storm-kami for aid in desperate need, roll+WIS.
@@ -45,4 +45,3 @@ When death takes you, choose your ending:
 - The animals take you apart bone by bone, scattering your remains where they are most needed.
 - You walk into the deepest wood, joining the last of the old gods who wait there still.
 In any case, name one person or thing that will remember you and how. That memory persists beyond all else.
-

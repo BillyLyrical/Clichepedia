@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvis
 The Archmage commands Qhaysh, the unified wind of High Magic that binds all lesser currents into one terrible harmony. They do not merely cast spells; they orchestrate symphonies of arcane force that reshape reality itself. Their power demands perfect balance and control, yet each triumph draws them closer to dissolution within the winds. Grand in manner and ambition, they lecture on magical theory while their robes smoke with residual energy, demanding deference from those who cannot comprehend what they wield - or what it costs.
 
 Cantrips:
-- Flicker light from fingertip
-- make small object float briefly
-- chill or warm a cup
-- cause static crackle to pop
-- make hair stand on end
-- create momentary shimmer of false colour
+- Flicker light from fingertip.
+- Make small object float briefly.
+- Chill or warm a cup.
+- Cause static crackle to pop.
+- Make hair stand on end.
+- Create momentary shimmer of false colour.
 
 1) Weave the Winds (Magic +INT)
 When you combine multiple magical effects into one grand spell, roll+INT.
@@ -41,4 +41,3 @@ When you release a burst of raw Qhaysh to overwhelm enemies, roll+DEX.
 
 6) Unity of the Winds (Magic +INT)
 When you attempt your greatest work - combining all eight winds into one spell - declare the effect you seek, then choose your price before rolling: Harm 1 from strain; the spell takes twice as long to cast; you draw the attention of a powerful entity that will notice and possibly intervene. Roll+INT. On a WIN, the spell achieves its declared effect perfectly. On a HIT, it works but the price doubles or worsens in some way chosen by the GM. On a MISS, the winds achieve their own purpose instead - something related to your intent but twisted into an outcome that serves arcane forces rather than you.
-

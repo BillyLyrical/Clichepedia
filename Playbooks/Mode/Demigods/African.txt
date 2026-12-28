@@ -5,12 +5,12 @@ Signature: Looks(Exotic) Background(Rural) Drive(Duty) Weapon(Improvised) Armour
 A godling born of ancient African myth, you walk between the world of the living and the realm of ancestors. Your power flows from sacred rituals, animal spirits, and the weight of lineage - but every assertion of divine authority risks upsetting the cosmic balance your forebears laboured to maintain. You are both benefactor and trickster, healer and harbinger, forever testing the boundaries between mortal limitation and godhood while answering to voices older than time itself.
 
 Cantrips:
-- Drum's Heartbeat: Your hand rhythms alter listeners' pulse rates
-- Baobab's Whisper: Old trees share their witnessed histories
-- Golden Dust: Your footprints glitter, then disappear at dawn
-- Hyena's Laugh: Your chuckle makes flames gutter and waver
-- Rainmaker's Touch: A touch draws morning dew from dry leaves
-- Spider's Gift: You always have one needed item wrapped in silk
+- Your hand rhythms alter listeners' pulse rates.
+- Old trees share their witnessed histories.
+- Your footprints glitter, then disappear at dawn.
+- Your chuckle makes flames gutter and waver.
+- A touch draws morning dew from dry leaves.
+- You always have one needed item wrapped in silk.
 
 1) Ancestral Mandate (Thematic +WIS)
 When you call upon the wisdom of your forebears before a critical decision, roll+WIS.
@@ -47,4 +47,3 @@ When you shed your own blood in ritual to reveal hidden truths, roll+CON.
  WIN: The blood reveals exactly what you need to know; gain two Clues about the subject of your ritual.
  HIT: It shows truths you weren't seeking; gain one relevant Clue but also learn something disturbing that will affect your relationships with those around you.
  MISS: Your ritual site becomes a beacon for hungry spirits or predators; they arrive within one scene and attack with Harm 2, drawn by the scent of sacred blood.
-

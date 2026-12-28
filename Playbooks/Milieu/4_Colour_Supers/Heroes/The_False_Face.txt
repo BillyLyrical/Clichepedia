@@ -34,10 +34,9 @@ When you wear a terrifying mask or persona to intimidate while preparing to stri
 When you leave behind a cryptic clue or false trail about your identity before departing a situation, mark that someone will pursue this lead. Later, when they follow it to its conclusion, they discover only an empty room, a mocking message, or evidence pointing to another entirely - wasting their time and resources while you operate elsewhere unseen.
 
 Cantrips:
-- Smoke pellets burst into thick grey cloud with eerie whispering
-- Voice mimicry device imitates target's speech for short phrases
-- False fingerprints and traces frame others for your deeds
-- Quick-change panel lets you swap outfits in seconds
-- Conflicting rumours about your whereabouts spread through underworld
-- Terrifying mask that seems to shift features when stared at
-
+- Smoke pellets burst into thick grey cloud with eerie whispering.
+- Voice mimicry device imitates target's speech for short phrases.
+- False fingerprints and traces frame others for your deeds.
+- Quick-change panel lets you swap outfits in seconds.
+- Conflicting rumours about your whereabouts spread through underworld.
+- Terrifying mask that seems to shift features when stared at.

@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Academic) Drive(Ambition) Weapon(Exotic) A
 The Liche King begins as an earnest scholar pursuing knowledge with good intentions, but ambition and desperation drive them toward increasingly dark choices. Through betrayal, isolation, and forbidden rituals, they transcend mortality itself - gaining eternal life at the cost of their humanity. What emerges is a figure of dread who rules over the dead, forever haunted by what they sacrificed to achieve immortality.
 
 Cantrips:
-- Chill the air around you with unnatural cold
-- Cause bones to rattle and shift in their sockets
-- Make your eyes glow with pale green light
-- Summon wisps of ectoplasmic mist
-- Speak in a voice that echoes from beyond the grave
-- Cause flowers or plants to wilt instantly
+- Chill the air around you with unnatural cold.
+- Cause bones to rattle and shift in their sockets.
+- Make your eyes glow with pale green light.
+- Summon wisps of ectoplasmic mist.
+- Speak in a voice that echoes from beyond the grave.
+- Cause flowers or plants to wilt instantly.
 
 1) The Earnest Pursuit (RISK +WIS)
 When you pursue forbidden knowledge with genuine curiosity and good intentions, roll+WIS.
@@ -46,4 +46,3 @@ When you face the final consequences of your actions as Liche King, roll+CHA.
  WIN: You confront your fate with twisted pride; your enemies are vanquished and your story becomes legend, but you rule over a graveyard.
  HIT: You meet your end but your legacy is complicated; choose one: inspire both fear and admiration in equal measure, be remembered with respect and disdain by different factions, or become a warning tale that outlives even your undead form.
  MISS: Your legacy is one of utter ruin; your name is cursed by all who remember you, and even the dead turn from you in contempt.
-

@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Outsider) Drive(Survival) Weapon(Improvi
 The Bumbler succeeds through spectacular failure. Their clumsiness, awkwardness, and constant mistakes confound expectations and create openings no one else could find. They want to be competent and respected but are perpetually undermined by their own fumbling nature - yet somehow it always works out in the end, usually in ways that embarrass them even as they save the day.
 
 Cantrips:
-- Stumble into a hidden compartment or secret passage
-- Drop something heavy; it breaks open a locked container
-- Say the wrong word and accidentally trigger a magical effect
-- Trip over nothing and land exactly where you need to be
-- Fumble with a device until it works (or stops working) as needed
-- Accidentally insult someone into revealing information
+- Stumble into a hidden compartment or secret passage.
+- Drop something heavy; it breaks open a locked container.
+- Say the wrong word and accidentally trigger a magical effect.
+- Trip over nothing and land exactly where you need to be.
+- Fumble with a device until it works (or stops working) as needed.
+- Accidentally insult someone into revealing information.
 
 1) Oops, There I Go Again (Thematic +CHA)
 When you fail at something important in front of others, roll+CHA.
@@ -46,4 +46,3 @@ When you reveal a hidden talent, knowledge, or connection at an inopportune mome
  WIN: It proves crucial to the situation and earns genuine respect from those present.
  HIT: It works but reveals something embarrassing or incriminating about you too.
  MISS: The timing is so bad it backfires; someone exploits what you revealed against you.
-

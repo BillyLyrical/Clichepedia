@@ -41,4 +41,3 @@ When you lay a curse upon someone at a crossroads of fate, roll+CHA.
  WIN: The curse takes hold fully; choose one: they suffer Harm 2 over time; their luck turns against them causing critical failures; or they become bound to obey your next command.
  HIT: The curse takes but manifests twisted or weakened; the target partially resists.
  MISS: The curse backfires; you become its target instead and must endure its full effects yourself.
-

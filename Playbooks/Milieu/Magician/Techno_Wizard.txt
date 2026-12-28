@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The OG Techno Wizard bridges the gap between arcane tradition and mechanical ingenuity, fusing spellcraft with circuitry to create devices that neither mages nor engineers could conceive alone. Brilliant but slightly unhinged, they carry tools everywhere, analyse every system obsessively, and believe that any problem can be solved with the right combination of rune and relay. Their creations work - usually - but the fusion of magic and technology is inherently unstable, and each innovation carries the seed of its own undoing in sentient malfunctions, reality glitches, and phantom signals from intelligences they never invited.
 
 Cantrips:
-- Spark a dead battery back to life with a pinch of mana
-- Make a device hum in tune with your mood
-- Cause lights to flicker in Morse code patterns
-- Temporarily make an object weightless via anti-grav rune
-- Project a holographic decoy from scrap metal and spell components
-- Make two incompatible devices briefly communicate
+- Spark a dead battery back to life with a pinch of mana.
+- Make a device hum in tune with your mood.
+- Cause lights to flicker in Morse code patterns.
+- Temporarily make an object weightless via anti-grav rune.
+- Project a holographic decoy from scrap metal and spell components.
+- Make two incompatible devices briefly communicate.
 
 1) Arcane Engineering (Crafting +INT)
 When you combine magic and technology to create a device or solve a problem, roll+INT.
@@ -44,4 +44,3 @@ When you receive or seek cryptic messages through your devices from distant or a
  WIN: You decode a clear message containing actionable information or one Clue.
  HIT: The signal is received but ambiguous; it suggests something important without revealing what.
  MISS: Wrong signal entirely - an entity notices you listening and takes interest in your location.
-

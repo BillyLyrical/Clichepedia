@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Runemaster treats the world as parchment waiting to be written upon. Every surface is a potential canvas for power; every object, a vessel for enchantment. They carry chisels and chalks like weapons, constantly sketching symbols in margins of maps, on walls during idle moments, on their own skin when inspiration strikes. Their obsession with perfect inscription borders on madness - they will spend hours over a single mark, erasing and recarving until the lines are exact. Yet for all their precision, runes possess their own stubborn will; miswritten symbols do not merely fail but achieve something else entirely, often worse than nothing. The Runemaster knows this intimately, having been cursed by their own hand more times than they care to admit. They seek permanence in a world of decay, carving eternal truths into stone and flesh alike - and sometimes the stone fights back.
 
 Cantrips:
-- Mark of Mending: A tiny rune that slowly repairs small tears and cracks in objects over hours.
-- Sigil of Silence: Carved on a door or mouth, it dampens sound within a small area for minutes.
-- Rune of Recall: Etched on an item, it draws your attention when you need to remember something important.
-- Glyph of Grip: A floor rune that makes surfaces temporarily rough and hard to slip on.
-- Token of Truth: When held, this small rune causes the bearer to speak plainly for a short time.
-- Sign of Warding: A door or chest rune that alerts you when someone opens it without permission.
+- A tiny rune that slowly repairs small tears and cracks in objects over hours.
+- Carved on a door or mouth, it dampens sound within a small area for minutes.
+- Etched on an item, it draws your attention when you need to remember something important.
+- A floor rune that makes surfaces temporarily rough and hard to slip on.
+- When held, this small rune causes the bearer to speak plainly for a short time.
+- A door or chest rune that alerts you when someone opens it without permission.
 
 1) Inscribe a Rune (Crafting +INT)
 When you carve a rune onto an object, surface, or person to imbue it with magical power, roll+INT.
@@ -47,4 +47,3 @@ When you consume a rune you have inscribed to unleash its full power in one deva
  WIN: The rune explodes with magical force, dealing Harm 3 to all within range. It is gone forever.
  HIT: A powerful surge of magic erupts, dealing Harm 2 but affecting allies and enemies alike indiscriminately.
  MISS: The sacrifice is wasted - chaotic magic bursts randomly, dealing Harm 1 to everyone nearby including you.
-

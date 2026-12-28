@@ -2,7 +2,7 @@
 
 A leather-bound codex stained with age and dried blood, its pages heavy with the weight of centuries of negotiation between mortals and the legions below. This grimoire records the established arts of Renaissance demonology - the binding of spirits through contract, the invocation of hellfire, and the careful transactional magic that underpins all dealings with infernal entities. Each spell represents a formal agreement: blood for power, knowledge for servitude, flesh for transformation. The tradition demands precision in wording, respect for the hierarchy of devils from minor imps to archdukes of Hell, and an understanding that every invocation carries its price. Practitioners operate through covens and patronage networks, trading favours with dark princes who maintain their courts in the depths beneath our world.
 
-## Cantrips
+Cantrips:
 - Light a candle with a spark of unholy flame.
 - Make fresh ink appear as dripping blood for an instant.
 - Cause your shadow to move independently for a brief moment.
@@ -10,7 +10,7 @@ A leather-bound codex stained with age and dried blood, its pages heavy with the
 - Instantly form a protective line of salt from empty air.
 - Summon a small puff of choking sulphur smoke at will.
 
-## Tier I Spells
+Tier I
 
 1) Sanguine Signature (I, Pact/Contract, INT)
 When you trace a pact in fresh blood upon a parchment, blade, or threshold in a room:
@@ -48,7 +48,7 @@ When you brand a target's soul with the sigil of a hellish duke in immediate pro
  HIT: The mark takes hold, but choose 1: the target can track your position while branded, the brand leaves a matching phantom pain on your flesh, or it fades at sunrise.
  MISS: The hellish duke rejects the sacrifice, placing the mark of damnation onto you instead. Mark XP.
 
-## Tier II Spells
+Tier II
 
 7) Sulphurous Escape (II, Spatial/Stealth, DEX)
 When you step through a burst of hellish smoke to reposition across a skirmish zone:
@@ -74,7 +74,7 @@ When you channel the power of a fallen archon into your own physical form during
  HIT: You transform, but choose 1: your mortal gear is shredded by the growth, the unholy fury makes tactical thought impossible, or reverting leaves you physically emaciated.
  MISS: The infernal power consumes your mortal vessel, turning you permanently into a mindless beast of the pit. Mark XP.
 
-## Tier III Spells
+Tier III
 
 11) Black Sabbath Accord (III, Pact/Ritual, CHA)
 When you lead a midnight ritual to bind a stronghold or major estate under a dark prince's patronage:
@@ -87,4 +87,3 @@ When you complete the ultimate blasphemy to merge a domain with the depths of th
  WIN: The sky over the territory turns to blood, rivers flow with liquid fire, and the lords of Hell march openly to rule alongside you.
  HIT: Reality merges within the domain, but choose 1: mortal inhabitants are completely enslaved or eradicated, your identity is subsumed into the hierarchy of Hell, or celestial hosts descend to wage eternal war upon the region.
  MISS: The blasphemous ritual collapses inward, extinguishing all light and dragging the entire domain into the infinite darkness of the Pit. Mark XP.
-

@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Ar
 A mortal blade who carved their name into the divine tapestry, now standing at the threshold of godhood. Honed by war and tempered by legend, this warrior turns every battle into a myth in the making where victory and divinity are two edges of the same sword. Their ambition grows with each triumph, yet the path to apotheosis demands they surrender what made them human.
 
 Cantrips:
-- Blood-Bonded Steel - Your weapon returns to your hand when thrown, humming with anticipation.
-- Victor's Aura - Faint golden light outlines you after victory, unnerving the unworthy.
-- War-Dreams - You glimpse fragments of future battles in sleep but never the outcome.
-- Unseen Second - Once per fight your blade moves faster than sight; strike before anyone reacts.
-- Echoing Wound - A scar you inflict never fully heals, aching when cowardice is near.
-- Pantheon's Echo - Your voice carries prophetic weight when declaring a foe's fate.
+- Your weapon returns to your hand when thrown, humming with anticipation.
+- Faint golden light outlines you after victory, unnerving the unworthy.
+- You glimpse fragments of future battles in sleep but never the outcome.
+- Once per fight your blade moves faster than sight; strike before anyone reacts.
+- A scar you inflict never fully heals, aching when cowardice is near.
+- Your voice carries prophetic weight when declaring a foe's fate.
 
 1) Blade of the Unconquered Dawn (Combat +STR)
 When you strike a foe in single combat, roll+STR.
@@ -46,4 +46,3 @@ When you achieve a legendary victory that echoes beyond mortal hearing, the gods
 - A divine relic forms in your hand with a permanent power you describe
 - Your name is added to an ancient prophecy; gain a Clue about your destined role among the pantheon
 - The landscape itself commemorates your deed with a permanent change visible to all who pass
-

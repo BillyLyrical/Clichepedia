@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 
 The Demented Apprentice is a brilliant but unstable creator whose manic curiosity drives them to experiment with dangerous forces. Their workshop is a graveyard of half-finished wonders and exploded prototypes, yet from this chaos occasionally emerges something truly extraordinary. They see potential in everything, especially things everyone else has discarded or feared. Their greatest gift - the ability to perceive connections no one else notices - is also their curse, as they cannot stop tinkering even when it would be wise to pause.
 
-Cantrips: Spark of ignition; animate small object briefly; alter surface texture temporarily; produce sudden loud noise; raise or lower temperature slightly; levitate tiny item for a moment.
+Cantrips:
+- Spark of ignition.
+- Animate small object briefly.
+- Alter surface texture temporarily.
+- Produce sudden loud noise.
+- Raise or lower temperature slightly.
+- Levitate tiny item for a moment.
 
 1) Chaotic Experimentation (CRAFTING +INT)
 When you tinker with dangerous or unstable forces to create something new, roll+INT.
@@ -41,4 +47,3 @@ When you use your wild, unpredictable energy to charm or intimidate others, roll
  WIN: They are captivated or terrified by your madness and comply with your request without question or hesitation.
  HIT: They are intrigued or unnerved but will want something in return or become suspicious later. You gain a Clue about what they will ask for when the time comes.
  MISS: Your madness repels them completely. They see you as a dangerous lunatic and take immediate action to restrain or drive you off permanently.
-

@@ -3,7 +3,13 @@ Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(Improvis
 
 Born of two lineages that should not mix, you inhabit the seam between worlds. People see in you what they fear or worship - never quite you. Your body remembers a mother who whispers and a father whose hands move without your consent. You are drawn to thresholds: doors that were not there before, mirrors that flicker with other faces, ruins that feel like home. To belong fully to either world would be death; your power lies in the tension itself, the unresolved pull between what you inherited and what you might become.
 
-Cantrips: Step through a mirror for one second. Make your reflection move independently. Speak in two voices at once. Appear as someone's childhood memory of you. Find the seam between two rooms. Age or de-age an object by a day.
+Cantrips:
+- Step through a mirror for one second.
+- Make your reflection move independently.
+- Speak in two voices at once.
+- Appear as someone's childhood memory of you.
+- Find the seam between two rooms.
+- Age or de-age an object by a day.
 
 1) Split Inheritance (Thematic +WIS)
 When you call upon one of your two lineages to suppress the other, roll+WIS.
@@ -37,4 +43,3 @@ When you seek refuge in a place that feels like home - a ruin, forest, stranger'
  WIN: It shelters you utterly; recover Harm 2.
  HIT: It demands something intimate - a memory, your name, or your voice - but shelters you (recover Harm 1).
  MISS: It starts digesting you; take Harm 2 and the GM describes how it consumes what you have given.
-

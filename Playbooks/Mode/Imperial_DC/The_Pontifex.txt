@@ -5,12 +5,12 @@ Signature: Looks(Polished) Background(Clerical) Drive(Ambition) Weapon(None) Arm
 You do not merely preach; you monetise damnation. The collection plate overflows while you whisper in Senators' ears about hellfire and tax breaks. Rome had its sacred groves; you have a megachurch, a PAC, and a Rolodex of 'sinful' elites who require your absolution... for a price. Your flock believes you speak for God. You know better - you speak for the highest bidder, and that is far more profitable.
 
 Cantrips:
-- Bless a politician's speech with divine approval (they gain confidence)
-- Smell out hypocrisy on anyone within sight
-- Make your voice carry to fill any hall or chamber
-- Produce an endless supply of pamphlets and prayer cards
-- Temporarily make a document appear ancient and sacred
-- Cause a single tear to fall at precisely the right moment
+- They gain confidence.
+- Smell out hypocrisy on anyone within sight.
+- Make your voice carry to fill any hall or chamber.
+- Produce an endless supply of pamphlets and prayer cards.
+- Temporarily make a document appear ancient and sacred.
+- Cause a single tear to fall at precisely the right moment.
 
 1) The Moral Majority Shakedown (Social +CHA)
 When you threaten a politician with divine judgment, public opinion, or your flock's wrath:
@@ -47,4 +47,3 @@ When losing a political fight, you may mobilise your base as an organised threat
  WIN: Washington trembles; your opposition backs down or concedes the issue.
  HIT: They call your bluff - you must deliver real action or face exposure.
  MISS: Your base mobilises but against the wrong target; take Harm 1 and lose credibility.
-

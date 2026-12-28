@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Rural) Drive(Survival) Weapon(Improvised
 A hobbit witch runs a small domain of hearth and hedge where every kindness carries teeth. She appears harmless - grandmotherly, doting, endlessly hospitable - but her gifts are debts and her meals are contracts written in gravy and crust. Her magic is petty, personal, and transactional: charms brewed from household scraps, curses muttered into dying fires, bargains struck over cups of tea. She wants nothing more than to be indispensable, to have everyone owing her something dear. The tragedy is that she only knows how to love through leverage; the comedy is that her grand witchy power manifests as a broom that sweeps on its own and knives that whisper when no one is listening.
 
 Cantrips:
-- A pinch of salt makes any lock stick for an hour
-- Humming while stirring reverses a minor mishap just occurred
-- A red thread tied around your wrist hides you from one pursuer
-- Spilling tea reveals where someone hid something small nearby
-- A match struck backwards shows the last person who entered a room
-- Singing to a wound makes it stop bleeding but ache forever
+- A pinch of salt makes any lock stick for an hour.
+- Humming while stirring reverses a minor mishap just occurred.
+- A red thread tied around your wrist hides you from one pursuer.
+- Spilling tea reveals where someone hid something small nearby.
+- A match struck backwards shows the last person who entered a room.
+- Singing to a wound makes it stop bleeding but ache forever.
 
 1) Hobbit's Hospitality (Social +CHA)
 When you serve food or drink to a guest at your hearth, roll+CHA.
@@ -41,4 +41,3 @@ When you ask your living home for help in a crisis, roll+INT.
 
 6) The Witch's Tithe (Thematic)
 Magic always takes its due. When you cast a spell or work a charm beyond these moves, before rolling tell the GM what small precious thing you're willing to lose - a year of luck, the colour of your eyes, your shadow's loyalty. If you refuse to name a price, the GM names one for you and it will be worse.
-

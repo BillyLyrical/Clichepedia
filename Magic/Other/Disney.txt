@@ -2,7 +2,7 @@
 
 This grimoire collects the oldest fairy-tale magics still practised in the realm - spells passed down by fairies, witches, and sorceresses who bargain with shadow-spirits and nature spirits alike. Its workings require catalysts: wands to channel glamour, golden staffs to command hellfire, tarot cards to summon the dead. Most enchantments carry a price or a deadline; transformations dissolve at midnight, contracts bind for three days, and blessings often twist into curses if misapplied. The grimoire's pages smell of rose petals, apple smoke, and cold mountain air.
 
-Cantrips
+Cantrips:
 - Make a small object float or spin in the air with a flick of your wrist.
 - Produce a puff of glittering sparkles that distract nearby creatures momentarily.
 - Turn a drop of water into a single perfect rose petal instantly.
@@ -83,4 +83,3 @@ When you stand atop Bald Mountain at midnight to rouse ancient demons, ghosts, a
  WIN: Night falls across the realm as armies of shadows, harpies, and restless spirits rise to dance at your command, laying waste to enemy strongholds and blotting out the sun.
  HIT: The dark host rises, but choose 1: the morning church bells or dawn's first light banishes the horde instantly, the dark spirits demand constant sacrifices to control, or the land becomes a blighted wasteland forever.
  MISS: The dawn arrives early. The holy light banishes the host and hurls the caster back into the abyss of the mountain. Mark XP.
-

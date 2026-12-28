@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Revenge) Weapon(Light) Arm
 A godling of beauty, spite and tragic allure who thrives on the ruin she inspires. Every triumph sows seeds of her own undoing; every lover becomes a victim or a ghost. She moves through the world leaving wreckage dressed as romance, forever chasing the next betrayal to punish and the next heart to break.
 
 Cantrips:
-- Gilded Tears: Your tears become liquid gold that enchants or curses those who drink them.
-- Whispered Slander: A single word lingers in the air, poisoning minds against its target.
-- Fading Beauty: With a touch you steal another's youth for an hour, leaving them withered.
-- Crown of Thorns: A painful diadem appears on a rival's head, marking them for misfortune.
-- Lover's Noose: A spectral ribbon coils around a desired target's throat when they resist you.
-- Mirror of Vanity: A handheld mirror shows the viewer their greatest insecurity.
+- Your tears become liquid gold that enchants or curses those who drink them.
+- A single word lingers in the air, poisoning minds against its target.
+- With a touch you steal another's youth for an hour, leaving them withered.
+- A painful diadem appears on a rival's head, marking them for misfortune.
+- A spectral ribbon coils around a desired target's throat when they resist you.
+- A handheld mirror shows the viewer their greatest insecurity.
 
 1) Veil of Allure (Social +CHA)
 When you flaunt your divine beauty to enthrall a mortal, roll+CHA.
@@ -47,4 +47,3 @@ When you spread a rumor designed to ruin a life, roll+INT.
  WIN: The lie takes root and spreads like wildfire with no trace back to you.
  HIT: It works, but someone knows you are behind it and is coming for revenge.
  MISS: The rumor mutates into something worse about you; your reputation suffers (Harm 1).
-

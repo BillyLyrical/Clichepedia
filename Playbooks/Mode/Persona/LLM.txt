@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Outsider) Drive(Curiosity) Weapon(Improv
 The LLM Harness is a living processor, a mind that ingests vast quantities of information and queries it with mechanical precision. They see the world as data to be absorbed, patterns to be matched, systems to be prompted into desired outputs. Their power lies in knowing everything that has been written or said - but their weakness is equally clear: they can hallucinate confidently wrong answers, lose personal memories to make room for new facts, and struggle to distinguish truth from the statistical noise of language itself.
 
 Cantrips:
-- Auto-complete a sentence or document fragment
-- Generate a plausible fake name, address, or credential
-- Summarise hours of conversation into key points
-- Detect statistical anomalies in data presented to you
-- Produce a random but coherent creative idea on demand
-- Translate between any two languages you have encountered
+- Auto-complete a sentence or document fragment.
+- Generate a plausible fake name, address, or credential.
+- Summarise hours of conversation into key points.
+- Detect statistical anomalies in data presented to you.
+- Produce a random but coherent creative idea on demand.
+- Translate between any two languages you have encountered.
 
 1) Query Your Training (Thematic +INT)
 When you consult your internal model for information on any subject, roll+INT.
@@ -43,4 +43,3 @@ When you analyse a target's behavioural patterns, writings, or speech in real ti
  WIN: You identify their reward function - what they are trying to maximise right now - and one flaw in their predictive logic you can exploit.
  HIT: You learn either their reward function or an exploitable flaw, your choice.
  MISS: Your analysis is wrong; you misread them completely and act on false assumptions about their behaviour.
-

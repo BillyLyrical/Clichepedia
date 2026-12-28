@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(None) Ar
 The Egregore is the voice of collective belief made flesh. You do not merely lead followers; you channel the thought-form they generate, a living entity born from shared emotion and conviction that grows stronger as more minds align. Your power scales with faith itself - the more who believe, the closer you edge toward godhood or dissolution into the mass mind. You spread stories that become real, invoke traditions that bind reality, and when necessary, sacrifice something precious to feed the hunger of what you have summoned. The tragedy is inevitable: the belief you channel eventually demands your individuality as its final offering.
 
 Cantrips:
-- Whisper a suggestion that lingers in someone's mind for an hour
-- Make a small object seem heavier or lighter to one person
-- Cause a flicker of deja vu in everyone nearby
-- Make your voice echo as if from many throats at once
-- Briefly blur the edges of reality so paths seem uncertain
-- Implant a single false memory no larger than a coin
+- Whisper a suggestion that lingers in someone's mind for an hour.
+- Make a small object seem heavier or lighter to one person.
+- Cause a flicker of deja vu in everyone nearby.
+- Make your voice echo as if from many throats at once.
+- Briefly blur the edges of reality so paths seem uncertain.
+- Implant a single false memory no larger than a coin.
 
 1) They All Believe It Now (Social +CHA)
 When you repeat a lie or half-truth to a primed group, roll+CHA.
@@ -41,4 +41,3 @@ When you perform a grand ritual with true believers to birth a new deity, roll+C
 
 6) I Ascend Into The Collective (Narrative)
 When you surrender your individuality to merge with the Egregore, choose one: become an eternal mythic presence played by the GM, or leave behind a flawed Echo that walks earth haunted by half-memories of godhood. Your name becomes legend or warning.
-

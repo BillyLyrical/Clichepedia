@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Rural) Drive(Devotion) Weapon(None) Armo
 Plain in appearance but burning with inner fire, this character speaks blunt truths to powerful people, endures hardship without complaint, and loves with fierce devotion. Their small stature belies a stubborn will that bends authority itself. They seek equality in love and respect through honesty rather than status, creating complications wherever convention expects silence from those beneath them.
 
 Cantrips:
-- A book falls open to exactly the page you need
-- You sense someone's presence in an empty room
-- Your words carry further than they should
-- A cold draft warns you of danger ahead
-- You dream vividly of someone far away
-- Small objects shift when no one watches
+- A book falls open to exactly the page you need.
+- You sense someone's presence in an empty room.
+- Your words carry further than they should.
+- A cold draft warns you of danger ahead.
+- You dream vividly of someone far away.
+- Small objects shift when no one watches.
 
 1) Plain Truth (Social +WIS)
 When you speak an uncomfortable truth to someone above you in station or power, roll+WIS.
@@ -46,4 +46,3 @@ When you let your guarded heart open completely to someone, revealing feelings l
  WIN: Choose 2: they trust you implicitly and follow your lead, reveal a shared secret between you both, experience transcendent joy that steadies you against future fear.
  HIT: Choose 1 from above.
  MISS: Your passion overwhelms the moment; they recoil in surprise, misunderstand your intent, or the intimacy turns bitter and regrettable.
-

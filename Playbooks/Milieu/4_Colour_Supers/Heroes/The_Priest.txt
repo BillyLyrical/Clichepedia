@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Justice) Weapon(Improvis
 A street-level holy warrior who believes God works through fists as well as prayers. Boxed at the seminary, he learned that some sins require more than absolution - they require a two-fisted shepherd willing to wade into the gutter and drag the guilty out by their collars. His faith is not theoretical; it is tested daily against the concrete reality of back-alley violence, corrupt officials, and wolves wearing respectable faces. He protects his flock with the same hands that administer last rites, finding grace in the swing of a weighted crucifix and redemption in the crack of knuckles against a crook's jaw. The diocese frowns on his methods, but the desperate love him - until they realise he expects them to fight back too.
 
 Cantrips:
-- The Holy Roller: A weighted stole or crucifix that doubles as an improvised weapon.
-- Sanctuary: A hidden safehouse in the church basement, known only to the faithful.
-- The Rite of Shadows: Confessionals used for covert meetings and info drops.
-- Communion of the Streets: A network of informants among the homeless and desperate.
-- Bible Toss: Distract with a flung scripture, then close the distance.
-- The Exorcist's Stance: A boxer's guard paired with a whispered prayer - unsettlingly effective.
+- A weighted stole or crucifix that doubles as an improvised weapon.
+- A hidden safehouse in the church basement, known only to the faithful.
+- Confessionals used for covert meetings and info drops.
+- A network of informants among the homeless and desperate.
+- Distract with a flung scripture, then close the distance.
+- A boxer's guard paired with a whispered prayer - unsettlingly effective.
 
 1) By This Cross I Shield You (COMBAT +CON)
 When you interpose yourself between harm and the innocent, roll+CON.
@@ -43,4 +43,3 @@ When you endure torture, terror, or despair that would break others, roll+CON.
  WIN: You withstand it completely and your resolve hardens into something visible - your tormentor wavers and must explain themselves to you.
  HIT: You endure but it leaves a mark. Take Harm 1 or reveal a new vulnerability about yourself that anyone listening can exploit later.
  MISS: It breaks through your faith momentarily. Your tormentor learns one true thing about your doubts, fears, or past failures.
-

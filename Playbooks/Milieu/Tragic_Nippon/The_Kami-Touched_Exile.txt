@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Clerical) Drive(Devotion) Weapon(Martial) Ar
 Once they walked the sacred groves as both priest and predator, speaking with foxes, bargaining with river dragons, and whispering to the dead. Now the world forgets the old ways; the shrines stand empty and the emperor's steel cuts deeper than prayers. But the exiled ones still remember... and the land remembers them.
 
 Cantrips:
-- Summon a breeze that carries your voice across a field
-- Make a single flower bloom or wither at will
-- Read the weather in the flight of crows
-- Cause iron tools to rust momentarily
-- Speak briefly through a nearby animal's mouth
-- Turn water sour or sweet for one drink
+- Summon a breeze that carries your voice across a field.
+- Make a single flower bloom or wither at will.
+- Read the weather in the flight of crows.
+- Cause iron tools to rust momentarily.
+- Speak briefly through a nearby animal's mouth.
+- Turn water sour or sweet for one drink.
 
 1) Blood Pact with the Mountain (Magic +CON)
 When you offer your own vitality to awaken a kami's wrath, roll+CON.
@@ -41,4 +41,3 @@ When you plead with forgotten gods for aid, roll+CHA.
 
 6) Bones of the Sacred Grove (Narrative)
 When you die, your flesh returns to earth but your spirit lingers. Choose one: Your voice lives in the wind, guiding or misleading those who listen. Your heart takes root as a gnarled tree whose fruit grants visions or madness. A beast wears your face and people whisper that you never left.
-

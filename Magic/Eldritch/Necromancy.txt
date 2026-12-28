@@ -2,7 +2,7 @@
 
 The Art of Unmaking teaches that death is not an end but a transaction. Necromancers do not conquer mortality; they negotiate with it, trading vitality for service, memory for power, flesh for eternity. Each spell demands payment - in blood, in sanity, in the slow erosion of what remains human. The dead rise not from magic alone but from debt incurred, and like all creditors, they remember every unpaid obligation. Practitioners speak of 'the balance' as if it were a living thing that must be fed; those who draw too much without giving back find themselves on the wrong side of the ledger, consumed by what they once commanded.
 
-## Cantrips
+Cantrips:
 - Chill the air around you with death's cold breath.
 - Make a candle flame turn blue and gutter weakly.
 - Cause a small bone to rattle across the floor.
@@ -10,7 +10,7 @@ The Art of Unmaking teaches that death is not an end but a transaction. Necroman
 - Darken a patch of ground so nothing grows there temporarily.
 - Make your voice echo as if from an empty tomb.
 
-## Tier I Spells
+Tier I
 
 1) Animate Dead (I, Necromancy/Combat, INT)
 When you raise a simple skeleton or zombie from a nearby corpse in a room:
@@ -48,7 +48,7 @@ When you emit a wave of necrotic decay across an immediate area or small chamber
  HIT: The rot spreads, but choose 1: friendly living allies suffer minor decay as well, it rots wooden and leather equipment nearby, or the stench draws unwanted attention.
  MISS: The rot backfires, blackening your own flesh with severe necrosis. Mark XP.
 
-## Tier II Spells
+Tier II
 
 7) Graveyard Horde (II, Necromancy/Combat, INT)
 When you raise a legion of skeletal warriors across a skirmish zone or town square:
@@ -74,7 +74,7 @@ When you channel death magic into your own body to achieve temporary invulnerabi
  HIT: You assume the form, but choose 1: part of your physical body permanently turns to bone, the lingering dark aura terrifies your allies, or returning to normal leaves you near death.
  MISS: The transformation consumes your soul, turning you into a mindless, starving wight. Mark XP.
 
-## Tier III Spells
+Tier III
 
 11) Realm of the Dead (III, Necromancy/Narrative, INT)
 When you blanket an entire nation or campaign realm in a persistent shroud of undeath:
@@ -87,4 +87,3 @@ When you extinguish the boundary between life and death across a major domain or
  WIN: Life and death merge into a single eternal state of undeath within the region, ending mortality, ageing, and disease there forever.
  HIT: Reality shifts, but choose 1: all mortal emotion and joy are permanently erased in the area, a primordial god of death claims ownership over all souls within it, or your individual mind is dissolved into the cosmic shroud.
  MISS: The necrotic surge unspools the thread of life completely within the domain, extinguishing every living and undead mind there into eternal void. Mark XP.
-

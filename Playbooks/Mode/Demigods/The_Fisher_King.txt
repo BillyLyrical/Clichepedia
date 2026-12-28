@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Clerical) Drive(Devotion) Weapon(None) Armou
 You are the wounded sovereign whose body is the land itself. Your pain manifests as seismic instability and spectral hauntings; your blood carries sovereignty that can heal blights or curse foes. You command ghostly retinues with their own agendas, lodge unanswerable questions in minds like splinters, and let your anguish bend weather to cataclysmic shape. The Grail demands truth from you as much as you seek it from the world. Every act of power leaves a scar on the soil; every healing diminishes your own flesh. You are not invincible—you are the most vulnerable person in the room, and that vulnerability is your sovereignty.
 
 Cantrips:
-- Stone Speaks: Press ear to stone; it reveals ancient wounds—where swords were forged, corpses buried, treaties broken.
-- Wine's Truth: Sip wine and taste its land of origin plus any lies spoken over its vintage.
-- Ghost Glimpse: Occasionally see the dead at vision's edge—a fallen knight or peasant who watches but speaks not.
-- Scarred Ground: Where you walk barefoot, soil turns briefly fertile or barren according to your mood.
-- Question's Echo: When someone lies to you, feel a twinge of pain in your wound—not detection, but recognition.
-- Aura of Stillness: In your presence wind calms, birds fall silent, the restless become still; the world pauses for a king.
+- Press ear to stone; it reveals ancient wounds—where swords were forged, corpses buried, treaties broken.
+- Sip wine and taste its land of origin plus any lies spoken over its vintage.
+- Occasionally see the dead at vision's edge—a fallen knight or peasant who watches but speaks not.
+- Where you walk barefoot, soil turns briefly fertile or barren according to your mood.
+- When someone lies to you, feel a twinge of pain in your wound—not detection, but recognition.
+- In your presence wind calms, birds fall silent, the restless become still; the world pauses for a king.
 
 1) The Wasteland's Pulse (Exploration +WIS)
 When you open yourself to the land's suffering—its droughts, blights, hollow places—roll+WIS.
@@ -47,4 +47,3 @@ When you attempt to heal the land—ending a drought, lifting a curse, or restor
  WIN: The healing takes hold. The wasteland blooms, the curse lifts, or the line of succession is restored. You have rewoven the world.
  HIT: The healing begins, but it is incomplete. The land is better, but not whole. A fragment of the curse remains, or a new blight emerges elsewhere. You have bought time, not victory.
  MISS: The healing fails—and the wound deepens. The drought worsens, the curse spreads, or the throne shatters. You are now cursed by hope: you believed you could heal, and the world punished you for it.
-

@@ -4,12 +4,12 @@ Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvi
 You see the world as a board of pieces to be moved, sacrificed, and repositioned. Every person is a lever; every situation, a mechanism waiting for the right pressure at the right moment. You never act directly when you can make someone else do it for you — and you always have a backup plan for when your first plan fails. Your schemes are elegant, layered, and occasionally so complex that even you forget parts of them.
 
 Cantrips:
-- Create a minor illusion lasting seconds (false object, sound, or shadow)
-- Forge a convincing document, seal, or signature
-- Muffle all sound within arm's reach for a brief moment
-- Make an item appear aged, worn, or freshly made
-- Produce a specific scent (gunpowder, perfume, decay, ozone)
-- Cause a small mechanical device to jam or stick
+- False object, sound, or shadow.
+- Forge a convincing document, seal, or signature.
+- Muffle all sound within arm's reach for a brief moment.
+- Make an item appear aged, worn, or freshly made.
+- Gunpowder, perfume, decay, ozone.
+- Cause a small mechanical device to jam or stick.
 
 1) Pull Their Strings (Social +CHA)
 When you manipulate someone into doing what you want through flattery, threats, or appeals to their desires...
@@ -44,4 +44,3 @@ When you are caught off-guard by an ambush or betrayal, you may spring a hidden 
  WIN: Your trap catches the attacker — they take Harm 2 and are momentarily stunned.
  HIT: The trap works but also injures you — both you and your attacker take Harm 1.
  MISS: The trap misfires; you take Harm 1 and your enemy gains the upper hand.
-

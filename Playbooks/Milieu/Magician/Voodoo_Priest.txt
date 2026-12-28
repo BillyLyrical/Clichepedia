@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Improvis
 The OG Voodoo Priest stands as intermediary between the living and the loa, drawing sacred veves to open pathways for spirit passage. They carry a gris-gris bag heavy with charms, bones, and dried herbs, speaking in prophetic riddles that confuse outsiders but guide their community through crisis. Every ritual they perform creates a debt owed to the unseen world; every healing or curse-breaking act binds them tighter to spirits whose demands grow bolder over time. They are respected healer and feared conjurer, equally capable of mending broken bones with poultice or breaking a rival's will with a carefully placed hex.
 
 Cantrips:
-- Draw a veve that glows faintly for one hour
-- Make a coin vanish into your palm
-- Cause a candle flame to turn blue
-- Speak in a voice that echoes as if from far away
-- Make an object taste of ash or honey
-- Cause a shadow to move independently for a moment
+- Draw a veve that glows faintly for one hour.
+- Make a coin vanish into your palm.
+- Cause a candle flame to turn blue.
+- Speak in a voice that echoes as if from far away.
+- Make an object taste of ash or honey.
+- Cause a shadow to move independently for a moment.
 
 1) Ritual of Binding (Magic +WIS)
 When you summon and bind a spirit to aid your crew, roll+WIS.
@@ -43,4 +43,3 @@ When you strike a deal at midnight with an entity waiting where three paths meet
  WIN: You receive exactly what you bargained for; the terms are clear and honoured by both sides.
  HIT: You get your wish but the entity interprets one detail literally in an unfortunate way - describe how the bargain is technically fulfilled yet disappointing or ironic.
  MISS: The entity takes advantage of ambiguous wording; you lose something valuable to you and gain a "gift" that proves troublesome, while the spirit departs laughing.
-

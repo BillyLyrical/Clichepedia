@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Improvised) 
 You were supposed to be a caretaker, a placeholder until the real leader emerged. But the throne fits you too well now. The Senate whispers behind your back, the generals grumble in their clubs, and the people cheer because they have not been given a choice. One by one, the checks on your power are disappearing through paperwork, budgets, and carefully timed appointments. Funny how that happens - empire rebuilt from office supplies and press conferences.
 
 Cantrips:
-- Forge an authentic-looking document in seconds
-- Make any room feel like your private office
-- Summon a loyal aide at precisely the right moment
-- Cause a rival's microphone to squeal at critical juncture
-- Make paperwork appear mysteriously completed overnight
-- Give your voice the weight of final authority on tape
+- Forge an authentic-looking document in seconds.
+- Make any room feel like your private office.
+- Summon a loyal aide at precisely the right moment.
+- Cause a rival's microphone to squeal at critical juncture.
+- Make paperwork appear mysteriously completed overnight.
+- Give your voice the weight of final authority on tape.
 
 1) Proscription Notice (RISK +INT)
 When you neutralize an enemy under the guise of legality, roll+INT.
@@ -46,4 +46,3 @@ When facing imminent downfall, decide your final act and roll+CHA.
  WIN: Stage a comeback; the people love a resurrection and power returns to you renewed.
  HIT: Burn everything - if you cannot have it, no one can. Harm 2 to all involved parties.
  MISS: Write your memoirs rewriting history, but from exile where no one reads them anyway.
-

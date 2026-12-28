@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Devotion) Weapon(Improvise
 The musician who sang the underworld into submission, yet failed at the simplest test of faith. Orpheus represents art as both weapon and vulnerability - the power to move gods balanced against the fragility of human doubt. His journey from love through descent to tragic loss transforms grief itself into creative force, leaving behind elegies that outlast empires.
 
 Cantrips:
-- Tune a stringed instrument to resonate with hidden emotions
-- Hum a melody that calms frightened animals within earshot
-- Whistle a tune that echoes unnaturally far in enclosed spaces
-- Tap out a rhythm that synchronises the breathing of nearby listeners
-- Sing a note that causes glass or thin metal to vibrate visibly
-- Play a chord that briefly silences all other sounds
+- Tune a stringed instrument to resonate with hidden emotions.
+- Hum a melody that calms frightened animals within earshot.
+- Whistle a tune that echoes unnaturally far in enclosed spaces.
+- Tap out a rhythm that synchronises the breathing of nearby listeners.
+- Sing a note that causes glass or thin metal to vibrate visibly.
+- Play a chord that briefly silences all other sounds.
 
 1) Play the Lyre (PERFORMANCE +CHA)
 When you play your lyre or recite poetry to sway someone's heart or mind, roll+CHA.
@@ -41,4 +41,3 @@ When doubt or fear strikes at the most crucial moment, roll+CON.
 
 6) Sing the Elegy (NARRATIVE)
 After you have lost someone or something irreplaceable, when you create art from that loss, anyone who experiences your elegy must roll+WIS. On a miss they are overcome with grief and cannot act for one round as tears blind them; on a hit they feel sorrow but remain functional; on a win they find unexpected comfort in your words.
-

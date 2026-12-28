@@ -3,13 +3,13 @@ Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armou
 
 The law is a blade, and you wield it with a velvet grip. Your judgements fill coffers instead of graves - unless the price is right. Peasants whisper that your scales tip with gold, not justice. Yet even you know: every corrupt verdict erodes your soul like monsoon rains on a burial shrine. One day the debt will come due. Until then? Let them call you Your Honour.
 
-Cantrips (learn 1 per level):
-- Summon a quill that writes in blood-red ink
-- Make documents appear aged or fresh at will
-- Cause a seal to imprint itself without wax
-- Whisper so only one person hears across a room
-- Make a coin vanish into your sleeve
-- Create the sound of distant thunder to punctuate words
+Cantrips:
+- Summon a quill that writes in blood-red ink.
+- Make documents appear aged or fresh at will.
+- Cause a seal to imprint itself without wax.
+- Whisper so only one person hears across a room.
+- Make a coin vanish into your sleeve.
+- Create the sound of distant thunder to punctuate words.
 
 1) The Court Recognises... Me (Social +INT)
 When you manipulate legal proceedings for personal gain, roll+INT.
@@ -49,4 +49,3 @@ When your corruption is exposed beyond denial, choose one:
 - Flee into the night; become the very outlaw you once judged
 - Drag down your accuser in a mutually destructive scandal
 The GM describes how the law, divine or mortal, finally balances your scales.
-

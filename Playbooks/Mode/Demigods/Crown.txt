@@ -4,7 +4,13 @@ Signature: Looks(Imposing) Background(Ellite) Drive(Ambition) Weapon(Exotic) Arm
 
 You wear the phantom crown of a dead kingdom, its weight both power and curse. The ghosts of your ancestors whisper counsel and complaint alike; they demand recognition from the living while offering you only echoes of sovereignty. Will you rebuild what was lost, or will the crown's weight bury you beneath the regrets of kings?
 
-Cantrips: Pale Regalia (your clothing shifts to match the lost kingdom's fashion); Scepter's Ghost (a phantom sceptre flickers in your hand when you gesture commandingly); Crown's Lament (in silence you hear the last sigh of your fallen court); Decree of Dust (speak a command to the wind - it carries your words but twists them); Herald's Cry (your voice echoes unnaturally in places of power); Sovereign Step (where you walk, footprints linger too long as if pressed into ash).
+Cantrips:
+- Your clothing shifts to match the lost kingdom's fashion.
+- A phantom sceptre flickers in your hand when you gesture commandingly.
+- In silence you hear the last sigh of your fallen court.
+- Speak a command to the wind - it carries your words but twists them.
+- Your voice echoes unnaturally in places of power.
+- Sovereign Step (where you walk, footprints linger too long as if pressed into ash).
 
 1) Sovereign's Command (Social +CHA)
 When you invoke the authority of your dead kingdom over those present, roll+CHA.
@@ -35,4 +41,3 @@ When you walk as sovereign without realm, phantom attendants follow in your wake
 
 6) Usurper's Mark (Conditional)
 When you brandish the crown against a tyrant or false ruler, the ghosts of your lineage reject their hubris. The usurper falters visibly and must either yield ground in the current conflict or reveal what props up their illegitimate rule. This mark persists until the usurper is defeated or flees beyond sight.
-

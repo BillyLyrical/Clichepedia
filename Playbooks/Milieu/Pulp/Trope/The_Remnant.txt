@@ -3,13 +3,13 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Duty) Weapon(Improvised) Arm
 
 The last survivor of a vanished civilisation, carrying its knowledge, culture and sorrow into a world that has moved on. You are a living relic, haunted by loss yet driven to preserve what remains - traditions, artefacts, memories that others have forgotten or never knew. Your presence complicates every situation: you see echoes where others see only the present, and your grief both isolates you and gives you strange strength.
 
-Cantrips (learn 1 per level):
-- Speak briefly in your people's old tongue
-- Recall a fragment of ancient song or poetry
-- Recognise an artefact from your civilisation
-- Perform a traditional greeting or ritual gesture
-- Identify materials used by your people
-- Sense when something is historically out of place
+Cantrips:
+- Speak briefly in your people's old tongue.
+- Recall a fragment of ancient song or poetry.
+- Recognise an artefact from your civilisation.
+- Perform a traditional greeting or ritual gesture.
+- Identify materials used by your people.
+- Sense when something is historically out of place.
 
 1) Echoes Of The Past (Exploration +WIS)
 When you draw on the knowledge or wisdom of your lost civilisation to solve a problem or understand something ancient, roll+WIS.
@@ -46,4 +46,3 @@ When you share the culture or knowledge of your people with others, roll+CHA.
  WIN: Your words resonate deeply; they gain genuine respect and understanding of your people, forming a real connection.
  HIT: Your sharing is meaningful but choose one: your audience misunderstands or misinterprets your message, it leaves you emotionally drained (take Harm 1), or it draws unwanted attention from those who fear or covet your knowledge.
  MISS: Your attempt backfires; your people's memory is mocked or dismissed and the connection you sought becomes a wedge between you.
-

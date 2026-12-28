@@ -2,7 +2,7 @@
 
 The Book of the Law and its derivatives form the foundation of this tradition. Magic operates through alignment with cosmic forces - Nuit's infinite space, Hadit's concentrated point, Ra-Hoor-Khuit's active will. The practitioner must discover their True Will through rigorous spiritual discipline, often under the guidance of an O.T.O. chapter or solitary meditation. Costs include blood offerings, precise timing (solar/lunar cycles), mental strain from astral contact, and the ever-present risk of attracting unwanted entities like Choronzon. Key figures include Aleister Crowley as founder, Frater Perdurabo, and the various Adepts of the White and Black Brotherhoods. The atmosphere is one of ecstatic ritual combined with mathematical precision - magic as both art and science, demanding total commitment to the formula "Do what thou wilt shall be the whole of the Law."
 
-# Cantrips
+Cantrips:
 - Trace a tiny hexagram to ward off minor spirits or curses.
 - Whisper a Greek name of power to silence a noisy room.
 - Light a candle that burns with cold, smokeless blue flame.
@@ -10,7 +10,7 @@ The Book of the Law and its derivatives form the foundation of this tradition. M
 - Hum the Hymn to Pan to quicken your pace slightly.
 - Draw a sigil in the air to momentarily confuse a pursuer.
 
-# Spells
+Spells
 
 1) The Star Ruby (I, Thelema/Protection, WIS)
 When you perform the banishing ritual of the Star Ruby in your sanctum or circle, making the signs of N.O.X. and shouting Greek names of power:
@@ -83,4 +83,3 @@ When you strip away your mortal personality in meditation to face Choronzon and 
  WIN: You cast away all illusion, defeat the demon of dispersiveness, and emerge as a Master of the Temple wielding ultimate authority over reality within your territory.
  HIT: You cross the Abyss, but choose 1: your mortal identity is permanently altered, leaving you a nameless vessel of divine will to your subjects; Choronzon takes a permanent piece of your soul as tribute, weakening you against future psychic attacks; or your domain becomes so perfectly ordered that it stifles creativity and growth.
  MISS: Choronzon breaks your mind, scattering your personality across the void and leaving your domain in perpetual chaos under rival claimants. Mark XP.
-

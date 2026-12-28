@@ -4,12 +4,12 @@ Signature: Looks(Polished) Background(Elite) Drive(Duty) Weapon(Exotic) Armour(L
 The samurai lives by a code older than memory, carrying honour in their spine and death in their scabbard. Every gesture is measured, every word weighted; they see the world as a series of obligations to be fulfilled with precision and grace. Their katana is not merely a weapon but an extension of their will - drawn only when words have failed, it speaks truths that cannot be unsaid. They move through life preparing for the moment they must die well, knowing that how one ends matters more than how long one lasts.
 
 Cantrips:
-- A flick of your wrist sends a coin spinning into any lock or hinge
-- Your presence makes candles gutter and shadows lengthen briefly
-- You can balance any small object on your blade's edge without it falling
-- Your voice carries exactly as far as you intend, no further
-- Blood from any cut smells like iron and old coins to you alone
-- You know the exact time by the position of shadows within one minute
+- A flick of your wrist sends a coin spinning into any lock or hinge.
+- Your presence makes candles gutter and shadows lengthen briefly.
+- You can balance any small object on your blade's edge without it falling.
+- Your voice carries exactly as far as you intend, no further.
+- Blood from any cut smells like iron and old coins to you alone.
+- You know the exact time by the position of shadows within one minute.
 
 1) Draw And Strike (COMBAT +DEX)
 When you draw your katana and strike in one motion, roll+DEX.
@@ -46,4 +46,3 @@ When all else fails and honour demands an end, roll+WIS.
  WIN: Die with dignity; choose one - inspire those watching, clear your name posthumously, or leave a final message remembered.
  HIT: Die with dignity but at an awkward moment - during negotiations, in front of children, mid-sentence.
  MISS: Your attempt is clumsy or interrupted; you live on in greater dishonour than before.
-

@@ -5,12 +5,12 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Light) Arm
 Born between earth and sky, the Cloud Elf drifts through mortal affairs like a wisp of high-altitude mist. They speak in weather metaphors, forget to eat when lost in contemplation, and treat gravity as a temporary inconvenience rather than law. Their detachment is genuine but not cold; they care deeply about mortals while remaining fundamentally unable to understand why anyone would choose the ground over the endless blue.
 
 Cantrips:
-- Summon a gentle breeze to cool the air or rustle papers
-- Create a small puff of mist that obscures vision briefly
-- Make your voice carry on the wind to distant ears
-- Cause raindrops to fall in a specific pattern
-- Lightly lift an object as if caught in updraft
-- Predict weather changes within the next hour
+- Summon a gentle breeze to cool the air or rustle papers.
+- Create a small puff of mist that obscures vision briefly.
+- Make your voice carry on the wind to distant ears.
+- Cause raindrops to fall in a specific pattern.
+- Lightly lift an object as if caught in updraft.
+- Predict weather changes within the next hour.
 
 1) Zephyr Step (Risk +DEX)
 When you move with the grace of the wind, roll+DEX.
@@ -53,4 +53,3 @@ When you create a safe haven floating in the clouds, roll+WIS.
  WIN: Summon a sturdy, well-hidden refuge providing perfect safety for you and your allies.
  HIT: Refuge is fragile or exposed; it may collapse or be discovered soon.
  MISS: Refuge fails to form, or you accidentally summon a dangerous creature instead.
-

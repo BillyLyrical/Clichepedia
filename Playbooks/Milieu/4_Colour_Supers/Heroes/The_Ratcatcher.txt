@@ -3,13 +3,13 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Protection) Weapon(Improvi
 
 A feral guardian of the unseen world, toeing the line between protector and something far worse. Master of ambush, vermin, and urban decay - but the underground changes those who linger too long. The deeper they go to protect the city, the less human they become and the more the city fears them.
 
-Cantrips (learn 1 per level):
-- Ratbite Knife: Serrated blade smeared with filth; wounds fester until treated.
-- Sewer Gas Bomb: Makeshift grenade explodes in choking, eye-watering cloud.
-- Ratskin Cloak: Pelt-stitched cloak lets you blend into urban decay and ruins.
-- Barbed Snare Wire: Tripwire of fishhooks and glass; catches anyone who trips it.
+Cantrips:
+- Serrated blade smeared with filth; wounds fester until treated.
+- Makeshift grenade explodes in choking, eye-watering cloud.
+- Pelt-stitched cloak lets you blend into urban decay and ruins.
+- Tripwire of fishhooks and glass; catches anyone who trips it.
 - Tunnel Map (Ink & Blood): Shifting scrawl showing undercity routes - or new threats.
-- Blackout Bait: Rotten, sedated meat draws swarms of stray animals to an area.
+- Rotten, sedated meat draws swarms of stray animals to an area.
 
 1) King Of The Pipes (Exploration +WIS)
 When you navigate sewers, tunnels, or abandoned ruins, roll+WIS.
@@ -43,4 +43,3 @@ When you mark your claimed tunnels with signs, scents, or warnings, roll+CON.
  WIN: Intruders suffer fear and disorientation while inside; they hesitate before acting against you.
  HIT: It works but something else starts using your marks as invitations - an unwanted guest arrives soon.
  MISS: Your marking attracts the wrong attention; take Harm 1 from whatever comes sniffing around.
-

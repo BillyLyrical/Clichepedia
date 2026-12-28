@@ -5,12 +5,12 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Ar
 Children of the deep who walk between worlds, aquatic elves carry the ocean's memory in their bones. They sing to summon tides, grow coral into living armour, and trade promises with drowned things. On land they seem alien and graceful; in water they become something older than human civilisation. Their powers draw attention from both sea and shore, and every invocation of deep magic risks attracting creatures that hunger for surface flesh.
 
 Cantrips:
-- Create a small pool of fresh water
-- Make your voice carry over waves
-- Sense nearby bodies of water
-- Cause salt to crystallise briefly
-- Emit bioluminescent light from skin
-- Slow the growth of rust on metal
+- Create a small pool of fresh water.
+- Make your voice carry over waves.
+- Sense nearby bodies of water.
+- Cause salt to crystallise briefly.
+- Emit bioluminescent light from skin.
+- Slow the growth of rust on metal.
 
 1) Call the Deep's Attention (Performance +CHA)
 When you sing or chant to invoke oceanic power, roll+CHA.
@@ -47,4 +47,3 @@ When you bargain with sea creatures or drowned spirits, roll+CHA.
  WIN: They accept your terms gladly. You gain their aid, information, or passage as agreed, and they hold no grudge if circumstances change later.
  HIT: They agree but interpret your words literally and maliciously. The deal holds, but they'll exploit any ambiguity to their advantage within a week.
  MISS: Offended by your offer, the creature or spirit declares you trespasser on their domain. They mark you for drowning - next time you enter water near them, they attack without warning.
-

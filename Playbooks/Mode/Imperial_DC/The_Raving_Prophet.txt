@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity, Rebellion) Wea
 ORACULUM FURIOSUM. You don't predict the future - you weaponise it through unhinged broadcasts, altered-state intelligence gathering and stochastic rhetoric that makes absurd claims manifest as policy. Senators fear your Patreon page; the Deep State monitors your sleep schedule; DMT elves have filed a restraining order. Your truth arrives between gay frog memes and third espresso enemas, accidentally correct while sounding completely insane.
 
 Cantrips:
-- Whisper a conspiracy so compelling it spreads without you present
-- Make your voice echo as if spoken by many voices at once
-- Cause all clocks in a room to show different times briefly
-- Make someone see frogs where people should be for one moment
-- Fill a room with the smell of ozone and old newspapers
-- Make written words rearrange themselves into paranoid messages
+- Whisper a conspiracy so compelling it spreads without you present.
+- Make your voice echo as if spoken by many voices at once.
+- Cause all clocks in a room to show different times briefly.
+- Make someone see frogs where people should be for one moment.
+- Fill a room with the smell of ozone and old newspapers.
+- Make written words rearrange themselves into paranoid messages.
 
 1) InfoWars Ultima (PERFORMANCE +CHA)
 When you broadcast an unhinged but accidentally-true revelation to your audience, roll+CHA.
@@ -40,4 +40,3 @@ When you convert a powerful figure to your worldview through intense discussion,
 
 6) The Joe Rogan Exemption (NARRATIVE)
 When facing consequences for your bullshit, invoke one defence once per session: blame it on "performance art"; release a mea culpa podcast that doubles down; or disappear to Austin for "wellness." It works - the immediate threat passes and attention shifts elsewhere. After this use, all future defences fail until next session as Soros' lawyers finally close in with documentation you can't spin away.
-

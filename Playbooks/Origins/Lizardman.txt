@@ -4,12 +4,12 @@ Signature: Looks(Exotic) Background(Rural) Drive(Survival) Weapon(Improvised) Ar
 A cold-blooded humanoid from the swamps, you navigate a warm-blooded world with reptilian patience and instinct. Your scaly skin marks you as other, but your keen senses and ancient wisdom make you invaluable in the right situations. You bask when you can, hunt when necessary, and remember everything - especially slights.
 
 Cantrips:
-- Shed loose scales to create a momentary shimmer of distraction
-- Secrete a mild venom that irritates eyes or wounds for Harm 1
-- Flatten your body to slip through narrow gaps temporarily
-- Emit an infrasonic rumble felt rather than heard by nearby creatures
-- Regenerate minor cuts and scrapes over the course of an hour
-- Sense temperature changes within thirty feet
+- Shed loose scales to create a momentary shimmer of distraction.
+- Secrete a mild venom that irritates eyes or wounds for Harm 1.
+- Flatten your body to slip through narrow gaps temporarily.
+- Emit an infrasonic rumble felt rather than heard by nearby creatures.
+- Regenerate minor cuts and scrapes over the course of an hour.
+- Sense temperature changes within thirty feet.
 
 1) Cold-Blooded Advantage (Risk +CON)
 When you exploit your reptilian biology in a tense situation, roll+CON.
@@ -46,4 +46,3 @@ When you demonstrate lizardfolk culture, customs, or physical prowess to impress
  WIN: They are genuinely impressed and become an ally or friend who advocates for you among their own kind; you gain a lasting connection.
  HIT: You impress them but also intimidate or disgust them slightly - they respect your strength yet keep their distance, viewing you as powerful but alien and potentially dangerous.
  MISS: Your demonstration backfires completely; you appear crude and barbaric rather than cultured, injure yourself in the display for Harm 1, or offend deep-seated prejudices that turn them against you permanently.
-

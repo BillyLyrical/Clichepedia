@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(None) A
 The Dreamweaver traffics in the liminal space between waking and sleeping, where logic dissolves and desire takes shape. They enter others' dreams through touch, reshape dreamscapes to their whim, and slip suggestions into minds that surface as "original" thoughts. But mastery over the surreal comes at a price: phantasms flicker under scrutiny, nightmares sometimes turn inward, and the more they blur the boundary between worlds, the harder it becomes for them to tell which is real. They are grand architects of illusion who must still physically touch their mark - potent yet peculiarly limited, weaving wonders that crumble like morning mist.
 
 Cantrips:
-- Lullaby: Put one creature to sleep with a hummed tune.
-- False Face: Alter your appearance slightly for an hour.
-- Whisper in Ear: Send a brief telepathic message while touching someone.
-- Dream Snippet: Recall one detail from someone's recent dream.
-- Waking Jolt: Snap one sleeping person awake abruptly.
-- Veil of Mist: Create a thin fog that obscures vision for a moment.
+- Put one creature to sleep with a hummed tune.
+- Alter your appearance slightly for an hour.
+- Send a brief telepathic message while touching someone.
+- Recall one detail from someone's recent dream.
+- Snap one sleeping person awake abruptly.
+- Create a thin fog that obscures vision for a moment.
 
 1) Enter the Dream (Risk +INT)
 When you touch a sleeping person to enter their dream, roll+INT.
@@ -47,4 +47,3 @@ When you weave a phantasm into the waking world to deceive or distract, roll+CHA
  WIN: Your illusion is flawless; it persists until you dismiss it or someone actively tries to disbelieve it.
  HIT: The phantasm works but flickers at the edges; those who look closely may sense something is wrong.
  MISS: The phantasm takes on a life of its own, acting in ways that embarrass or inconvenience you before fading.
-

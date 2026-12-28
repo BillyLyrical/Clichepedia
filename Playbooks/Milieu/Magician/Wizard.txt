@@ -47,4 +47,3 @@ When you invoke an ancient incantation to alter reality or command magical force
  WIN: The spell works as intended with full effect.
  HIT: The spell works but has unintended side effects or drains you severely, leaving you vulnerable to attack.
  MISS: The spell spirals out of control, creating chaos that affects everyone nearby including yourself and your allies.
-

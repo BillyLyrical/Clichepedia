@@ -5,12 +5,12 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Improvised
 Sea elves are born of the deep and carry its ancient magic in their blood. They sing to whales, command tides, and wear coral as armour - but the ocean answers on its own terms. Their power is real yet unpredictable; every triumph carries the seed of complication, every summons risks attracting something hungrier than expected. They are beautiful, proud, and perpetually at odds with the very force they channel.
 
 Cantrips:
-- Create a bubble of air large enough for one to breathe underwater briefly
-- Make stagnant water taste fresh or brackish at will
-- Cause seaweed to grow rapidly into a tangle or barrier
-- Make your voice echo as if from far beneath the waves
-- Create ripples that reveal footprints or recent passage in sand
-- Make a single drop of water glow with faint blue light
+- Create a bubble of air large enough for one to breathe underwater briefly.
+- Make stagnant water taste fresh or brackish at will.
+- Cause seaweed to grow rapidly into a tangle or barrier.
+- Make your voice echo as if from far beneath the waves.
+- Create ripples that reveal footprints or recent passage in sand.
+- Make a single drop of water glow with faint blue light.
 
 1) Ocean's Embrace (Magic +WIS)
 When you call upon the sea to shield or carry you, roll+WIS.
@@ -47,4 +47,3 @@ When you summon a great sea beast to aid you, roll+CHA.
  WIN: A leviathan arrives swiftly and obeys your commands for the duration of the scene.
  HIT: The beast is slow to arrive or has its own agenda - it helps but demands tribute first.
  MISS: You've called something older than expected; it answers not your call but its own hunger.
-

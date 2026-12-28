@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity, Devotion) Weap
 Bound by fate and wielding the unseen forces of yin and yang, you walk the razor's edge between salvation and ruin. The spirits whisper your name, the court fears your power, and the abyss gazes back with your own eyes. You are no mere sorcerer; you are the architect of calamity, weaving destinies too terrible to endure while seeking your own escape from doom.
 
 Cantrips:
-- Trace a warding circle that repels minor spirits for one hour
-- Read omens in scattered rice grains or tea leaves
-- Bind a weak ghost to speak through an empty cup
-- Create a brief illusion of yourself elsewhere
-- Sense if someone nearby carries a curse or charm
-- Animate a dead bird or insect to fly and scout
+- Trace a warding circle that repels minor spirits for one hour.
+- Read omens in scattered rice grains or tea leaves.
+- Bind a weak ghost to speak through an empty cup.
+- Create a brief illusion of yourself elsewhere.
+- Sense if someone nearby carries a curse or charm.
+- Animate a dead bird or insect to fly and scout.
 
 1) Channel the Dead's Anguish (Magic +WIS)
 When you draw power from the lingering anguish of the dead, roll+WIS.
@@ -44,4 +44,3 @@ When you peer into the future to foresee coming disaster, roll+WIS.
 
 6) Embrace the Rot (Thematic)
 When you sacrifice something precious to achieve the impossible, describe what you give up - a virtue, a bond, or part of your humanity. You succeed at once, but the cost is irreversible. The GM will tell you how the world darkens around you and what new burden now follows in your wake.
-

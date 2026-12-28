@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Devotion) Weapon(Improvis
 In a world where spirits walk the wind and the veil between realms is thin as frost, the Shaman stands as bridge - neither fully of this world nor the next. Rooted in Northern European and Siberian mysticism, you channel ancestral wisdom, spirit pacts, and ecstatic trance to shape fate, heal wounds, and command unseen forces. Your power comes not from domination but negotiation; every act of magic is a transaction with entities that have their own hungers and agendas. You accumulate debts, obligations, and attention from things that do not care about mortal concerns - and this is the price of standing where no one else dares.
 
 Cantrips:
-- Stir embers to life with a single breath
-- Make water taste of iron or honey at will
-- Cause a feather to fall upward against gravity
-- Speak in a voice that echoes like distant thunder
-- Make your shadow move independently for an instant
-- Bind two objects together with spider-silk thread
+- Stir embers to life with a single breath.
+- Make water taste of iron or honey at will.
+- Cause a feather to fall upward against gravity.
+- Speak in a voice that echoes like distant thunder.
+- Make your shadow move independently for an instant.
+- Bind two objects together with spider-silk thread.
 
 1) Read the Spirit Wind (Exploration +WIS)
 When you pause to listen to whispers in the air - rustle of leaves, crackle of fire, hush before storm - roll+WIS.
@@ -44,4 +44,3 @@ When you enter trance under open sky or beside sacred flame to glimpse another's
  WIN: You step into the Dreaming and return with vision; the GM tells you that person's deepest fear or secret.
  HIT: You learn the truth but get lost on way back; your hands shake and thoughts scatter until you sleep dreamlessly.
  MISS: Something follows you back from the Dreaming; the GM marks progress toward a Spirit Intrusion that will manifest when least convenient.
-

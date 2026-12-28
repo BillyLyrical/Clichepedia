@@ -4,13 +4,13 @@ Signature: Looks(Unassuming) Background(Rural) Drive(Survival) Weapon(Light) Arm
 
 The Gloom Stalker Sharpshooter is death from beyond sight - a patient killer who strikes from the shadows with calculated precision. They crave the perfect moment when target, angle, and darkness align, then unleash devastation before anyone knows what hit them. Yet their power depends on remaining unseen while doing something inherently visible: killing. The more they succeed, the more they reveal themselves to those still breathing.
 
-Cantrips (learn 1 per level):
-- Thorns: Prickly growths sprout from your skin or gear; anyone who grabs you takes Harm 1.
-- Druidcraft: Make minor natural changes - rustle leaves to signal allies, dim light briefly, create a distracting smell.
-- Light of the Forest: Create a small source of light or darkness at will, lasting up to an hour.
-- Speak with Animals: Communicate basic ideas with nearby creatures; they can understand you and respond simply.
-- Warding Bond: Touch an ally to share your protective instincts; when they would take Harm 2 or more, reduce it by 1.
-- Ensnaring Strike: Your next ranged attack leaves a tangle of vines that slows the target's movement.
+Cantrips:
+- Prickly growths sprout from your skin or gear; anyone who grabs you takes Harm 1.
+- Make minor natural changes - rustle leaves to signal allies, dim light briefly, create a distracting smell.
+- Create a small source of light or darkness at will, lasting up to an hour.
+- Communicate basic ideas with nearby creatures; they can understand you and respond simply.
+- Touch an ally to share your protective instincts; when they would take Harm 2 or more, reduce it by 1.
+- Your next ranged attack leaves a tangle of vines that slows the target's movement.
 
 1) The Long Shot (COMBAT +DEX)
 When you take a moment to line up a perfect shot at extreme range or through difficult conditions, roll+DEX.
@@ -41,4 +41,3 @@ Fire another bolt at them from a different angle or position. They must choose: 
 6) Pass Without Trace (EXPLORATION +WIS)
 When you move through an area wanting to leave no sign...
 You and anyone following your lead can cross any terrain without leaving tracks, sounds, or other signs of passage for one hour. Animals, trackers, and magical scrying cannot detect you during this time. But the moment you stop moving or engage in combat, the effect ends immediately.
-

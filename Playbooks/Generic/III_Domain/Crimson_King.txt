@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Outsider) Drive(Ambition) Weapon(Exotic) A
 The Crimson King is the ancient enemy of all worlds, a being who has waited since before time for the moment to unmake everything. He works through whispers and shadows, corrupting minds and turning allies against one another with patient malice. His power is immense but indirect - he must scheme, manipulate, and wait rather than simply crush his foes outright. To face him is to confront the void itself, the entropy that pulls all creation toward its final dissolution.
 
 Cantrips:
-- Cast a shadow that moves independently of you for brief moments
-- Make your voice echo as if from great distance or multiple sources
-- Cause a small object to age and decay rapidly in your hands
-- Create an illusion of yourself standing elsewhere, visible but intangible
-- Whisper words directly into someone's mind without speaking aloud
-- Make lights flicker and die within a room at your command
+- Cast a shadow that moves independently of you for brief moments.
+- Make your voice echo as if from great distance or multiple sources.
+- Cause a small object to age and decay rapidly in your hands.
+- Create an illusion of yourself standing elsewhere, visible but intangible.
+- Whisper words directly into someone's mind without speaking aloud.
+- Make lights flicker and die within a room at your command.
 
 1) Whispers Of Discord (Social +CHA)
 When you spread chaos through your words to turn allies against each other, roll+CHA.
@@ -41,4 +41,3 @@ When you ensnare someone in your web of manipulation, roll+CHA.
 
 6) Avatar Of Chaos (Thematic)
 When your patience ends and you must act directly rather than through proxies, declare what you destroy or corrupt. You succeed absolutely - nothing can stop you in this moment. But the GM gains a Clue about your location and nature that they may use to bring greater forces against you later.
-

@@ -4,12 +4,12 @@ Signature: Looks(Striking) Background(Underworld) Drive(Justice) Weapon(Improvis
 Graceful, daring, and always one misstep from disaster. This acrobat is grace under pressure, perpetually walking the razor's edge between spectacle and ruin. Perfect for a vigilante who relies on skill, timing, and nerve rather than superpowers - someone who turns every rooftop into a stage and every fight into performance art.
 
 Cantrips:
-Smoke Pellet Vambrace - wrist twist releases dense smoke cloud for escape or misdirection
-Grappling Hook & Silk Line - silent retractable line strong enough to swing from buildings
-Caltrop Anklets - kick loose spray of tiny spikes behind you while running away
-Mirror-Shard Gloves - catch and deflect light to blind foes momentarily in combat
-Acrobat's Feint - fake stumble that lures enemies into overextending their attack
-Wall-Run Momentum - use sheer speed to defy gravity for three steps along any surface
+- Wrist twist releases dense smoke cloud for escape or misdirection.
+- Silent retractable line strong enough to swing from buildings.
+- Kick loose spray of tiny spikes behind you while running away.
+- Catch and deflect light to blind foes momentarily in combat.
+- Fake stumble that lures enemies into overextending their attack.
+- Use sheer speed to defy gravity for three steps along any surface.
 
 1) The Night is My Stage (Risk +DEX)
 When you perform an impossible acrobatic feat to evade or outmaneuver foes, roll+DEX.
@@ -46,4 +46,3 @@ When all seems lost and you pull off a desperate maneuver, roll+CON.
  WIN: You turn the tide - escape, disarm, or reverse the situation as you describe it to the GM.
  HIT: You barely manage it but choose one: left exposed, lose something important, or owe someone a debt.
  MISS: The trick exhausts you completely; take Harm 3 and lie at their mercy until help arrives or they finish you.
-

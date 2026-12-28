@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(None) A
 The Diviner peers beyond the surface of things, reading omens in scattered bones and tea leaves, scrying into distant places through polished stones and still water. They know too much about what will be and not enough about how to change it. Their gift isolates them; they see threads of fate that others cannot perceive, warnings wrapped in riddles that no one wants to hear. The tragedy is simple: knowledge without power. They can tell you the ship will sink, but not how to save it - unless they roll for it, and even then, fate resists being told what to do.
 
 Cantrips:
-- Read tea leaves for minor omens of the hour
-- Cast dice that show luck rather than random numbers
-- Hold up a mirror to reveal one hidden face nearby
-- Light incense whose smoke spells a single brief word
-- Toss a coin that lands showing what you need to see
-- Whisper a question to an empty room and hear one word back
+- Read tea leaves for minor omens of the hour.
+- Cast dice that show luck rather than random numbers.
+- Hold up a mirror to reveal one hidden face nearby.
+- Light incense whose smoke spells a single brief word.
+- Toss a coin that lands showing what you need to see.
+- Whisper a question to an empty room and hear one word back.
 
 1) Consult the Oracle (Magic +WIS)
 When you consult omens, cards, bones, or other divination tools to understand a situation, roll+WIS.
@@ -47,4 +47,3 @@ When you attempt to influence or alter what you have foreseen through quick, pre
  WIN: Your intervention changes the predicted outcome in a way you specify.
  HIT: You change the outcome, but an unintended consequence arises that complicates matters.
  MISS: Fate snaps back; the original prediction comes true and something worse happens as well.
-

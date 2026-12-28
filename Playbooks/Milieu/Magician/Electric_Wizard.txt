@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 You are a scholar of currents who has become a living conduit for the storm. Where others study lightning from safe distance, you channel it through your own body, veins glowing with blue light as sparks crackle across your skin when agitated. Your mastery grows with each discharge, but so does the static clinging to everything around you - metal objects drift toward you, compasses spin wildly, and small storms gather overhead even indoors. You seek to understand the fundamental electrical forces binding reality together, yet each spell risks short-circuiting not just machinery but your own carefully maintained composure. The storm answers your calls faithfully; it simply does not always do what you intended.
 
 Cantrips:
-- Spark of Insight: +1 to Discern Realities or Spout Lore about energy, storms, or machinery
-- Static Cling: Cause objects to stick together or to surfaces using static electricity
-- Lightning Lure: Summon a small bolt to retrieve a distant metal or conductive object
-- Shocking Grasp: Touch an enemy for Harm 1 and brief stun
-- Thunderclap: Create a deafening clap of thunder to disorient nearby enemies
-- Static Discharge: Release built-up static for Harm 1 to all enemies within close range
+- +1 to Discern Realities or Spout Lore about energy, storms, or machinery.
+- Cause objects to stick together or to surfaces using static electricity.
+- Summon a small bolt to retrieve a distant metal or conductive object.
+- Touch an enemy for Harm 1 and brief stun.
+- Create a deafening clap of thunder to disorient nearby enemies.
+- Release built-up static for Harm 1 to all enemies within close range.
 
 1) Stormcaller's Gambit (Magic +WIS)
 When you summon or shape weather to aid your crew in a critical moment, roll+WIS.
@@ -44,4 +44,3 @@ When you force more electrical power through yourself than should be possible to
  WIN: You accomplish the feat with devastating effect - destroy a massive object or incapacitate a powerful foe as appropriate.
  HIT: It works but at great cost; choose one: you take Harm 3 from the strain, lose control of your powers temporarily causing random sparks and surges, or draw the attention of a greater threat nearby.
  MISS: Catastrophic overload affects everyone within range for Harm 2, including you, and all machinery and magical devices in the area short-circuit and fail.
-

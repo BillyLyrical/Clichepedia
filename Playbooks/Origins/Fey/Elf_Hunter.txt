@@ -4,12 +4,12 @@ Signature: Looks(Exotic) Background(Rural, Outsider) Drive(Survival, Revenge) We
 You hunt the things that slip between worlds - the fey creatures that prey on mortals who wander too close to ancient woods. Trained in the old ways of tracking and bargaining, you move through forests as naturally as wolves do. But every deal with fey magic costs something, and over time your own humanity frays at the edges like worn rope. You are both guardian and predator, protector of settlements and hunter of those who would exploit them - including, eventually, yourself.
 
 Cantrips:
-- Speak to small animals for brief messages
-- Make a patch of moss glow faint green
-- Leave no footprints in soft ground
-- Summon one thorned vine to lash out once
-- Bend light so you appear as a tree trunk
-- Hear the thoughts of plants within arm's reach
+- Speak to small animals for brief messages.
+- Make a patch of moss glow faint green.
+- Leave no footprints in soft ground.
+- Summon one thorned vine to lash out once.
+- Bend light so you appear as a tree trunk.
+- Hear the thoughts of plants within arm's reach.
 
 1) Whisper of the Verdant Veil (Stealth +DEX)
 When you blend into natural surroundings to hide or stalk, roll+DEX.
@@ -40,4 +40,3 @@ When you strike a deal with a fey creature, roll+CHA.
 
 6) Blood of the Hunt (Choice/Trade-Off)
 When you taste the blood of prey you've slain, choose one: gain a vision of its past, present, or future (ask GM one question); heal yourself by 2 Harm; or become more fey - your eyes glow and you can see into the Feywild for an hour but mortals find you unsettling. Each time you choose to become more fey, describe one physical change that persists.
-

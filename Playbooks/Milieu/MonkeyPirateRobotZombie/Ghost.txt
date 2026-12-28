@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Protection) Weapon(None) 
 A translucent remnant of a former life, drifting between worlds with more curiosity than malice. You remember fragments of who you were and care deeply about those still living, though your attempts to help often create poltergeist chaos. Your ectoplasmic form phases through solid matter, possesses objects temporarily, and leaves everything you touch faintly haunted - a lingering trace of the beyond that makes the living uneasy even as they welcome your company.
 
 Cantrips:
-- Whisper through walls to anyone nearby
-- Make small objects rattle or float briefly
-- Become momentarily translucent when startled
-- Create a cold spot in any room for comfort
-- Flicker like a dying candle to signal others
-- Leave frost patterns on surfaces you touch
+- Whisper through walls to anyone nearby.
+- Make small objects rattle or float briefly.
+- Become momentarily translucent when startled.
+- Create a cold spot in any room for comfort.
+- Flicker like a dying candle to signal others.
+- Leave frost patterns on surfaces you touch.
 
 1) Remember Your Former Life (Social +WIS)
 When you try to recall something from your past life, roll+WIS.
@@ -41,4 +41,3 @@ Permission: You can always provide a cooling breeze to someone suffering from he
 
 6) Glowy's Light (Thematic)
 Conditional: When your will-o'-the-wisp companion Glowy is with you and you face darkness, confusion, or lost paths, point him forward. He illuminates the way ahead for everyone nearby, revealing one hidden detail about the area that matters to your current situation.
-

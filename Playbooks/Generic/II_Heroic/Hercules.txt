@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Rural) Drive(Ambition) Weapon(Heavy) Armou
 A demigod straining against mortal limits, seeking glory through impossible deeds while haunted by the gap between his divine heritage and human frailty. His feats draw awe and envy alike; every triumph carries the seed of overreach, and every prayer to Zeus comes with strings attached. He is both champion and cautionary tale, forever proving himself worthy of a father who watches but rarely helps.
 
 Cantrips:
-- Summon a thunderclap to startle or signal
-- Make your voice boom like distant thunder
-- Cause small objects to float briefly
-- Ignite a torch with a snap of your fingers
-- Heal minor wounds with divine warmth
-- Create a brief flash of lightning to illuminate
+- Summon a thunderclap to startle or signal.
+- Make your voice boom like distant thunder.
+- Cause small objects to float briefly.
+- Ignite a torch with a snap of your fingers.
+- Heal minor wounds with divine warmth.
+- Create a brief flash of lightning to illuminate.
 
 1) Heroic Feat (COMBAT +STR)
 When you attempt something beyond mortal strength or endurance, roll+STR.
@@ -46,4 +46,3 @@ When you unleash your divine power to smite enemies or impress allies, roll+CON.
  WIN: Your power manifests with awe and wonder. All who witness it are struck silent.
  HIT: You succeed but choose one: take Harm 2 from exhaustion, harm something unintended, or anger another god.
  MISS: You lose control of your power. It lashes out wildly, harming friend and foe alike.
-

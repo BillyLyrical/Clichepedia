@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Impro
 A master of unseen influence who turns order into chaos with a scalpel's precision. No superpowers, just skill, patience, and the willingness to let others take the fall. The Saboteur works in shadows, exploiting weak points and leaving trails that lead nowhere but back to someone else's doorstep.
 
 Cantrips:
-- Silent Spark: Ignite fires with no visible flame source
-- Delayed Malfunction: Corrosive agent causes failure hours later
-- False Blueprint: Sabotaged schematics create new problems
-- Vanishing Lockpick: Dissolvable tool melts away in minutes
-- Proxy Hack: Pre-programmed device attacks then self-destructs
-- Echo Charge: Deafening noise masks your real work
+- Ignite fires with no visible flame source.
+- Corrosive agent causes failure hours later.
+- Sabotaged schematics create new problems.
+- Dissolvable tool melts away in minutes.
+- Pre-programmed device attacks then self-destructs.
+- Deafening noise masks your real work.
 
 1) Precision Chaos (Risk +INT)
 When you trigger a carefully planned disaster, roll+INT.
@@ -46,4 +46,3 @@ When you frame someone else for your sabotage, roll+CHA.
  WIN: Evidence points squarely at your patsy; they confess under pressure and accept blame.
  HIT: They deny it, but the more they protest, the guiltier they appear to everyone watching.
  MISS: Your patsy exposes the frame-up publicly, turning suspicion back toward you with fury.
-

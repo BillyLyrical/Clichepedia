@@ -5,12 +5,12 @@ Signature: Looks(Striking, Exotic) Background(Elite, Outsider) Drive(Ambition, C
 Moon Elves are elegant, sophisticated beings from distant worlds whose technology is organic, crystalline, and in harmony with nature. They move with lunar grace, speak with diplomatic charm, and view themselves as the pinnacle of civilisation - a belief that often proves both their greatest asset and most tragic flaw. Their beauty masks formidable capability, and their pride frequently leads them to underestimate crude but effective opponents.
 
 Cantrips:
-- Shape a small crystal into any simple tool or ornament
-- Cause flowers to bloom instantly in barren soil
-- Make your voice echo with harmonic resonance for a moment
-- Create a brief shimmer of moonlight to illuminate darkness
-- Weave spider-silk threads into a temporary rope or net
-- Calm the heart of one frightened animal or person
+- Shape a small crystal into any simple tool or ornament.
+- Cause flowers to bloom instantly in barren soil.
+- Make your voice echo with harmonic resonance for a moment.
+- Create a brief shimmer of moonlight to illuminate darkness.
+- Weave spider-silk threads into a temporary rope or net.
+- Calm the heart of one frightened animal or person.
 
 1) Crystalline Harmony (CRAFTING +INT)
 When you use your organic or crystalline technology to solve a problem or create something, roll+INT.
@@ -41,4 +41,3 @@ When you use your elegance and refinement to intimidate or impress someone impor
 
 6) Lunar Insight (NARRATIVE)
 When you meditate under moonlight before a major decision, you may spend time communing with lunar energies. Choose one: gain clear insight into the best course of action (ask GM three questions), receive a cryptic warning about future danger, or feel renewed and recover from Harm 1.
-

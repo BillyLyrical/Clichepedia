@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Light) A
 You have made a pact with a powerful being from beyond your reality that desires more influence in your world. In exchange, it has given you power. Your patron is supported by a mystery cult; describe them and where they are typically found, then describe one advantage and one complication they have. When you search for your patron's followers in a place where they would be reasonably found, you'll usually find someone willing to offer you aid in your patron's name.
 
 Cantrips:
-- Corpse Whispers (touch corpse, experience their last moments through one sense)
-- Contract (sign spell-warded contract, mystically notified if broken)
-- Unseen Servant (conjure invisible construct that carries items you hand it)
-- Brimstone (conjure small orb of flame in your hands)
-- Terrorize (target fears a nearby object while you concentrate)
-- The Urge (touch someone, create an urge like greed or hunger)
+- Touch corpse, experience their last moments through one sense.
+- Sign spell-warded contract, mystically notified if broken.
+- Conjure invisible construct that carries items you hand it.
+- Conjure small orb of flame in your hands.
+- Target fears a nearby object while you concentrate.
+- Touch someone, create an urge like greed or hunger.
 
 1) Pact With Patron (Magic +CHA)
 When you make a deal with a dark or mysterious power that grants you magic or knowledge, roll+CHA.
@@ -44,4 +44,3 @@ When you pursue your ambition or desire that is different from what others want 
 
 6) Debt Collector (Thematic +WIS)
 When you roll 6- on any Warlock move, roll a d6 in addition to the GM making their move. If this die is less than or equal to your Debt, the GM may spend up to 3 of your Debt; they choose one for each Debt spent and describe how each effect manifests: corruption seeps out around you warping someone or something nearby; your patron briefly seizes control of your body just long enough to take an action through you; the power warps your body or mind, the GM describes how and may also tell you to mark a debility of their choice.
-

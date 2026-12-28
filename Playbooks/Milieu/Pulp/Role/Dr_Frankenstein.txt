@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Modern Prometheus stitches together life from death, driven by an insatiable hunger to prove that science can usurp nature itself. His laboratory reeks of formaldehyde and ambition; his creations range from the merely grotesque to the genuinely terrible. He manipulates others through their own appetites for discovery and power, yet remains profoundly alone - surrounded by things he made but never truly loved. Each experiment promises transcendence; each delivers something new to fear.
 
 Cantrips:
-Spark a dead battery or fuse back to life with galvanic current.
-Cause a wound to clot instantly with a paste of your own devising.
-Make an object appear heavier or lighter for a brief moment.
-Summon a small clay-and-wire construct that obeys simple commands.
-Preserve a specimen from decay for up to one day.
-Detect organic matter within walls or sealed containers.
+- Spark a dead battery or fuse back to life with galvanic current.
+- Cause a wound to clot instantly with a paste of your own devising.
+- Make an object appear heavier or lighter for a brief moment.
+- Summon a small clay-and-wire construct that obeys simple commands.
+- Preserve a specimen from decay for up to one day.
+- Detect organic matter within walls or sealed containers.
 
 1) Create Creature (Crafting +INT)
 When you assemble a creature from dead or living parts and activate it, roll+INT.
@@ -42,4 +42,3 @@ When you touch a corpse or dying person and attempt to restore life, roll+WIS.
 
 6) Exploit Ambition (Social +WIS)
 When you appeal to someone's curiosity, ambition, or greed, choose one: gain their cooperation for the scene at the cost of revealing your true intentions; learn a secret they hold by promising them something you cannot deliver; or turn them against a rival by planting a carefully chosen suggestion.
-

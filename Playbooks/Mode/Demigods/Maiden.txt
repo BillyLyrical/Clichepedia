@@ -4,7 +4,13 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Light) Ar
 
 The Maiden is a paradox wrapped in petal-soft skin and divine spite. She radiates innocence while wielding cruelty like a hairpin, desired by all yet granting nothing but the promise of more. Her power lives in what she withholds - a glance denied, a touch postponed, a laugh that cuts deeper than any blade. Petty as a scolded child and terrible as a goddess scorned, she turns longing into leverage and heartbreak into holy ground.
 
-Cantrips: Taste of Ambrosia (addictive sweetness on lips or food). Giggling Echo (laughter lingers, unnerving listeners). Blossom's Purity (flower never wilts but bleeds if pricked). Mirror's Flattery (reflections show younger, fairer versions). Fickle Breeze (wind tousles hair or lifts skirts as desired). Unblemished (grime and blood slide off without trace).
+Cantrips:
+- Taste of Ambrosia (addictive sweetness on lips or food).
+- Giggling Echo (laughter lingers, unnerving listeners).
+- Blossom's Purity (flower never wilts but bleeds if pricked).
+- Mirror's Flattery (reflections show younger, fairer versions).
+- Fickle Breeze (wind tousles hair or lifts skirts as desired).
+- Unblemished (grime and blood slide off without trace).
 
 1) Untouchable Aura (Social +CHA)
 When you flaunt your divine purity or unattainable beauty before admirers or foes, roll+CHA.
@@ -41,4 +47,3 @@ When you lash out at those who have ruined your perfect world or broken your hea
  WIN: Your strike carries divine spite - deal Harm 3 and curse them so all future attacks against you suffer disadvantage in fiction.
  HIT: Deal Harm 2, but you're left trembling with unresolved fury that draws attention from nearby observers.
  MISS: Your wrath backfires; you injure yourself for Harm 1 and expose your vulnerability to everyone present.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Occult is a scholar of the unseen, armed with vast knowledge of rituals, artifacts, and entities beyond mortal comprehension. They seek to understand and manipulate supernatural forces through cunning, manipulation, and an extensive network of contacts. Their grand ambitions constantly collide with petty reality: rituals attract unwanted attention, artifacts break at critical moments, and pacts create debts that compound like interest. They appear composed and knowledgeable while internally wrestling with the instability of the powers they command.
 
 Cantrips:
-- Summon a small flame or puff of smoke to distract or signal
-- Cause an object to rattle or tremble briefly
-- Make your voice echo unnaturally for emphasis
-- Create a momentary chill that makes nearby people shiver
-- Produce a faint, eerie light from your fingertips
-- Cause a door or window to creak open slightly
+- Summon a small flame or puff of smoke to distract or signal.
+- Cause an object to rattle or tremble briefly.
+- Make your voice echo unnaturally for emphasis.
+- Create a momentary chill that makes nearby people shiver.
+- Produce a faint, eerie light from your fingertips.
+- Cause a door or window to creak open slightly.
 
 1) Know the Signs (Exploration +INT)
 When you consult your occult books or sense an unseen presence, roll+INT.
@@ -45,4 +45,3 @@ When you make a pact with an occult entity, roll+CHA.
 
 6) More Things in Heaven and Earth (Thematic)
 When you face something beyond mortal understanding, you may call on your network of occult contacts for aid before acting. Describe who you contact and what they provide - information, a tool, a warning, or direct intervention. They will help, but expect payment later. This knowledge or assistance persists until the encounter ends.
-

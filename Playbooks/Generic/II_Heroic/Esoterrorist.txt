@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 The Esoterrorist has communed with entities from beyond the veil of reality and returned changed. They understand that our world is thin, permeable to the hunger and chaos that press against it from outside. Through ritual, sacrifice, and communion they draw power from the Outer Dark - but each invocation erodes the boundary between themselves and what they serve. They are both conduit and pawn, gaining terrible abilities while losing pieces of their humanity with every use. Their grand cosmic ambitions are perpetually undermined by petty costs: a sacrificed treasured possession, an entity's ridiculous demands, or the attention of something far worse than intended.
 
 Cantrips:
-- Flicker into shadow for a moment, becoming briefly intangible
-- Cause a light to gutter and die with a gesture
-- Make an object seem heavier or lighter than it is
-- Whisper words that echo in someone's mind long after you leave
-- Create the smell of ozone or decay at will
-- Cause small objects to tremble or rattle without touch
+- Flicker into shadow for a moment, becoming briefly intangible.
+- Cause a light to gutter and die with a gesture.
+- Make an object seem heavier or lighter than it is.
+- Whisper words that echo in someone's mind long after you leave.
+- Create the smell of ozone or decay at will.
+- Cause small objects to tremble or rattle without touch.
 
 1) Whispers from the Void (Magic +WIS)
 When you commune with the Outer Dark to learn what others cannot know, roll+WIS.
@@ -44,4 +44,3 @@ When you perform a ritual to weaken the boundaries between worlds at a specific 
 
 6) The Price of Power (Thematic)
 When you call upon the Outer Dark to enhance your abilities beyond mortal limits, describe how your body or mind changes to accommodate the power. Each time you use this move, make a permanent note of one new physical or mental alteration. You gain whatever enhancement fits the fiction, but at scene's end choose: revert to normal and take Harm 1, or keep the change permanently and accept that something of your humanity has been replaced.
-

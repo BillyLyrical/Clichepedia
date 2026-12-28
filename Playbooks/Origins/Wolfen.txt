@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Rural) Drive(Protection) Weapon(Improvised
 A wolf folk who has learned to lead, not just survive. You carry the weight of your pack on your shoulders and the scorn of human towns in your gut. Your loyalty is absolute, your bite is terrible, and you howl when the world forgets what it means to be alive. You are not a beast - you are something older than their prejudice.
 
 Cantrips:
-- Your howl carries twice as far at night
-- Your eyes glow faintly in darkness
-- You smell fear on others within arm's reach
-- Your claws extend an inch when angered
-- You move without sound despite your bulk
-- Small animals do not flee from you instinctively
+- Your howl carries twice as far at night.
+- Your eyes glow faintly in darkness.
+- You smell fear on others within arm's reach.
+- Your claws extend an inch when angered.
+- You move without sound despite your bulk.
+- Small animals do not flee from you instinctively.
 
 1) Pack Leader (Social +CHA)
 When you rally your pack or crew to face a threat together, roll+CHA.
@@ -46,4 +46,3 @@ When you use your keen senses and agility to navigate, track, or find a way thro
  WIN: You find the path, trail, or solution clearly; the GM gives you a Clue about what lies ahead.
  HIT: You find it but disturb something along the way - choose: make noise that alerts nearby creatures, break something important, or leave traces others can follow.
  MISS: Your senses deceive you; you take the wrong path and lose time while danger closes in.
-

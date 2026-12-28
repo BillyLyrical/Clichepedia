@@ -3,7 +3,13 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Duty) Weapon(Martial) Arm
 
 You are the whisper in the mountain mist, the shadow between the pines. Once you sought enlightenment in solitude; now you guide lost souls through valleys of death and regret. The peaks know your name, and the spirits speak in riddles only you can decipher. But every path you walk is haunted, and the weight of your failures clings like frost to your robes.
 
-Cantrips: Whisper to the wind (send a brief message carried by breeze); Kindle without flame (warm hands or small space magically); Step over water (cross shallow stream without getting wet); Bind with vine (temporarily restrain something small); See in moonlight (see clearly in darkness as if lit); Calm the beast (soothe a wild animal momentarily).
+Cantrips:
+- Send a brief message carried by breeze.
+- Warm hands or small space magically.
+- Cross shallow stream without getting wet.
+- Temporarily restrain something small.
+- See clearly in darkness as if lit.
+- Calm the beast (soothe a wild animal momentarily).
 
 1) The Mountain Whispers Its Warnings (Exploration +WIS)
 When you meditate upon the land to read its omens, roll+WIS.
@@ -39,4 +45,3 @@ When you fight alone against overwhelming odds, choose one:
 - Fade like mist. You avoid all harm this encounter, but in doing so you abandon your position - your allies must now face the full force of the attack without your support.
 - Stand unwavering. Deal your damage to every foe present. Their combined fury then focuses on you; they coordinate a single devastating strike dealing Harm 3.
 - Call upon the storm. A supernatural effect erupts - blinding snow, howling winds, or crackling lightning - stunning all foes momentarily. But nature is impartial: each ally nearby takes Harm 1 and something precious to you is lost to the elements.
-

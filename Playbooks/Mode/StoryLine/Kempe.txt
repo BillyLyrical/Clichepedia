@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Trade) Drive(Devotion) Weapon(None) Armou
 A bourgeois woman possessed by divine marriage, Margery Kempe weeps, raves, and travels in pursuit of spiritual truth that society calls madness. Her ecstatic visions grant genuine revelation but also expose her to persecution, ridicule, and the creeping shadow within herself. Each mystical experience costs something - composure, reputation, sanity - yet she cannot stop seeking God's voice through tears and trembling.
 
 Cantrips:
-- Weep uncontrollably during prayer or conversation
-- Speak briefly in a tongue no one understands
-- Have a fleeting vision of a saint or holy figure
-- Feel sudden divine warmth that comforts you and others nearby
-- Hear a heavenly sound only you can perceive
-- Experience momentary weightlessness as if lifted by grace
+- Weep uncontrollably during prayer or conversation.
+- Speak briefly in a tongue no one understands.
+- Have a fleeting vision of a saint or holy figure.
+- Feel sudden divine warmth that comforts you and others nearby.
+- Hear a heavenly sound only you can perceive.
+- Experience momentary weightlessness as if lifted by grace.
 
 1) The Visionary's Gaze (Magic +WIS)
 When you open yourself to divine visions or supernatural insights, roll+WIS.
@@ -43,4 +43,3 @@ When you defy societal or religious expectations to follow your spiritual path, 
 
 6) The Anima's Call (Thematic)
 When you seek guidance or protection from a divine figure in your hour of need, choose one benefit and one cost. Benefit: clear direction on what to do next, temporary courage that steadies everyone nearby, or a sign that convinces a skeptic. Cost: give up something precious (an item, relationship, or secret), the divine presence withdraws ordinary luck from you until repaid, or you become marked as special in a way that draws unwanted attention.
-

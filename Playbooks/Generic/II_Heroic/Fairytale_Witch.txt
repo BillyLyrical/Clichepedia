@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Rural) Drive(Curiosity) Weapon(Improvised
 The Fairytale Witch lives at the threshold between stories, maintaining balance through transformation. She is neither good nor evil but necessary - a corrective force who ensures nothing stays the same forever. Her magic operates through domestic acts: baking, singing, naming, and leaving gifts with hidden teeth. Every transaction transforms both giver and receiver; she heals by cursing and curses by healing. Isolated yet needed, she preserves old truths beneath new tales, accepting that to be essential is never to be loved.
 
 Cantrips:
-- Leave a thimble of water that never empties for thirsty travelers
-- Sing a lullaby that makes any creature within earshot sleep peacefully
-- Bake bread that fills anyone who eats it regardless of portion size
-- Light a candle whose flame shows the direction home to lost souls
-- Whisper a name into an empty cup; it echoes back with advice from beyond
-- Tie a red thread around your wrist; it tugs when danger approaches
+- Leave a thimble of water that never empties for thirsty travelers.
+- Sing a lullaby that makes any creature within earshot sleep peacefully.
+- Bake bread that fills anyone who eats it regardless of portion size.
+- Light a candle whose flame shows the direction home to lost souls.
+- Whisper a name into an empty cup; it echoes back with advice from beyond.
+- Tie a red thread around your wrist; it tugs when danger approaches.
 
 1) I Know What You've Buried (Social +WIS)
 When you notice a small detail about someone - frayed hem, hesitation in voice, name not spoken - and choose to acknowledge it aloud, roll+WIS.
@@ -47,4 +47,3 @@ When you are ready to end your own story and begin another, choosing to die - bu
  WIN: You die in body, memory, and story. Then return not as yourself but as what the world needs most right now: grandmother, crow, well, or song. Your old life is complete; this is new.
  HIT: You return but incomplete - one death still holds you. You are a ghost, rumor, or half-remembered dream who may act only where stories are being told aloud.
  MISS: Death keeps you in the in-between. You wander tale edges whispering warnings no one hears; your body lies dead while your consciousness drifts between worlds forever.
-

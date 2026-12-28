@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 You are a sprite of mischief and merriment, a knavish hobgoblin who delights in pranks, illusions, and the confusion of mortals. You serve higher powers but answer to your own whims first. Your magic bends reality into jokes: donkey heads for proud men, love potions that go awry, dreams that blur with waking life. You mock humanity's solemnity while secretly envying their passion and purpose.
 
 Cantrips:
-- Put a cobweb in someone's ear to make them drowsy
-- Lead a traveler astray with false lights
-- Make an object appear heavier or lighter than it is
-- Create a brief, convincing illusion of a small animal
-- Whisper a suggestion into someone's sleeping mind
-- Turn your voice into that of another person for a moment
+- Put a cobweb in someone's ear to make them drowsy.
+- Lead a traveler astray with false lights.
+- Make an object appear heavier or lighter than it is.
+- Create a brief, convincing illusion of a small animal.
+- Whisper a suggestion into someone's sleeping mind.
+- Turn your voice into that of another person for a moment.
 
 1) Robin Goodfellow (Social +CHA)
 When you introduce yourself by your other name to someone who knows your reputation, roll+CHA.
@@ -46,4 +46,3 @@ When you break the fourth wall and address the audience directly with a spectacl
  WIN: You dazzle and distract everyone; they do what you want while watching.
  HIT: Pick one - distracted but don't comply, only some are distracted, or your magic has a side effect.
  MISS: The spectacle fails; the audience turns on you in scorn.
-

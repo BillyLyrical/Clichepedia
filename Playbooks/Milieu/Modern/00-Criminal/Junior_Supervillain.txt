@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improv
 A young villain still discovering their powers and place in the world, mixing grandiose ambition with rookie mistakes. They want to be feared as a mastermind but keep proving themselves through chaotic experimentation, theatrical posturing, and schemes that accidentally succeed in unexpected ways. Their insecurity drives them to overreach, yet their fresh perspective reveals power applications no established villain has considered.
 
 Cantrips:
-- Create minor illusion to distract or misdirect
-- Produce small burst of flame or thick smoke
-- Telekinetically nudge a light object up to 3 metres
-- Project brief flash of intimidating aura at one target
-- Apply quick-healing salve that stops bleeding immediately
-- Whisper voice projection over distance as if speaking nearby
+- Create minor illusion to distract or misdirect.
+- Produce small burst of flame or thick smoke.
+- Telekinetically nudge a light object up to 3 metres.
+- Project brief flash of intimidating aura at one target.
+- Apply quick-healing salve that stops bleeding immediately.
+- Whisper voice projection over distance as if speaking nearby.
 
 1) Power Surge (Risk +DEX)
 When your powers flare unexpectedly or you push them too far, roll+DEX. Try to channel the chaos into something useful.
@@ -43,4 +43,3 @@ When you pause to question your villainous path or true identity, roll+WIS. Face
  WIN: You gain genuine insight; Harm 1 but you understand something crucial about your power or purpose permanently.
  HIT: You find some clarity but must abandon a cherished plan or relationship to pursue this new understanding.
  MISS: The doubt overwhelms you completely; you freeze at a critical moment and your enemies exploit your uncertainty ruthlessly.
-

@@ -2,7 +2,7 @@ The Gypsy Grimoire
 
 This spellbook collects the folk arts of Romani travelers - practical magic for those who must read danger in tea leaves, barter with spirits at crossroads, and keep their camps hidden from hostile eyes. These spells work through small transactions: a silver coin pressed to the tongue, salt scattered across thresholds, offerings left where paths divide. The tradition relies on song, knot-tying, dance, and iron; it binds ancestors to guard estates and veils entire settlements from memory. Those who practice these arts understand that fortune flows like water - it can be diverted, cursed, or blessed with the right word at the right moment.
 
-Cantrips
+Cantrips:
 - You read tea leaves to glimpse tomorrow's weather and mood.
 - A flick of silver coins reveals which path holds fortune.
 - Your humming wards off small spirits that creep near campfires.
@@ -83,4 +83,3 @@ When you perform an ancient ritual to make an entire settlement or encampment va
  WIN: Your encampment or village becomes completely undetectable by mundane or magical tracking. Enemies forget its location and pass right by for the rest of the campaign.
  HIT: The veil falls over the area, but choose 1: those inside cannot leave without breaking the charm, distant allies also forget how to find you, or maintaining the shroud requires a monthly sacrifice of rare herbs.
  MISS: The ritual misfires, stranding the entire location in an ethereal mist between planes. Mark XP.
-

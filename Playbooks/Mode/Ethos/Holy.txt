@@ -44,4 +44,3 @@ When you smite an enemy with your weapon in the name of your deity, roll+STR.
 
 6) Pursue Holy Mission (Narrative)
 Your sacred duty drives you forward - perhaps to convert a city, destroy an ancient evil, or find a lost relic. When you act in accordance with your deity's will, gain a Clue about the next step and inspire those around you; they act with renewed purpose. When you neglect your mission for petty concerns - greed, lust, fear - take Harm 1 from spiritual decay and choose one: your holy symbol tarnishes visibly, an ally publicly questions your faith, or an enemy gains concrete advantage over you.
-

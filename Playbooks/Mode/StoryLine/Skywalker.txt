@@ -4,7 +4,13 @@ Signature: Looks(Unassuming) Background(Rural) Drive(Protection) Weapon(Light) A
 
 A farm boy who discovered the Force lives in him, now wandering between heroism and failure. Earnest to a fault, he charges into danger with faith rather than skill, fails spectacularly, then gets back up again. He believes in goodness while surrounded by cynicism, wants to save everyone including those who betray him, and never quite loses his simple, direct nature despite cosmic responsibilities. His idealism draws enemies' attention; his emotional nature makes him vulnerable to manipulation. Yet when all seems lost, he finds a way - not through power or wisdom, but through stubborn hope and willingness to sacrifice himself for others.
 
-Cantrips: Move small objects with your mind. Enhance your reflexes briefly. Sense nearby life forms. Calm an agitated animal or person. Create a brief flash of light. Muffle sound around you for a moment.
+Cantrips:
+- Move small objects with your mind.
+- Enhance your reflexes briefly.
+- Sense nearby life forms.
+- Calm an agitated animal or person.
+- Create a brief flash of light.
+- Muffle sound around you for a moment.
 
 1) The Force Awakens (Thematic +WIS)
 When you first sense the Force in a moment of crisis or wonder, roll+WIS.
@@ -41,4 +47,3 @@ When you stand up as a symbol for others to follow, even when you feel like a fr
  WIN: Your presence ignites courage in everyone who sees you; allies gain confidence and enemies hesitate.
  HIT: You inspire some but not all; choose one - your friends rally but strangers remain doubtful, or you inspire the masses but lose touch with those closest to you.
  MISS: They see through you. Your attempt at leadership exposes how lost you really are, and someone calls you out on it publicly.
-

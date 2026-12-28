@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Mesmerist probes the fragile boundary between conscious will and subconscious impulse, using hypnotic suggestion and psychic intrusion to bend others' minds to their purpose. They study people obsessively, searching for tells, weaknesses, and repressed desires that can be exploited. Every manipulation carries risk - the more deeply they delve into another's psyche, the greater the chance of psychic backlash or identity confusion. Grand in their claims about mastering the human mind, Mesmerists are often undone by petty psychic headaches, their own repressed anxieties, or the malevolent forces lurking in the depths they've disturbed.
 
 Cantrips:
-- Blink Reflex: Make any creature blink at your signal, breaking concentration momentarily.
-- Forgetfulness: A target forgets one minor detail they learned in the last hour.
-- Weight Shift: An object feels heavier or lighter to its holder for a moment.
-- Drowsy Whispers: One person within earshot becomes briefly drowsy and sluggish.
-- Faint Voice: A speaker's voice sounds fainter, as if from far away, for a few seconds.
-- Misplaced Item: Cause someone to misplace a small personal item temporarily.
+- Make any creature blink at your signal, breaking concentration momentarily.
+- A target forgets one minor detail they learned in the last hour.
+- An object feels heavier or lighter to its holder for a moment.
+- One person within earshot becomes briefly drowsy and sluggish.
+- A speaker's voice sounds fainter, as if from far away, for a few seconds.
+- Cause someone to misplace a small personal item temporarily.
 
 1) Hypnotic Gaze (Social +CHA)
 When you lock eyes with a target and attempt to implant a suggestion, roll+CHA.
@@ -44,4 +44,3 @@ When you force a buried memory to surface in a target's mind, roll+WIS.
 
 6) Psychic Parasite (Magic)
 Once per session, you may attach a fragment of your consciousness to a target's mind without rolling. You gain ongoing insight into their thoughts and emotions, but you also experience their feelings as your own. If they die or are destroyed, you take Harm 3 from the psychic rupture. This link persists until you choose to sever it or the GM decides the connection has naturally faded.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The cunning thaumaturge who binds spirits, bargains with demons, and wields forbidden knowledge - not through raw power but precision, protocol, and perilous pacts. Every command creates debt; every victory binds you closer to the infernal hierarchy. You are both master and debtor, scholar and slave to the contracts you forge.
 
 Cantrips:
-- Trace a sigil that reveals hidden spiritual presence for one minute
-- Produce a small flame that burns without fuel or heat
-- Speak in a voice that echoes as if from great distance
-- Cause ink to flow from your fingertip for writing or drawing
-- Create a brief silence, as if sound itself has been bound
-- Make a coin appear in your palm, warm and freshly minted
+- Trace a sigil that reveals hidden spiritual presence for one minute.
+- Produce a small flame that burns without fuel or heat.
+- Speak in a voice that echoes as if from great distance.
+- Cause ink to flow from your fingertip for writing or drawing.
+- Create a brief silence, as if sound itself has been bound.
+- Make a coin appear in your palm, warm and freshly minted.
 
 1) Consult the Grimoire (Exploration +INT)
 When you pore over your copy of the Ars Goetia to identify or understand a spirit's nature, roll+INT.
@@ -47,4 +47,3 @@ When you challenge the terms of your foundational pact with cosmic authority, ro
  WIN: You renegotiate your soul's price - perhaps even reclaiming it entirely. The old debt is voided and a new, favourable arrangement takes its place.
  HIT: You alter the terms but the universe demands balance - someone you love takes your place in the contract, or your magic turns against you for a season.
  MISS: The contract rewrites itself; you are now bound to serve rather than command. Your patron becomes your master. Take Harm 2.
-

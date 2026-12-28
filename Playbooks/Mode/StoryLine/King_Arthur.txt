@@ -5,12 +5,12 @@ Signature: Looks(Imposing, Polished) Background(Military, Elite) Drive(Duty, Jus
 You are the Once and Future King, born of prophecy to forge a golden age from chaos. You believe in oaths, fellowship, and the sacred duty of rule - that nobility can be made real through codes and shared purpose rather than bloodline alone. Your idealism inspires loyalty but blinds you to human frailty; you demand perfection from your knights while trusting too easily in their word. Camelot rises on your vision and falls because of it, yet even in defeat you become myth itself - the king who sleeps until Britain needs him again.
 
 Cantrips:
-- Speak with the weight of royal decree (all must listen)
-- Command a horse to carry you without fatigue
-- Bless a wound so it ceases bleeding for one hour
-- Summon a momentary gleam from Excalibur that blinds foes
-- Invoke the name of God to silence a room
-- Declare an oath binding on all who hear
+- All must listen.
+- Command a horse to carry you without fatigue.
+- Bless a wound so it ceases bleeding for one hour.
+- Summon a momentary gleam from Excalibur that blinds foes.
+- Invoke the name of God to silence a room.
+- Declare an oath binding on all who hear.
 
 1) The Sword in the Stone (RISK +CHA)
 When you seize a symbol of rightful rule or step into destiny's place, roll+CHA.
@@ -47,4 +47,3 @@ When your reign ends and you pass beyond mortal sight to Avalon, roll+CHA.
  WIN: Your legend endures as promise; future generations will seek you when Britain faces its darkest hour.
  HIT: You are remembered but as cautionary tale of hubris; gain 1 Clue about how later ages misread your story.
  MISS: Forgotten entirely; the mist of Avalon swallows even hope of return, and Excalibur sinks into silence.
-

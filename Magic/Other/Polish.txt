@@ -2,7 +2,7 @@
 
 A grimoire of Polish folk sorcery passed down through szeptanki - whisperers who bargain with spirits, read omens in wax and flame, and call upon the old powers of field, forest, and hearth. Its pages record transactions with the Poludnica's noon-heat, the Strzyga's grave-flight, ancestral feasts at midnight, and pacts sealed in silver ink. Each working demands a price: smoke that betrays stealth, heat that blinds the caster, spirits who linger past dawn. The magic here is not gentle; it trades harm for healing, knowledge for dread, and power for pieces of one's own vitality.
 
-## Cantrips
+Cantrips:
 - Kindle a candle that burns without flame, smoke, or wax consumption.
 - Make coarse salt taste like summer honey on the tongue.
 - Cause a dropped coin to roll back toward your waiting hand.
@@ -10,9 +10,9 @@ A grimoire of Polish folk sorcery passed down through szeptanki - whisperers who
 - Summon a single perfect drop of water onto your fingertip.
 - Silence a barking dog or crowing rooster for ten heartbeats.
 
-## Spells
+Spells
 
-### Tier I
+Tier I
 
 1) Szeptanka / Whispered Blessing (I, Restoration/Recovery, WIS)
 When you whisper ancient, hushed prayers over a wound or fever while burning dry hemp:
@@ -50,7 +50,7 @@ When you drape yourself in a grave-shroud to slip through the night as an owl-li
  HIT: You take form, but choose 1: your heart beats with predatory hunger (-1 forward to peaceful social actions), you leave a faint scent of grave-soil behind, or reverting to human form leaves you shivering.
  MISS: The shroud clings tightly to your throat, choking you for 1 harm and leaving you fully visible. Mark XP.
 
-### Tier II
+Tier II
 
 7) Rite of Dziady (II, Necromancy/Narrative, CHA)
 When you set out bread, honey, and vodka at a crossroads or camp perimeter to call the ancestral spirits into the fray:
@@ -76,7 +76,7 @@ When you build an effigy of winter from straw and rags, set it ablaze, and cast 
  HIT: Spring arrives, but choose 1: sudden snowmelt causes flash flooding in low ground, the winter spirit demands a heavy sacrifice before fully leaving, or the effect takes three days of bitter cold to settle completely.
  MISS: Marzanna rejects the sacrifice. A sudden killer frost sweeps across the field, ruining supplies and dealing 1 harm to exposed troops. Mark XP.
 
-### Tier III
+Tier III
 
 11) Pact of Twardowski (III, Pact/Risk, INT)
 When you sign your name upon a rooster's feather in silver ink to trade a favour with a shadow-demon:
@@ -89,4 +89,3 @@ When you place a golden crown upon a stone altar to summon the King of Snakes an
  WIN: Millions of serpents erupt from the earth across the province, swarming enemy fortresses, ruining supply lines, and driving out hostiles across the campaign map.
  HIT: The host rises, but choose 1: the snakes do not distinguish between friend and foe in the countryside, the Serpent King demands a priceless crown to keep his pact, or the land remains infested for years.
  MISS: The Serpent King takes offense at your summon. He bites the caster, inflicting severe poison and leaving you at death's door. Mark XP.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Sage of Ages is a keeper of knowledge and guide to those who seek understanding. They research the past, teach the young, heal the wounded, and peer into the future through signs and omens. Their wisdom comes at a price - they see too much, know truths others would rather forget, and their physical frailty belies the weight they carry in mind and spirit.
 
 Cantrips:
-- Read ancient or damaged texts clearly
-- Calm a frightened animal with a word
-- Sense if someone nearby is lying
-- Light a candle without match or flame
-- Mend a small tear or break in an object
-- Recall any conversation you have had within the last week
+- Read ancient or damaged texts clearly.
+- Calm a frightened animal with a word.
+- Sense if someone nearby is lying.
+- Light a candle without match or flame.
+- Mend a small tear or break in an object.
+- Recall any conversation you have had within the last week.
 
 1) The Sage of Ages (Exploration +INT)
 When you recall or research something from history, lore, or ancient records, roll+INT.
@@ -44,4 +44,3 @@ When someone is panicked, enraged, or acting irrationally and you attempt to cal
  WIN: They listen, calm down, and act rationally under your guidance.
  HIT: They hear you but remain agitated; they will follow your advice only if given a concrete incentive or reassurance.
  MISS: Your words fall on deaf ears or make matters worse - they become more frantic or turn their agitation toward you.
-

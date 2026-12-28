@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Exotic) A
 Your arrows fly straighter than prayers. Your white robes are stained with the blood of the impure. The gods whisper secrets to you - not of mercy, but of the terrible clarity required to sever corruption from this world. You walk the razor's edge between shrine maiden and executioner, for sometimes purification requires a killing stroke. Each act of cleansing defiles you further; each arrow fired draws closer to your own final purification.
 
 Cantrips:
-- Light a sacred candle that burns without fuel for one hour
-- Purify a cup of water, making it safe to drink
-- Create a small ward of salt that repels minor spirits
-- Speak in the voice of an ancestor for brief counsel
-- Bind a wound with prayer, reducing Harm by 1
-- Summon a white crane that carries a message up to one mile
+- Light a sacred candle that burns without fuel for one hour.
+- Purify a cup of water, making it safe to drink.
+- Create a small ward of salt that repels minor spirits.
+- Speak in the voice of an ancestor for brief counsel.
+- Bind a wound with prayer, reducing Harm by 1.
+- Summon a white crane that carries a message up to one mile.
 
 1) Moon-Cut Arrow (Combat +DEX)
 When you loose an arrow blessed by moonlight at a foe, roll+DEX.
@@ -46,4 +46,3 @@ When you embrace death to cleanse something truly abhorrent, roll+nothing.
  WIN: Your life extinguishes the corruption completely - your shrine becomes sacred ground for generations. All nearby allies strike more effectively against that evil's remnants.
  HIT: You die but the evil is only banished, not destroyed - it will return when your name is forgotten. Gain a Clue about where it will re-emerge.
  MISS: You live - cursed to see your failure haunt the world forever. Take Harm 3 and the corruption spreads further than before.
-

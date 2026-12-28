@@ -47,4 +47,3 @@ When you unleash dark sorcery beyond normal spellcasting, calling on ancient ser
  WIN: Your magic strikes true with devastating effect; describe it and deal Harm 3-5 as appropriate to the scale.
  HIT: The magic works but something ancient notices; mark that a greater serpent entity now has interest in your affairs (GM will bring this into play).
  MISS: You summon too much power; it warps you or your surroundings. Describe the mutation or disaster - perhaps your skin grows scales, or snakes erupt from the ground attacking everyone including you.
-

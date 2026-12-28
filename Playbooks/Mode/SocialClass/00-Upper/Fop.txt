@@ -4,13 +4,13 @@ Signature: Looks(Polished, Striking) Background(Elite) Drive(Ambition) Weapon(Im
 
 The Fop is a connoisseur of style and arbiter of taste, wielding fashion as both weapon and shield. They move through high society with effortless grace, their every outfit a statement, their every gesture calculated to impress. Beneath the polished exterior lies a keen mind for social manoeuvring, trend-spotting, and leveraging connections for personal gain. The Fop understands that appearance is reality - and they intend to be the most real person in any room.
 
-Cantrips (learn one per level):
-- Mending: Instantly repair a tear or remove a stain from any garment.
-- Glamour: Make an outfit appear more expensive or fashionable for one hour.
-- Scent: Fill the air with your signature perfume, masking other odours.
-- Mirror Image: Create a brief illusory duplicate wearing identical clothes to distract foes.
-- Feather Fall: Slow your descent when falling, allowing you to land gracefully on your feet.
-- Prestidigitation: Minor tricks - light candles, fold garments, polish shoes, or warm tea.
+Cantrips:
+- Instantly repair a tear or remove a stain from any garment.
+- Make an outfit appear more expensive or fashionable for one hour.
+- Fill the air with your signature perfume, masking other odours.
+- Create a brief illusory duplicate wearing identical clothes to distract foes.
+- Slow your descent when falling, allowing you to land gracefully on your feet.
+- Minor tricks - light candles, fold garments, polish shoes, or warm tea.
 
 1) Dressed To Impress (Social +CHA)
 When you use your attire or accessories to charm or impress someone, roll+CHA.
@@ -44,4 +44,3 @@ When you suffer harm or misfortune because of your fashion choices - a torn hem 
  WIN: You endure it with grace and style; no one notices your discomfort.
  HIT: You manage, but suffer a visible stain, tear, or disarray that marks you.
  MISS: You lose an outfit or accessory entirely and take Harm 1 from the indignity.
-

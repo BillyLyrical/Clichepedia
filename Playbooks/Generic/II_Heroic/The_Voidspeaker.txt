@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(Exotic) 
 You met The Thing That Lurks In The Darkness and it let you live, changed. Now shadows answer your call, coalescing into blades and bindings at your command. You can step sideways through the veil between worlds, becoming insubstantial as smoke, and when you kill in darkness you drink the life from your victims to mend your own wounds. But the Thing watches, waiting for you to overreach; every boon it grants carries a price, and sunlight remains your enemy, dissolving your creations into nothing. You are both wielder and servant of the void, growing stronger with each communion while losing something of yourself that may never return.
 
 Cantrips:
-- Create a small area of magical darkness no larger than your hand
-- Make an object briefly insubstantial so it passes through another object
-- Whisper a message that only one chosen person can hear
-- Cause shadows to momentarily take the shape of familiar forms
-- Chill the air around you until frost forms on nearby surfaces
-- Sense when something unseen is near, even if hidden
+- Create a small area of magical darkness no larger than your hand.
+- Make an object briefly insubstantial so it passes through another object.
+- Whisper a message that only one chosen person can hear.
+- Cause shadows to momentarily take the shape of familiar forms.
+- Chill the air around you until frost forms on nearby surfaces.
+- Sense when something unseen is near, even if hidden.
 
 1) Summon The Shadows (COMBAT +CON)
 When you call forth tendrils of darkness to ensnare or harm your enemies, roll+CON.
@@ -41,4 +41,3 @@ When you commune with The Thing That Lurks In The Darkness for guidance or power
  WIN: The Thing answers clearly. Choose two: gain a powerful boon appropriate to your need; learn a hidden truth about your situation; inspire terror in those who witness your communion; act on its guidance with full confidence.
  HIT: The Thing answers but twists your request slightly in its favour, or the boon comes with a terrible cost you must accept immediately.
  MISS: The Thing betrays you. It reveals something dreadful to everyone present about you or your companions, and marks you for future attention.
-

@@ -4,7 +4,13 @@ Signature: Looks(Striking) Background(Academic) Drive(Ambition) Weapon(Light) Ar
 
 The skald is a living archive and shaper of memory, wielding song, oath, and verse as instruments of power. Where others record history, the skald performs it into being - praising allies into courage, cursing enemies into error, binding themselves with public vows that carry weight beyond mere words. Their art demands an audience; their power grows with witnesses but so does their exposure. They chase immortality through legend while remaining painfully mortal, grandiose in aspiration yet dependent on the attention of others to function at all.
 
-Cantrips: Make your voice carry across great distances without strain. Cause written words to glow faintly for an hour. Produce the sound of distant music or singing from nowhere. Make a small object float and spin as if caught in wind. Cause ink to write itself into simple patterns or symbols. Create a brief echo that repeats your last spoken word.
+Cantrips:
+- Make your voice carry across great distances without strain.
+- Cause written words to glow faintly for an hour.
+- Produce the sound of distant music or singing from nowhere.
+- Make a small object float and spin as if caught in wind.
+- Cause ink to write itself into simple patterns or symbols.
+- Create a brief echo that repeats your last spoken word.
 
 1) Song of Heroes (Performance +CHA)
 When you sing a song praising your allies' deeds to inspire them in a moment of need, roll+CHA.
@@ -41,4 +47,3 @@ When you challenge someone to a contest of wit, skill, or courage - a riddle-mat
  WIN: You win the duel decisively; your opponent yields and grants you one boon of your choosing (information, passage, tribute, or public acknowledgment).
  HIT: You win but barely; your opponent concedes grudgingly and demands something in return before fulfilling their obligation to you.
  MISS: You lose the duel; your opponent imposes a condition on you that you must accept publicly, and word of your defeat spreads among those who witnessed it.
-

@@ -5,12 +5,12 @@ Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Improvised) 
 A freshly-minted godling who approaches divinity like a cutthroat corporate ladder-climber, all spreadsheets, synergy, and hostile takeovers. This playbook turns divine ascension into a darkly comedic grind where sacred duty means maximising shareholder value and every miracle requires paperwork in triplicate. You think "eternal glory" translates to "market dominance," and you're not entirely wrong - just dangerously naive about what true godhood demands.
 
 Cantrips:
-- Business Casual Aura: Mortals instinctively treat you like management.
-- Liquid Asset: Spit a stream of molten gold, harmless but impressive.
-- Corporate Ladder: Summon a literal ladder to climb any surface for ten minutes.
-- Synergy Beam: Two allies coordinate better but bicker over credit.
-- Infinite Business Card: Produce a fresh embossed card with any title you choose.
-- Mandatory Fun: Force a group to socialise, awkwardly boosting morale against their will.
+- Mortals instinctively treat you like management.
+- Spit a stream of molten gold, harmless but impressive.
+- Summon a literal ladder to climb any surface for ten minutes.
+- Two allies coordinate better but bicker over credit.
+- Produce a fresh embossed card with any title you choose.
+- Force a group to socialise, awkwardly boosting morale against their will.
 
 1) Synergy Acquisition (SOCIAL +CHA)
 When you attempt to absorb, merge with, or aggressively partner with another entity, roll+CHA.
@@ -47,4 +47,3 @@ When you abandon a failing venture, doomed battle, or sinking domain, roll+DEX.
  WIN: You slip away unscathed, leaving someone else holding the bag.
  HIT: You escape but your reputation takes a hit or you owe someone a significant favour.
  MISS: They cut off your retreat; you're trapped with the consequences and suffer Harm 1.
-

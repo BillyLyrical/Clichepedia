@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Military) Drive(Duty, Devotion) Weapon(Hea
 A genetically enhanced super-soldier clad in powered armour, wielding explosive weaponry and bound by fanatical loyalty to the Emperor. You fight as part of an elite brotherhood, combining overwhelming firepower with disciplined squad tactics. Your body is augmented, your faith unshakable, and your bolter speaks with thunderous authority against all enemies of mankind.
 
 Cantrips:
-- Ignite a signal flare visible across vast distances
-- Purify contaminated water with chemical tablets
-- Patch wounds using stim-injections from your medkit
-- Jam nearby enemy communications with electronic pulse
-- Brace yourself against sudden impacts or pushes
-- Scan enemy armour for structural weak points
+- Ignite a signal flare visible across vast distances.
+- Purify contaminated water with chemical tablets.
+- Patch wounds using stim-injections from your medkit.
+- Jam nearby enemy communications with electronic pulse.
+- Brace yourself against sudden impacts or pushes.
+- Scan enemy armour for structural weak points.
 
 1) Bolter Fire (Combat +DEX)
 When you fire your bolter at a target, roll+DEX.
@@ -46,4 +46,3 @@ Your power armour's integrated systems provide constant advantages:
 - Communicate with any allied marine within line of sight or through relay beacons.
 - Filter out toxins, radiation, and extreme temperatures without penalty.
 - Scan for hidden threats, traps, or structural weaknesses in your environment.
-

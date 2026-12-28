@@ -4,7 +4,13 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(None) A
 
 You are a beacon of faith and compassion in a flawed world, drawing people to you with your quiet presence and moral clarity. Your journey is not without struggle - you wrestle with doubt, the weight of others' suffering, and the challenge of living virtuously when everything around you seems broken. You offer forgiveness freely, bear burdens willingly, and speak hard truths in love, knowing that grace costs something from those who give it as well as those who receive it.
 
-Cantrips: Light a candle that never burns out; make water taste like wine for one drinker; cause a single flower to bloom instantly; speak in a voice that carries to everyone present; create a moment of perfect silence; make someone's wound stop bleeding temporarily.
+Cantrips:
+- Light a candle that never burns out.
+- Make water taste like wine for one drinker.
+- Cause a single flower to bloom instantly.
+- Speak in a voice that carries to everyone present.
+- Create a moment of perfect silence.
+- Make someone's wound stop bleeding temporarily.
 
 1) Bearing Witness (Social +WIS)
 When you sit with someone in their suffering without trying to fix it, simply being present and listening.
@@ -38,4 +44,3 @@ When you speak a moral truth to someone who doesn't want to hear it, confronting
 
 6) Lingering Grace (Narrative)
 When you depart after offering help, comfort, or truth, choosing to move on rather than stay for the results. You may take one of these effects: someone you helped takes decisive action that changes the situation in your absence; your words or gift continue to influence events, creating an opening for others; or you leave behind a lasting impression that alters how people treat each other going forward.
-

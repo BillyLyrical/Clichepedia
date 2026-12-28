@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Exotic)
 The Fey Mage is a whimsical enchanter who wields the unpredictable magic of the Feywild. They charm creatures into friendship, teleport with unnatural grace, and make bargains with fey beings whose logic bends reality itself. Their power lies in glamour and illusion - but every enchantment carries a cost, every bargain hides a clause, and every portal leads somewhere slightly wrong. The Fey Mage's art is potent but unreliable, creating complications that grow as they push their magic further.
 
 Cantrips:
-- Dancing Lights: Create floating lights to illuminate or confuse.
-- Minor Illusion: Produce a sound or image to distract.
-- Faerie Fire: Outline a creature in magical light.
-- Phantasmal Force: Create an illusion that hinders the mind.
-- Mirror Image: Create illusory duplicates of yourself.
-- Sense nearby Feywild Portal being used
+- Create floating lights to illuminate or confuse.
+- Produce a sound or image to distract.
+- Outline a creature in magical light.
+- Create an illusion that hinders the mind.
+- Create illusory duplicates of yourself.
+- Sense nearby Feywild Portal being used.
 
 1) Fey Charm (Social +CHA)
 When you use fey magic to charm or beguile a creature, roll+CHA.
@@ -44,4 +44,3 @@ When you unveil a hidden truth or secret using fey magic during a moment of heig
  WIN: The truth is revealed clearly and usefully to everyone present.
  HIT: The truth emerges but wrapped in cryptic imagery - those who understand the symbolism grasp it, others are confused.
  MISS: A disturbing vision appears that frightens everyone present; each must spend a Clue or suffer Harm 1 from the shock.
-

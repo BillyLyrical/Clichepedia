@@ -47,4 +47,3 @@ When you create a protective ward against malevolent spirits or unnatural forces
  WIN: Strong ward that repels what threatens for a significant time without weakening.
  HIT: Ward works but is fragile - it breaks on the first strong assault or has limited range.
  MISS: The ward attracts what it was meant to repel, drawing unwanted spiritual attention to your location.
-

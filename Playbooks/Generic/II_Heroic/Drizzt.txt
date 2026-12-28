@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Light) 
 A dark-skinned elf who walks in the light, forever proving he is more than what others see. Trained by assassins yet devoted to protecting life, he dances between worlds - surface and underworld, shadow and sun - carrying the weight of a heritage he both honours and rejects. His dual scimitars sing with lethal grace; his astral panther companion flickers at the edge of reality. Wherever he goes, prejudice follows, but so does awe.
 
 Cantrips:
-- Step briefly into shadow to avoid one attack
-- Sense nearby creatures through earth or stone
-- Mend a minor wound with focused meditation
-- Cause a brief gust of wind to scatter debris
-- Make your eyes glow faintly in darkness
-- Track fresh footprints without seeing them
+- Step briefly into shadow to avoid one attack.
+- Sense nearby creatures through earth or stone.
+- Mend a minor wound with focused meditation.
+- Cause a brief gust of wind to scatter debris.
+- Make your eyes glow faintly in darkness.
+- Track fresh footprints without seeing them.
 
 1) Dance of the Blades (COMBAT +DEX)
 When you engage multiple foes in melee with your dual scimitars, roll+DEX.
@@ -47,4 +47,3 @@ When you confront a foe or situation tied to your dark past, roll+STR.
  WIN: You overcome the challenge and gain closure; describe what you learn about yourself.
  HIT: You succeed but relive a moment of betrayal from your past; take Harm 1 and the GM describes what haunts you now.
  MISS: Your heritage overwhelms you momentarily; you strike at an ally in madness for Harm 1 before recovering.
-

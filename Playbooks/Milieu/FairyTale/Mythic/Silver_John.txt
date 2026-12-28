@@ -47,4 +47,3 @@ When you sing over running water it becomes holy for moment - enough to scour cu
  WIN: Water purifies fully; curse breaks or evil recoils from its sacred touch.
  HIT: Holy water works but remembers your name; effect achieves but creek now knows you and may call you back to drown when it needs company.
  MISS: Your voice falters; the water turns bitter instead of holy, washing away protection rather than granting it - any nearby wards or blessings wash off into the stream.
-

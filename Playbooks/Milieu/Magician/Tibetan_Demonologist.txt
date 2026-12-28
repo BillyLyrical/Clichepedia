@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Improvis
 The OG Tibetan Demonologist is a ritual specialist trained in the ancient arts of confronting, binding, and banishing malevolent spirits. Through mandalas, sacred chants, true names, and offerings, they wage war against unseen forces that prey on the living. But every engagement with the spirit world costs something - bound demons demand service, hungry ghosts require feeding, and the line between exorcist and possessed grows thinner with each rite performed. The demonologist must balance growing power against creeping corruption, knowing that the entities they command may one day turn their attention to him.
 
 Cantrips:
-- Protection Amulet: Craft a simple amulet that wards off minor spirits for a short time.
-- Demon Trap: Set a basic trap using sacred symbols to snare small supernatural creatures.
-- Sacred Dagger: Imbue a blade with power to harm incorporeal entities.
-- Ritual Circle: Draw a circle that contains or repels spirits within its boundary.
-- Healing Chant: Mend minor wounds or ailments through focused spiritual song.
-- Sacred Incense: Burn incense that purifies an area and drives away evil presences.
+- Craft a simple amulet that wards off minor spirits for a short time.
+- Set a basic trap using sacred symbols to snare small supernatural creatures.
+- Imbue a blade with power to harm incorporeal entities.
+- Draw a circle that contains or repels spirits within its boundary.
+- Mend minor wounds or ailments through focused spiritual song.
+- Burn incense that purifies an area and drives away evil presences.
 
 1) The Mandala's Protection (Magic +WIS)
 When you create a sacred mandala to ward off evil spirits, roll+WIS.
@@ -41,4 +41,3 @@ When you summon and bind a demon to serve as your protector or scout, roll+CHA.
 
 6) The Sacred Chant (Recovery +INT)
 When you need spiritual clarity after dealing with entities beyond the natural world, perform a sacred chant. Choose one: heal Harm 1 to yourself or an ally within sight; OR gain a Clue about the spiritual situation at hand. If you choose the Clue, nearby spirits take notice of your chanting and may approach or interfere.
-

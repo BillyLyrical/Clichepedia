@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Academic) Drive(Protection) Weapon(Impro
 The quiet girl whose power grows beyond her ability to control it. You learned magic through books and desperate practice, not innate talent or formal training. Your spells work but always carry a price - physical toll, unintended consequences, or the attention of things that notice when reality is bent. You're socially awkward yet project an eerie authority when you speak with magical intent. Deeply loyal to your friends, you'd burn the world down to save them, and sometimes you almost do.
 
 Cantrips:
-- Light a candle without matches
-- make an object slightly heavier or lighter
-- cause a lock to stick or open easily
-- make someone forget something trivial for a moment
-- sense when someone nearby is lying
-- heal a minor cut or bruise.
+- Light a candle without matches.
+- Make an object slightly heavier or lighter.
+- Cause a lock to stick or open easily.
+- Make someone forget something trivial for a moment.
+- Sense when someone nearby is lying.
+- Heal a minor cut or bruise.
 
 1) Porcelain Scholar (Magic +INT)
 When you pore over magical texts to understand a problem...
@@ -42,4 +42,3 @@ When you push your magic beyond its limits or lose control...
  WIN: You regain composure; describe how you steady yourself and what you learn about your power
  HIT: You barely hold on; take Harm 1 and the GM describes a sign of your growing darkness
  MISS: The dark side takes over momentarily; describe what it does, then snap back to find the aftermath
-

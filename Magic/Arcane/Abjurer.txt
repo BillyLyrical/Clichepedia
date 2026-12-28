@@ -2,7 +2,7 @@
 
 The Abjurer's Grimoire is a heavy, iron-bound volume whose pages are stained with grave dust and salt. Its spells demand payment in flesh and memory - protective circles traced in consecrated minerals, runes carved into living skin, true names spoken to tear entities from reality. Each ward is a transaction: safety purchased through strain, banishment achieved by anchoring the caster's own soul as collateral against the forces beyond.
 
-Cantrips
+Cantrips:
 - Trace a small salt circle that repels insects and minor pests.
 - Warm your hands with a brief flicker of protective flame.
 - Cause iron nails to hum when hidden spirits pass nearby.
@@ -83,4 +83,3 @@ When you surrender your mortality to become a living, unbreakable prison for an 
  WIN: The entity is trapped inside your body forever; as long as you live, its power cannot touch the world beyond your domain.
  HIT: You trap the entity, but choose 1: you are permanently afflicted with dark whispers (taking a permanent maximum strain reduction), your physical form turns to cold stone, freezing you in place as an immortal statue guarding the region, or the entity's presence slowly corrupts those who dwell near you over time.
  MISS: The entity breaks your spirit from within, possessing your body and gaining access to all your abjuration magic to ravage your domain. Mark XP.
-

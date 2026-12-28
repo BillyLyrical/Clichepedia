@@ -46,4 +46,3 @@ When you tap into the shared myths, dreams, or fears of a group, roll+INT.
  WIN: You gain profound insight into their motivations and can influence them effectively. They act in unison toward a common purpose for this scene.
  HIT: You learn something useful but choose one: you become overwhelmed by the collective energy (Harm 1); the group senses your intrusion and becomes wary of you; or you uncover a dark secret that puts you in danger.
  MISS: You lose yourself in the collective unconscious - your own identity is threatened and you must make a WIS roll to remember who you are.
-

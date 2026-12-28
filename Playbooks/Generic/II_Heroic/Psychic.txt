@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Psychic perceives the hidden architecture of mind and spirit. Where others see flesh, they sense thought-currents; where silence reigns, they hear residual echoes of the departed. Their gift is also their curse: every intrusion into another's consciousness thins the walls around their own. They walk perpetually between worlds - the waking and the dreamt, the living and the lingering - and neither fully accepts them.
 
 Cantrips:
-- Project a fleeting image into someone's peripheral vision
-- Make your voice echo faintly in an empty room
-- Cause a single hair to stand upright on a target's neck
-- Briefly make an object feel impossibly heavy or light
-- Create the sensation of being watched for ten seconds
-- Muffle all sound within arm's reach for three seconds
+- Project a fleeting image into someone's peripheral vision.
+- Make your voice echo faintly in an empty room.
+- Cause a single hair to stand upright on a target's neck.
+- Briefly make an object feel impossibly heavy or light.
+- Create the sensation of being watched for ten seconds.
+- Muffle all sound within arm's reach for three seconds.
 
 1) Read Surface Thoughts (Social +INT)
 When you focus on a creature and attempt to hear their current thoughts, roll+INT.
@@ -44,4 +44,3 @@ When you unleash raw psychic energy at one or more nearby creatures, roll+CHA.
  WIN: Choose one effect: all targets are stunned and cannot act until after your next turn; each target must reveal a secret they are keeping to the group; or all targets are driven back in panic, fleeing if possible.
  HIT: The outburst works but spills beyond your control. Choose: allies within range suffer the same effect as enemies; you take Harm 2 as the energy rebounds through your own nervous system; or the psychic shockwave attracts the attention of something powerful that was nearby but previously unaware of you.
  MISS: The energy fractures and misfires. You take Harm 3, all targets are merely confused rather than affected as intended, and a psychic predator - drawn to such potent discharges - now knows your location.
-

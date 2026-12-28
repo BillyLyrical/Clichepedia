@@ -2,7 +2,7 @@
 
 The Book of the Great Architect contains the operative and speculative arts passed down through the Lodges since antiquity. Its magic works not through incantation but through ritual precision - the correct grip, the proper password, the accurate chalk line drawn in sacred proportion. Each spell demands exactitude; a misplaced word or crooked line invites disaster. The brotherhood maintains its power through secrecy and mutual obligation, with Lodges operating under the authority of the Grand Orient. Practitioners carry ceremonial tools - gavel, plumb line, level, square and compasses - which focus their art. The magic draws on the archetype of perfect order embodied in Solomon's Temple, seeking to impose geometric harmony upon a chaotic world. Costs are exacted in time, rare materials, and social standing within the brotherhood; failure marks one as an imposter or worse.
 
-## Cantrips
+Cantrips:
 - Draw a chalk line that marks safe footing across unstable ground.
 - Produce a small brass compass from thin air when needed for navigation.
 - Speak in the measured cadence of a Lodge master addressing his brethren.
@@ -10,9 +10,9 @@ The Book of the Great Architect contains the operative and speculative arts pass
 - Fold any scrap of paper into a perfect cube with no visible creases.
 - Hum the Masonic anthem without moving your lips or tongue, heard only by those nearby.
 
-## Spells
+Spells
 
-### Tier I
+Tier I
 
 1) Secret Pass-Grip (I, Freemason/Social, CHA)
 When you attempt to identify a brother or convey hidden status using secret handshakes and passwords:
@@ -50,7 +50,7 @@ When you invoke the sacred proportions of the Great Architect to keep yourself w
  HIT: Order is restored in your mind, but choose 1: you suffer 1 strain from the effort, you must make a strict moral compromise to maintain balance, or you become rigidly focused on procedure at the expense of creativity.
  MISS: Your boundaries collapse, plunging you into panic and poor judgment. Mark XP.
 
-### Tier II
+Tier II
 
 7) Pillars of Jachin and Boaz (II, Freemason/Magic, INT)
 When you summon twin spectral pillars of bronze to establish a consecrated sanctuary:
@@ -76,7 +76,7 @@ When you place or identify the central keystone in a defensive line, siege work,
  HIT: The keystone locks, but choose 1: it leaves a single visible vulnerability that a clever foe might exploit, you must make a costly material sacrifice to set it, or maintaining its position requires constant vigilance from one of your party.
  MISS: The keystone slides out of place, causing the surrounding physical structure to collapse upon you. Mark XP.
 
-### Tier III
+Tier III
 
 11) Rite of the Grand Orient (III, Freemason/Risk, CHA)
 When you convene a secret council of Lodge masters across your domain to manipulate events behind the scenes:
@@ -89,4 +89,3 @@ When you lead a monumental ritual to manifest the archetype of the Divine Temple
  WIN: Perfect divine geometry sweeps the region, permanently cleansing corrupt rulers, ushering in an age of enlightenment, and making all structures impervious to decay.
  HIT: The archetype manifests, but choose 1: you are permanently transformed into a stone pillar of the temple, losing your mortal form, an ancient cosmic force of entropy arrives to shatter the perfection, or the ritual requires the sacrifice of one innocent life to complete.
  MISS: The divine geometry collapses, shattering physical reality and plunging the entire region into primordial chaos. Mark XP.
-

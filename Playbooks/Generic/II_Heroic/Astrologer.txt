@@ -47,4 +47,3 @@ When you draw directly on the power of a celestial body to affect the world beyo
  WIN: Create a powerful effect appropriate to the star or planet invoked. Describe it and the GM honours its scale.
  HIT: The effect works but proves unstable. It achieves your goal but produces one unintended consequence of the GM's choice.
  MISS: The power overwhelms you. Suffer Harm 3 and the effect becomes chaotic, affecting friend and foe alike indiscriminately.
-

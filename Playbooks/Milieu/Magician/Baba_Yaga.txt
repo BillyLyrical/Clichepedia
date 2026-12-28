@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Survival) Weapon(Improvis
 An ancient witch of thresholds and tests, Baba Yaga offers hospitality that is always a trap, wisdom wrapped in riddles, and gifts that carry curses. She craves company but devours guests who stay too long; she wants to be needed yet drives everyone away with her iron nose and bone fence. Her hut thinks for itself, her mortar flies by whim, and every favour she grants demands payment in blood or memory.
 
 Cantrips:
-- Kindle the Hearthfire: Summon flame that reveals unsettling shadows in its glow.
-- Whisper of the Wind: Send messages carried to unintended ears along with yours.
-- Thread of Fate: Mend wounds or objects with glowing thread that never quite fades.
-- Bane of the Harvest: Wither plants or spoil food as reminder of decay's reach.
-- Cackle of the Crow: Mimic bird calls that unnervingly draw all nearby attention.
-- Dust of Forgetfulness: Erase minor memories but leave lingering unease behind.
+- Summon flame that reveals unsettling shadows in its glow.
+- Send messages carried to unintended ears along with yours.
+- Mend wounds or objects with glowing thread that never quite fades.
+- Wither plants or spoil food as reminder of decay's reach.
+- Mimic bird calls that unnervingly draw all nearby attention.
+- Erase minor memories but leave lingering unease behind.
 
 1) Hut on Chicken Legs (Risk +WIS)
 When you command your hut to move or act against its grain, roll+WIS.
@@ -47,4 +47,3 @@ When you offer food and shelter to desperate souls as a test, roll+WIS.
  WIN: You learn their true nature and gain leverage over them.
  HIT: You help them but reveal a piece of your own pain; they now know your weakness.
  MISS: Your aid is rejected or turned against you; the guest becomes an enemy.
-

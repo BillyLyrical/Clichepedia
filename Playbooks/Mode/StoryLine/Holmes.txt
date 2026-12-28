@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The world's greatest detective sees everything about everyone else while remaining hopelessly blind to his own loneliness. Brilliant, socially abrasive, and theatrically dramatic, he solves mysteries that baffle Scotland Yard but cannot solve the puzzle of human connection - until Watson changes everything. His deductions offend, expose secrets, and attract dangerous attention; his genius isolates him even as it makes him indispensable.
 
 Cantrips:
-- Notice fresh mud on a visitor's boots
-- Identify someone by their handwriting sample
-- Spot a forged document at a glance
-- Detect lying from posture and gesture
-- Recognise poison by its smell
-- Trace a letter to its origin postmark
+- Notice fresh mud on a visitor's boots.
+- Identify someone by their handwriting sample.
+- Spot a forged document at a glance.
+- Detect lying from posture and gesture.
+- Recognise poison by its smell.
+- Trace a letter to its origin postmark.
 
 1) Read the Room's Secrets (Exploration +WIS)
 When you study a person or place for clues, roll+WIS.
@@ -46,4 +46,3 @@ When you admit you need help or ask your trusted ally for their perspective, rol
  WIN: They see what you missed entirely. Gain 1 Clue and they take a concrete action that advances the situation.
  HIT: Their input helps but reveals how much you've been relying on them; they call you out on it.
  MISS: You misjudge their loyalty or capability in this moment; they make a mistake that complicates things.
-

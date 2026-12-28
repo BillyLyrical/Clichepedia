@@ -4,7 +4,13 @@ Signature: Looks(Exotic, Striking) Background(Elite, Outsider) Drive(Survival, A
 
 A sickly sorcerer-king of a dying empire who wields the soul-hungry sword Stormbringer. Pale, tall, and physically frail yet radiating immense magical power, Elric commands through authority and sorcery while secretly depending on the cursed blade that consumes lives to sustain him. He is pawn and player in the eternal war between Law and Chaos, destined for greatness he never asked for and cannot escape.
 
-Cantrips: Summon a brief cold wind; make your eyes glow with unnatural light; cause minor objects to float or tremble; speak in a voice echoing from elsewhere; create an illusion of greater physical stature; bend light slightly to obscure your features.
+Cantrips:
+- Summon a brief cold wind.
+- Make your eyes glow with unnatural light.
+- Cause minor objects to float or tremble.
+- Speak in a voice echoing from elsewhere.
+- Create an illusion of greater physical stature.
+- Bend light slightly to obscure your features.
 
 1) Stormbringer's Hunger (COMBAT +STR)
 When you wield the cursed blade Stormbringer in battle, roll+STR.
@@ -41,4 +47,3 @@ When you make a decision aligned with your tragic destiny, roll+WIS.
  WIN: Your choice resonates through fate itself; inspire awe and fear, gaining the upper hand in this crisis.
  HIT: Destiny moves but at personal cost; succeed but sacrifice something precious - a relationship, a hope, or a chance at peace.
  MISS: Fate overwhelms you; your "tragic" choice becomes genuinely disastrous beyond your control, reshaping events against you.
-

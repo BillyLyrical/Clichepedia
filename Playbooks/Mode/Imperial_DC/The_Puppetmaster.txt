@@ -4,12 +4,12 @@ Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Improvised) 
 You do not command armies; you command narratives. In the marble corridors of Washington, truth is whatever your faithful are willing to believe, and you know exactly how to make them believe it. Your inner circle of lobbyists, pundits, and conspiracy grifters amplifies every word you utter into gospel. But the altar is fragile - today's messiah becomes tomorrow's cautionary tale when the narrative slips. You build empires of perception while standing on shifting sand, always one scandal away from being excommunicated by the very mob you created.
 
 Cantrips:
-- The Pause: A dramatic silence that makes opponents fill the void with nervous words.
-- The Nod: Barely perceptible approval that emboldens allies to speak up boldly.
-- The Furrow: Wrinkling your brow in mock concern, making rivals second-guess themselves.
-- The Whisper: Leaning close to murmur a "confidential" remark everyone nearby can hear.
-- The Gesture: Sweeping hand motion that dismisses objections as trivial and petty.
-- The Smile: Warm paternal grin that makes harsh criticism seem ungrateful and small.
+- A dramatic silence that makes opponents fill the void with nervous words.
+- Barely perceptible approval that emboldens allies to speak up boldly.
+- Wrinkling your brow in mock concern, making rivals second-guess themselves.
+- Leaning close to murmur a "confidential" remark everyone nearby can hear.
+- Sweeping hand motion that dismisses objections as trivial and petty.
+- Warm paternal grin that makes harsh criticism seem ungrateful and small.
 
 1) Ex Cathedra (PERFORMANCE +CHA)
 When you declare something as absolute truth to your followers, roll+CHA.
@@ -40,4 +40,3 @@ When you publicly denounce a former ally at the perfect moment, roll+DEX.
 
 6) Icarus Ploy (NARRATIVE)
 Once per campaign, attempt a grand delusional power grab - run for office, start a media empire, overthrow a party leader. Describe your divine mandate. The GM tells you which kingmaker you underestimated, what sacred cow you must slaughter to proceed, and whether the fall kills you or just your career.
-

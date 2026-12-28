@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Improvi
 A nymph is bound to a specific natural feature - a grove, spring, river, or mountain. She possesses timeless beauty and the power to enchant mortals who trespass upon her domain. Her allure is both gift and weapon; she can draw men into rapture or ruin with equal ease. Nymphs are petty and jealous but also fiercely protective of their sacred places. They bargain, curse, and seduce as naturally as they breathe, viewing mortal concerns with a mixture of amusement and contempt.
 
 Cantrips:
-- Cause a small plant or vine to grow instantly, up to 3 feet long
-- Make your voice echo like wind through trees for emphasis or distance
-- Turn water in a container into wine, or wine back into water
-- Summon a brief breeze to cool you, dry clothes, or carry a whispered message
-- Make flowers bloom or wilt at will within arm's reach
-- Create an illusion of natural beauty - flowers, birdsong, or dappled sunlight
+- Cause a small plant or vine to grow instantly, up to 3 feet long.
+- Make your voice echo like wind through trees for emphasis or distance.
+- Turn water in a container into wine, or wine back into water.
+- Summon a brief breeze to cool you, dry clothes, or carry a whispered message.
+- Make flowers bloom or wilt at will within arm's reach.
+- Flowers, birdsong, or dappled sunlight.
 
 1) Enchanting Presence (Social +CHA)
 When you use your beauty and charm to influence a mortal, roll+CHA.
@@ -44,4 +44,3 @@ While you guard your sacred place or object, intruders must overcome your presen
 
 6) Nymph's Bargain (Social)
 When you offer a deal or boon to a mortal, choose one: grant them a wish in exchange for their loyalty, give them power over your domain in return for a future service, or bind them to protect something precious to you. They may twist the terms if they are clever or desperate.
-

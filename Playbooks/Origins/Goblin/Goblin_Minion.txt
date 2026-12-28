@@ -4,12 +4,12 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Ambition) Weapon(Improvise
 You are the lowest rung of the goblin hierarchy, small and cruel with dreams too large for your skull. You scavenge crumbs from your boss's table, betray anyone who stands between you and survival, and plot in whispers to usurp those above you - all while terrified of being eaten yourself. Your ambitions are grand but your body is fragile; you compensate with cunning, poison mushrooms, and the mythical name of the Goblin King himself. Every moment is a climb or a fall, and everyone around you wants your spot.
 
 Cantrips:
-- Grow a temporary extra arm to hold two weapons or tools at once
-- Make yourself smell like rotting meat to confuse predators or attract scavengers
-- Turn your lower half invisible for a moment of surprise
-- Perfectly mimic another creature's voice for up to one minute
-- Cause small objects within reach to float and then drop on someone's head
-- Make both your eyes glow red with inner fire to frighten the timid
+- Grow a temporary extra arm to hold two weapons or tools at once.
+- Make yourself smell like rotting meat to confuse predators or attract scavengers.
+- Turn your lower half invisible for a moment of surprise.
+- Perfectly mimic another creature's voice for up to one minute.
+- Cause small objects within reach to float and then drop on someone's head.
+- Make both your eyes glow red with inner fire to frighten the timid.
 
 1) Crumbs of the Boss's Table (Stealth +DEX)
 When you scavenge or steal something from your boss's hoard while they're distracted, roll+DEX.
@@ -46,4 +46,3 @@ When you ingest something strange and possibly magical to gain power, roll+CON.
  WIN: Substance grants bizarre temporary boon - grow wings, breathe fire, become invisible (GM chooses appropriate effect for situation). Lasts this scene but may have side effects.
  HIT: Gain minor benefit but at cost. Choose one: hallucinate wildly (see things that aren't there), body mutates unsettling way (describe it), or attract attention of malevolent spirit.
  MISS: Substance is toxic, cursed, or alive. Suffer horribly - vomit spiders, grow second head that insults you, or become enslaved to thing that created substance (GM chooses). Take Harm 2.
-

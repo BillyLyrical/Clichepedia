@@ -4,7 +4,13 @@ Signature: Looks(Polished) Background(Clerical) Drive(Devotion) Weapon(Light) Ar
 
 You stand between the mortal world and the divine, channeling power you do not fully understand through rituals older than memory. Your faith is both shield and chain; every miracle demands proof of worthiness, and your deity watches for doubt as keenly as it rewards devotion. You heal wounds, banish unholy things, and speak with authority that makes kings uneasy - yet you remain mortal, fallible, and perpetually in need of grace.
 
-Cantrips: Light a candle without flame; purify water or food; create minor healing salve; sense direction to nearest holy place; mute sounds briefly; warm cold hands or chill hot ones.
+Cantrips:
+- Light a candle without flame.
+- Purify water or food.
+- Create minor healing salve.
+- Sense direction to nearest holy place.
+- Mute sounds briefly.
+- Warm cold hands or chill hot ones.
 
 1) Prayer for Guidance (Thematic +WIS)
 When you kneel before your deity's symbol and pray for direction or favor, roll+WIS.
@@ -37,4 +43,3 @@ When you preach to a group of people, roll+CHA. On a 10+, gain hold 3. On a 7-9,
 
 6) Divine Intervention (Narrative)
 When you are in dire need and have already prayed for guidance this scene, call on your deity for direct intervention. Choose one: immediate but small aid (heal Harm 1 or deal Harm 1 to one enemy); delayed but greater aid (the GM describes what arrives later); costly aid (you gain the boon you need but must fulfill a specific demand from your deity).
-

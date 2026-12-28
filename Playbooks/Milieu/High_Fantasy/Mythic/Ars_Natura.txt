@@ -44,4 +44,3 @@ When you coax the sky-spirits to change local weather—softening drought, clean
  WIN: A cleansing rain falls where needed, or the storm breaks exactly as desired. The environment shifts favorably for your party.
  HIT: Rain comes—but it is heavier than intended: a drizzle becomes a downpour, washing away more than filth (gear damaged, paths flooded). Or the storm brings unexpected lightning.
  MISS: The sky-spirits take offense and unleash their wrath. A localized tempest forms, dealing Harm 1 to everyone exposed and scattering your group across the landscape.
-

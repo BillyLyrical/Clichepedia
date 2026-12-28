@@ -2,7 +2,7 @@
 
 The Verdant Codex records the old pacts between mortals and the growing world. Its pages smell of damp soil and crushed leaves, stained with sap that never quite dries. The magic within does not command nature but negotiates with it; every spell is a transaction, drawing on the slow, patient hunger of roots and spores. Practitioners speak of ancient spirits sleeping in timber and stone, roused by blood or breath to act as proxies against steel and fire. The cost is rarely coin - more often it is exhaustion, exposure, or the risk that the growth will not stop when desired. Those who wield these arts walk a fine line between gardener and weed, for the same force that entangles an enemy can strangle its master if the balance tips.
 
-Cantrips
+Cantrips:
 - Summon a quick-growing vine to trip an unwary enemy in close combat.
 - Make a single seed burst forth as a sharp, tangled bramble.
 - Apply a poultice of crushed leaves to close a shallow wound.
@@ -84,4 +84,3 @@ When you invoke the primordial spirit of the earth to blanket an entire domain o
  WIN: Cities dissolve into soil, ancient forests cover all land, and artificial structures crumble as nature reclaims the area.
  HIT: Reality is reclaimed, but choose 1: all mortal civilisation is set back to primitive survival, your own form turns permanently to wood and stone, or aggressive apex beasts proliferate across the region.
  MISS: The global eruption of plant life leeches all oxygen and nutrients from the atmosphere, suffocating all animal life in the domain. Mark XP.
-

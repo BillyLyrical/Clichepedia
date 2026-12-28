@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Martial) Ar
 The Olde Ranger is a lawful lone wolf who hunts giants and evil creatures across the wilderness, bound by ancient restrictions that limit their possessions, forbid hirelings, and cap their company at two. They track with uncanny skill, cast both divine and arcane spells despite limited training, and impose their personal code of justice on beasts and men alike. Their power grows from solitude and their tragic flaw is an inability to trust or work within larger groups.
 
 Cantrips:
-- Light a fire without matches or tinder
-- Make your footsteps silent on any surface
-- Cause a small wound to bleed slightly more
-- Sense if food or water is poisoned
-- Make an animal notice you (or not) at will
-- Find the nearest source of fresh water within sight
+- Light a fire without matches or tinder.
+- Make your footsteps silent on any surface.
+- Cause a small wound to bleed slightly more.
+- Sense if food or water is poisoned.
+- Make an animal notice you (or not) at will.
+- Find the nearest source of fresh water within sight.
 
 1) Tracker's Eye (Exploration +WIS)
 When you follow a trail or search for signs of your quarry, roll+WIS.
@@ -41,4 +41,3 @@ When you declare your authority over beasts, plants, or wild places as if they w
  WIN: They submit to your command and act according to your wishes for this scene.
  HIT: They obey but mockingly or with petty sabotage - following the letter of your command while undermining its spirit.
  MISS: Your declaration provokes them; they actively work against you or summon greater creatures to challenge your authority.
-

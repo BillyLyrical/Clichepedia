@@ -2,7 +2,7 @@
 
 A grimoire of acoustic sorcery, its pages hum faintly when opened, as if still vibrating from the last incantation spoken within them. This tradition manipulates vibration and frequency to shape reality - shattering stone with precise tones, silencing entire districts, or projecting a single voice across armies. Practitioners must master pitch, resonance, and timing; a misplaced note can backfire catastrophically. The magic demands physical exertion of the vocal cords and ears alike, leaving casters hoarse and ringing after prolonged use. Guilds of sonic mages guard their techniques jealously, trading frequencies like currency in underground markets where rare resonant crystals change hands for fortunes.
 
-## Cantrips
+Cantrips:
 - Hum a tone that makes nearby glass vibrate audibly.
 - Project your voice to sound as if coming from another room.
 - Create a brief pop of sound to startle or distract.
@@ -10,9 +10,9 @@ A grimoire of acoustic sorcery, its pages hum faintly when opened, as if still v
 - Sing a note sharp enough to crack a small stone.
 - Emit a low rumble that can be felt but not heard.
 
-## Spells
+Spells
 
-### Tier I
+Tier I
 
 1) Throw Voice (I, Sonic/Stealth, DEX)
 When you project your spoken voice or a specific sound to an unoccupied spot in a room:
@@ -50,7 +50,7 @@ When you project a mesmerizing acoustic melody directly at individuals in the ro
  HIT: The targets are mesmerised, but choose 1: disciplined individuals resist the effect after a moment, breaking eye contact ends the spell for that target, or the strain on your voice limits how long you can hold it.
  MISS: The performance turns into a harsh shriek, driving those nearby into an immediate defensive fury. Mark XP.
 
-### Tier II
+Tier II
 
 7) Echo Location (II, Sonic/Exploration, WIS)
 When you emit a subtle vibration to map out hidden spaces or listen through walls in an environment:
@@ -76,7 +76,7 @@ When you strip all sound from a specific zone such as a large room or enclosed c
  HIT: The silence takes hold, but choose 1: your own side is equally hindered by the lack of communication, sight-based signals become hyper-effective for the enemy, or maintaining the vacuum causes physical pain to those inside.
  MISS: Sound returns all at once in a thunderous sonic boom that devastates the immediate area. Mark XP.
 
-### Tier III
+Tier III
 
 11) Anthem of the Realm (III, Sonic/Narrative, CHA)
 When you send a harmonic tone vibrating through the bedrock of an entire domain or faction territory:
@@ -89,4 +89,3 @@ When you speak or play a fundamental vibrational frequency that reshapes the lan
  WIN: Matter reorganises at your command - unmaking mountain ranges, turning solid earth to liquid, or reshaping planar boundaries within the region.
  HIT: Reality rewrites itself to your tune, but choose 1: the chord tears open dimensional rifts at the edges of the domain, your own physical form begins to dissolve into pure sound, or the cosmic noise attracts entities from outside space.
  MISS: You hit a catastrophic dissonance, shattering the physical law of density and causing matter across the world to lose cohesion. Mark XP.
-

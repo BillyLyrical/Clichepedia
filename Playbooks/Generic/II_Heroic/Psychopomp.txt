@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Outsider) Drive(Duty) Weapon(Exotic) Arm
 You ferry souls between the world of the living and what comes after. Death is not an end to you but a threshold, and you are its attendant. You carry a scythe for reaping those whose time has come, read the weight of fate in every face, and bargain with spirits as if they were unruly clients. Your duty is solemn but your methods are pragmatic; you have seen too many souls lost to bureaucracy or malice to treat the passage lightly.
 
 Cantrips:
-- Summon a wisp of cold light to illuminate dark places
-- Cause a chill that makes nearby creatures shiver and hesitate
-- Speak in a voice that echoes as if from beyond the grave
-- Make your shadow move independently for a brief moment
-- Touch an object and learn when its owner will die
-- Create a faint sound of tolling bells within earshot
+- Summon a wisp of cold light to illuminate dark places.
+- Cause a chill that makes nearby creatures shiver and hesitate.
+- Speak in a voice that echoes as if from beyond the grave.
+- Make your shadow move independently for a brief moment.
+- Touch an object and learn when its owner will die.
+- Create a faint sound of tolling bells within earshot.
 
 1) Crossing Over (Magic +WIS)
 When you escort a soul to the afterlife, roll+WIS.
@@ -47,4 +47,3 @@ When you enter or exit the underworld through a threshold, roll+DEX.
  WIN: You cross smoothly and unnoticed by whatever guards this passage.
  HIT: You cross but choose one: leave a trace that others might follow, alert a guardian to your presence, or take Harm 1 from the transition's strain.
  MISS: The threshold rejects you - you emerge in the wrong place entirely, or find yourself temporarily trapped between worlds while something else slips through.
-

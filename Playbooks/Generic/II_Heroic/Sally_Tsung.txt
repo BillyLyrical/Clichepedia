@@ -5,12 +5,12 @@ Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvi
 Sally Tsung is a professional mage who treats magic like any other trade - something to be bought, sold, and leveraged in the cynical economy of the Sixth World. She moves through neon-lit streets and corporate towers alike, casting spells not for glory but for bunks, always calculating the market value of her art while keeping one eye on the door for tech-worshipping mercenaries who think magic is a quaint relic.
 
 Cantrips:
-- Light a cigarette with a spark of blue flame from your fingertip
-- Make a coin vanish and reappear in someone's ear
-- Cause a broken wire to briefly reconnect itself
-- Make your voice echo as if spoken by many at once
-- Turn spilled drink into harmless mist before it soaks anything
-- Make a lock click open with a gesture
+- Light a cigarette with a spark of blue flame from your fingertip.
+- Make a coin vanish and reappear in someone's ear.
+- Cause a broken wire to briefly reconnect itself.
+- Make your voice echo as if spoken by many at once.
+- Turn spilled drink into harmless mist before it soaks anything.
+- Make a lock click open with a gesture.
 
 1) Spell Slinger (Magic +INT)
 When you cast under pressure or amid electronic interference, roll+INT.
@@ -41,4 +41,3 @@ When circumstances threaten both your life and your reputation, roll+WIS.
  WIN: You escape physical danger and social embarrassment alike.
  HIT: You survive physically but something compromising becomes public knowledge that undermines your authority.
  MISS: You're caught in a moment of vulnerability others will remember and exploit socially later.
-

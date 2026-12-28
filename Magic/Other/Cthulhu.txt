@@ -2,7 +2,7 @@
 
 This grimoire collects forbidden rites and eldritch formulae gathered from the ruins of sunken cities, the libraries of the Great Race of Yith, and the whispered teachings of the Esoteric Order of Dagon. Its magic operates through contact with cosmic entities beyond human comprehension - the Daemon Sultan Azathoth, the Crawling Chaos Nyarlathotep, and above all the Great Old One Cthulhu himself slumbering in R'lyeh. Each spell demands a transaction: sanity for knowledge, flesh for power, memory for transcendence. The signs of Koth ward against intrusion; the dust of Ibn-Ghabi reveals what lurks between dimensions; Herbert West's reanimation fluids defy death itself. Yet every invocation risks drawing the attention of things that hunger in the spaces between stars. Those who wield these arts must accept that reality is thin, that non-Euclidean angles exist just beyond perception, and that the old ones dream while we scurry about our brief lives.
 
-Cantrips
+Cantrips:
 - Trace a protective sigil that repels small insects and vermin for an hour.
 - Make a candle flame burn blue and cold without consuming its wax.
 - Whisper a word that makes a locked door click open briefly.
@@ -83,4 +83,3 @@ When you chant the dead phrase 'Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhta
  WIN: Great Cthulhu stirs in his slumber beneath the sea. Psychic tremors erupt across the region - mass madness overtakes enemy coastal settlements, their armies drop their weapons in hysterical terror, and entire factions within sight of your stronghold collapse into panic.
  HIT: The dread lord stirs, but choose 1: your own party suffers severe madness and 2 harm from the mental wave, a giant nightmare entity manifests directly at your location requiring immediate attention, or rising sea levels submerge part of your home base.
  MISS: The stars align against you. Cthulhu's dream-wave consumes one character's mind entirely, transforming them into a mindless zealot thrall who wanders toward the sea muttering about R'lyeh. Mark XP.
-

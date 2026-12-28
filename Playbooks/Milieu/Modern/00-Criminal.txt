@@ -4,12 +4,12 @@ Signature: Looks(Polished) Background(Underworld) Drive(Ambition) Weapon(Improvi
 The Milieu is a professional inhabitant of other people's worlds. They move through boardrooms, brothels, barracks and ballrooms with equal ease, adopting the manners, speech and dress codes of each without losing their own cool detachment. What they gain in every setting - information, favour, access - they carry to the next, building a web of temporary alliances that no single faction can map or control. Their tragedy is simple: they can be anyone except themselves, and after enough performances the original person may have faded entirely.
 
 Cantrips:
-- Produce a convincing document on demand
-- Make your voice carry exactly as far as needed
-- Create a momentary distraction with sound or light
-- Smooth wrinkles from clothing instantly
-- Make any key fit any lock for one attempt
-- Cause a single item to appear worn and aged
+- Produce a convincing document on demand.
+- Make your voice carry exactly as far as needed.
+- Create a momentary distraction with sound or light.
+- Smooth wrinkles from clothing instantly.
+- Make any key fit any lock for one attempt.
+- Cause a single item to appear worn and aged.
 
 1) Inhabit Any World (Social +CHA)
 When you enter a new social setting and must blend in or make an impression, roll+CHA.
@@ -43,4 +43,3 @@ When you need to assume a specific identity for an extended operation, choose on
 - You must abandon all previous identities and contacts permanently.
 - The real person whose life you are borrowing will eventually surface and demand their place back.
 - Each day in the new identity erodes your memory of who you actually are; after seven days, roll+WIS or lose track of your true name and history.
-

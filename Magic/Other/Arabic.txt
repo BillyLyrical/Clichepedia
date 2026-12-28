@@ -2,7 +2,7 @@
 
 A grimoire steeped in the lore of the Arabian Nights, where magic flows through sealed brass lamps, whispered command words, and the patient art of storytelling. Its spells bind jinn to tasks, call forth desert winds, and weave illusions as convincing as heat-shimmer over dunes. Each working demands precision - a misdrawn seal or forgotten word invites consequences from restless spirits who remember ancient grudges. The magic here is transactional: gifts must be offered, riddles endured, and tales told night after night to keep the darkness at bay.
 
-Cantrips
+Cantrips:
 - Light a small flame that burns without fuel or smoke.
 - Make a coin vanish and reappear behind your ear.
 - Cause a locked door to click open with a whispered word.
@@ -83,4 +83,3 @@ When you invoke the divine decree that buried the lost city of stone beneath the
  WIN: Cataclysmic sand dunes rise and swallow the target whole - walls, troops, and stores alike vanish beneath shifting desert, erasing it from the campaign map.
  HIT: The sands consume the target, but choose 1: ancient cursed relics from the buried city wash up across the region, your own forces take heavy casualties in the tempest, or the blighted desert expands into neighboring fertile lands.
  MISS: The desert wrath turns inward. A massive sinkhole opens beneath your feet, threatening to swallow your party into the subterranean deeps. Mark XP.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(None) Ar
 The Tortured Artist creates not for fame or fortune but because the vision demands it - and because suffering feeds the work. They are obsessive, sensitive to criticism, and prone to grand gestures that alienate as often as they inspire. Their art has genuine power: it can move hearts, bend minds, even warp reality itself. But this power comes at a cost. The artist must constantly feed on experience, pain, and the approval (or rejection) of others. They are never satisfied, never finished, always reaching for something just beyond grasp - a masterpiece that will finally make sense of their torment. Their muse is both blessing and curse: without it they wither, but clinging to it too tightly risks losing everything.
 
 Cantrips:
-- Create a small illusion of an object or person for a moment
-- Make your voice carry with unnatural clarity and beauty
-- Cause colours to shimmer and shift on any surface you touch
-- Produce a brief, haunting melody that lingers in the air
-- Make a written word or symbol glow faintly
-- Create the scent of flowers, smoke, or rain at will
+- Create a small illusion of an object or person for a moment.
+- Make your voice carry with unnatural clarity and beauty.
+- Cause colours to shimmer and shift on any surface you touch.
+- Produce a brief, haunting melody that lingers in the air.
+- Make a written word or symbol glow faintly.
+- Create the scent of flowers, smoke, or rain at will.
 
 1) Artistic Vision (Performance +WIS)
 When you create a work of art that expresses your deepest feelings or ideas, roll+WIS.
@@ -44,4 +44,3 @@ When you use your art to perform a feat that defies logic or reality itself, rol
  WIN: You succeed and amaze everyone who witnesses it; for a moment, the world bends to your creative will.
  HIT: You succeed but pay a price or face a danger. Choose: take Harm 2, or create an unintended consequence the GM describes that affects you personally.
  MISS: You fail and unleash something terrible or bizarre that affects everyone nearby, warping reality in ways no one can control.
-

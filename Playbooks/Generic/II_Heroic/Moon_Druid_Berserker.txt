@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Rural) Drive(Survival) Weapon(Heavy) Armou
 The Wild Berserker is a Moon Druid/Barbarian who channels nature's untamed fury through animal transformation and primal rage. They embody the paradox of civilized healing power wielded with savage brutality, constantly balancing control against the beast within that threatens to consume them entirely. Every surge of primal force risks losing the person to the predator.
 
 Cantrips:
-- Shape a small stone into a throwing rock that flies true
-- Cause vines to briefly constrict an unwary foot
-- Make your voice carry like a wolf's howl across open ground
-- Heal a minor wound with saliva and moss applied quickly
-- Sense nearby predators by the tremor in the air
-- Grow temporary thick fur over exposed skin against cold
+- Shape a small stone into a throwing rock that flies true.
+- Cause vines to briefly constrict an unwary foot.
+- Make your voice carry like a wolf's howl across open ground.
+- Heal a minor wound with saliva and moss applied quickly.
+- Sense nearby predators by the tremor in the air.
+- Grow temporary thick fur over exposed skin against cold.
 
 1) Primal Fury (COMBAT +STR)
 When you enter a rage while in Wild Shape, roll+STR.
@@ -47,4 +47,3 @@ When you push your body beyond its limits to keep fighting, roll+CON.
  WIN: You find a second wind. Clear Harm 1 and the GM must describe how your relentless advance forces enemies to reconsider their position - they yield ground or hesitate.
  HIT: Choose one: You exhaust yourself - take Harm 1 after this turn; Your body strains under the effort - lose access to one ability until rest; Your relentless fighting draws a powerful enemy's attention to you specifically.
  MISS: Your body gives out. Collapse and take Harm 2, unable to act until someone helps or you recover on your own.
-

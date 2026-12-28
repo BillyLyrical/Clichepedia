@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Trade) Drive(Ambition) Weapon(Improvised)
 A relentless inventor and carnival showman who turns every problem into an opportunity for invention, exploitation, or spectacle. Brilliant but unoriginal, they create through recombination rather than inspiration - stealing ideas, exaggerating results, and selling the dream while hiding the crude machinery beneath. Their lab is a circus tent of half-finished contraptions, failed experiments, and stolen patents, all driven by an insatiable hunger to be recognised as a genius even when the truth would reveal a mere tinkerer with excellent marketing instincts.
 
 Cantrips:
-- Spark flame with magnifying glass or chemical reaction
-- Create brief puff of smoke or steam for cover
-- Make loud mechanical noise to startle or signal
-- Temporarily illuminate area with phosphorescent powder
-- Produce convincing fake document or seal on the spot
-- Disguise yourself as different tradesman or performer
+- Spark flame with magnifying glass or chemical reaction.
+- Create brief puff of smoke or steam for cover.
+- Make loud mechanical noise to startle or signal.
+- Temporarily illuminate area with phosphorescent powder.
+- Produce convincing fake document or seal on the spot.
+- Disguise yourself as different tradesman or performer.
 
 1) Eureka Moment (Thematic +INT)
 When you have a sudden flash of inspiration to solve a problem or invent something new, roll+INT.
@@ -46,4 +46,3 @@ When you create a flashy, over-the-top spectacle to distract or entertain, roll+
  WIN: Your spectacle is unforgettable - everyone's attention is captured exactly as intended for the duration.
  HIT: It works but choose 1: creates new problem/complication; reveals hidden truth/secret; attracts unwanted attention from rivals/authorities who see through the distraction.
  MISS: The spectacle falls flat or becomes embarrassing - everyone sees it for what it is and laughs at you instead of being distracted.
-

@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Devotion) Weapon(Light) A
 
 Bound by fate and cursed by the dead, you walk the path between honour and oblivion. Once you sought enlightenment, but the spirits whispered secrets too terrible to ignore. Now your soul is a ledger of debts owed to the unseen, and every spell you cast is a step closer to damnation. Will you reclaim your honour, or will the ghosts of your past drag you into Yomi's eternal dark?
 
-Cantrips: Make dead eyes open and stare unblinkingly; cause bones to rattle as if whispering; summon a cold wind that smells of grave soil; make a corpse's hand twitch or grasp; speak in the voice of someone long dead; turn your shadow into that of another creature.
+Cantrips:
+- Make dead eyes open and stare unblinkingly.
+- Cause bones to rattle as if whispering.
+- Summon a cold wind that smells of grave soil.
+- Make a corpse's hand twitch or grasp.
+- Speak in the voice of someone long dead.
+- Turn your shadow into that of another creature.
 
 1) Whispering Shadows (Magic +WIS)
 When you call upon the restless dead for aid, roll+WIS.
@@ -35,4 +41,3 @@ When you swear a dying oath to the underworld, naming your vengeance, roll+CHA.
  WIN: The kami of death grant you strength; you survive long enough to fulfil your oath, but upon completion your soul passes to them.
  HIT: You are resurrected as a ghoulish revenant - your body rots and you hunger for flesh, but your purpose remains.
  MISS: You die, but something wearing your face rises in your place with its own agenda.
-

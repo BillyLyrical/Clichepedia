@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Exotic) 
 You wear saffron robes but your hands are stained with the ink of protective circles. You do not fight demons - you transform them, using wrathful means for compassionate ends. Your tools are mantra, mudra, torma offerings, phurba daggers, and dream yoga. You walk the razor's edge between samsara and nirvana, balancing bodhicitta against siddhi; too much wrath breeds spiritual corruption, too much passivity lets evil fester. Every act of power carries karmic weight that ripples across lives.
 
 Cantrips:
-- Whisper a mantra that calms one agitated person for a scene
-- Draw a chalk circle that keeps small spirits out for an hour
-- Burn juniper incense to reveal hidden writing or symbols
-- Spin prayer wheels to gain momentary clarity in confusion
-- Tie red thread around a wrist to ward off minor curses
-- Recite syllables that make one object briefly weightless
+- Whisper a mantra that calms one agitated person for a scene.
+- Draw a chalk circle that keeps small spirits out for an hour.
+- Burn juniper incense to reveal hidden writing or symbols.
+- Spin prayer wheels to gain momentary clarity in confusion.
+- Tie red thread around a wrist to ward off minor curses.
+- Recite syllables that make one object briefly weightless.
 
 1) Chant the Mantra of Calm (Social +WIS)
 When you chant protective mantras to pacify restless spirits or agitated minds, roll+WIS.
@@ -47,4 +47,3 @@ When you stand at the edge of enlightenment and choose your ultimate path, decla
 - Become a Bodhisattva: Delay nirvana until all beings are free. You may reincarnate at will, but each life begins in suffering.
 - Enter Parinirvana: Leave the cycle forever. The world loses your light, but your last breath calms all storms for one day.
 - Remain as Hidden Guardian: Walk earth unseen, binding demons in secret. You never age, but no one will ever remember you existed.
-

@@ -5,12 +5,12 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Devotion) Weapon(Light) Armo
 You are a fragment of the old world that refused to die when the calendar ended. You carry blood-debts owed to gods who have forgotten your name, and you perform rituals that still work - too well, sometimes. Every invocation stirs what sleeps beneath the ruins; every vision costs flesh. You seek balance through sacrifice, but the scales tip toward hunger. Your grand airs of cosmic stewardship collide with petty realities: something always notices your offerings, and it is rarely benevolent.
 
 Cantrips:
-Jade Mask's Glow - Your eyes shine faintly green in darkness.
-Copal Smoke Veil - Burning resin hides you from spirits or attracts them.
-Cacao's Truth - A sip of bitter chocolate makes lies taste like ash.
-Quetzal's Feather - When held, it always points toward danger.
-Bone Rattle's Omen - Shaken at dawn, it reveals the day's luck.
-Ceiba Root's Hold - Your touch makes plants grow thorns or fruit.
+- Your eyes shine faintly green in darkness.
+- Burning resin hides you from spirits or attracts them.
+- A sip of bitter chocolate makes lies taste like ash.
+- When held, it always points toward danger.
+- Shaken at dawn, it reveals the day's luck.
+- Your touch makes plants grow thorns or fruit.
 
 1) Bloodletting Divination (Risk +CON)
 When you sacrifice your own blood to reveal hidden truths, roll+CON.
@@ -47,4 +47,3 @@ When you unleash a voice that shakes the trees and stirs the jungle, roll+STR.
  WIN: The sound terrifies enemies into flight and rallies allies to stand firm.
  HIT: Enemies falter and allies steady themselves, but the jungle itself responds - with interest; something approaches.
  MISS: Your cry tears at your own throat (take Harm 1); the jungle answers unprompted, and it is not friendly.
-

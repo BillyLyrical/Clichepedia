@@ -4,12 +4,12 @@ Signature: Looks(Polished) Background(Clerical) Drive(Devotion) Weapon(Improvise
 The Hollow Saint walks a razor's edge - every miracle borrowed, every prayer a theft. You perform wonders in gods' names while your own divinity remains an empty vessel waiting to be filled or consumed. Your holy wounds bleed dust, your halo flickers with false light, and each blessing you give creates a debt that must be repaid. Will you fill the void with stolen faith, or will the emptiness eventually swallow you whole?
 
 Cantrips:
-- Flickering Mirage: Your hands glow with false healing light that eases pain but does not cure wounds.
-- Penitent's Shadow: Your silhouette briefly bears the stigmata of a saint you have never met.
-- Hollow Prayer: Whisper a prayer to no god; sometimes something whispers back one word.
-- Borrowed Voice: Speak with the authority of a dead priest for a moment, making listeners hesitate.
-- Fading Stigmata: Your wounds open and close like holy marks but bleed only grey dust.
-- False Resurrection: A corpse you bless sits up and speaks one truth before collapsing empty again.
+- Your hands glow with false healing light that eases pain but does not cure wounds.
+- Your silhouette briefly bears the stigmata of a saint you have never met.
+- Whisper a prayer to no god; sometimes something whispers back one word.
+- Speak with the authority of a dead priest for a moment, making listeners hesitate.
+- Your wounds open and close like holy marks but bleed only grey dust.
+- A corpse you bless sits up and speaks one truth before collapsing empty again.
 
 1) False Light (Magic +CHA)
 When you perform a miracle in another god's name, roll+CHA.
@@ -47,4 +47,3 @@ When you take a relic or holy symbol from a sacred place, roll+DEX.
 
 6) Hollow Benediction (Thematic)
 When you bless someone without true divinity behind it, the blessing works but binds them to you. The next time they need divine aid, they must call on you and you must answer - or the blessing becomes a curse bringing them Harm 2. This debt persists until settled one way or another, giving you leverage over their faith and fate.
-

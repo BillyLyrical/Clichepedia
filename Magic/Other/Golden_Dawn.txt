@@ -2,7 +2,7 @@
 
 The Golden Dawn grimoire contains the complete ceremonial magic system of the Hermetic Order, passed down through initiates who have proven their mastery at each grade. Its workings rely on the precise vibration of Hebrew divine names, the tracing of sacred geometric symbols, and the visualization of light along the Tree of Life's pathways. Practitioners command elemental spirits through Tattwa cards, banish astral intrusions with pentagrams consecrated to the four archangels - Michael, Gabriel, Raphael, and Uriel - and restore their subtle bodies by circulating divine light through the Middle Pillar spheres. The grimoire's higher rites invoke Enochian Watchtowers that govern entire regions, summon godforms such as ibis-headed Thoth for matters of authority, and construct telesmatic spirit servants from Hebrew letter attributions. Each operation demands exact ritual procedure; failure invites astral turbulence, physical harm, or the attention of entities beyond mortal comprehension. The cost of power is measured in strain upon the nervous system, offerings to summoned spirits, and the risk that misaligned spheres will draw cosmic forces directly into one's aura.
 
-Cantrips
+Cantrips:
 - Light a candle by focusing your will upon the wick.
 - Trace a protective sigil in the air that lingers briefly.
 - Sense the presence of nearby spirits or astral entities.
@@ -81,4 +81,3 @@ When you perform the highest Golden Dawn ritual, invoking the Four Enochian Watc
  WIN: The elemental pillars open, granting you supreme command over the elements across the realm - cleansing land blights, reshaping terrain at will, or summoning storms that break enemy armies.
  HIT: The Watchtowers open, but choose 1: the elemental storm strips your mortal body of physical energy leaving you bedridden for weeks, an ancient cosmic entity passes through the portal observing your work, or the command proves exhausting requiring days of recovery.
  MISS: The Enochian gates collapse inward, tearing the fabric of local space and plunging the region into elemental chaos. Mark XP.
-

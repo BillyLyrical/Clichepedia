@@ -3,7 +3,13 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Rebellion) Weapon(None) Armo
 
 You sing truth from the gutter, seeing beauty in the broken and carrying the weight of lost love and divine betrayal. Your weapon is memory, your armour irony, your fate written in smoke and whiskey. Every move is a stanza in a long, aching song that trades personal cost for artistic truth affecting others. You will not win, but you will be remembered.
 
-Cantrips: Hum a tune that calms nearby animals; Write a note that arrives tomorrow; Make your voice echo unnaturally in empty rooms; Sing a lullaby that puts one person to sleep; Whisper so only one person hears you over noise; Make paper burn without flame.
+Cantrips:
+- Hum a tune that calms nearby animals.
+- Write a note that arrives tomorrow.
+- Make your voice echo unnaturally in empty rooms.
+- Sing a lullaby that puts one person to sleep.
+- Whisper so only one person hears you over noise.
+- Make paper burn without flame.
 
 1) Whisper Truth in Barroom (Social +CHA)
 When you speak a raw, inconvenient truth to a stranger in a dim place, roll+CHA.
@@ -41,4 +47,3 @@ When you choose the time and manner of your death as art, roll+DEX.
  WIN: Your death becomes legend; name sung for generations. Body vanishes.
  HIT: You die beautifully but wound someone you love in final act.
  MISS: Death is forgotten; no one mourns or sings. But you know.
-

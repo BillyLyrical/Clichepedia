@@ -4,7 +4,13 @@ Signature: Looks(Exotic, Striking) Background(Outsider) Drive(Curiosity, Protect
 
 Grey Elves are ancient, ethereal beings who dwell in the twilight between worlds. They move with melancholic grace, wielding arcane power with precision while remaining detached from mortal concerns. Their longevity has granted them wisdom but also a profound sorrow - they see too much and can do little to change it. Their magic is beautiful but dangerous, often attracting attention from worse things lurking in the spaces between reality.
 
-Cantrips: Flicker into near-invisibility; make an object seem ancient or new; create brief obscuring mist; speak with echoing distant voice; cause flowers to bloom or wither; step sideways out of reach momentarily.
+Cantrips:
+- Flicker into near-invisibility.
+- Make an object seem ancient or new.
+- Create brief obscuring mist.
+- Speak with echoing distant voice.
+- Cause flowers to bloom or wither.
+- Step sideways out of reach momentarily.
 
 1) Twilight Veil (Stealth +WIS)
 When you shroud yourself or others in the mists of the twilight realm to hide from detection, roll+WIS.
@@ -41,4 +47,3 @@ When you let your otherworldly presence and ancient sorrow influence those aroun
  WIN: They are captivated by your aura and will do what you ask, at least for now.
  HIT: Intrigued but their response is tinged with pity or unease; they comply but watch warily.
  MISS: Your melancholy repels them; they turn away, finding your presence too heavy to bear.
-

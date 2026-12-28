@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Devotion) Weapon(Improvis
 The cultist communes with entities beyond human comprehension, performing rituals and consulting forbidden texts to glimpse cosmic truth. Their devotion is absolute but their understanding is limited - they serve masters who view humanity as ephemeral and expendable. Each act of communion draws them closer to transcendence and further from their own humanity, a trade-off they make willingly even as it costs them everything familiar. The grand cosmic truths they seek often arrive wrapped in riddles or accompanied by petty annoyances, yet the cultist persists, driven by faith that transcends reason itself.
 
 Cantrips:
-- Whisper words in alien tongue that confuse listeners for a moment
-- Cause minor object to writhe or pulse with unnatural life briefly
-- See glimpse of future through scrying pool of blood or water
-- Summon small cloud of foul-smelling, sanity-diminishing mist
-- Make your shadow move independently from you for brief instant
-- Speak directly into someone's mind as if voice comes from beyond
+- Whisper words in alien tongue that confuse listeners for a moment.
+- Cause minor object to writhe or pulse with unnatural life briefly.
+- See glimpse of future through scrying pool of blood or water.
+- Summon small cloud of foul-smelling, sanity-diminishing mist.
+- Make your shadow move independently from you for brief instant.
+- Speak directly into someone's mind as if voice comes from beyond.
 
 1) The Stars Are Right (Thematic +WIS)
 When you gaze into the night sky and commune with cosmic forces, roll+WIS.
@@ -47,4 +47,3 @@ When you reveal true nature as hybrid offspring of humans and Deep Ones, roll+ST
  WIN: Choose two: terrify enemies into hesitation, rally allies with alien presence, gain advantage in close combat by revealing claws and gills, or heal Harm 2 through regenerative ability.
  HIT: Choose one of the above.
  MISS: Choose one but also suffer cost - choose one: lose control and attack nearest creature, expose yourself to danger, alienate someone important, or attract unwanted attention from beyond.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Rural) Drive(Survival) Weapon(Improvised)
 An OG Shaman channels the raw, untamed power of Ghur's beast spirits, drawing strength from claws, fangs, and fur. They commune with primal forces that whisper in their dreams and hunger in their blood, gaining formidable abilities at the cost of their own humanity. Each spell cast and ritual performed pulls them closer to the wild, manifesting in bestial features, feral instincts, and an ever-growing appetite for the hunt. The line between shaman and beast grows thinner with every use of their art, until they risk becoming nothing more than another predator stalking the shadows.
 
 Cantrips:
-- Beast Claws: Your hands become vicious claws; deal Harm 1 in melee but remain clawed for a short time.
-- Primal Roar: Let out a terrifying roar; nearby enemies must flee or hesitate, giving you an opening.
-- Eagle's Sight: Gain keen eyesight; see great distances and detect hidden details, though bright light may dazzle you.
-- Wolf's Speed: Move with the speed of a wolf; reach your destination swiftly before others can react.
-- Thorn Barrier: Create a wall of thorns that blocks movement and deals Harm 1 to anyone passing through it.
-- Spirit Whispers: Hear animal spirits' voices; gain a Clue about nearby creatures or dangers, but they may chatter incessantly.
+- Your hands become vicious claws; deal Harm 1 in melee but remain clawed for a short time.
+- Let out a terrifying roar; nearby enemies must flee or hesitate, giving you an opening.
+- Gain keen eyesight; see great distances and detect hidden details, though bright light may dazzle you.
+- Move with the speed of a wolf; reach your destination swiftly before others can react.
+- Create a wall of thorns that blocks movement and deals Harm 1 to anyone passing through it.
+- Hear animal spirits' voices; gain a Clue about nearby creatures or dangers, but they may chatter incessantly.
 
 1) Primal Communion (Magic +WIS)
 When you commune with the spirits of the wild to seek guidance or insight about a situation, roll+WIS.
@@ -47,4 +47,3 @@ When you invoke the power of your totem to aid yourself or an ally in a critical
  WIN: The totem grants a powerful boon; choose one: target shrugs off the next attack against them completely, their next strike deals Harm 3 regardless of weapon used, or they become immune to fear for the scene.
  HIT: The totem grants a lesser boon or comes with a cost; choose one: boon lasts only until end of turn, or ally becomes more bestial and aggressive while empowered.
  MISS: The totem demands a sacrifice; you must give up something valuable (item, memory, comfort) or the ally suffers Harm 1 from the totem's displeasure at your hesitation.
-

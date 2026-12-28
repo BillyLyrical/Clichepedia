@@ -5,12 +5,12 @@ Signature: Looks(Exotic) Background(Military) Drive(Devotion) Weapon(Martial) Ar
 A fanatical agent of the dark empire, draped in pompous rhetoric about racial destiny and divine purification. You move like a marionette wound too tight - jerking, precise, unnerving. Your grand speeches about collective purpose mask a serial killer's grin that splits your face when violence approaches. You believe yourself refined and purposeful, yet your death will sprout into a screaming black tree of corruption. The gap between your self-image as conqueror and your reality as grotesque puppet is the joke you never hear.
 
 Cantrips:
-- Whisper a curse that makes skin crawl for an hour
-- Summon a momentary shadow to obscure one face
-- Make eyes glow red with unnatural light briefly
-- Cause a wound to weep black ichor instead of blood
-- Speak in two voices at once, echoing and discordant
-- Make fingers elongate into needle points temporarily
+- Whisper a curse that makes skin crawl for an hour.
+- Summon a momentary shadow to obscure one face.
+- Make eyes glow red with unnatural light briefly.
+- Cause a wound to weep black ichor instead of blood.
+- Speak in two voices at once, echoing and discordant.
+- Make fingers elongate into needle points temporarily.
 
 1) By the Will of Lolth (Social +CHA)
 When you invoke divine authority to command or intimidate, roll+CHA.
@@ -44,4 +44,3 @@ When you lead a ritual or campaign to cleanse an area of the unworthy, roll+CHA.
 
 6) The Joker's Smile (Permission)
 When you are about to strike a foe, you may first fix them with your unnerving grin and cruel taunt. They must react before acting - flee, hesitate, or lunge at you in fear. If they hesitate, you gain the advantage of striking first without roll.
-

@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Improvis
 
 The Stormcaller is a pirate who has made pacts with the sea itself, trading memories, luck, and sometimes crew members for the power to bend wind and wave. They carry the salt in their bones and the hunger of drowned things in their dreams. Every storm they summon or still costs something - the ocean never gives, it only lends against collateral that grows with each use. Their ship is both sanctuary and bargaining chip, and those who sail with them know that when the winds howl, it may be nature speaking... or their captain listening.
 
-Cantrips: Call a sudden gust to scatter papers or extinguish candles; make rain fall in one spot for an hour; create a thin layer of ice on any surface; summon fog thick enough to hide a person; cause saltwater to seep from wounds; make the wind carry your voice twice as far.
+Cantrips:
+- Call a sudden gust to scatter papers or extinguish candles.
+- Make rain fall in one spot for an hour.
+- Create a thin layer of ice on any surface.
+- Summon fog thick enough to hide a person.
+- Cause saltwater to seep from wounds.
+- Make the wind carry your voice twice as far.
 
 1) Whispers of the Deep (Exploration +WIS)
 When you commune with the ocean's hidden voices during a voyage or near open water, roll+WIS.
@@ -38,4 +44,3 @@ When you still a raging storm to save your crew at the moment of greatest peril,
  WIN: Choose two costs from below that the sea accepts as payment. The storm ends and calm returns.
  HIT: Choose one cost. The storm breaks but leaves behind an unnatural stillness - no wind for days ahead.
  MISS: The sea refuses your payment and takes what it wants instead: your ship's luck turns permanently sour, and every future voyage begins with bad omens. Costs: a sailor vanishes beneath the waves; your ship's good fortune is spent (next voyage cursed); fish rot in nets and water tastes of death for a week; you inherit the storm's rage (take Harm 2 but can deal Harm 3 to one enemy before it fades).
-

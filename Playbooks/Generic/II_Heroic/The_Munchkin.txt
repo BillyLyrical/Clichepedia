@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Heavy) A
 The Munchkin is a power-gamer incarnate, obsessed with optimization, rule exploitation, and stacking advantages to create an absurdly overpowered character. They approach every situation as a puzzle to be solved through min-maxing, treating allies as accessories to their build and encounters as obstacles to be cheesed rather than experienced. Their tragicomic flaw is sacrificing genuine connection and spontaneity for hollow victory - they win everything but enjoy nothing, forever calculating the next advantage while missing the adventure itself.
 
 Cantrips:
-- Detect Magic Items (sense nearby enchanted objects)
-- Mending (repair minor damage to gear)
-- Light (illuminate dark areas)
-- Prestidigitation (minor magical tricks and effects)
-- Identify (learn properties of an item)
-- Mage Hand (manipulate objects at a distance)
+- Sense nearby enchanted objects.
+- Repair minor damage to gear.
+- Illuminate dark areas.
+- Minor magical tricks and effects.
+- Learn properties of an item.
+- Manipulate objects at a distance.
 
 1) Rules Lawyer (SOCIAL +INT)
 When you cite an obscure rule or exploit a technicality to gain advantage in a dispute or encounter, roll+INT.
@@ -40,4 +40,3 @@ When you use an unconventional shortcut or game-breaking tactic to bypass a chal
 
 6) Party Accessory (SOCIAL +CHA)
 You treat party members as extensions of your build. When entering a situation, assign each ally a specific role that synergizes with your plan. Each ally who accepts may act first in the encounter but must follow your lead - if they deviate or fail, you lose one item from your hoard to cover the mistake.
-

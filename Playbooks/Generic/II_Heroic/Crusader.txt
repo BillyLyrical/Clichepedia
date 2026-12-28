@@ -4,13 +4,13 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Martial) 
 
 The Crusader fights not merely with steel but with conviction, carrying the weight of divine mandate on their shoulders and in their sword arm. They see the world through the lens of sacred conflict - every battle a chapter in the eternal struggle between light and darkness, order and chaos. Their faith is both shield and weapon, inspiring allies to stand firm while reducing enemies to ash before holy fire. Yet certainty breeds its own perils: oaths made in passion become chains, declarations of evil provoke wars, and prayers unanswered test even the sturdiest soul. The Crusader must balance zeal with wisdom, knowing that heaven's signs are often subtle and human judgement frequently flawed.
 
-Cantrips (learn 1 per level):
-- Warm cold hands or feet
-- Light a candle without match
-- Purify a cup of water
-- Mend a torn cloth
-- Silence a noisy object for a moment
-- Make food taste slightly better
+Cantrips:
+- Warm cold hands or feet.
+- Light a candle without match.
+- Purify a cup of water.
+- Mend a torn cloth.
+- Silence a noisy object for a moment.
+- Make food taste slightly better.
 
 1) Pray for Sign (Thematic +WIS)
 When you kneel in prayer before a decision or crisis, asking your deity to guide you...
@@ -47,4 +47,3 @@ When you gaze into someone's eyes and pronounce judgement on their soul...
  WIN: You perceive their true nature clearly. Gain a Clue about what they hide or plan, and those who hear your declaration take notice.
  HIT: You sense something wrong but cannot name it; the person becomes defensive and openly hostile toward you.
  MISS: You misjudge them entirely - they're innocent or even good. Take Harm 1 (guilt) and must publicly acknowledge your error.
-

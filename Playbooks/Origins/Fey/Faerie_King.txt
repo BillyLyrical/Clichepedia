@@ -4,7 +4,13 @@ Signature: Looks(Imposing, Exotic) Background(Outsider) Drive(Ambition, Duty) We
 
 The Faerie King is not a benevolent ruler of wonder but a sovereign of cold beauty and harsh truths. His crown is a chain that binds him to an eternal winter court where time stands still and mortals flicker like mayflies. He speaks in riddles and formal decrees, bestows gifts that curdle into curses, and judges with absolute chill. The longer he rules, the less human he becomes - his warmth traded for dominion, his memories for power. Yet beneath the frost lies a lonely creature who craves recognition from creatures whose lives end before his seasons begin. His grand airs collide constantly with petty reality: he proclaims eternal edicts while slowly freezing into a statue of himself, commands winds that ignore him, and dances with stars that merely watch and remember.
 
-Cantrips: Breathe frost that numbs a wound or stings an eye; make your voice echo as if from far away; cause a single perfect snowflake to form on any surface; briefly make something taste of cold iron and old age; freeze a drop of water into a lens for seeing distant things; make your shadow move independently for a moment.
+Cantrips:
+- Breathe frost that numbs a wound or stings an eye.
+- Make your voice echo as if from far away.
+- Cause a single perfect snowflake to form on any surface.
+- Briefly make something taste of cold iron and old age.
+- Freeze a drop of water into a lens for seeing distant things.
+- Make your shadow move independently for a moment.
 
 1) The Crown of Eternal Frost (Social +CHA)
 When you assert dominion over your winter court or domain, roll+CHA.
@@ -41,4 +47,3 @@ When you cast the land into eternal winter or endure its full weight upon yourse
  WIN: The land is transformed completely; all who dwell within it are bound by your will for as long as the cold holds.
  HIT: The land transforms but the winter takes a piece of your soul - lose a memory or take Harm 2 from the strain of holding back the endless night.
  MISS: The winter turns against you; left alone in the cold with nothing but howling wind for company, you suffer Harm 3 and your domain begins to forget your name.
-

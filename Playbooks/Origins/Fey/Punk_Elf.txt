@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Rebellion) Weapon(Improvis
 A thousand years of faerie blood compressed into a leather jacket and safety pins. Punk Elves are ancient beings who chose the wrong century to be born - or perhaps the right one, if you believe in revolution. They wield chaos magic with the attitude of a pub brawler, inspire rebellion through noise and defiance, and navigate 1970s London's underworld with instinct honed over millennia. Their power is real but their manner is disposable; they treat eternity like a bad gig that'll be over soon.
 
 Cantrips:
-- Flicker into brief invisibility for a heartbeat
-- Make your voice echo as if from great distance
-- Cause small objects to float and spin erratically
-- Create a burst of coloured light and noise
-- Make yourself appear taller or shorter momentarily
-- Fill the air with the smell of ozone and old books
+- Flicker into brief invisibility for a heartbeat.
+- Make your voice echo as if from great distance.
+- Cause small objects to float and spin erratically.
+- Create a burst of coloured light and noise.
+- Make yourself appear taller or shorter momentarily.
+- Fill the air with the smell of ozone and old books.
 
 1) Anarchic Agility (COMBAT +DEX)
 When you dodge, leap, or perform an acrobatic stunt in combat, roll+DEX.
@@ -47,4 +47,3 @@ When you move with the flow of urban life - crowds, traffic, noise - you blend i
  WIN: You disappear completely; no one notices you even if they're looking.
  HIT: You're overlooked for now but someone suspicious keeps an eye on you from a distance.
  MISS: Your attempt is spotted; you must flee or explain yourself to whoever noticed.
-

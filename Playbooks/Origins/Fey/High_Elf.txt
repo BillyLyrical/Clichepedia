@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(Light) A
 An elf of the old blood, carrying centuries of memory in a body that barely ages. You move through mortal affairs with measured grace and ancient perspective, your innate magic woven into every gesture. Humans see beauty; dwarves see arrogance. Both are right. Your greatest enemy is not any rival but time itself - or rather, your peculiar relationship to it.
 
 Cantrips:
-- Speak in a voice that carries across great distances without effort
-- Make flowers bloom or wither at will within arm's reach
-- See in near-total darkness as if by daylight
-- Move silently even on gravel or broken glass
-- Recall any conversation you've had, word for word
-- Bend light slightly to make yourself appear taller or more imposing
+- Speak in a voice that carries across great distances without effort.
+- Make flowers bloom or wither at will within arm's reach.
+- See in near-total darkness as if by daylight.
+- Move silently even on gravel or broken glass.
+- Recall any conversation you've had, word for word.
+- Bend light slightly to make yourself appear taller or more imposing.
 
 1) Ancient Lore (Exploration +INT)
 When you consult your memory of forgotten things - old names, lost places, ancient grudges - roll+INT.
@@ -41,4 +41,3 @@ Your beauty and presence carry a fey quality that captivates and disorients mort
 
 6) Bind Through Custom (Narrative)
 When you establish an ancient custom, oath, or ritual binding between parties - a handshake sealing fate, a gift creating obligation - the GM must honour its terms for everyone bound by it. Breaking such bonds brings real consequences to all involved, determined by the nature of the bond itself. You may invoke one such binding per session to compel action or prevent betrayal.
-

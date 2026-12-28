@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Outsider) Drive(Ambition) Weapon(Improvi
 Once a being of apocalyptic power who ruled hells and shattered stars, now trapped in a frail, overlooked mortal shell - perhaps a scrawny scribe, clumsy stablehand, or mute orphan sweeping temple steps. But the old instincts remain: the memories of dominion, the hunger for fear in others' eyes, the knowledge that every empire falls. This class thrives on dramatic irony and escalating tension as the sleeping god of ruin slowly stirs, balancing the need to hide against the compulsion to reclaim what was lost.
 
 Cantrips:
-- Summon a small flame that burns cold and smells of brimstone
-- Make your shadow move independently for a brief moment
-- Whisper directly into someone's ear from across the room
-- Cause a coin or trinket to rust instantly in your palm
-- Briefly make yourself appear taller and more imposing
-- Create a faint smell of sulfur wherever you walk
+- Summon a small flame that burns cold and smells of brimstone.
+- Make your shadow move independently for a brief moment.
+- Whisper directly into someone's ear from across the room.
+- Cause a coin or trinket to rust instantly in your palm.
+- Briefly make yourself appear taller and more imposing.
+- Create a faint smell of sulfur wherever you walk.
 
 1) Invisible in Plain Sight (Stealth +CHA)
 When you try to fade into the background or be forgotten by those in power, roll+CHA.
@@ -47,4 +47,3 @@ When you confront someone who once feared or served you, roll+CHA.
  WIN: They are shaken - they hesitate, stammer, or reveal a secret. You gain leverage against them.
  HIT: They resist... but only by invoking a ward, relic, or ally tied to your downfall. Now you know their weakness.
  MISS: They laugh in your face - and trigger a memory of your defeat. Take Harm 1 until you prove yourself.
-

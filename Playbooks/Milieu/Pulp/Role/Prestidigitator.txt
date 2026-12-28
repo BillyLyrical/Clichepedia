@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improv
 A cheap and cheesy stage magician who turns every situation into a performance. You deal in sleight of hand, misdirection, and the art of the con - making the impossible look easy while hiding the real work behind a curtain of spectacle. Your tricks are obvious if examined too closely, which is why you never let anyone look carefully.
 
 Cantrips:
-- Make a coin appear from thin air
-- Produce a fluttering white dove (it's actually a trained pigeon)
-- Bend a spoon with your mind (you use a hidden magnet)
-- Make someone's voice sound like it's coming from elsewhere
-- Create a puff of coloured smoke that smells faintly of burnt sugar
-- Make an object seem heavier or lighter than it really is
+- Make a coin appear from thin air.
+- It's actually a trained pigeon.
+- You use a hidden magnet.
+- Make someone's voice sound like it's coming from elsewhere.
+- Create a puff of coloured smoke that smells faintly of burnt sugar.
+- Make an object seem heavier or lighter than it really is.
 
 1) Sleight Of Hand (Risk +DEX)
 When you palm, switch, or conceal an object with your hands, roll+DEX.
@@ -40,4 +40,3 @@ When you need to talk your way out of trouble by spinning an elaborate story on 
  WIN: They believe every word and give you exactly what you want.
  HIT: They buy in but demand something in return or become indebted to you.
  MISS: Your story unravels publicly, making the situation worse than before.
-

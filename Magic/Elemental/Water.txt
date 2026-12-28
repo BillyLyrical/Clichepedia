@@ -2,7 +2,7 @@
 
 This grimoire channels the patient, relentless power of water in all its forms - liquid, ice, and vapour. Its spells draw moisture from the air itself or command existing bodies of water to obey the caster's will. The magic is ancient and cold; each working leaves a lingering dampness that never quite dries, as if the deep remembers every drop it lends. Tide-callers who study this book learn to bargain with water spirits, understanding that water always returns eventually - sometimes in ways the caster did not anticipate. The codex's pages are perpetually slightly moist, and those who read it by lamplight often find themselves shivering from a chill that has no source.
 
-Cantrips
+Cantrips:
 - Condense morning dew into a drinkable cup of fresh water.
 - Freeze a thin layer of ice across the surface of a puddle.
 - Create a small puff of mist to obscure your face briefly.
@@ -81,4 +81,3 @@ When you draw a spiral in the sand, pour water at its center, and call upon the 
  WIN: A Greater Water Elemental rises - a towering shifting being of pure water that obeys your commands for the scene. It attacks with 4 Harm ignoring armour, can drown or grapple creatures, and is immune to non-magical physical damage until dismissed or banished.
  HIT: The elemental appears, but choose 1: it's bound to a specific task and will not deviate, smaller (Lesser Water Elemental dealing 3 Harm), or sensitive - losing strength in dry environments with damage reduced to 2.
  MISS: The elemental erupts as a torrential flood sweeping everyone in a 30-foot radius away for 3 Harm each - you are swept the farthest and the elemental dissipates in sulk. Mark XP.
-

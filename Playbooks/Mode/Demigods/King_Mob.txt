@@ -4,12 +4,12 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Rebellion) Weapon(Improvis
 You are the spark in the powder keg, the voice that turns grumbling into action. You stir discontent into fury and lead the charge against every throne, mill owner, and priest who hoards power while others starve. Your victories bring liberation and slaughter alike; you cannot control what you ignite, only where to strike the match. The mob is your weapon, your shield, and eventually your judge.
 
 Cantrips:
-- Anonymous Handbills - Pamphlets you scatter spread your message like wildfire through an entire district overnight.
-- Graffiti of the Discontent - Marks you leave inflame passions or reveal hidden truths to all who read them.
-- Rioter's Luck - A thrown stone or bottle always finds its mark, striking where it matters most.
-- Crowd's Embrace - Slip through grasping hands as if they were smoke; no grip holds you in a press of bodies.
-- Unyielding Chant - Your slogans linger for hours, rallying even the hesitant who hear them echo on the wind.
-- Pitchfork's Promise - A humble weapon in your hands strikes with uncanny precision, finding gaps in any armour.
+- Pamphlets you scatter spread your message like wildfire through an entire district overnight.
+- Marks you leave inflame passions or reveal hidden truths to all who read them.
+- A thrown stone or bottle always finds its mark, striking where it matters most.
+- Slip through grasping hands as if they were smoke; no grip holds you in a press of bodies.
+- Your slogans linger for hours, rallying even the hesitant who hear them echo on the wind.
+- A humble weapon in your hands strikes with uncanny precision, finding gaps in any armour.
 
 1) The Spark That Ignites (Social +CHA)
 When you turn a crowd's discontent into action, roll+CHA.
@@ -43,4 +43,3 @@ When the mob proclaims you their leader after a victory you led, roll+CHA.
  WIN: Their faith grants you unnatural charisma and resilience; Harm to you is reduced by one step until your leadership ends.
  HIT: Their devotion is fickle - choose one: they will abandon you the moment you falter; they expect impossible results and grow restless already.
  MISS: The crown becomes a noose; the mob sees you as just another ruler and their loyalty curdles into resentment.
-

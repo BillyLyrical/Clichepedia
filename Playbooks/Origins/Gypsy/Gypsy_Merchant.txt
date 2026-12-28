@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Trade) Drive(Ambition) Weapon(Improvised)
 A purveyor of cursed luxuries and miraculous poisons, whose caravan holds treasures no honest soul would sell. Every deal is a story with teeth; every coin carries a whisper of the fine print that bleeds. You wander from town to town, offering bargains that bind souls as surely as they fill purses.
 
 Cantrips:
-- A coin that always lands heads up when flipped for luck
-- Thread that leads you to the nearest potential buyer
-- Ink that writes itself into binding contract terms
-- A bell that rings when a deal is about to go sour
-- Dust that makes any item look new and desirable
-- Scales that weigh not weight but true value
+- A coin that always lands heads up when flipped for luck.
+- Thread that leads you to the nearest potential buyer.
+- Ink that writes itself into binding contract terms.
+- A bell that rings when a deal is about to go sour.
+- Dust that makes any item look new and desirable.
+- Scales that weigh not weight but true value.
 
 1) Silver-Tongued Contract (Social +CHA)
 When you make an offer they cannot refuse, roll+CHA.
@@ -46,4 +46,3 @@ When you close up shop for the final time in a place, roll+CHA.
  WIN: You vanish without a trace, leaving only debts and legends behind you.
  HIT: You escape, but one angry client remembers exactly what you look like.
  MISS: All old bargains come due at once as you try to leave; creditors appear everywhere.
-

@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Outsider) Drive(Survival) Weapon(Improvi
 A tiny, whiskered creature of elf-blood and mouse-quick reflexes. You live in the cracks between walls, behind cupboards, under floorboards - everywhere larger beings never look. Your world is one of discarded scraps, forgotten trinkets, and the constant threat of being stepped on or swatted like a pest. But you have something they don't: you can go anywhere, see everything, and slip away before anyone realises you were there. You prove your worth not through size but through cunning, courage, and an unshakeable belief that even the smallest creature matters.
 
 Cantrips:
-- Make a small object briefly glow or shimmer
-- Cause a faint squeaking noise from any direction you choose
-- Temporarily make yourself smell like cheese, bread, or old books
-- Create a tiny puff of smoke no larger than your fist
-- Make a dropped coin land exactly where you want it
-- Briefly animate a small stuffed toy or figurine to move on its own
+- Make a small object briefly glow or shimmer.
+- Cause a faint squeaking noise from any direction you choose.
+- Temporarily make yourself smell like cheese, bread, or old books.
+- Create a tiny puff of smoke no larger than your fist.
+- Make a dropped coin land exactly where you want it.
+- Briefly animate a small stuffed toy or figurine to move on its own.
 
 1) Small Enough to Slip By (Stealth +DEX)
 When you use your tiny size to sneak past someone or something that would notice a bigger creature, roll+DEX.
@@ -43,4 +43,3 @@ When you bolt from danger at top speed, using every scrap of agility and luck, r
  WIN: You escape cleanly; the threat loses track of you entirely.
  HIT: You get away but choose 1 - you drop something important in your haste, you wind up somewhere unfamiliar or inconvenient, or you attract the attention of something else while fleeing.
  MISS: Something catches you mid-flight - not the original threat but something new that was waiting just out of sight.
-

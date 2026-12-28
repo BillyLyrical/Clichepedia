@@ -50,4 +50,3 @@ When you invoke sacred flame to cleanse or destroy corruption, roll+INT.
  WIN: Deal Harm 3 to the target; if undead or spirit, deal Harm 4 instead.
  HIT: Deal Harm 2; the flames also singe nearby allies for Harm 1 each.
  MISS: The fire takes on a life of its own; deal Harm 1 to everyone including yourself as it burns what it will.
-

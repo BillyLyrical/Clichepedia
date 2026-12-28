@@ -2,13 +2,13 @@
 
 A well-worn volume of practical spellcraft compiled over decades by itinerant magicians and academy instructors alike. Its pages contain proven formulae across the seven schools - evocation, illusion, abjuration, transmutation, divination, enchantment, and conjuration - each tested in field conditions rather than comfortable study chambers. The grimoire emphasises efficiency: spells that achieve their purpose with minimal components, casting time, or risk of backlash. Marginal notes from previous owners warn of common failures and suggest workarounds for difficult circumstances. This is not theoretical magic; it is the trade knowledge of those who sell their services by the hour and cannot afford to fumble a working.
 
-Cantrips
-Snap your fingers and a small flame ignites on any dry surface.
-Make a coin or pebble hover briefly before dropping back down.
-Produce a sudden puff of coloured smoke to obscure vision momentarily.
-Chill a cup of water until it steams with cold mist.
-Cause an unlocked door to swing shut and latch itself quietly.
-Speak in a voice that carries clearly across a crowded room.
+Cantrips:
+- Snap your fingers and a small flame ignites on any dry surface.
+- Make a coin or pebble hover briefly before dropping back down.
+- Produce a sudden puff of coloured smoke to obscure vision momentarily.
+- Chill a cup of water until it steams with cold mist.
+- Cause an unlocked door to swing shut and latch itself quietly.
+- Speak in a voice that carries clearly across a crowded room.
 
 1) Feather Fall (I, Primal/Elemental [Air], WIS)
 When you or an ally within reach begins to fall from a dangerous height:
@@ -81,4 +81,3 @@ When you place your hand on a locked portal, gate, or sealed vault and speak the
  WIN: The lock disengages with a sound like thunder. The door, gate, or vault swings open - even if it is magically warded, enchanted, or bound by ancient runes. For a brief moment, all fastenings within earshot release simultaneously. This works on any physical or magical barrier of Domain scale.
  HIT: The lock opens, but choose 1: the spell is deafeningly loud - everyone for miles hears it, the mechanism is damaged and cannot be relocked, or the magic leaves a residual glow that marks the entrance as having been magically breached.
  MISS: The spell fails to open the lock, but instead seals it permanently. The door, gate, or vault is now magically locked until dispelled by equal or greater power - possibly forever. Mark XP.
-

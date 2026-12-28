@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity)
 You are a wilted flower child who never fully woke up from the magic dream of the sixties. Your mind remains fractured between reality and vision, shaped by too many trips and not enough answers. You wander seeking meaning in hallucination, communing with cosmic voices that may be real or may be your own deteriorating psyche speaking back at you. Others see a faded relic of a failed movement; you know better - the dream persists even when the world has forgotten it. Your gift is seeing what lies beneath surface reality. Your curse is never being certain whether what you perceive is truth or merely another layer of beautiful, terrible illusion.
 
 Cantrips:
-- Induce a brief, harmless hallucination in one person nearby
-- Make an object appear slightly different (colour, texture) for a moment
-- Hear whispers from close by that hint at hidden truths around you
-- Cause flowers or plants to bloom or wilt instantly on command
-- Create a momentary sense of peace or unease filling a room
-- See the aura or emotional state radiating from any living creature
+- Induce a brief, harmless hallucination in one person nearby.
+- Make an object appear slightly different (colour, texture) for a moment.
+- Hear whispers from close by that hint at hidden truths around you.
+- Cause flowers or plants to bloom or wilt instantly on command.
+- Create a momentary sense of peace or unease filling a room.
+- See the aura or emotional state radiating from any living creature.
 
 1) Acid Flashback (Exploration +WIS)
 When a sudden memory of a past trip or moment of enlightenment strikes you during a tense situation, roll+WIS.
@@ -47,4 +47,3 @@ When you navigate the blurred line between reality and hallucination to discern 
  WIN: You see through all illusion clearly; gain 2 Clues about what is real versus constructed or imagined by others around you.
  HIT: You glimpse truth but at a cost - take Harm 1 from mental strain or lose touch with shared reality temporarily for everyone else.
  MISS: The illusion consumes you; you're lost in a surreal nightmare while others move on without waiting patiently for your return.
-

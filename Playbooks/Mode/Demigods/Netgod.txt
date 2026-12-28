@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The sysadmin of reality - wrinkled, caffeinated, and terrifying when the CLI starts echoing back. You see the world as a badly configured simulation running on ancient hardware, and you've got the root password. Your power comes not from spells or muscle but from understanding how everything connects, where the vulnerabilities hide, and what happens when you send just the right packet at just the wrong moment.
 
 Cantrips:
-- The Infinite Loop: Make time stutter locally for one target.
-- VPN to Nowhere: Open a tunnel that exits somewhere else entirely.
-- Core Dump Divination: Read crash logs like tea leaves; gain 1 Clue.
-- sudo make me a sandwich: Reality complies with your request, at a cost.
-- Hex Editor Eyes: See and edit the raw data of one object or person.
-- Magic Smoke: Bottle the essence that escapes when tech dies; use later.
+- Make time stutter locally for one target.
+- Open a tunnel that exits somewhere else entirely.
+- Read crash logs like tea leaves; gain 1 Clue.
+- Reality complies with your request, at a cost.
+- See and edit the raw data of one object or person.
+- Bottle the essence that escapes when tech dies; use later.
 
 1) Root Access (Risk +INT)
 When you assert dominance over a system - machine, organisation, or institution - roll+INT.
@@ -44,4 +44,3 @@ When you strike through the network itself, sending a packet so large it crashes
 
 6) Daemon Whisperer (Social)
 You can summon or corrupt autonomous processes to serve you. At any time, call forth a daemon that will execute one specific task without rest until complete. It cannot be reasoned with, only given new instructions or killed. Daemons you create are loyal but literal; they do exactly what you say, not what you mean.
-

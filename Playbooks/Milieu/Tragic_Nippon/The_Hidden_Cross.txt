@@ -4,7 +4,13 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvi
 
 Your God is forbidden here. The sacraments you perform must be whispered in cellars, your scriptures hidden beneath floorboards. The shogunate hunts your kind with fire and blade, yet still you minister to the desperate and damned. Every miracle risks discovery, every prayer could be your last. Will your faith survive the persecution, or will you break upon the rack of this cruel land?
 
-Cantrips: Bless a weapon against evil spirits. Create small light to read scriptures by night. Heal minor wounds with consecrated water. Multiply bread slightly for the hungry. Silence sounds within arm's reach. Reveal hidden writing or sacred symbols.
+Cantrips:
+- Bless a weapon against evil spirits.
+- Create small light to read scriptures by night.
+- Heal minor wounds with consecrated water.
+- Multiply bread slightly for the hungry.
+- Silence sounds within arm's reach.
+- Reveal hidden writing or sacred symbols.
 
 1) Baptism in Shadows (Social +CHA)
 When you perform a secret sacrament for a convert, roll+CHA.
@@ -41,4 +47,3 @@ When you hear the final confession of a dying soul, roll+WIS.
  WIN: Their sins are absolved. You gain divine insight - learn one truth about your situation or receive a boon from God.
  HIT: They find peace, but choose one: their sins weigh on you instead; their death reveals a terrible secret to you; or you see the face of their despair and it resembles yours.
  MISS: They die screaming, damned. And you wonder if you were ever truly a priest at all.
-

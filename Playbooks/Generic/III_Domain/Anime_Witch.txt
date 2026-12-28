@@ -4,7 +4,13 @@ Signature: Looks(Striking) Background(Academic) Drive(Protection) Weapon(Exotic)
 
 The Anime Witch is a dramatic engine caught between wonder and trauma, magic and consequence, friendship and sacrifice. She channels raw emotion into world-bending spells, seals pacts with mysterious entities, and stands ready to protect those she loves at any cost — even her own existence. Her power grows through escalating choices that blur the line between mortal girl and cosmic force, forcing her to defy fate itself or ascend beyond the veil of reality.
 
-Cantrips: Summon Familiar, Cast Glamour, Levitate Object, Burst of Sparkles, Soothing Touch, Sense Magic.
+Cantrips:
+- Summon Familiar.
+- Cast Glamour.
+- Levitate Object.
+- Burst of Sparkles.
+- Soothing Touch.
+- Sense Magic.
 
 1) Protect Them at Any Cost (Risk +CHA)
 When you interpose yourself between danger and someone you care about, roll+CHA.
@@ -40,4 +46,3 @@ When you directly challenge the Story, the GM, or the Cosmic Script that binds y
 When you reach the edge of magic's limit after taking Harm 3 or more in a single scene, you may choose to transcend or dissolve.
  If you ascend: You become myth — choose to be a constellation, a whispered prayer, a guardian spirit, or a force of nature. You may occasionally intervene (once per session), but never as yourself again.
  If you shatter: Your magic, memories, and self scatter across dimensions. The GM holds fragments; they will release them for a price (a Clue, an item, or a favor).
-

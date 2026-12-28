@@ -2,7 +2,7 @@
 
 A grimoire of void magic, its pages seem to drink the light around them. The spells within draw on non-existence itself - the gaps between things, the silence after sound ceases, the cold that remains when warmth has gone. Casting from this book requires a transaction with absence: you borrow nothingness and must eventually return it, often at a cost. Practitioners speak of the void not as empty but as hungry, patient, and ancient. Those who wield these arts grow quieter over time, their shadows deeper, until some say they begin to fade even from memory. The magic works through erosion rather than creation - unmaking what is, leaving only what should never have been touched.
 
-## Cantrips
+Cantrips:
 - Flicker a candle into absolute darkness for one heartbeat.
 - Make your footsteps produce no sound at all.
 - Cause a dropped object to fall without clinking or thudding.
@@ -10,7 +10,7 @@ A grimoire of void magic, its pages seem to drink the light around them. The spe
 - Pull the colour from a single flower until it turns grey.
 - Leave behind a patch of unnatural cold on stone steps.
 
-## Spells
+Spells
 
 1) Null Pulse (I, Void/Combat, INT)
 When you release a short burst of void energy at a target or magical effect in a room:
@@ -83,4 +83,3 @@ When you open the cosmic abyss to erase a concept, stronghold, or faction from e
  WIN: The target is unmade - pulled into the void so completely that it never existed in reality or history for anyone who witnessed it.
  HIT: Reality is unmade, but choose 1: the void leaves a gaping hole in local geometry that threatens all nearby creation, your own existence is erased alongside the target, or ancient void entities enter reality through the breach.
  MISS: The cosmic abyss swallows more than intended, unraveling an entire domain into pure, eternal non-existence. Mark XP.
-

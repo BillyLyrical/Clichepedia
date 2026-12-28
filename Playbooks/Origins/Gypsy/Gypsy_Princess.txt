@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Light) Ar
 The Gypsy Princess is a vision of fire and twilight, too radiant to ignore and too cursed to keep. Her beauty summons devotion and dread in equal measure; every triumph accelerates her approach to doom. She trades precious things for miracles, reads fate in candlelight and cards, and dances with spirits who watch but never help. When the end comes - as it must - she will choose how to meet it, turning death itself into one last performance of power and grace.
 
 Cantrips:
-- Make a single rose bloom from your palm or an empty vase
-- Whisper a secret that only one chosen person can hear
-- Cast a brief glamour over yourself or a small object for one minute
-- Read the immediate future in tea leaves, cards, or scattered bones
-- Sing a note that calms a frightened animal or unsettles a guard
-- Bind two objects together with a ribbon of shimmering light
+- Make a single rose bloom from your palm or an empty vase.
+- Whisper a secret that only one chosen person can hear.
+- Cast a brief glamour over yourself or a small object for one minute.
+- Read the immediate future in tea leaves, cards, or scattered bones.
+- Sing a note that calms a frightened animal or unsettles a guard.
+- Bind two objects together with a ribbon of shimmering light.
 
 1) The Princess's Omen-Touched Beauty (Social +CHA)
 When you use your allure to charm or disarm someone, roll+CHA.
@@ -47,4 +47,3 @@ Once per story, when doom finally comes for you, choose how to meet it:
 - A Lover's Farewell: You perish in their arms, leaving them with a gift and a curse of your choosing.
 - A Villain's Triumph: You fall but your death unravels their victory; describe how they lose everything they sought.
 - A Twist of Fate: You cheat death but someone else must pay; name who takes your place and what happens to them.
-

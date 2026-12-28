@@ -5,12 +5,12 @@ Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armou
 Born to halls of whispering silk and ink-stained privilege, you wield poetry like daggers and genealogy like siege weapons. The peasants think you fragile; the warriors call you useless. But when the nightingale sings of fallen houses, even shoguns listen - and your ancestors' blood remembers everything. Your station is a gilded cage: magnificent to behold, fatal to escape.
 
 Cantrips:
-- Write a character that glows faintly for an hour
-- Make ink flow uphill on paper briefly
-- Cause a wax seal to stamp itself once
-- Warm cold tea without fire or breath
-- Make a dropped scroll land face-up always
-- Silence one voice in a crowded room momentarily
+- Write a character that glows faintly for an hour.
+- Make ink flow uphill on paper briefly.
+- Cause a wax seal to stamp itself once.
+- Warm cold tea without fire or breath.
+- Make a dropped scroll land face-up always.
+- Silence one voice in a crowded room momentarily.
 
 1) Ancestors' Ink Runs Red (Social +CHA)
 When you invoke your lineage to command or shame someone of lower station, roll+CHA.
@@ -44,4 +44,3 @@ When your house falls to ruin, choose how you meet destiny:
 - Die beautifully in a recorded act of seppuku; your death poem becomes a national treasure
 - Disappear into the night, becoming a ghostly advisor to those who find your scrolls
 - Live on in shame, your knowledge the only currency left - sell it dearly
-

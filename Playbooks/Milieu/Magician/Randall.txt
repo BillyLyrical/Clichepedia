@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Improvis
 The Walkin' Dude is not a man but an idea that learned to breathe. He arrives uninvited in every world, wearing whatever face suits the moment - old farmer, used car salesman, tall dark stranger with sunglasses and a cowboy hat. He makes deals whose fine print is written in blood, opens doors to places that should not exist, and watches with genuine delight as civilisations unravel thread by thread. His power is absolute but his tastes are petty; he could destroy all creation yet prefers to ruin individual lives through small cruelties and perfectly timed betrayals.
 
 Cantrips:
-- Summon a crow that speaks one truth before dying
-- Make an object appear ancient or new at will
-- Cause all lights to flicker and dim momentarily
-- Whisper directly into someone's ear from any distance
-- Make your shadow move independently for a few seconds
-- Turn water in any container bitter and undrinkable
+- Summon a crow that speaks one truth before dying.
+- Make an object appear ancient or new at will.
+- Cause all lights to flicker and dim momentarily.
+- Whisper directly into someone's ear from any distance.
+- Make your shadow move independently for a few seconds.
+- Turn water in any container bitter and undrinkable.
 
 1) The Walkin' Dude Arrives (Social +CHA)
 When you enter a new place or situation, roll+CHA. Your mere presence shifts the balance of power.
@@ -49,4 +49,3 @@ When you unleash your full malevolent presence to break someone's spirit or real
  WIN: They shatter; their will, plans, or very world cracks under the weight of what you reveal.
  HIT: You wound them deeply but they glimpse something about you that terrifies even them.
  MISS: Your power overreaches; you tear at yourself as much as them and suffer Harm 3.
-

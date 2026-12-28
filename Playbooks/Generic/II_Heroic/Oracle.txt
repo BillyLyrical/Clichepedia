@@ -47,4 +47,3 @@ When you offer your blood in ritual exchange for knowledge from beyond, roll+DEX
  WIN: The gods grant you a vision of unparalleled clarity. Ask the GM three questions and receive direct answers; the blood loss is minor.
  HIT: The vision is clouded but real. Ask two questions, one answer is true and one is half-true; take Harm 1 from blood loss.
  MISS: The gods take more than you offered. Take Harm 2, and for seven days you see only in shades of red - the colour of sacrifice.
-

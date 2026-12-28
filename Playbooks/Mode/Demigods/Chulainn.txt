@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Military) Drive(Ambition) Weapon(Heavy) Ar
 The Chulainn godling is both hero and monster, a storm of war wrapped in mortal flesh. You carry the blood of Lugh in your veins and the curse of the ríastrad in your bones. Every oath you swear binds you tighter to a destiny that demands glory at the cost of humanity itself. Will you die with honour, or live long enough to become a legend feared even by gods?
 
 Cantrips:
-- Hound's Snarl: Your voice carries the growl of Cu Chulainn's namesake, unnerving beasts within earshot.
-- Hero's Glow: In battle your skin gleams faintly, making you a beacon for allies to rally around.
-- Feat of the Fianna: Perform one impossible athletic stunt - leap across chasms or scale sheer walls as if gravity were suggestion.
-- Spear's Memory: Your weapon hums when near a foe it has wounded before, guiding your hand.
-- Warrior's Breath: Exhale mist that swirls like phantom armies, confusing and delaying pursuers.
-- Oath-Knot: Tie a knot that only the worthy can undo; use it to seal bargains or bar doors against the unproven.
+- Your voice carries the growl of Cu Chulainn's namesake, unnerving beasts within earshot.
+- In battle your skin gleams faintly, making you a beacon for allies to rally around.
+- Perform one impossible athletic stunt - leap across chasms or scale sheer walls as if gravity were suggestion.
+- Your weapon hums when near a foe it has wounded before, guiding your hand.
+- Exhale mist that swirls like phantom armies, confusing and delaying pursuers.
+- Tie a knot that only the worthy can undo; use it to seal bargains or bar doors against the unproven.
 
 1) Ríastrad (COMBAT +CON)
 When you let the battle fury take hold of your body, roll+CON.
@@ -46,4 +46,3 @@ When you feast among warriors or claim your share of spoils after battle, roll+D
  WIN: The meal invigorates body and spirit. You and all who eat with you recover from Harm 1, and tales of your deeds spread - gain a Clue about someone who now knows your name.
  HIT: The feast stirs rivalries as well as strength. Recover from Harm 1 yourself, but one companion challenges you to prove your worth through combat or boast.
  MISS: Your portion draws unwanted attention. You recover nothing, and someone at the table - enemy or otherwise - makes a claim against you that must be settled before you leave.
-

@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Academic) Drive(Duty) Weapon(Martial) Armo
 The Eldritch Knight is a warrior who has learned to weave spellcraft into their fighting style, channeling arcane power through blade and shield alike. They train rigorously in both swordplay and sorcery, understanding that true mastery comes from combining these disciplines rather than choosing between them. In battle, they are unpredictable - one moment swinging their weapon with brutal force, the next casting spells that twist reality itself. Their magic is practical and direct, focused on enhancing their combat abilities rather than grand displays of power.
 
 Cantrips:
-- Spark: Create a small flame to light fires or signal allies
-- Mending: Repair minor damage to gear or objects
-- Gust: Push objects or creatures slightly with air pressure
-- Ward: Create a brief protective barrier against one attack
-- Detect Magic: Sense nearby magical auras or enchantments
-- Light: Illuminate an area or object with steady light
+- Create a small flame to light fires or signal allies.
+- Repair minor damage to gear or objects.
+- Push objects or creatures slightly with air pressure.
+- Create a brief protective barrier against one attack.
+- Sense nearby magical auras or enchantments.
+- Illuminate an area or object with steady light.
 
 1) Spellblade Strike (Combat +STR)
 When you strike an enemy with your weapon channeling magic through it, roll+STR.
@@ -47,4 +47,3 @@ When you take a moment to recover your magical energy through physical exertion,
  WIN: You regain all your spell slots and feel refreshed.
  HIT: You regain one spell slot but are exhausted; you must rest before casting again.
  MISS: You regain nothing and the effort leaves you vulnerable; you take Harm 1.
-

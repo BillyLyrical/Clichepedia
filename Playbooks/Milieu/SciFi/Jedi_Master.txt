@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Duty,Protection) Weapon(
 A wise and disciplined warrior of the Jedi Order who wields a lightsaber and channels the Force to protect the innocent, guide others toward enlightenment, and maintain balance against the creeping darkness. Calm under pressure yet prone to speaking in riddles that bewilder allies as much as enemies, the Master carries the weight of centuries of tradition while still struggling with personal doubts and the ever-present temptation of greater power through the dark side.
 
 Cantrips:
-- Ignite or extinguish your lightsaber with a thought
-- Sense the emotional state of anyone nearby
-- Make small objects float briefly before you
-- Heal minor wounds on yourself with focused meditation
-- Create a brief illusion to distract or mislead
-- Enhance your hearing or sight for a moment
+- Ignite or extinguish your lightsaber with a thought.
+- Sense the emotional state of anyone nearby.
+- Make small objects float briefly before you.
+- Heal minor wounds on yourself with focused meditation.
+- Create a brief illusion to distract or mislead.
+- Enhance your hearing or sight for a moment.
 
 1) Perceive the Force (Exploration +WIS)
 When you reach out with the Force to sense danger or hidden truths, roll+WIS.
@@ -41,4 +41,3 @@ When you rally allies before or during a fight with words of wisdom or Force-enh
 
 6) Embrace the Dark Side (Risk +CON)
 When you deliberately tap into dark side power for a moment of need, describe what you seek to accomplish. You succeed automatically but must then choose one consequence: take Harm 2 from the strain; your Padawan witnesses this and their trust in you wavers; or you gain a Clue about a dark side temptation that will plague you later.
-

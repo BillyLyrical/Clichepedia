@@ -5,12 +5,12 @@ Signature: Looks(Polished) Background(Academic) Drive(Ambition) Weapon(Exotic) A
 You are a gentleman scholar who buttons his waistcoat before summoning demons and cites peer-reviewed journals on necromancy. Your laboratory smells of formaldehyde and old parchment; your library contains books that breathe. You believe death is merely an administrative error that can be corrected with the right contract, the proper ritual, and sufficient intellectual rigour. Every success costs something - a memory, a year of life, a moral compromise - but you keep meticulous ledgers and consider yourself quite fair in your dealings with the abyss.
 
 Cantrips:
-- Summon a small flame that burns cold and smells of grave soil
-- Cause a dead bird to flutter briefly, croaking one word
-- Write in invisible ink that appears only under candlelight
-- Make your voice echo as if from an empty crypt
-- Bind a minor spirit to a coin for three minutes of service
-- Turn water into weak tea or vice versa at will
+- Summon a small flame that burns cold and smells of grave soil.
+- Cause a dead bird to flutter briefly, croaking one word.
+- Write in invisible ink that appears only under candlelight.
+- Make your voice echo as if from an empty crypt.
+- Bind a minor spirit to a coin for three minutes of service.
+- Turn water into weak tea or vice versa at will.
 
 1) I Have Calculated the Cost (Risk +INT)
 When you consult your grimoires or laboratory notes to prepare for danger, roll+INT.
@@ -47,4 +47,3 @@ When you dissect a metaphysical phenomenon to understand its mechanics, roll+INT
  WIN: You grasp its structure; name one way to disrupt, contain, or exploit it and the GM must honour this as valid.
  HIT: You understand it but your meddling destabilises it - it grows stronger or spreads to affect someone you care about.
  MISS: You trigger its wrath; it now knows your true name and will seek you out specifically.
-

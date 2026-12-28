@@ -2,7 +2,7 @@
 
 This grimoire contains the Enochian art as revealed to John Dee by his familiar spirit through the shew-stone in the late sixteenth century. The magic operates through precise invocation of divine names, tracing of sacred sigils, and recitation of the forty-eight Calls that open gates between our world and the celestial hierarchies. Practitioners must maintain ritual purity, employ consecrated tools such as the brass ring inscribed with PELE, and observe the planetary hours when summoning the Heptarchs or Watchtower kings. The cost is exacting: failed pronunciations draw astral entities into the circle, prolonged scrying exhausts the mind, and binding powerful spirits requires continuous vigilance. Those who master this art command authority over lesser intelligences, perceive hidden truths through angelic vision, and may ultimately ascend through the thirty Aethyrs to commune with the highest archangels themselves.
 
-## Cantrips
+Cantrips:
 - Trace a minor sigil that wards off small pests and insects for an hour.
 - Speak a divine name aloud to illuminate your immediate surroundings briefly.
 - Draw a quick circle on parchment that calms one agitated animal or person.
@@ -10,7 +10,7 @@ This grimoire contains the Enochian art as revealed to John Dee by his familiar 
 - Inscribe a temporary mark that reveals whether water is poisoned or safe.
 - Chant a short Call fragment to silence all sound within arm's reach momentarily.
 
-## Spells
+Spells
 
 1) Gazing into the Shew-Stone (I, Enochian/Exploration, WIS)
 When you peer into an obsidian mirror or crystal sphere to commune with angelic guides:
@@ -83,4 +83,3 @@ When you recite the complete sequence of Enochian Calls over the Great Tablet of
  WIN: The fabric of existence bends to your will; you cleanse a stronghold of deep corruption, rebuild a destroyed settlement in a single night, or reset local history so that a pivotal disaster never occurred.
  HIT: Reality rewrites itself, but choose 1: your physical body permanently transforms into a pillar of divine light from which you can no longer descend to the material world, a cosmic entity awakes to test the new order and may demand tribute, or those who remember the previous timeline experience persistent déjà vu and psychological distress.
  MISS: The Enochian gates collapse inward, tearing local reality apart and casting the region into primordial chaos from which recovery will take generations. Mark XP.
-

@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Academic) Drive(Curiosity) Weapon(Improv
 An OG Mentalist is a master of the invisible war between minds, wielding telepathy, illusion, and psychic force to read thoughts, bend wills, and reshape perception itself. They thrive on mental prowess over brute strength, preferring to know what everyone thinks before they say it - and then making them think something else entirely. But every foray into another's mind leaves an imprint; the more you dominate others' thoughts, the harder it becomes to distinguish your own memories from theirs, your fears from their anxieties. The great irony of the mentalist is that while they can control any number of minds around them, their own identity grows increasingly fragmented - a collage of borrowed thoughts and echoed emotions. They must constantly shield themselves not just from psychic intrusion by others, but from the creeping dissolution of self that comes with prolonged use of their gifts.
 
 Cantrips:
-- Read surface thoughts of one nearby person for a moment
-- Create a brief distracting illusion (smoke, noise, flicker)
-- Calm or agitate one creature's emotions slightly
-- Move a small object a short distance with your mind
-- Sense if someone is lying to you right now
-- Shield your own thoughts from casual probing for a few minutes
+- Read surface thoughts of one nearby person for a moment.
+- Smoke, noise, flicker.
+- Calm or agitate one creature's emotions slightly.
+- Move a small object a short distance with your mind.
+- Sense if someone is lying to you right now.
+- Shield your own thoughts from casual probing for a few minutes.
 
 1) Mind Probe (Exploration +INT)
 When you use psychic abilities to extract information from a creature's mind, roll+INT.
@@ -44,4 +44,3 @@ When you establish a telepathic connection with a creature for silent communicat
  WIN: The link is strong and clear; seamless two-way communication without interference.
  HIT: The link works but is fragile; the target can sense your presence in their mind throughout.
  MISS: Thought echoes - your thoughts broadcast to everyone nearby, not just your intended target; they all hear you.
-

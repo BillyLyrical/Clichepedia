@@ -2,7 +2,7 @@
 
 This weathered tome of oak boards and sinew binding contains the old magic of Ireland's first people, passed down through druids and seanchaí since before the coming of the Milesians. Its pages record workings in Ogham script - not mere letters but living grooves that channel the breath of the land itself. The spells herein draw upon the sovereignty of the soil, the war-fury of the Morrígan, the silver craftsmanship of Goibniu, and the ancient pacts made at Tlachtga's fire. To wield them is to bargain with powers older than memory: the sidhe lords who slumber beneath the barrows, the boundary stones that mark sacred ground, and the mist-shrouded Otherworld where time flows differently. Each working demands respect for the old ways - proper words, correct gestures, and an understanding that magic is never free; it is always a transaction with forces that remember everything.
 
-## Cantrips
+Cantrips:
 - Carve a rune on wood to sense nearby danger or safety.
 - Whisper to summon a brief patch of concealing fog.
 - Brew a quick draught that eases minor pain and fatigue.
@@ -10,9 +10,9 @@ This weathered tome of oak boards and sinew binding contains the old magic of Ir
 - Speak in bird-voice to send a short message across fields.
 - Kindle flame with a snap of fingers and a muttered word.
 
-## Spells
+Spells
 
-### Tier I
+Tier I
 
 1) Ogham of the Sacred Tree (I, Runic/Exploration, WIS)
 When you carve an Ogham inscription onto a wooden stave or stone marker to read the energy of a place:
@@ -50,7 +50,7 @@ When you anoint a standing stone or boundary marker with sacred oils and milk:
  HIT: The ward holds, but choose 1: powerful foes can force their way through by taking harm, the stone cracks under pressure (breaking after one major clash), or you must maintain an uninterrupted chant.
  MISS: The stone shatters, sending sharp fragments outward and dealing 1 harm to nearby allies. Mark XP.
 
-### Tier II
+Tier II
 
 7) Cry of the Banshee (II, Evocation/Combat, CHA)
 When you release a piercing, mournful wail echoing the Bean-Sídhe's lament across the battlefield:
@@ -76,7 +76,7 @@ When you call upon Nuada's legendary resolve to replace weakness with unstoppabl
  HIT: The silver light flares, but choose 1: the magic burns through your weapons, rendering them brittle after battle, the blinding light exposes your position across miles, or the effort leaves your arm completely numb (-2 forward to physical acts).
  MISS: The divine light blinds your squad instead of your foes, leaving you vulnerable to an immediate counter-attack. Mark XP.
 
-### Tier III
+Tier III
 
 11) Raising of the Sun Wheel (III, Weather/Narrative, INT)
 When you light a massive fire atop a sacred hill during a solstice or festival night to bless the realm:
@@ -89,4 +89,3 @@ When you unseal an ancient megalithic tomb to command the slumbering hosts of th
  WIN: An ancient court of mythical warriors rises from the earth to alter the fate of a campaign - laying siege to a city, reshaping the landscape, or driving an entire invading army into the sea.
  HIT: The Tuatha Dé Danann rise, but choose 1: they demand sovereign control over a province of your realm, they take an important companion into the Underworld as hostage, or they remain active and wage war indiscriminately across the continent.
  MISS: You disturb the mound incorrectly. The ancient lords drag you straight into the earth, trapping you in the fairy realm forever. Mark XP.
-

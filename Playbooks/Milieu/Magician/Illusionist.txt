@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Underworld) Drive(Curiosity) Weapon(Impro
 The OG Illusionist warps perception into something darker than mere trickery. This is not parlor magic or cheerful stagecraft; it is mind-bending sorcery that confounds, terrifies, and unravels the senses. Their illusions bleed into reality, leaving scars on those who witness them. They pursue truth through fiction, proving that what people believe matters more than what exists.
 
 Cantrips:
-- Phantom Flame (illusory fire burns without heat)
-- Echoes of the Forgotten (ghostly apparitions of regrets appear)
-- The Crawling Skin (flesh seems alive and escaping)
-- The Endless Stair (staircase loops forever)
-- The Hollow Mirror (twisted reflection shows darkest self)
-- The Whispering Gallery (room fills with indistinguishable whispers)
+- Illusory fire burns without heat.
+- Ghostly apparitions of regrets appear.
+- Flesh seems alive and escaping.
+- Staircase loops forever.
+- Twisted reflection shows darkest self.
+- Room fills with indistinguishable whispers.
 
 1) The Fractured Mirror (Magic +INT)
 When you create an illusion to deceive or distract, roll+INT.
@@ -47,4 +47,3 @@ When you dispel or see through an illusion, roll+WIS.
  WIN: The illusion is shattered and you see the truth clearly for all present to witness.
  HIT: The illusion fades but the truth revealed is worse than imagined; the GM tells you what you uncover that troubles you deeply.
  MISS: The illusion consumes you instead; you believe it to be real and act accordingly until dispelled by another means.
-

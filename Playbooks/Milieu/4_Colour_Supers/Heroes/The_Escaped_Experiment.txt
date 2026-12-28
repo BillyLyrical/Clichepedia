@@ -4,12 +4,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised)
 A victim of unethical experimentation, you carry a single subtle enhancement - perhaps enhanced pain tolerance, perfect memory, or night vision - but at a psychological and physical cost. Your body is altered, unstable, haunted by what was done to it. You are hunted by those who created you, and every use of your gift reminds you that the experiment never truly ended; it merely changed location.
 
 Cantrips:
-- Pain Suppression Tattoos: Faded symbols dull agony when pressed; each use risks addiction.
-- Improvised Stimulant Syringe: Adrenaline cocktail grants burst of energy but accelerates deterioration.
-- Thermal-Proof Gloves: Grip searing metal or freeze-locked doors; fingertips stay numb for hours.
-- Mnemonic Trigger Object: Small item jogs perfect recall of a specific memory when touched.
-- Subdermal Tracker Jammer: Crude implant disrupts surveillance tech; causes migraines when active.
-- Restraint Fracture Technique: Dislocate your thumb to slip cuffs; it never heals quite right afterward.
+- Faded symbols dull agony when pressed; each use risks addiction.
+- Adrenaline cocktail grants burst of energy but accelerates deterioration.
+- Grip searing metal or freeze-locked doors; fingertips stay numb for hours.
+- Small item jogs perfect recall of a specific memory when touched.
+- Crude implant disrupts surveillance tech; causes migraines when active.
+- Dislocate your thumb to slip cuffs; it never heals quite right afterward.
 
 1) Unnatural Instincts (COMBAT +WIS)
 When you rely on your unnatural enhancements in a crisis, roll+WIS.
@@ -46,4 +46,3 @@ When you confront someone tied to your past as an experiment subject, roll+CHA.
  WIN: You unnerve them - they hesitate, confess something important about what was done to you, or flee from your presence in genuine fear of what you've become.
  HIT: They react, but pick one: they call for backup immediately and try to regroup, they attempt to manipulate you with half-truths about your condition, or they reveal unsettling knowledge about you that shakes your confidence in your own identity.
  MISS: They've been waiting for you - and they're prepared with something specific designed to counter what you are, turning the confrontation into a trap rather than an encounter.
-

@@ -2,7 +2,7 @@
 
 A compendium of banishment rites used by wardens and exorcists to repel incursions from foreign planes. Its magic relies on protective sigils, holy icons, and ritual gestures that impose order upon chaotic otherworldly forces. Casting these spells often demands physical stamina or material sacrifices, and failure can attract the very entities one seeks to expel. The text warns of spiritual tethers, soul-contracts, and dimensional rifts that threaten mortal realms, offering methods to sever such links and seal breaches between worlds. Practitioners must balance potent expulsion with the risk of backlash, as banishment magic can scar landscapes, exhaust casters, or even draw planar horrors closer when misapplied.
 
-Cantrips
+Cantrips:
 - Trace a protective sigil that repels minor spirits for one hour.
 - Produce a faint holy light that reveals hidden entities nearby.
 - Snap the spiritual thread binding a small object to its master.
@@ -83,4 +83,3 @@ When you rewrite cosmic geometry to permanently sever a domain's connection to a
  WIN: The targeted plane is excised from the domain forever; its influence, entities, and magic cease to exist there.
  HIT: The plane is severed, but choose 1: the removal creates a permanent void in the multiverse that draws in surrounding realities, magic tied to that plane dies across all mortals in the region, or your existence is erased from historical memory within the domain.
  MISS: The cosmic severance misfires, severing the domain itself from reality and drifting it into the void. Mark XP.
-

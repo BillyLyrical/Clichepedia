@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improv
 The Gambler treats existence as one endless high-stakes game where rules are fluid and consequences divine. Every win makes you bolder, every loss more desperate, and the longer you play the more the game plays you. You bluff, cheat, read tells, and make deals with entities beyond mortal comprehension - always seeking the edge that turns fortune's wheel in your favour. But the house always collects eventually, and what you stake grows ever more precious until you are gambling not just possessions but memories, years of life, and finally your very soul.
 
 Cantrips:
-- Loaded Dice: They always land on your chosen number once per night.
-- Coin of Destiny: When flipped, it reveals a hidden truth (but never the same one twice).
-- Smoke and Mirrors: A flick of your wrist creates a brief, convincing illusion.
-- Poker Face: Your expression becomes utterly unreadable for a crucial moment.
-- Lucky Charm: A trinket that hums when fortune favours you (but screams when it does not).
-- Dead Man's Bluff: If you lie while holding your breath, it becomes briefly true.
+- They always land on your chosen number once per night.
+- When flipped, it reveals a hidden truth (but never the same one twice).
+- A flick of your wrist creates a brief, convincing illusion.
+- Your expression becomes utterly unreadable for a crucial moment.
+- A trinket that hums when fortune favours you (but screams when it does not).
+- If you lie while holding your breath, it becomes briefly true.
 
 1) All In (Risk +CHA)
 When you stake something precious on a gamble, roll+CHA.
@@ -47,4 +47,3 @@ When you gamble with your own life force against death itself, roll+CON.
  WIN: You cheat death and come out stronger - recover all Harm and your opponent becomes afraid of you, avoiding confrontation henceforth.
  HIT: You survive, but something else is collected in your place - choose one: age visibly by a decade, lose a sense permanently, or forget someone you love.
  MISS: Death wins the bet. You die unless someone else takes your place on the table willingly.
-

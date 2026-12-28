@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvis
 You wield power by calling forth forces beyond your control. Every conjuration is a gamble - you command what you cannot fully master, and the entities or objects you bring into being may have agendas of their own. Your grand ambitions constantly collide with petty reality: the fearsome beast that arrives as a whimpering thing, the perfect weapon that jams at the crucial moment, the trap that catches your ally instead. You maintain an air of effortless authority while secretly bracing for what might go wrong next.
 
 Cantrips:
-- Create a small object from thin air (coin, button, pebble)
-- Make an inanimate object twitch or shudder briefly
-- Swap positions of two small items within arm's reach
-- Cause a faint shimmering illusion to appear over an object
-- Summon a brief puff of smoke or spark at your fingertips
-- Make a locked door click open for just one person
+- Coin, button, pebble.
+- Make an inanimate object twitch or shudder briefly.
+- Swap positions of two small items within arm's reach.
+- Cause a faint shimmering illusion to appear over an object.
+- Summon a brief puff of smoke or spark at your fingertips.
+- Make a locked door click open for just one person.
 
 1) Conjure Object (Magic +INT)
 When you create something from thin air through ritual or willpower, roll+INT.
@@ -47,4 +47,3 @@ When you push your conjuring beyond safe limits to achieve something extraordina
  WIN: You accomplish the impossible feat and nothing goes wrong.
  HIT: You succeed but choose one: take Harm 1 from strain, a random object nearby animates briefly, or you attract attention of something distant and powerful.
  MISS: The forces you've unleashed overwhelm you - take Harm 2 and the GM describes what breaks loose.
-

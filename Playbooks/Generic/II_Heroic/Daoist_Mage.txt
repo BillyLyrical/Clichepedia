@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Protection) Weapon(Marti
 The mountain breathes. The river dreams. You walk the Middle Way between order and chaos, wielding talismans, incantations, feng shui, and internal alchemy to restore flow where imbalance has taken root. Your power comes from harmony with the Dao - but every act of magic risks creating new discord. You are healer, warder, wanderer, and sometimes reluctant warrior, forever balancing the seen and unseen worlds while knowing that true stillness lies just beyond reach.
 
 Cantrips:
-- Draw a protective circle in chalk or ash
-- Light incense that reveals hidden spirits for one moment
-- Brew tea that calms fear or sharpens focus
-- Fold paper money into shapes that flutter toward distant places
-- Whisper an incantation that mends small tears in cloth or skin
-- Cast yarrow stalks to glimpse a single future possibility
+- Draw a protective circle in chalk or ash.
+- Light incense that reveals hidden spirits for one moment.
+- Brew tea that calms fear or sharpens focus.
+- Fold paper money into shapes that flutter toward distant places.
+- Whisper an incantation that mends small tears in cloth or skin.
+- Cast yarrow stalks to glimpse a single future possibility.
 
 1) Read the Signs of Heaven and Earth (Exploration +WIS)
 When you read omens in clouds, tea leaves, tortoise shell cracks, or bird flight to guide your next action, roll+WIS.
@@ -47,4 +47,3 @@ When you summon elemental power - rain, fire, stone, wind, or earth - to overcom
  WIN: The element answers perfectly. You achieve your goal with elegance and minimal disruption.
  HIT: The element responds but unbalances another. Choose which suffers (summoning Fire may wither nearby Wood).
  MISS: The element overwhelms you. Take Harm 2 and the elemental force turns against a random target near you.
-

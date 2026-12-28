@@ -5,12 +5,12 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Rebellion) Weapon(Heavy) Arm
 You are chaos wrapped in fur - a divine jester who dances on the edge of enlightenment and anarchy. You do not merely fight enemies; you mock their authority, disrupt their battle lines, and rewrite the rules of the scene. Heaven remembers every impudent act, and your reputation precedes you like storm clouds gathering before thunder.
 
 Cantrips:
-- Banana Peel Fate: cause one nearby creature to slip at a dramatically appropriate moment.
-- Monkey's Grin: disarm immediate hostility of a low-level guard or beast with a cheek-wink.
-- Staff Echo: tap staff on ground; sound reverberates oddly, masking footsteps for a moment.
-- Heavenly Snoop: press ear to wind or wall; hear whispers of spirits, birds, or distant gossip.
-- Vanishing Fur: leave single hair behind that speaks in your voice briefly to fake presence.
-- Gold-Finder Eyes: with gleam in eye, spot hidden wealth, concealed door, or fresh lie nearby.
+- Cause one nearby creature to slip at a dramatically appropriate moment.
+- Disarm immediate hostility of a low-level guard or beast with a cheek-wink.
+- Tap staff on ground; sound reverberates oddly, masking footsteps for a moment.
+- Press ear to wind or wall; hear whispers of spirits, birds, or distant gossip.
+- Leave single hair behind that speaks in your voice briefly to fake presence.
+- With gleam in eye, spot hidden wealth, concealed door, or fresh lie nearby.
 
 1) Seventy-Two Transformations (Social +CHA)
 When you shift your form to impersonate a creature, official, or object, roll+CHA.
@@ -47,4 +47,3 @@ When an attack, curse, or execution would kill you permanently, roll+WIS.
  WIN: You wipe your name from Death's book. Effect negated entirely; reappear safe and dominant.
  HIT: Death allows it but marks you for attention. A celestial accountant or death god now has a file on you. They will come asking questions.
  MISS: Name erasure fails. You remain bound to mortality - and have just announced your intent to cheat. Death takes notice.
-

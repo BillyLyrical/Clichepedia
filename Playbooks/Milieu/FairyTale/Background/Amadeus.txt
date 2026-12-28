@@ -5,12 +5,12 @@ Signature: Looks(Eccentric, Striking) Background(Elite, Outsider) Drive(Ambition
 The Amadeus treats existence as a stage and every encounter as an opportunity for transcendent performance. Part musical prodigy, part flamboyant showman, part brooding visionary, they channel genius and chaos into art that bends reality itself. Their eccentricity baffles opponents while their charm disarms allies; they crave recognition yet sabotage it with unpredictable behaviour. Every serious moment becomes a spectacle, every problem an invitation to improvise something magnificent - or catastrophically wrong.
 
 Cantrips:
-- Tune Fork: Create a resonant tone that shatters small glass objects or wakes the sleeping.
-- Echo Step: Leave behind an auditory echo of yourself for 10 seconds as you move away.
-- Silent Note: Make one sound completely inaudible to everyone but you.
-- Tempo Shift: Speed up or slow down your own movements for a single action.
-- Harmony Bind: Create a brief magical link between two objects through shared vibration.
-- Crescendo Flash: Produce a burst of light and sound that startles nearby creatures.
+- Create a resonant tone that shatters small glass objects or wakes the sleeping.
+- Leave behind an auditory echo of yourself for 10 seconds as you move away.
+- Make one sound completely inaudible to everyone but you.
+- Speed up or slow down your own movements for a single action.
+- Create a brief magical link between two objects through shared vibration.
+- Produce a burst of light and sound that startles nearby creatures.
 
 1) Virtuoso Performance (Performance +CHA)
 When you play music to inspire, intimidate, or manipulate an audience, roll+CHA.
@@ -47,4 +47,3 @@ When you have established yourself as a performer in someone's court or venue an
  WIN: They grant your demand because refusing would make them look petty or culturally ignorant. You gain whatever reasonable favour you requested.
  HIT: They agree, but attach an embarrassing public condition to it that you must accept and fulfil.
  MISS: They reject your demand with contempt, declaring you a pretender. Your standing in their court is ruined unless you can recover it through some other means.
-

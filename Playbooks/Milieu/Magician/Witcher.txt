@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Survival) Weapon(Martial) 
 A mutant monster-hunter who drinks toxic potions, channels signs through rune-etched hands, and carries two swords for a world that fears them more than the beasts they slay. Professional detachment masks growing attachments; each contract brings payment and poison in equal measure. The Witcher's code is simple: do the job, collect the coin, remember what it costs to stay human while becoming less of one.
 
 Cantrips:
-- Trace a Yrden circle that slows supernatural creatures within its boundary
-- Flick Igni flame from your palm to ignite torches or singe flesh
-- Push with Aard force to knock objects or small creatures back
-- Whisper Axii suggestion that makes one person pause and reconsider
-- Wrap yourself in Quen ward that absorbs the next minor harm you take
-- Smell out hidden magic, poison, or monster presence within arm's reach
+- Trace a Yrden circle that slows supernatural creatures within its boundary.
+- Flick Igni flame from your palm to ignite torches or singe flesh.
+- Push with Aard force to knock objects or small creatures back.
+- Whisper Axii suggestion that makes one person pause and reconsider.
+- Wrap yourself in Quen ward that absorbs the next minor harm you take.
+- Smell out hidden magic, poison, or monster presence within arm's reach.
 
 1) Take a Contract (Exploration +WIS)
 When you accept payment to hunt a creature or solve a supernatural problem, roll+WIS.
@@ -49,4 +49,3 @@ When you honour a personal vow - to protect someone, finish a job, or keep a pro
  WIN: Your oath reshapes circumstances in your favour. An ally appears, a door opens, or fate bends toward your commitment.
  HIT: You fulfil the oath but it isolates you further from those who don't understand Witcher loyalty.
  MISS: The oath costs you something irreplaceable - a relationship, an opportunity, or part of your remaining humanity.
-

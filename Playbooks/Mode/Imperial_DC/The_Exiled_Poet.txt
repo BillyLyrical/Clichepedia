@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Elite) Drive(Rebellion) Weapon(Improvised
 You turned political gossip into art and power into verse, until they decided your words were too dangerous. Now you whisper your satires from the shadows of your exile retreat, turning every banishment into a stanza. The establishment thought they silenced you by sending you away; instead, they made you immortal. Your enemies read your work in secret, your allies quote it openly, and every scandal you publish becomes a monument to their vanity and your survival.
 
 Cantrips:
-- Whisper so only one person hears you across any room
-- Make your voice carry without shouting, as if amplified
-- Cause written words to appear slightly smudged or altered when read
-- Speak in a tone that makes listeners feel nostalgic and sentimental
-- Utter a phrase that hangs in the air, making everyone pause
-- Write a note so compelling it must be read immediately
+- Whisper so only one person hears you across any room.
+- Make your voice carry without shouting, as if amplified.
+- Cause written words to appear slightly smudged or altered when read.
+- Speak in a tone that makes listeners feel nostalgic and sentimental.
+- Utter a phrase that hangs in the air, making everyone pause.
+- Write a note so compelling it must be read immediately.
 
 1) Ars Amatoria Leak (Social +CHA)
 When you publish scandalous verse about DC's elite, roll+CHA.
@@ -46,4 +46,3 @@ When your exile backfires on those who banished you - when your absence proves m
 - Your work becomes protest art; resistance movements adopt your verses as anthems
 - Tourism booms in your humble retreat; the establishment must now visit you to be seen
 - They beg you to return as a PR stunt; you may name one condition for your homecoming
-

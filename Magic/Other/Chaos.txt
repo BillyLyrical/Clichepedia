@@ -2,7 +2,7 @@
 
 This spellbook records the art of chaos sorcery as practised by wanderers between stable realities. Its pages describe how to trade order for possibility - bending probability, warping flesh, and unspooling the threads that bind cause to effect. Each working demands a price in certainty; the more one commands entropy, the less predictable becomes the caster's own fate. Practitioners speak of the Warp as both source and sink, a tide of raw potential that rewards boldness and punishes hesitation. The grimoire warns that chaos magic is never truly controlled - only negotiated with.
 
-Cantrips
+Cantrips:
 - Flicker a candle into an unnatural blue flame that casts no shadow.
 - Make a coin land on its edge, balanced for a moment.
 - Cause a lock to jam with tiny crystalline growths of salt.
@@ -83,4 +83,3 @@ When you perform an epic ritual to rewrite a core law of existence within your d
  WIN: You permanently alter a universal constant across the domain, such as making time flow backwards in certain zones or causing all metal to become brittle.
  HIT: Reality rewrites itself, but choose 1: a tear in space opens that threatens to swallow part of the domain, you are permanently transformed into a creature of pure warp energy, or the altered law begins spreading beyond your control to neighbouring domains.
  MISS: Reality rejects the edit, unraveling your body and soul into the void. Mark XP.
-

@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armo
 A solemn, world-weary leader who bears the weight of history on their shoulders and expresses it through brooding silences, dramatic monologues delivered at inopportune moments, and an unshakeable conviction that they alone understand the true stakes. Their melancholy is both armour and weapon - it shields them from petty concerns while unsettling everyone around them into taking things seriously. They see themselves as a tragic figure destined for greatness, though whether that greatness will be salvation or ruin remains unclear even to them.
 
 Cantrips:
-- Speak in a voice that echoes slightly larger than your body
-- Make shadows around you deepen momentarily
-- Cause a single tear to form without sadness
-- Whisper words only one person can hear across a room
-- Make your eyes briefly glow with inner light
-- Produce an aura of cold, still air
+- Speak in a voice that echoes slightly larger than your body.
+- Make shadows around you deepen momentarily.
+- Cause a single tear to form without sadness.
+- Whisper words only one person can hear across a room.
+- Make your eyes briefly glow with inner light.
+- Produce an aura of cold, still air.
 
 1) Solemn Resolve (Social +WIS)
 When you declare your moral position to sway others' choices or resist being swayed yourself, roll+WIS.
@@ -42,4 +42,3 @@ Once per session, when you've been reduced to Harm 4 or more and face defeat, ro
  WIN: You rally and deal Harm 2 to your nearest foe; they falter at your unyielding will.
  HIT: You keep fighting but suffer Harm 1 from the strain of pushing past your limits.
  MISS: Your body gives out; you fall but manage one last word or gesture that haunts them.
-

@@ -2,7 +2,7 @@
 
 A weathered tome bound in cured hide, its pages filled with sketches of beasts and the old words that call them forth. Its magic works through communion with the animal world - speaking their thoughts, borrowing their forms, commanding their instincts. The cost is always paid in flesh or favour: animals demand food before they speak, transformations risk losing your mind to feral panic, and great summonings can turn on their caster if not properly directed. Practitioners of this art are often outcasts, living at the edge of civilisation where the wild still holds sway.
 
-Cantrips
+Cantrips:
 - Whisper to a passing bird for tidings from beyond sight.
 - Make your footsteps silent as a stalking cat's.
 - Summon a handful of moths to obscure a doorway briefly.
@@ -84,4 +84,3 @@ When you reshape the fabric of life across your domain to turn all mortal beings
  WIN: Within your lands, society, technology, and war vanish as all thinking creatures embrace pure animal instinct and natural harmony.
  HIT: All life transforms, but choose 1: apex predators quickly hunt lesser species to near extinction, your own intellect dissolves forever into the collective instinct, or a dark entity feeds on the lost souls.
  MISS: The mutation misfires, turning all animal and mortal life within your domain into twisted, suffering chimeras. Mark XP.
-

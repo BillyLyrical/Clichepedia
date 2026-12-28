@@ -2,7 +2,7 @@
 
 A grimoire of mental arts whose pages teach the weaving of suggestion into thought and fear into instinct. The magic operates on the fabric of emotion itself - calming rage, planting ideas that take root as genuine conviction, or binding multiple minds into shared purpose. Each spell demands a price: charms wear thin under scrutiny, the enthralled demand proof of leadership, and mass influence risks backlash against the caster. Practitioners are courtiers, performers, and manipulators who understand that reality is shaped not by force but by perception.
 
-Cantrips
+Cantrips:
 - Create a brief pleasant scent that calms those nearby for moments.
 - Make your voice echo slightly larger than normal for a few seconds.
 - Produce the illusion of a small glowing light in your open palm.
@@ -83,4 +83,3 @@ When you reach into the fabric of mortal emotion to extinguish hostility across 
  WIN: Violence and malice become conceptually impossible for all living beings within the area; permanent peace is established.
  HIT: Hostility vanishes throughout the region, but choose 1: all ambition and drive die with it, leaving society stagnant; a dark entity feeding on apathy awakens; or your own individuality dissolves forever into the emotional weave.
  MISS: The cosmic resonance ruptures, shattering the emotional capacity of mortal beings within the area and plunging them into total madness. Mark XP.
-

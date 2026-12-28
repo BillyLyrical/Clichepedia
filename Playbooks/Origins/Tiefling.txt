@@ -3,7 +3,13 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Ambition) Weapon(Improvised)
 
 You bear the mark of the infernal planes in your flesh - horns, tail, claws, fangs, scales, or eyes that glow with inner fire. Humans flinch and cross themselves; devils nod in recognition. Your heritage is both gift and curse: power that comes at a price you must always weigh, prejudice to overcome, and a kinship with creatures who would gladly sell your soul back to you. You survive by cunning, deal-making, and the knowledge that everyone - mortal or fiend - wants something they cannot admit aloud.
 
-Cantrips: Ignite a small flame that burns cold blue; speak in a voice echoing from below; cause minor objects to rust or decay; smell fear on nearby creatures; write words that smolder briefly before vanishing; make your shadow move independently for a moment.
+Cantrips:
+- Ignite a small flame that burns cold blue.
+- Speak in a voice echoing from below.
+- Cause minor objects to rust or decay.
+- Smell fear on nearby creatures.
+- Write words that smolder briefly before vanishing.
+- Make your shadow move independently for a moment.
 
 1) Infernal Heritage (Thematic)
 You resist fire and understand Infernal. When you encounter a fiend, they recognise your kinship and may treat you with wary respect or predatory interest. When humans see you, prejudice follows - doors close, whispers begin, but you have learned to turn their fear into leverage.
@@ -34,4 +40,3 @@ When you use cunning and guile to escape a dangerous situation, roll+DEX.
  WIN: You slip away cleanly, leaving your pursuers confused and divided against each other.
  HIT: You escape but leave something behind or create a new problem in your wake. Name it.
  MISS: Your gambit backfires spectacularly; you are caught or find yourself worse off than before.
-

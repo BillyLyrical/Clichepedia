@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Devotion) Weapon(Exotic) Arm
 You are a servant of It That Lurks In The Depths, bound by pacts to an ancient oceanic horror that views your world as temporary. You channel its power through rituals, invocations, and communion with the drowned. Your patron grants you authority over water, fog, and the creatures that dwell in darkness below the waves - but each gift reshapes you into something less human and more suited to the cold, crushing deep. You are both herald and sacrifice, growing stronger as you grow stranger.
 
 Cantrips:
-- Grasping Tentacle: A spectral limb extends from your hand to strike or restrain.
-- Control Water: Shape water into waves, barriers, or flowing channels.
-- Coldsnap: Freeze moisture in the air into biting ice crystals.
-- Summon Rain: Call a sudden downpour that obscures and drenches.
-- Fog: Fill an area with thick, clinging mist that hides all within it.
-- Mist of Invisibility: Shroud yourself in vapour until you are unseen.
+- A spectral limb extends from your hand to strike or restrain.
+- Shape water into waves, barriers, or flowing channels.
+- Freeze moisture in the air into biting ice crystals.
+- Call a sudden downpour that obscures and drenches.
+- Fill an area with thick, clinging mist that hides all within it.
+- Shroud yourself in vapour until you are unseen.
 
 1) Herald's Invocation (Magic +WIS)
 When you speak your patron's name or invoke its power before others, roll+WIS.
@@ -47,4 +47,3 @@ When you call forth a lesser creature of the deep to serve you, roll+CHA.
  WIN: It obeys your commands perfectly for as long as you require.
  HIT: It obeys but causes unintended destruction or pursues its own agenda alongside yours.
  MISS: You summon something, but it considers YOU the servant and expects tribute in return.
-

@@ -3,7 +3,13 @@ Signature: Looks(Exotic) Background(Academic) Drive(Curiosity) Weapon(Improvised
 
 A Vulcan is a creature of logic who performs calmness as much as feels it. They suppress emotion to appear rational, analyse every situation for its essential truth, and believe that reason alone can solve any problem - until the moment their carefully constructed detachment cracks under pressure. Their telepathic gifts let them read minds but not hearts; they understand what people think while remaining baffled by why they feel.
 
-Cantrips: Calculate exact odds or distances instantly; probe surface thoughts of one nearby person for a moment; react with enhanced reflexes to a single threat; project calming presence that eases tension in a room; recall any recent event with perfect accuracy; execute one precise physical task flawlessly.
+Cantrips:
+- Calculate exact odds or distances instantly.
+- Probe surface thoughts of one nearby person for a moment.
+- React with enhanced reflexes to a single threat.
+- Project calming presence that eases tension in a room.
+- Recall any recent event with perfect accuracy.
+- Execute one precise physical task flawlessly.
 
 1) Mind Meld (Magic +WIS)
 When you join hands with another and attempt to merge minds, roll+WIS.
@@ -40,4 +46,3 @@ When you are wounded at Harm 3 or higher and must push through to complete one c
  WIN: You function as if unharmed for that single task. When it ends, your wounds flare but you remain standing.
  HIT: You complete the task but collapse immediately after from exhaustion and pain. Add Harm 1 from strain.
  MISS: Your body gives out mid-task. All your wounds overwhelm you at once; add Harm 2 and fall where you stand.
-

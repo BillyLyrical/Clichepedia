@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Rebellion) Weapon(Improvi
 
 The Coyote godling dances on the edge of chaos, turning order into playthings. Every deal carries a hidden twist, every law invites audacious defiance. But when the laughter fades and reality collects its due, who is really being fooled? The trickster creates new truths through sheer nerve, yet each deception plants a seed that may grow back to strangle them.
 
-Cantrips: Vanishing Act (step behind someone; they forget you for a breath). Mirage Snack (make an object seem delicious until bitten). Echo Mockery (your voice comes from elsewhere for seconds). Knot of Confusion (tie a knot that unties or tangles at the worst moment). Footprint Dance (your tracks lead in circles, vanish, or become another creature's). Shadow's Nudge (your shadow moves independently to trip or distract).
+Cantrips:
+- Vanishing Act (step behind someone; they forget you for a breath).
+- Mirage Snack (make an object seem delicious until bitten).
+- Echo Mockery (your voice comes from elsewhere for seconds).
+- Knot of Confusion (tie a knot that unties or tangles at the worst moment).
+- Footprint Dance (your tracks lead in circles, vanish, or become another creature's).
+- Shadow's Nudge (your shadow moves independently to trip or distract).
 
 1) Trickster's Bargain (Social +CHA)
 When you offer a deal with a hidden twist, roll+CHA.
@@ -35,4 +41,3 @@ When you push your luck to its breaking point, roll+CON.
 
 6) The Joke's On You (Thematic)
 When you suffer consequences of your own mischief and laugh it off, turn the tables: gain one Clue about how to exploit the situation, or inflict Harm 1 on whatever got the better of you. This move fires once per scene.
-

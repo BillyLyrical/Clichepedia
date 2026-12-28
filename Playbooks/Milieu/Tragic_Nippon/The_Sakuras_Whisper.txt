@@ -4,12 +4,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(None) Arm
 She dances on the edge of eternity, a fleeting blossom in the twilight of doomed heroes. Men write poems of her laughter, monks speak of her sorrow in hushed tones, and warriors die for a glance of her smile. But the wind carries her away, always away, leaving only longing in her wake. She is the dream that breaks the waking world.
 
 Cantrips:
-- Summon a single cherry blossom to drift toward any person or object within sight
-- Make your voice carry on the wind to someone nearby, unheard by others
-- Cause lantern light to flicker in patterns that spell out brief messages
-- Make yourself briefly translucent, as if seen through water
-- Summon the scent of rain and blooming flowers to calm or unsettle those around you
-- Leave behind a single petal at any location you have recently visited
+- Summon a single cherry blossom to drift toward any person or object within sight.
+- Make your voice carry on the wind to someone nearby, unheard by others.
+- Cause lantern light to flicker in patterns that spell out brief messages.
+- Make yourself briefly translucent, as if seen through water.
+- Summon the scent of rain and blooming flowers to calm or unsettle those around you.
+- Leave behind a single petal at any location you have recently visited.
 
 1) Fleeting Petal Waltz (Performance +DEX)
 When you dance through battle, storm, or intrigue, roll+DEX.
@@ -47,4 +47,3 @@ When another speaks of you in your absence and you reach through the veil to ans
  WIN: Your echo manifests - a scent, voice, or shadow that alters the scene as you will.
  HIT: Your presence is felt but distorted; it haunts them at a crucial moment, distracting from their purpose.
  MISS: Your attempt backfires; they sense something wrong about your echo and grow wary of all memory of you.
-

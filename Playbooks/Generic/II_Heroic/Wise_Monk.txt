@@ -4,7 +4,13 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvi
 
 The Wise Monk walks the path between violence and stillness, treating every fight as prayer and every wound as a lesson. They strike not from anger but compassion, breaking bodies to spare souls greater suffering later. Their discipline is absolute yet their mercy confounds allies and enemies alike - they will pause mid-battle to offer an opponent terms of peace, or carry a dying foe three miles to healing waters while arrows fly overhead. To the monk, harm and restoration are twin aspects of one truth: all things must be broken before they can be made whole again.
 
-Cantrips: Mend small broken objects; purify water or food; create flame without fuel; calm minor animals; sense true direction; illuminate dark spaces briefly.
+Cantrips:
+- Mend small broken objects.
+- Purify water or food.
+- Create flame without fuel.
+- Calm minor animals.
+- Sense true direction.
+- Illuminate dark spaces briefly.
 
 1) Flurry of Blows (COMBAT +DEX)
 When you unleash a rapid series of unarmed strikes on an enemy, roll+DEX.
@@ -41,4 +47,3 @@ When you push through pain, injury, or exhaustion to keep fighting or functionin
  WIN: Your discipline overrides your body's complaints. Ignore all harm up to Harm 3 for the rest of this scene and act with full capability as if unharmed.
  HIT: You press on but it shows. Ignore harm up to Harm 2, but you must act last each round and any new harm you take is increased by 1.
  MISS: Your body rebels against your will. Collapse momentarily - take Harm 2 from the strain and spend a full round recovering before acting again.
-

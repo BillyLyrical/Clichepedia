@@ -4,12 +4,12 @@ Signature: Looks(Striking) Background(Underworld) Drive(Rebellion) Weapon(Improv
 The Rockerboy is a voice that refuses to be ignored. Part performer, part agitator, they wield music and charisma like weapons against the corporate machine. They need an audience to matter, turning every confrontation into a show where the stakes are reputation as much as survival. Their rebellion is theatrical but genuine; they risk everything for the moment when the crowd roars back.
 
 Cantrips:
-- Blast amplified sound that stuns nearby foes for an instant
-- Project your voice so it reaches everyone in the building simultaneously
-- Create a brief sonic boom to shatter glass or electronics within line of sight
-- Make any surface vibrate, loosening bolts, tumblers, or foundations momentarily
-- Emit a pulse that scrambles unshielded comms and audio recordings nearby
-- Generate a momentary feedback loop that overloads one electronic device
+- Blast amplified sound that stuns nearby foes for an instant.
+- Project your voice so it reaches everyone in the building simultaneously.
+- Create a brief sonic boom to shatter glass or electronics within line of sight.
+- Make any surface vibrate, loosening bolts, tumblers, or foundations momentarily.
+- Emit a pulse that scrambles unshielded comms and audio recordings nearby.
+- Generate a momentary feedback loop that overloads one electronic device.
 
 1) Rebel Yell (Performance +CHA)
 When you perform to stir a crowd or rally allies before action, roll+CHA.
@@ -43,4 +43,3 @@ When you've already taken Harm this scene but refuse to quit, roll+CON.
  WIN: You shake off one instance of Harm and press on with renewed energy; describe how you find it.
  HIT: You keep going but pick one: you're now exhausted until rest, your body shows the strain visibly, or you'll pay for this later.
  MISS: Your body gives out; collapse or be carried off, leaving whatever you were doing unfinished.
-

@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Academic) Drive(Ambition) Weapon(Martial) 
 Frederick II, Stupor Mundi, the Wonder of the World. Scholar-king who speaks six languages, hunts falcons across three continents, and rules through a combination of brilliant intellect and iron authority. Every display of his genius impresses but also exposes him to new enemies, obligations, and challenges to his rule. He is simultaneously admired and resented, feared and mocked - the greatest mind of his age perpetually proving himself against those who would see him as merely another ambitious prince.
 
 Cantrips:
-- Speak briefly in any language you have heard
-- Identify any animal or plant by sight alone
-- Recall one obscure historical fact relevant to the situation
-- Produce a small token of imperial authority from your person
-- Sense when someone nearby is lying to you
-- Command a bird of prey to land on your arm
+- Speak briefly in any language you have heard.
+- Identify any animal or plant by sight alone.
+- Recall one obscure historical fact relevant to the situation.
+- Produce a small token of imperial authority from your person.
+- Sense when someone nearby is lying to you.
+- Command a bird of prey to land on your arm.
 
 1) The Wonder of the World (Social +INT)
 When you impress or astonish someone with your knowledge, charisma, or ingenuity, roll+INT.
@@ -43,4 +43,3 @@ When you negotiate between conflicting parties, choose one outcome and pay its c
 
 6) The Crown of Sicily (Thematic)
 When you invoke your royal authority to rally allies or intimidate foes, they must choose: accept your leadership and gain your protection, or defy you and face imperial wrath. Those who accept may not betray you without suffering Harm 2; those who defy you become marked enemies known throughout your domains.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Geometer perceives the world as interlocking shapes and seeks to impose perfect order upon it through drawn patterns. They carry chalk, compass, and ruler like holy relics, measuring angles in doorways and tracing spirals in dust. Their magic requires precision - a crooked line means a failed spell or worse. They see flaws everywhere: in architecture, in people's arguments, in the fabric of reality itself. This relentless scrutiny makes them brilliant analysts but difficult companions, as they cannot help but point out imperfections.
 
 Cantrips:
-- Draw a chalk circle that repels small creatures for one minute
-- Instantly measure any distance within sight to the inch
-- Create a temporary straight line of light lasting ten seconds
-- Fold a piece of paper into a shape that reveals a hidden direction
-- Sketch a symbol that makes an object slightly heavier or lighter
-- Trace a spiral in the air that briefly confuses one creature
+- Draw a chalk circle that repels small creatures for one minute.
+- Instantly measure any distance within sight to the inch.
+- Create a temporary straight line of light lasting ten seconds.
+- Fold a piece of paper into a shape that reveals a hidden direction.
+- Sketch a symbol that makes an object slightly heavier or lighter.
+- Trace a spiral in the air that briefly confuses one creature.
 
 1) Read The Shape (Exploration +WIS)
 When you study something to understand its underlying structure, roll+WIS.
@@ -44,4 +44,3 @@ When you declare that something must conform to perfect geometric proportion - a
  WIN: Reality adjusts; the thing conforms and all present accept this as natural.
  HIT: It conforms but at a cost; choose one: someone nearby is displaced or forgotten, an equivalent thing elsewhere becomes disordered, or you must spend a day maintaining the form personally.
  MISS: The imposition fails violently; the thing resists and asserts its own chaotic nature against you with Harm 2.
-

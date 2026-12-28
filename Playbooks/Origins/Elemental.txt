@@ -4,7 +4,13 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Improvise
 
 You are not merely a wielder of elemental power; you are becoming the element itself. Air, earth, fire, or water flows through your veins and will one day replace them entirely. Each use of your gift draws you closer to transcendence - and further from the human world that fears what it cannot comprehend. Your body aches with the strain of holding two natures at once; your mind hears the whispering of spirits who remember when elements ruled unchallenged. You seek not to command nature but to join it, to shed this fragile flesh for something eternal and vast.
 
-Cantrips: Spark a flame without tinder; chill water until it cracks; stir dust into swirling patterns; make air hum with static charge; cause soil to shift and settle; summon a brief gust that snuffs candles.
+Cantrips:
+- Spark a flame without tinder.
+- Chill water until it cracks.
+- Stir dust into swirling patterns.
+- Make air hum with static charge.
+- Cause soil to shift and settle.
+- Summon a brief gust that snuffs candles.
 
 1) Assume Elemental Form (Risk +CON)
 When you abandon your human shape to become pure element, roll+CON.
@@ -39,4 +45,3 @@ When you fulfil your destiny as an elemental force in the world - achieving what
  WIN: You achieve your goal and choose one: you ascend to a higher plane of existence, leaving behind a legend; you merge permanently with your chosen element, becoming its avatar; or you become a myth that future generations will tell stories about. Your mortal concerns end in triumph.
  HIT: You achieve your goal but choose one: you sacrifice yourself or something precious to do so; you unleash a cataclysm or disaster that reshapes the land around you; or you make a powerful enemy or rival who will haunt what remains of your existence.
  MISS: Your ambition outstrips your power. In trying to become eternal, you unravel. Your body and mind fracture under the strain, and you become something else entirely - not an elemental force but a broken thing that lingers where elements should flow free. The GM describes your fate.
-

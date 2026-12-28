@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Exotic) 
 The Sea Hag is a nightmarish fusion of fey malice and oceanic horror, a twisted crone whose glamour belies a cunning intellect and voice that whispers like the tide. She commands the sea's darkest powers, summoning storms, bending sailors' wills through bargains she knows they cannot honour, and raising the drowned dead as extensions of herself. Her lair, hidden in submerged grottos or shipwreck carcasses, reeks of salt and decay. To cross her is to invite a tempest of terror that leaves only madness and ruin - yet for all her cosmic power, she remains bound by petty vanity and the legalistic terms of her own pacts, a domain entity undone by her need to be seen as beautiful rather than feared as ancient.
 
 Cantrips:
-- Summon sea mist to obscure vision briefly
-- Make water taste of salt or fresh at will
-- Cause small waves to lap persistently at feet
-- Speak in the voice of wind over open water
-- Cover objects with instant barnacles and slime
-- Create sounds of distant ship horns or bells
+- Summon sea mist to obscure vision briefly.
+- Make water taste of salt or fresh at will.
+- Cause small waves to lap persistently at feet.
+- Speak in the voice of wind over open water.
+- Cover objects with instant barnacles and slime.
+- Create sounds of distant ship horns or bells.
 
 1) Glamour of the Fair Maiden (Social +CHA)
 When you appear before mortals in your chosen guise - young beauty, old crone, shipwreck survivor - roll+CHA.
@@ -48,4 +48,3 @@ On a miss the storm is wild; it cannot distinguish friend from foe.
 
 6) True Form Revealed (Thematic)
 When you abandon all pretence of glamour in confrontation, you become what you truly are: a massive barnacled horror with claws like crab legs and eyes like dead fish. Your blows deal Harm 3, but mortals who see your true form must flee or face you; they cannot simply stand by. You lose the ability to use Glamour or Bargain until the encounter ends.
-

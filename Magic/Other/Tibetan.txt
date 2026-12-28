@@ -2,7 +2,7 @@
 
 This grimoire collects the ritual magics of the high passes and monastery roofs. Its spells work through transaction with the unseen - offerings to mountain spirits, bindings woven from coloured thread, invocations chanted into bone horns and copper wheels. The practitioner trades butter cakes for safe passage, their own flesh-illusion for immunity to curses, silver mirrors for glimpses of karmic debt. The magic is cold and precise, demanding correct form: the barley grains must fall true on the bronze mirror, the Phurba dagger must strike earth or shadow at the right angle, the sand mandala must be blown away in a single breath. Failure brings not mere ineffectiveness but wrath - from Gyon wandering spirits, Preta hungry ghosts, and territorial Gyalpo who guard their peaks with frost and stone.
 
-Cantrips
+Cantrips:
 - Light a butter lamp that burns steadily without fuel or visible flame.
 - Make prayer flags flutter in still air with their whispered sound.
 - Warm your empty palms with a small, steady heat from nothing.
@@ -83,4 +83,3 @@ When you draw a complex sand mandala and blow it away to rewrite the cyclical fl
  WIN: You alter local reality - unraveling an enemy army's siege, collapsing a mountain pass, or stepping back in time to prevent a tragic event from occurring.
  HIT: Reality shifts, but choose 1: the mandala's destruction creates a permanent rift to a chaotic plane, your own memories of the altered timeline become hazy, or a powerful demon slips into the new reality alongside your party.
  MISS: The cosmic wind sweeps out of control, scattering your party across different planes of existence and leaving you stranded in the void. Mark XP.
-

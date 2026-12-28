@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Rural) Drive(Survival) Weapon(Improvised)
 The OG Grim Witch is an ancient force of nature who trades in bargains, curses, and potions that always carry a catch. She speaks to animals and spirits, vanishes into shadows, and reveals truths that unravel everyone involved - herself included. Her power grows through deals made and broken, but every gain exacts its price in fairy tale logic: technically correct, cruelly literal, and impossible to escape once sealed.
 
 Cantrips:
-- Cursed Object: Enchant an item to bring misfortune to its wielder when used.
-- Familiar's Eyes: See through your familiar's eyes wherever it roams.
-- Bewitching Glamour: Alter your appearance to seem more alluring or terrifying.
-- Ward of Thorns: Create a barrier of thorny vines that harms those who pass.
-- Flight of the Crow: Transform into a crow or summon crows to harass foes.
-- Everlasting Ember: Create a magical flame that never goes out and burns through obstacles.
+- Enchant an item to bring misfortune to its wielder when used.
+- See through your familiar's eyes wherever it roams.
+- Alter your appearance to seem more alluring or terrifying.
+- Create a barrier of thorny vines that harms those who pass.
+- Transform into a crow or summon crows to harass foes.
+- Create a magical flame that never goes out and burns through obstacles.
 
 1) Bargain with the Dark (Social +CHA)
 When you offer a deal or pact to someone, roll+CHA.
@@ -48,4 +48,3 @@ When you unveil a dark truth or hidden fear to shake someone, roll+INT.
  WIN: The target is shaken into vulnerability; they yield to your will or flee in terror.
  HIT: The truth is revealed, but it also exposes something about you that others now know.
  MISS: You reveal the wrong truth - one that binds you to them or their fate forever.
-

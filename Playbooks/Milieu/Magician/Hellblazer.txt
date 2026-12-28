@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvise
 The OG Hellblazer is a chain-smoking, cynically pragmatic occult conman who survives by making deals with entities that eat souls for breakfast and pretending it's all just another day at the office. Armed with nothing but a deck of cards, some chalk, and decades of hard-won knowledge about how the supernatural underworld really operates, they talk their way into impossible situations and cheat their way out - usually leaving behind a trail of broken promises, cursed enemies, and allies who wish they'd never met them. Every victory costs something, every solution spawns new problems, and the Hellblazer knows it but keeps going anyway because someone has to stand between humanity and the things that crawl in from outside reality.
 
 Cantrips:
-- A cigarette never runs out of smoke or burns your fingers
-- You can always find a working lighter, even when soaked or frozen
-- Cards shuffle themselves into any order you need within arm's reach
-- Your voice carries perfectly in any room, overcoming noise and distance
-- Small objects slip from pockets at exactly the right moment for distraction
-- You sense when someone nearby is lying to you about supernatural matters
+- A cigarette never runs out of smoke or burns your fingers.
+- You can always find a working lighter, even when soaked or frozen.
+- Cards shuffle themselves into any order you need within arm's reach.
+- Your voice carries perfectly in any room, overcoming noise and distance.
+- Small objects slip from pockets at exactly the right moment for distraction.
+- You sense when someone nearby is lying to you about supernatural matters.
 
 1) The Devil's Bargain (Social +CHA)
 When you make a deal with a supernatural entity or force beyond normal law, roll+CHA.
@@ -47,4 +47,3 @@ When you've suffered Harm or a supernatural setback this scene, you can embrace 
 - Your body adapts; ignore the next instance of harm from the same source once.
 - You perceive the hidden supernatural layer for the rest of the scene, seeing what others miss.
 - You manifest a temporary strange ability - describe it and the GM sets its limits and duration.
-

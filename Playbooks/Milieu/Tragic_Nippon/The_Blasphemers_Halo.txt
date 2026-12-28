@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Rebellion) Weapon(Improvi
 The temples cast you out, yet the hungry still kneel at your crooked altar. Your sutras are written in blood and bile, your enlightenment comes wrapped in screams. They call you madman, demon, living heresy - but when the crops fail and children sicken, even samurai whisper prayers at your threshold. The path to nirvana is paved with broken precepts... and you swing the hammer.
 
 Cantrips:
-- Write a sutra in blood that glows faintly for an hour
-- Make a single lotus bloom instantly from bare soil
-- Cause a bell to ring once without being struck
-- Make your shadow move independently for a moment
-- Turn water into weak tea or vice versa
-- Make a candle flame burn blue and cold
+- Write a sutra in blood that glows faintly for an hour.
+- Make a single lotus bloom instantly from bare soil.
+- Cause a bell to ring once without being struck.
+- Make your shadow move independently for a moment.
+- Turn water into weak tea or vice versa.
+- Make a candle flame burn blue and cold.
 
 1) I Shall Bear This Sin (Thematic +WIS)
 When you absolve another's karma by taking it upon yourself, roll+WIS.
@@ -46,4 +46,3 @@ When you recite the Buddha's name backwards at death's door, you return from the
 - Part of you stays dead; you cannot feel warmth or taste food
 - All holy water burns you now, dealing Harm 1 on contact
 - You remember the wheel turning and see everyone as already dead
-

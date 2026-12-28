@@ -4,7 +4,7 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvise
 
 The Constantine is a chain-smoking, trench-coated warlock who cheats death, lies to gods, and wins by outthinking the universe - usually at terrible cost. A working-class con man turned occultist, he survives through wit, will, and wicked luck rather than raw power. He knows every backdoor deal in London's underworld and has favours owed by demons, spirits, and minor gods alike. His victories always carry a price: someone innocent pays, reality warps slightly, or Death itself takes notice. The Constantine thrives on manipulation, moral compromise, and the burden of foresight - winning feels like losing, and survival is its own punishment.
 
-Cantrips (learn 1 per level):
+Cantrips:
 - Snap fingers to light any cigarette, match, or fuse.
 - Produce three copper coins from empty air for payphones and slots.
 - Create a puff of grey smoke that obscures vision for a moment.
@@ -47,4 +47,3 @@ Once per story, when all seems lost, declare "I've already won." Roll+INT.
  WIN: Reveal that you've been three steps ahead all along. The final threat collapses - but name the hidden cost: a betrayal, a lost love, or a soul traded.
  HIT: You win, but discover the true enemy was never the one you fought. Gain a Clue about their real identity and location.
  MISS: The gambit fails. Someone you trusted reveals they've been manipulating you from the start, and they now hold leverage over your allies.
-

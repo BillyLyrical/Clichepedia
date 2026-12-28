@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Survival) Weapon(Improvis
 They say Rome was not built in a day - good thing you were not in charge. You navigate the marble halls of power like a ship in a hurricane: drunk, dishevelled, and somehow always coming out ahead. The Republic is a sinking ship, and you have already stolen the lifeboats. Your grand plans are improvised on the spot, your reputation exceeds your actual achievements, and every solution breeds three new complications. Yet when cornered, genuine cunning surfaces beneath the wine-soaked facade.
 
 Cantrips:
-- Make a document appear authentic for one minute
-- Forge a convincing signature on any paper
-- Cause someone to forget what they just said
-- Produce a bottle of decent wine from thin air
-- Make your voice carry across a crowded room
-- Delay a bureaucratic process by exactly one hour
+- Make a document appear authentic for one minute.
+- Forge a convincing signature on any paper.
+- Cause someone to forget what they just said.
+- Produce a bottle of decent wine from thin air.
+- Make your voice carry across a crowded room.
+- Delay a bureaucratic process by exactly one hour.
 
 1) But You Have Heard of Me (Social +CHA)
 When you leverage your exaggerated reputation to bluff into or out of trouble, roll+CHA.
@@ -43,4 +43,3 @@ When you loot, embezzle or requisition public resources through negotiation rath
 
 6) Wherever the Wine Takes Me (Exploration Permission)
 At the start of each session, you inexplicably stumble into a position of leverage. The GM tells you where you are and what deal or power play is happening around you. You may immediately attempt to insert yourself using any appropriate move, as if you had been planning this for weeks.
-

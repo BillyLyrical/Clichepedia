@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Rebellion) Weapon(Light) Arm
 A revolutionary outlaw walking the knife's edge between human hero and wild god. You steal from tyrants to feed the desperate, mock kings to their faces, and lead the oppressed into hidden sanctuaries where the forest itself provides. But each act of rebellion makes you more mythic - your shadow grows antlers, children sing songs about deeds not yet done, and the line between beacon of hope and dangerous game blurs with every moonlit revel.
 
 Cantrips:
-- Endless Arrow: One arrow in your quiver always returns after firing
-- Hooded Shadow: Your hood obscures your face even in bright light
-- Stolen Kiss: Pluck a memory from someone's lips; they forget, you know
-- Fox's Cunning: Understand all languages for a moment but reply in riddles
-- Beggar's Gold: Coins you give away shine brightly but turn to leaves at dawn
-- Willow Step: Walk on water as long as you don't admit you're doing it
+- One arrow in your quiver always returns after firing.
+- Your hood obscures your face even in bright light.
+- Pluck a memory from someone's lips; they forget, you know.
+- Understand all languages for a moment but reply in riddles.
+- Coins you give away shine brightly but turn to leaves at dawn.
+- Walk on water as long as you don't admit you're doing it.
 
 1) Arrow of the Unjust (COMBAT +DEX)
 When you loose an arrow at a tyrant's symbol or representative, roll+DEX.
@@ -41,4 +41,3 @@ When you escape certain doom, roll+DEX to leave behind a mocking token - crown o
  WIN: They confront it and are so enraged they make a tactical error.
  HIT: They are mocked but remain cautious; the insult lingers in their minds.
  MISS: The token backfires and reveals something embarrassing about you instead.
-

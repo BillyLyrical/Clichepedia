@@ -4,12 +4,12 @@ Signature: Looks(Imposing, Polished) Background(Elite, Trade) Drive(Ambition, Su
 You are the living embodiment of panem et circenses - a gilded carnival barker turned emperor. Your words are weapons, your ego is armour, and your loyalty is a currency traded hourly. The senate sneers, the mob adores, and the historians will lie about you either way. Every triumph risks exposing the hollowness beneath; every declaration of greatness invites the moment it proves false.
 
 Cantrips:
-- Name-dropping that opens any door
-- A handshake that seals deals instantly
-- Hair that never falls out of place
-- A tan suggesting eternal vacation
-- Handwriting resembling a signature on anything
-- A voice filling any room without amplification
+- Name-dropping that opens any door.
+- A handshake that seals deals instantly.
+- Hair that never falls out of place.
+- A tan suggesting eternal vacation.
+- Handwriting resembling a signature on anything.
+- A voice filling any room without amplification.
 
 1) The Best Words (Social +CHA)
 When you declare something to be true with absolute confidence before a crowd or media, roll+CHA.
@@ -46,4 +46,3 @@ When a crisis strikes that threatens everyone present, you may step forward and 
 - The masses rally behind you instantly, but you must deliver results or face their wrath.
 - Skeptics reluctantly fall in line, but they are watching for your first mistake.
 - You gain absolute authority over the situation, but all blame falls on you if it fails.
-

@@ -5,12 +5,12 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Ambition) Weapon(Light) Armo
 A shadow with a smile and a blade dipped in superstition. The Sly Gypsy Assassin treats murder as sacrament and business, striking deals with Death itself while keeping meticulous ledgers of blood debts owed and collected. They kill with whispers, curses, and the quiet certainty of a knife slipped into darkness at precisely the wrong moment. Every death is a transaction; every victim leaves something behind - a ghost, a debt, or a secret that clings to the assassin like candle smoke.
 
 Cantrips:
-- Whisper a curse making teeth ache for an hour
-- Make a coin vanish into your palm from thin air
-- Read last words spoken by any dead thing you touch
-- Cause a candle to burn blue and reveal one hidden face
-- Make your shadow move independently for a moment
-- Speak briefly in the voice of someone recently deceased
+- Whisper a curse making teeth ache for an hour.
+- Make a coin vanish into your palm from thin air.
+- Read last words spoken by any dead thing you touch.
+- Cause a candle to burn blue and reveal one hidden face.
+- Make your shadow move independently for a moment.
+- Speak briefly in the voice of someone recently deceased.
 
 1) Blade in Shadow (Stealth +DEX)
 When you leave a blade buried in your victim's shadow, roll+DEX.
@@ -47,4 +47,3 @@ When you return from the dead, roll+CHA.
  WIN: You wake alive but missing something - a shadow, memory, or reflection; choose which.
  HIT: You return but Death sends a hunter to correct the mistake and collect what's owed.
  MISS: Your soul is forfeit; you become an undead thing bound to serve Death's will directly.
-

@@ -4,7 +4,13 @@ Signature: Looks(Exotic) Background(Underworld) Drive(Ambition) Weapon(Light) Ar
 
 A dark elf from the Underdark who climbs through cunning rather than strength. They wield shadow, poison, and lies as tools of ascent in a society where betrayal is currency and mercy is weakness. Their magic draws on void and spider-lore, always demanding payment. They believe themselves noble despite relying on underhanded tricks, and their grand ambitions constantly collide with petty rivalries, debts to darker powers, and the ironic truth that those they manipulate often see through them anyway.
 
-Cantrips: Create a pocket of shadow large enough to hide in; speak briefly with spiders or insects; cause minor pain through touch; see clearly in darkness for one minute; conjure an illusory spider web across a doorway; whisper a message through shadows to someone nearby.
+Cantrips:
+- Create a pocket of shadow large enough to hide in.
+- Speak briefly with spiders or insects.
+- Cause minor pain through touch.
+- See clearly in darkness for one minute.
+- Conjure an illusory spider web across a doorway.
+- Whisper a message through shadows to someone nearby.
 
 1) Shadow Step (Stealth +DEX)
 When you move through darkness or shadows to reach a position unseen, roll+DEX.
@@ -35,4 +41,3 @@ When you lie, cheat, or manipulate someone through words alone, roll+CHA.
 
 6) Lolth's Favour (Narrative +WIS)
 When you have performed an act of devotion to dark powers (sacrifice, ritual, or prayer), you may petition them for aid once per session without rolling. They grant your request - guidance, protection, or a sign - but the GM decides what it costs you later and when that debt comes due.
-

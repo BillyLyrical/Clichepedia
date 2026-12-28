@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The OG Thaumaturge is a master of magical theory and practice who bends reality through precise ritualistic workings. Meticulous in preparation yet bold in execution, they approach magic as both science and art - measuring twice before casting once. Their elaborate rituals impose order on chaotic arcane forces, but this very precision makes them vulnerable when caught off-guard or interrupted. They respect knowledge above all else and view the world through the lens of what can be understood, manipulated, and improved through magical craft.
 
 Cantrips:
-- Arcane Bolt: Unleash a bolt of magical energy dealing Harm 1 to one target.
-- Mystic Shield: Create a shimmering shield granting +1 Armour for yourself or an ally.
-- Telekinetic Grasp: Move, lift, or throw small objects with your mind.
-- Invisibility Cloak: Weave a spell of invisibility on yourself or another creature.
-- Arcane Sight: See magical auras and energies invisible to normal sight.
-- Runic Lock: Seal an object or door with a simple magical lock only you can open.
+- Unleash a bolt of magical energy dealing Harm 1 to one target.
+- Create a shimmering shield granting +1 Armour for yourself or an ally.
+- Move, lift, or throw small objects with your mind.
+- Weave a spell of invisibility on yourself or another creature.
+- See magical auras and energies invisible to normal sight.
+- Seal an object or door with a simple magical lock only you can open.
 
 1) Ritual Casting (Magic +INT)
 When you perform a prepared ritual to create a magical effect, roll+INT.
@@ -47,4 +47,3 @@ When you attempt to counter or unravel an active magical effect through force of
  WIN: The effect is completely dispelled instantly.
  HIT: The effect is weakened or temporarily suppressed for a short time.
  MISS: Your effort rebounds; the magic strengthens and affects you directly - take Harm 1.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Curiosity) Weapon(Light) 
 The steam rises in curling omens, each leaf a whispered secret of the gods. You are the interpreter of these fragile portents, a vessel of tragic foresight in a world bound by honour and doom. Samurai seek your wisdom before battle, not knowing you see their deaths as clearly as the tea's murky depths. To read fate is to drink from a cup of sorrow, yet you dare not look away - for in the bitter leaves, truth waits patient and unblinking.
 
 Cantrips:
-- Steep a cup that reveals one small truth about its drinker's mood
-- Make tea leaves form shapes pointing toward a lost object
-- Brew tea that calms agitation in those who drink it
-- Cause a teacup to ring like a bell when danger approaches
-- Warm cold tea without fire or effort
-- Make spilled tea trace out a brief, fading message
+- Steep a cup that reveals one small truth about its drinker's mood.
+- Make tea leaves form shapes pointing toward a lost object.
+- Brew tea that calms agitation in those who drink it.
+- Cause a teacup to ring like a bell when danger approaches.
+- Warm cold tea without fire or effort.
+- Make spilled tea trace out a brief, fading message.
 
 1) The Leaves Whisper of Blood (Magic +WIS)
 When you perform a tea ceremony for someone about to face great peril, roll+WIS.
@@ -44,4 +44,3 @@ When you prepare a final brew with your own life as offering, roll+WIS. Describe
  WIN: The leaves reveal transcendent truth. Erase one event from history - a battle's outcome, betrayal, or single strike of a blade - OR imprint a prophecy powerful enough to alter the next generation.
  HIT: Partial transcendence. You glimpse what could have been and may change one small detail of the past, but at greater personal cost than expected.
  MISS: Your sacrifice is wasted. The leaves show only your own death, and you suffer a lasting curse - name forgotten by all living, lineage tainted for generations, or soul bound eternally to tea leaves as a restless spirit.
-

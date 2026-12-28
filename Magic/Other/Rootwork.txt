@@ -2,7 +2,7 @@
 
 This grimoire collects the rootwork practices passed down through generations of conjurers along the bayous and city wards. Its magic operates on simple principles: every spell requires an offering, whether whiskey for High John, silver coins for graveyard dirt, or rum poured at crossroads. The spirits answer not out of kindness but because they are owed; neglect your payments and the same forces that protect you will turn against you. Practitioners work with tangible materials - brick dust, honey jars, black cat bones, dragon's blood candles - binding spiritual power to physical objects through careful ritual. The tradition emphasises protection above all: warding thresholds, crossing enemies' paths, reversing curses before they take root. Yet the cost is always present in the form of debt, strain, or the risk that a jinx will rebound onto its caster. Those who master these arts understand that magic is not free; it is a transaction with forces older and hungrier than any living soul.
 
-## Cantrips
+Cantrips:
 - Light a candle to reveal hidden listeners in the room.
 - Sprinkle salt across your path to deter small spirits.
 - Hum an old work song to steady your nerves before speaking.
@@ -10,7 +10,7 @@ This grimoire collects the rootwork practices passed down through generations of
 - Burn a pinch of sage to clear stale air and lingering smells.
 - Place a copper coin under your tongue to find the right words.
 
-## Spells
+Spells
 
 1) Hot Foot Powder (I, Rootwork/Protection, DEX)
 When you dust Hot Foot powder across a target's path or inside their footwear:
@@ -83,4 +83,3 @@ When you lead a grand Saint John's Eve riverbank ceremony with drums, snakes, an
  WIN: The queen of spirits grants immense protection to your domain, cleansing entire districts of blights, curing deadly illnesses, and reshaping local fate.
  HIT: The spirits answer, but choose 1: the wild possession strains your physical body, taking 2 harm, a heavy debt must be paid to the spirit court within seven days, or one community member is permanently marked by the spirits.
  MISS: The spirit realm surges out of control, causing widespread possession, chaos, and destruction across the region. Mark XP.
-

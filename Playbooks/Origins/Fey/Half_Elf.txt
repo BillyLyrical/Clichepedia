@@ -3,13 +3,13 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Light) Arm
 
 The Half Elf lives between worlds, belonging fully to neither. They've learned to charm their way into any circle and slip away before anyone notices they don't truly fit. Their elven blood grants them magic and longevity; their human side gives them ambition and restlessness. This combination makes them adaptable survivors who can blend in anywhere - but also perpetually unsatisfied wanderers, always chasing the next place where they might finally feel at home. They're cynical about belonging yet desperate for it, using wit and grace to mask a deep-seated loneliness.
 
-Cantrips
-Forgetfulness: Make someone forget a minor detail or event.
-Sense Magic: Detect the presence of magical effects nearby.
-Throw Voice: Project your voice to sound like it comes from elsewhere.
-Mend: Repair small breaks in objects worth less than a gold piece.
-Light: Create a faint glow on an object you touch.
-Chill Touch: Make someone feel a brief, unsettling coldness.
+Cantrips:
+- Make someone forget a minor detail or event.
+- Detect the presence of magical effects nearby.
+- Project your voice to sound like it comes from elsewhere.
+- Repair small breaks in objects worth less than a gold piece.
+- Create a faint glow on an object you touch.
+- Make someone feel a brief, unsettling coldness.
 
 1) Blend In (Social +CHA)
 When you adopt the manners, dress, or speech of a culture not your own to slip past suspicion, roll+CHA.
@@ -43,4 +43,3 @@ When you hide or reject your half-elf heritage to be accepted by humans or elves
  WIN: They accept you as one of their own; the pretence holds.
  HIT: They tolerate you provisionally, but choose one: endure a humiliation; sacrifice something precious; make an enemy who suspects the truth.
  MISS: They discover your mixed blood and scorn you openly.
-

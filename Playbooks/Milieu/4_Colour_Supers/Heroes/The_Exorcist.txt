@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Improvis
 The Exorcist is a street-level supernatural vigilante who fights evil not with gadgets or super-strength but with ancient rites, sacred relics, and unshakeable faith. Operating in the shadows of modern cities where corruption seeps from forgotten places, they sanctify battlegrounds, name and bind entities, and confront the possessed with the weight of their own sins. Each victory costs something - vitality, time, or peace of mind - and the darkness always takes notice.
 
 Cantrips:
-- A pinch of salt reveals hidden footprints of the unholy
-- Your rosary beads burn when evil is near, warning you
-- Holy water from your flask deals Harm 1 to a touched spirit
-- You trace a protective sigil that holds back minor entities for an hour
-- Incense from your censer forces nearby spirits to briefly manifest
-- Your stole wards off one supernatural attack while worn
+- A pinch of salt reveals hidden footprints of the unholy.
+- Your rosary beads burn when evil is near, warning you.
+- Holy water from your flask deals Harm 1 to a touched spirit.
+- You trace a protective sigil that holds back minor entities for an hour.
+- Incense from your censer forces nearby spirits to briefly manifest.
+- Your stole wards off one supernatural attack while worn.
 
 1) See Through the Veil (Exploration +WIS)
 When you focus to perceive supernatural corruption in a place or person, roll+WIS.
@@ -45,4 +45,3 @@ When you confront a corrupted individual with their misdeeds, choose one:
 - Threaten exposure; they yield but mark you for later revenge
 - Remind them of what they've lost; they falter, giving you an opening to strike or bind them
 Your choice succeeds unless the corruption has consumed them entirely - in which case your words only enrage it.
-

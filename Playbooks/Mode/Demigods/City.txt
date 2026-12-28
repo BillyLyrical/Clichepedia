@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Improvised) A
 A proud, possessive deity whose domain is a living city that resists being owned. You assert authority over districts, listen to the whispers of cobblestones and alleyways, bless mortals who serve you and curse those who betray your trust. Your power grows as you absorb more of the city's essence, but each gain costs something irreplaceable - and if you are not careful, you will lose yourself in its endless sprawl. You are both ruler and prisoner of your domain, forever balancing dominion against dissolution.
 
 Cantrips:
-- Lantern's Guidance: Streetlights brighten or dim at your whim.
-- Echo of the Bazaar: Overhear a conversation from elsewhere in the city.
-- Gutter's Gift: A rat, pigeon, or stray cat brings you a small item.
-- Facade's Veil: A building's appearance shifts to mislead viewers for a moment.
-- Chimney's Sigh: Summon a gust of wind carrying the city's scents.
-- Clocktower's Chime: Make time seem to slow or speed up for a heartbeat.
+- Streetlights brighten or dim at your whim.
+- Overhear a conversation from elsewhere in the city.
+- A rat, pigeon, or stray cat brings you a small item.
+- A building's appearance shifts to mislead viewers for a moment.
+- Summon a gust of wind carrying the city's scents.
+- Make time seem to slow or speed up for a heartbeat.
 
 1) These Streets Are Mine (Risk +WIS)
 When you assert divine dominion over a district of your city, roll+WIS.
@@ -41,4 +41,3 @@ When you absorb a piece of your city's essence to grow in power, roll+INT.
  WIN: You gain a new divine ability tied to the city's nature - control over its rivers, the voice of its crowds, or command of its shadows. The city loses something but endures.
  HIT: You gain the ability but a district of your city is abandoned by its inhabitants, who flee in terror - describe which district and why they fled.
  MISS: You lose yourself in the city's sprawl. Take Harm 1 and until you perform a bold act that reasserts your individual identity, every time you use another move the GM adds one complication to your result.
-

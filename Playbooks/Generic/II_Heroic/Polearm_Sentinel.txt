@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Military) Drive(Duty, Protection) Weapon(H
 The Polearm Sentinel stands as an immovable bulwark on the field of battle, wielding a long reach weapon to control space and dictate terms. Part guardian, part executioner, they intercept threats before they reach their allies while delivering crushing blows that end fights decisively. Their tactical mind reads combat like a chessboard, exploiting openings and punishing mistakes with brutal efficiency. Where others see chaos, the Sentinel sees patterns to be exploited - and enemies to be put down permanently.
 
 Cantrips:
-- Read the flow of battle to spot openings before they happen
-- Call out enemy positions and weaknesses to nearby allies
-- Use terrain features to gain temporary cover or advantage
-- Intimidate a single enemy into hesitating for a moment
-- Quickly assess an opponent's fighting style after watching them strike once
-- Signal coordinated attacks to allies with hand gestures
+- Read the flow of battle to spot openings before they happen.
+- Call out enemy positions and weaknesses to nearby allies.
+- Use terrain features to gain temporary cover or advantage.
+- Intimidate a single enemy into hesitating for a moment.
+- Quickly assess an opponent's fighting style after watching them strike once.
+- Signal coordinated attacks to allies with hand gestures.
 
 1) Reach of the Sentinel (Combat +STR)
 When you strike an enemy from beyond their reach with your polearm, roll+STR.
@@ -43,4 +43,3 @@ When an enemy within reach moves away from you, roll+CHA to punish their retreat
  WIN: Deal Harm 2 and they must stop moving.
  HIT: Deal Harm 1; choose - they stumble or you have to follow them to land the blow.
  MISS: You swing at empty air; the enemy escapes your reach entirely this turn.
-

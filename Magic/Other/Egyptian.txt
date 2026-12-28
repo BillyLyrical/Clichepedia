@@ -2,7 +2,7 @@
 
 A grimoire bound in crocodile hide and sealed with wax impressed by a scarab stamp. Its pages are papyrus sheets inscribed with ink made from soot and gum arabic, each spell accompanied by rubbings of funerary stelae and diagrams of the Duat's chambers. The magic within operates on transactional principles: true names must be spoken correctly, sacred materials consecrated through ritual, and offerings balanced against divine favour. Practitioners draw power from the solar cycle, the weighing of hearts before Ma'at, and the patronage of specific gods - Wadjet for sight, Ra for light, Anubis for binding, Sekhmet for wrath, Seth for chaos, and Thoth himself for measure and record. The costs are real: mispronounced syllables invite hostility, failed rituals consume rare oils or leave limbs stiff as mummified flesh, and hubris in invoking plagues risks the caster's own life. This is not abstract spellcasting but a craft of ochre marks, linen wrappings, clay figurines, and solemn utterances that bend the fabric of existence through precise, costly exchange with forces older than pharaohs.
 
-## Cantrips
+Cantrips:
 - Trace a protective circle in dust to ward off small insects for an hour.
 - Speak a word of binding to temporarily knot loose ropes together.
 - Whisper to a clay pot and hear it rattle as if alive.
@@ -10,7 +10,7 @@ A grimoire bound in crocodile hide and sealed with wax impressed by a scarab sta
 - Hum a hymn that makes candles burn brighter without consuming more wax.
 - Press a dried lotus petal against paper to leave a faint golden imprint.
 
-## Spells
+Spells
 
 1) Eye of Wadjet (I, Egyptian/Exploration, WIS)
 When you trace the sacred eye upon your forehead with consecrated ochre:
@@ -83,4 +83,3 @@ When you lead a grand ritual at dawn to invoke Ra's solar bark and cleanse a cor
  WIN: Golden divine radiance floods the area, burning away all necrotic corruption, evil spirits, and eternal night permanently.
  HIT: The sun bark dawns in majesty, but choose 1: the intense light turns surrounding lands into a scorching desert requiring irrigation to restore fertility, your physical body is consumed leaving only your immortal Ka spirit behind, or the ritual demands the sacrifice of a sacred animal of great value.
  MISS: Apophis swallows the sun bark during your ritual, plunging the domain into absolute darkness for an age. Mark XP.
-

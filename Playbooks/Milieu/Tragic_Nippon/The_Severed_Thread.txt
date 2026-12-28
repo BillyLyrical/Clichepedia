@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Duty) Weapon(Improvised) 
 Your fingers weave the unseen patterns of the universe, your whispered words bending the will of gods and demons alike. But every spell cast is another thread pulled from your own life's tapestry. When the final incantation leaves your lips, will there be enough of you remaining to speak your own name? You are a scholar of the occult arts, trained in the ancient traditions of yin-yang divination and spirit-binding. Your duty compels you to maintain the balance between worlds, even as each act of power draws you closer to joining those you banish.
 
 Cantrips:
-- Write a protective character on paper that glows faintly when danger approaches
-- Cause a candle flame to reveal the direction of the nearest spirit
-- Make your voice echo as if spoken by many, for one sentence only
-- Turn water in a bowl into ink for writing talismans
-- Sense which way is north even underground or at night
-- Make a small object float an inch above your palm
+- Write a protective character on paper that glows faintly when danger approaches.
+- Cause a candle flame to reveal the direction of the nearest spirit.
+- Make your voice echo as if spoken by many, for one sentence only.
+- Turn water in a bowl into ink for writing talismans.
+- Sense which way is north even underground or at night.
+- Make a small object float an inch above your palm.
 
 1) Blood Sigil Ward (Magic +INT)
 When you create an impromptu barrier against supernatural forces, roll+INT.
@@ -44,4 +44,3 @@ When you sacrifice your spiritual connection to banish an ultimate evil, roll+CO
  WIN: The evil is cast out and a pure blessing manifests in its place; the land where you stood becomes sacred ground.
  HIT: The evil flees but your name becomes unholy to speak among mortals; something now wears your face in the world of the living.
  MISS: Your soul fractures across multiple realms and an apprentice inherits a fragment of your power while you fade into the spaces between worlds.
-

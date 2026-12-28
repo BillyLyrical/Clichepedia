@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(Improvis
 Circe is a sorceress who bends living things to her will through potions, enchantments, and bargains. She transforms creatures into beasts, poisons enemies with herbal concoctions, and draws binding circles that trap even powerful beings. Her magic comes from nature itself - herbs, roots, and the life force of the world - but she wields it with cunning and cruelty. Every transformation she forces carries a price, every bargain she strikes binds her as much as her counterpart. She is both healer and poisoner, creator of beauty and maker of monsters, forever caught between the power she commands and the costs exacted by those greater than herself.
 
 Cantrips:
-- make herbs grow rapidly into usable bundles in seconds.
-- cause a small creature to fall asleep instantly with a word.
-- make your voice echo as if from far away or very close.
-- turn water in a cup into wine, tea, or bitter broth.
-- make a lock of hair grow into a tiny snake that slithers away.
-- cause flowers to bloom or wither at your touch.
+- Make herbs grow rapidly into usable bundles in seconds.
+- Cause a small creature to fall asleep instantly with a word.
+- Make your voice echo as if from far away or very close.
+- Turn water in a cup into wine, tea, or bitter broth.
+- Make a lock of hair grow into a tiny snake that slithers away.
+- Cause flowers to bloom or wither at your touch.
 
 1) Brew of Transformation (Magic +INT)
 When you craft a potion to transform a living creature, roll+INT.
@@ -41,4 +41,3 @@ When you offer a deal or exchange with a creature of power, roll+CHA.
  WIN: The deal is struck; both parties are bound by its terms and must honour them.
  HIT: The deal is struck but there is a hidden cost - the GM reveals it when it matters most.
  MISS: The deal backfires; you are left at the creature's mercy, owing something you cannot easily pay.
-

@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Academic) Drive(Ambition) Weapon(Exotic) A
 The Sorlock is a half-elf arcane artist who has fused the grace of divine inspiration with the shadowy power of an eldritch pact, creating something neither church nor coven quite understands. They treat spellcasting as both sacred ritual and destructive performance art, channeling their dual heritage into rapid-fire volleys of incendiary eldritch bolts that they call "my symphony." Grandiose in self-conception yet delightfully unstable in practice, the Sorlock believes they are bridging cosmic forces while everyone around them watches things catch fire. Their magic is brilliant, excessive, and never quite under control - a testament to ambition exceeding vessel.
 
 Cantrips:
-- Eldritch Bolt: Fire a single bolt of arcane energy at a target within line of sight.
-- Hexlight: Create a small floating light that follows your commands for an hour.
-- Minor Illusion: Produce a harmless sound or image no larger than a chair.
-- Prestidigitation: Perform simple tricks like cleaning, warming, or flavouring objects.
-- Mage Hand: Move or manipulate a small object at a distance with an invisible force.
-- Dancing Lights: Create up to four torch-sized lights that move as you direct them.
+- Fire a single bolt of arcane energy at a target within line of sight.
+- Create a small floating light that follows your commands for an hour.
+- Produce a harmless sound or image no larger than a chair.
+- Perform simple tricks like cleaning, warming, or flavouring objects.
+- Move or manipulate a small object at a distance with an invisible force.
+- Create up to four torch-sized lights that move as you direct them.
 
 1) Eldritch Barrage (COMBAT +CHA)
 When you unleash your signature rapid-fire volley of eldritch bolts, treating combat like a concert performance, roll+CHA.
@@ -44,4 +44,3 @@ When you need power beyond your own abilities, call on your Hexblade patron in a
 - Ask for a weapon of their choosing; it appears in your hand but you must return it by scene's end or lose something precious to you.
 - Request temporary invulnerability; you cannot be harmed this scene but you also cannot act offensively, standing as a monument rather than a participant.
 - Demand knowledge of an enemy's weakness; the patron reveals one Clue but marks you, making you visible to other supernatural entities nearby who take notice.
-

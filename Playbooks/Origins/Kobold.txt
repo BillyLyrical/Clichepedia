@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Outsider) Drive(Survival) Weapon(Improvi
 Dragon-blooded but small, clever, and perpetually outmatched. You survive by setting traps from junk, fighting in coordinated packs, slipping through spaces too tight for others, groveling when necessary, and knowing exactly when to run. Your draconic heritage rarely shows - until everything goes wrong, at which point something ancient and terrible stirs beneath your scraggly hide.
 
 Cantrips:
-- Flicker a tiny flame into existence on your fingertip
-- Make yourself appear slightly smaller or less noticeable
-- Create a brief puff of smoke to obscure vision momentarily
-- Whistle in draconic tones that startle small creatures
-- Warm yourself or an object beyond normal body heat
-- Leave behind a faint sulfur smell that lingers
+- Flicker a tiny flame into existence on your fingertip.
+- Make yourself appear slightly smaller or less noticeable.
+- Create a brief puff of smoke to obscure vision momentarily.
+- Whistle in draconic tones that startle small creatures.
+- Warm yourself or an object beyond normal body heat.
+- Leave behind a faint sulfur smell that lingers.
 
 1) Rig A Trap (Crafting +DEX)
 When you rig an improvised trap from junk, debris, and scavenged parts:
@@ -43,4 +43,3 @@ When you call for a withdrawal and lead your group away from escalating danger:
 
 6) Dragon Blood Surges (Thematic)
 Once per session, when you face death or your pack is about to be wiped out, your draconic heritage awakens. Choose one effect: grow scales that reduce the next Harm you take by 1; unleash flame dealing Harm 2 to one enemy or Harm 1 to all nearby enemies; or sprout wings and fly up to five metres to safety. Afterward, the strain costs you Harm 1.
-

@@ -4,7 +4,13 @@ Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(None) Armour
 
 The Senate had its augurs reading bird guts - you have lobbyists reading polling data through a pentagram. Your coven does not burn witches; it elects them. You move between marble offices and basement ritual chambers with equal ease, binding souls to executive orders and sacrificing careers on the altar of institutional power. Every favour granted is a debt inscribed in blood; every promotion, an offering to something older than Washington itself.
 
-Cantrips: Make documents appear ancient and authoritative. Cause ink to form sigils that bind signers. Summon a momentary chill in any room. Make your voice carry unnatural weight. Cause candles to burn blue without fuel. Write notes that rearrange themselves into prophecies.
+Cantrips:
+- Make documents appear ancient and authoritative.
+- Cause ink to form sigils that bind signers.
+- Summon a momentary chill in any room.
+- Make your voice carry unnatural weight.
+- Cause candles to burn blue without fuel.
+- Write notes that rearrange themselves into prophecies.
 
 1) Black Mass Donor Event (Social +CHA)
 When you host a private gathering for the powerful, roll+CHA.
@@ -35,4 +41,3 @@ When you activate your endgame conspiracy - election coup, bioweapon release, or
  WIN: The stars align. Your underling betrays you for idealism but fails; a childhood hero stands in your way but falters. You achieve your design.
  HIT: Two of these happen: an underling betrays you successfully, a childhood hero blocks you effectively, or the timing is wrong and you must wait another decade.
  MISS: All three happen. Your conspiracy collapses into farce as idealists, heroes, and bad timing conspire against you - but you survive to plot again.
-

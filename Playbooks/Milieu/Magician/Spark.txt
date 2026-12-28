@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The OG Spark is a brilliant, eccentric inventor whose creations defy logic and reason. Driven by insatiable curiosity, they reshape the world through wild inventions that blur the line between science and sorcery. Their genius produces wonders and disasters in equal measure - every breakthrough carries the seed of its own undoing. They see the universe as a workshop waiting to be remade, and they are never quite finished tinkering.
 
 Cantrips:
-- Make a small object float or spin for a moment
-- Cause a brief spark or pop from any metal surface
-- Warm your hands instantly without fire
-- Make a light source flicker or brighten briefly
-- Create a tiny mechanical whirring sound at will
-- Bend a thin wire into any shape with a thought
+- Make a small object float or spin for a moment.
+- Cause a brief spark or pop from any metal surface.
+- Warm your hands instantly without fire.
+- Make a light source flicker or brighten briefly.
+- Create a tiny mechanical whirring sound at will.
+- Bend a thin wire into any shape with a thought.
 
 1) Eureka! Moment (Risk +INT)
 When you quickly cobble together an invention to solve an immediate problem, roll+INT.
@@ -42,4 +42,3 @@ When you display your genius through a dramatic invention or experiment to impre
 
 6) Reality Stress Test (Narrative)
 When you create something that defies the established laws of nature - perpetual motion, time manipulation, matter transmutation - declare what rule of reality you are breaking and accept one permanent consequence: a local area becomes unstable, an old enemy learns of your work, or your body shows physical signs of the strain (glowing eyes, sparking skin, etc.). Your invention works as intended for one scene.
-

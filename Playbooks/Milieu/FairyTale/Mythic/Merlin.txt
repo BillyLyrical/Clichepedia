@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Elite) Drive(Protection) Weapon(Improvis
 The young sorcerer-in-training who serves as Prince Arthur's attendant and secret protector. With a mix of magic, trickery, and foresight, Merlin navigates the treacherous court of Camelot, shaping Arthur's destiny while hiding his true power behind a mask of harmless servitude. His moves revolve around subtle influence, clever manipulation, and the occasional flash of dark, occult magic that hints at forces beyond mortal comprehension.
 
 Cantrips:
-- Make an object appear slightly different in colour or size
-- cause a brief flicker of light or shadow
-- muffle sound in a small area for a moment
-- make something taste or smell different
-- cause a minor object to float briefly;
-- create the illusion of a distant sound
+- Make an object appear slightly different in colour or size.
+- Cause a brief flicker of light or shadow.
+- Muffle sound in a small area for a moment.
+- Make something taste or smell different.
+- Cause a minor object to float briefly;.
+- Create the illusion of a distant sound.
 
 1) Omen Reader (Magic +INT)
 When you read signs, omens, or cast lots to foresee an outcome, roll+INT.
@@ -44,4 +44,3 @@ When you guide or protect Arthur in a moment of crisis, using your knowledge of 
  WIN: Arthur acts with wisdom and courage beyond his years. His destiny is strengthened, and he gains confidence that will serve him well. You gain ongoing influence over his decisions while supporting him.
  HIT: Arthur succeeds but at a cost. Choose one: he's left scarred or changed by the experience; your involvement is noticed, putting your secret at risk; the victory comes with a hidden consequence that will surface later.
  MISS: Arthur falters under pressure. His faith in you - and perhaps in himself - is shaken, making future guidance more difficult.
-

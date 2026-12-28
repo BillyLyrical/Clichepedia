@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Martial) Armo
 The Oathbreaker is a leader who broke a sacred pledge for what they believed was a deeper truth. They carry the weight of betrayal like armour, knowing that those who once trusted them now watch with suspicion. Yet their tactical brilliance and personal courage inspire fierce loyalty in those who follow. Every decision echoes with the ghost of the oath abandoned; every victory tastes faintly of ash because history will remember the breaking, not the winning. They lead from the front not for glory but to prove, to themselves most of all, that the choice was right.
 
 Cantrips:
-- Your presence steadies nervous troops against panic
-- You sense when a plan contains a fatal flaw
-- Your words carry extra weight in formal settings
-- You read the morale of any group at a glance
-- Small wounds heal faster on you through sheer will
-- You instinctively know the best defensive position
+- Your presence steadies nervous troops against panic.
+- You sense when a plan contains a fatal flaw.
+- Your words carry extra weight in formal settings.
+- You read the morale of any group at a glance.
+- Small wounds heal faster on you through sheer will.
+- You instinctively know the best defensive position.
 
 1) Oath Of Betrayal (Thematic +WIS)
 When you break a sworn oath or pledge for what you believe is a deeper loyalty, roll+WIS.
@@ -43,4 +43,3 @@ When you inspire those under your command by facing danger yourself, roll+STR.
 
 6) Legacy Of Shame (Narrative)
 When you choose to accept the full weight of your broken oath and its consequences, declare what you sacrifice - your reputation with one faction, a cherished relationship, or your claim to future power. In exchange, gain Clue 1 about how to make things right, and when you next face those who judge you most harshly, they must acknowledge the truth of your choice before acting against you.
-

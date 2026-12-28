@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour
 The Knight is a walking elegy - their glory a thin veneer over inevitable ruin. Every act of heroism feeds the tragedy, every wound a verse in their ballad. They stand resplendent in shining armour while within them scars fester and blight spreads. Chivalry wars against the monster growing inside, and they know the end approaches even as they swear oaths they cannot keep. Their legend will outlive their body, but what remains when the last virtue is spent?
 
 Cantrips:
-- Herald's Cry: Your battle shout carries unnaturally far, shaking leaves from trees.
-- Gilded Blood: Your wounds weep liquid gold for a moment before turning black.
-- Ghostly Steed: A spectral horse answers your whistle, but its eyes are hollow.
-- Oathmark: A touch brands a promise onto flesh - yours or another's.
-- Rust's Kiss: A weapon you bless strikes true but crumbles after one blow.
-- Last Light: Your blade glows in the presence of those who've broken vows.
+- Your battle shout carries unnaturally far, shaking leaves from trees.
+- Your wounds weep liquid gold for a moment before turning black.
+- A spectral horse answers your whistle, but its eyes are hollow.
+- A touch brands a promise onto flesh - yours or another's.
+- A weapon you bless strikes true but crumbles after one blow.
+- Your blade glows in the presence of those who've broken vows.
 
 1) The Shining Facade (Performance +CHA)
 When you stand resplendent in armour and declare your noble purpose, roll+CHA.
@@ -47,4 +47,3 @@ When you sacrifice yourself to uphold a dying ideal, choose one:
 - Your legend outlives your body; those who knew you gain inspiration that persists beyond this scene.
 - You do not die but what remains is scarcely recognisable; survive with Harm 1 but lose your shining facade permanently.
 - The ideal itself dies with you; everyone present understands the futility of such vows, gaining a Clue about deeper truths.
-

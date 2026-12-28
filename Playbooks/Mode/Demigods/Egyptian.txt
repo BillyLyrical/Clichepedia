@@ -44,4 +44,3 @@ When you manipulate the flow of time around yourself or others, roll+DEX.
  WIN: Take an extra moment to act - reposition, retry a failed roll, or avoid an attack entirely.
  HIT: You gain your moment but time twists strangely; you or an ally suffer a minor temporal mishap (age slightly, forget briefly, or arrive out of sequence).
  MISS: Time rebels; you are displaced to a random past or future moment for what feels like hours but is actually seconds - or vice versa.
-

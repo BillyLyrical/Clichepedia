@@ -4,12 +4,12 @@ Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Martial) Arm
 A silk-clad devil with a poet's tongue, you walk the razor's edge between refinement and ruin. Your courtly manners mask a soul forged in hellfire, yet you weep at the beauty of cherry blossoms. The samurai despise your foreign grace, yet their lords secretly crave your whispered counsel. Will you be their damnation or salvation, or both, in one exquisite tragedy?
 
 Cantrips:
-- Your ink never smudges and your calligraphy always appears masterful
-- You may produce a perfect cup of tea from anywhere, even mid-battle
-- Cherry blossoms fall around you when you wish to mark a moment as significant
-- Your silk robes resist tearing and staining by mundane means
-- You may speak in a voice that carries exactly as far as you intend, no more
-- A single tear shed by you can extinguish a small flame or light one
+- Your ink never smudges and your calligraphy always appears masterful.
+- You may produce a perfect cup of tea from anywhere, even mid-battle.
+- Cherry blossoms fall around you when you wish to mark a moment as significant.
+- Your silk robes resist tearing and staining by mundane means.
+- You may speak in a voice that carries exactly as far as you intend, no more.
+- A single tear shed by you can extinguish a small flame or light one.
 
 1) A Most Civilized Corruption (Social +CHA)
 When you offer a gift or favour with hidden strings attached, roll+CHA.
@@ -45,4 +45,3 @@ When you invoke a tragic literary allusion to sway emotions, roll+INT.
 When you witness an act of true honour or sacrifice, choose one:
 - Shed a perfect tear: one person nearby is freed from a curse, enchantment, or compulsion affecting them
 - Deny your emotion: supernatural forces watching take notice; they send you a sign within the hour - omen, visitor, or dream
-

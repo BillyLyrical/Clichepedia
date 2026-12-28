@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Underworld) Drive(Protection) Weapon(Impro
 A hulking mass of taped knuckles and questionable decisions, the Rugger is justice delivered through sheer bloody-mindedness. Once a pub-league forward with cauliflower ears and a broken nose, now a vigilante who treats every alleyway fight like a championship final. He wins by being too stubborn to lose and too concussed to quit, charging in where gadgets and schemes fail because sometimes you just need someone big enough to take the hit and keep moving forward.
 
 Cantrips:
-- Tape Gauntlets: Layers of athletic tape that hide broken knuckles and add grip.
-- Mouthguard Comm: Muffled yelling into it somehow alerts your mates across town.
-- Boot Studs: For traction on wet pavement or kicking through doors. Mostly kicking.
-- Flask of Liniment: Smells like regret and menthol; 80% alcohol, burns but clears the head.
-- The Old Gumshield: Bite down hard to ignore concussive symptoms for a few crucial seconds.
-- Tactical Headbutt: You call it tactical. Medics call it CTE. Either way, it works.
+- Layers of athletic tape that hide broken knuckles and add grip.
+- Muffled yelling into it somehow alerts your mates across town.
+- For traction on wet pavement or kicking through doors. Mostly kicking.
+- Smells like regret and menthol; 80% alcohol, burns but clears the head.
+- Bite down hard to ignore concussive symptoms for a few crucial seconds.
+- You call it tactical. Medics call it CTE. Either way, it works.
 
 1) Ruck and Roll (COMBAT +STR)
 When you plow through a crowd or obstacle like a human battering ram, roll+STR.
@@ -46,4 +46,3 @@ When you realize mid-fight that you have no plan, roll+INT.
  WIN: You lean into the chaos; your unpredictability becomes a weapon and you gain a Clue about how to end this.
  HIT: You improvise something that works but creates a new problem (e.g., throwing a trash can through the only escape route).
  MISS: Your improvisation backfires spectacularly, making things worse for everyone including you.
-

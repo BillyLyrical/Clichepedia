@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Elite) Drive(Ambition) Weapon(Light) Armou
 A fading line of aristocratic elves who trace their blood to the first groves. They move through the world with ritualistic grace, invoking ancestral authority and striking bargains with things older than memory. Their power is real but costly - each display draws nearer to the consuming hunger that waits at the edge of their lineage's reach. Beautiful, proud, and slowly decaying.
 
 Cantrips:
-- Cause a flower to bloom or wither instantly
-- Make your voice echo as if from great distance
-- Turn your tears into small healing drops
-- Bind a thread of spider-silk that never breaks
-- Speak one word in the tongue of fae creatures
-- Make your shadow move independently for a moment
+- Cause a flower to bloom or wither instantly.
+- Make your voice echo as if from great distance.
+- Turn your tears into small healing drops.
+- Bind a thread of spider-silk that never breaks.
+- Speak one word in the tongue of fae creatures.
+- Make your shadow move independently for a moment.
 
 1) Blood Of The Eternal Grove (MAGIC +CON)
 When you shed your own blood on soil older than living memory, roll+CON.
@@ -47,4 +47,3 @@ When you strike a deal with a creature of the fae or the wild, roll+INT.
  WIN: The deal is struck on your terms. The creature is bound to fulfill its end exactly as stated.
  HIT: The deal is made, but the creature twists its meaning. You receive what you asked for but must pay a price you did not foresee - the GM names it.
  MISS: The creature claims a piece of your soul. Take Harm 2 and the creature gains permanent leverage over you; state what they now own of you.
-

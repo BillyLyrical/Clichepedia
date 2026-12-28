@@ -2,7 +2,7 @@
 
 The Grimoire of the World-Snake records the art of venom magic as practised by alchemists, assassins, and plague-doctors across the known realms. Its spells draw upon the ancient wisdom that all life contains its own poison - a truth whispered by serpents in their cold-blooded slumber. Practitioners harvest toxins from glands, distill them into bespoke venoms, and wield them as weapons of precision or instruments of widespread ruin. The tradition holds that venom is not merely destruction but transformation: flesh to stone, water to poison, breath to death itself. Those who master these arts must contend with the constant risk of self-infection, for the World-Snake's corruption flows both ways - from caster to target and back again.
 
-Cantrips
+Cantrips:
 - A drop of venom sizzles and burns a small hole in cloth or wood.
 - You exhale a puff of irritating smoke that makes eyes water briefly.
 - Your fingertip secretes a numbing agent that dulls minor pain for moments.
@@ -10,7 +10,7 @@ Cantrips
 - You produce a faint, acrid smell that masks other scents nearby.
 - Your voice takes on a subtle hiss that unsettles listeners momentarily.
 
-Tier I Spells
+Tier I
 
 1) Toxic Coating (I, Venom/Combat, DEX)
 When you coat a blade or missile with a quick-acting venom before striking:
@@ -48,7 +48,7 @@ When you purge or draw out a poison, disease, or toxin from an ally's body:
  HIT: The target is purged, but choose 1: you draw the toxin into your own body taking 1 harm, the process leaves the target bedridden for a scene, or the cure works slowly over several hours.
  MISS: The toxin mutates inside the host, worsening their condition rapidly. Mark XP.
 
-Tier II Spells
+Tier II
 
 7) Acidic Blood (II, Venom/Risk, CON)
 When you allow your own blood to run with caustic venom while engaged in melee combat:
@@ -74,7 +74,7 @@ When you summon a writhing tide of venomous serpents and arachnids from the eart
  HIT: The swarm arrives, but choose 1: they bite indiscriminately targeting anyone close by, they disperse after a single turn, or some of the creatures are merely venomous rather than deadly.
  MISS: The swarm views you as their primary prey and turns upon you instantly. Mark XP.
 
-Tier III Spells
+Tier III
 
 11) Gorgon's Touch (III, Venom/Risk, STR)
 When you channel an ancient, calcifying neurotoxin through your bare touch against a key target during a siege or domain operation:
@@ -87,4 +87,3 @@ When you perform an epic ritual to unleash a primordial bio-toxin into the atmos
  WIN: The area's ecosystem becomes permanently venomous, mutating wildlife, fouling waters, and bringing local civilizations to ruin.
  HIT: The corruption spreads across the domain, but choose 1: the toxin mutates your body into an abhorrent serpent creature, a legendary entity of purity awakens to hunt you down, or the effect takes years to fully manifest rather than being immediate.
  MISS: The primordial venom dissolves your physical body and soul into an inert pool of sludge. Mark XP.
-

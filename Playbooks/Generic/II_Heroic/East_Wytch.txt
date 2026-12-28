@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(None) Arm
 Eastwyts are powerful, enigmatic witches who wield magic with dramatic flair and a touch of chaos. Bound by coven sisterhood, they draw on forbidden knowledge and make dangerous bargains to achieve their ambitions. Their magic is potent but relational - amplified through bonds with each other yet always carrying costs that ripple outward. They move between the mundane world and supernatural forces, leaving glamour, mystery, and trouble in their wake.
 
 Cantrips:
-- Make a candle flame turn blue or green at will
-- Cause a small object to float an inch off the ground
-- Whisper a message only one person can hear across a room
-- Make your reflection briefly show someone else's face
-- Turn water in a glass into weak tea or vice versa
-- Leave a trail of faint, cold mist behind you as you walk
+- Make a candle flame turn blue or green at will.
+- Cause a small object to float an inch off the ground.
+- Whisper a message only one person can hear across a room.
+- Make your reflection briefly show someone else's face.
+- Turn water in a glass into weak tea or vice versa.
+- Leave a trail of faint, cold mist behind you as you walk.
 
 1) Coven Bond (Magic +CHA)
 When you draw on your coven sisters to amplify your magic, roll+CHA.
@@ -47,4 +47,3 @@ When you call upon a powerful entity for aid, roll+WIS.
  WIN: The entity grants your request but demands a price - negotiate what it takes with the GM; it must be something precious or a future favour.
  HIT: The entity helps but its presence attracts danger; gain the aid but describe one ominous sign that follows you after.
  MISS: The entity turns on you; it seizes something of value from you and leaves, while marking you for future attention.
-

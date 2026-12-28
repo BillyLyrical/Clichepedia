@@ -2,7 +2,7 @@
 
 A grimoire of abjuration magic, devoted to the art of keeping things out and unmaking what has intruded. Its pages detail the construction of barriers, the nullification of hostile enchantments, and the sealing of thresholds against unwanted passage. Practitioners of this tradition understand that protection demands a price - every ward consumes energy, every dispelling exacts a toll, and every banishment risks drawing something else in its place. The spells within range from simple personal shields to vast domes of force capable of shielding entire strongholds, all bound by the same principle: reality can be made resistant to change, if one is willing to pay the cost.
 
-## Cantrips
+Cantrips:
 - Flicker a candle into flame with a snap of your fingers.
 - Cause a small object to become momentarily weightless.
 - Make a faint humming sound emanate from your palm.
@@ -10,9 +10,9 @@ A grimoire of abjuration magic, devoted to the art of keeping things out and unm
 - Produce a brief flash of cold light like distant lightning.
 - Cause a drop of water to freeze into ice in midair.
 
-## Spells
+Spells
 
-### Tier I
+Tier I
 
 1) Ward Shield (I, Abjuration/Combat, WIS)
 When you project a shimmering barrier to deflect an attack in a room:
@@ -50,7 +50,7 @@ When you weave a protective dome around yourself and nearby allies in a room:
  HIT: The dome holds, but choose 1: no one inside can attack or cast spells outward through it, maintaining it prevents you from resting, or it glows faintly in the dark.
  MISS: The dome collapses unexpectedly, catching everyone inside completely off guard. Mark XP.
 
-### Tier II
+Tier II
 
 7) Spellbreak Surge (II, Abjuration/Combat, INT)
 When you release a wave of countermagic to shatter active enchantments in a skirmish zone:
@@ -76,7 +76,7 @@ When you attempt to reflect a major spell or attack back at its caster during co
  HIT: The attack is reflected, but choose 1: your weapon or magical focus shatters from the strain, the feedback destroys your immediate cover, or you take severe internal injuries.
  MISS: The mirror effect fails, causing the incoming attack to strike you directly instead. Mark XP.
 
-### Tier III
+Tier III
 
 11) Realm Aegis (III, Abjuration/Narrative, WIS)
 When you weave a web of wards and seals across an entire stronghold or manor estate:
@@ -89,4 +89,3 @@ When you seal a Domain against all forms of destruction, alteration, and erasure
  WIN: The location becomes completely unalterable - immune to time magic, planar incursions, reality-warping effects, and any attempt to undo or destroy it.
  HIT: The Domain is sealed, but choose 1: no new construction or changes can be made within its boundaries ever again, your identity becomes partially fused with the protective barrier, or a fragment of void is trapped inside alongside mortal creation.
  MISS: The warding fails catastrophically, severing the location's connection to stable reality and dissolving it into nothingness. Mark XP.
-

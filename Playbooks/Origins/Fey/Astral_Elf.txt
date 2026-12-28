@@ -5,12 +5,12 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Ar
 Born among the stars and exiled to mortal soil, the Astral Elf carries the cosmos within their fragile frame. They navigate by starlight, draw weapons from stellar fire, and commune with entities that dwell beyond the veil of reality. Each use of their power risks drawing attention from things that hunger in the void between worlds - vast, indifferent intelligences that view mortals as fleeting sparks. The Astral Elf walks a razor's edge between celestial grace and cosmic insignificance, forever reaching upward while anchored to earth by gravity, duty, or love.
 
 Cantrips:
-- Flicker into starlight briefly to distract or misdirect observers
-- Cause a small object to float weightlessly for a moment
-- Emit a soft, steady glow from your hands in darkness
-- Sense the direction of the nearest source of light
-- Make your footsteps silent as drifting dust motes
-- Create a brief shimmer that obscures vision
+- Flicker into starlight briefly to distract or misdirect observers.
+- Cause a small object to float weightlessly for a moment.
+- Emit a soft, steady glow from your hands in darkness.
+- Sense the direction of the nearest source of light.
+- Make your footsteps silent as drifting dust motes.
+- Create a brief shimmer that obscures vision.
 
 1) Astral Step (Exploration +INT)
 When you travel between points of light in the Astral Sea, roll+INT.
@@ -47,4 +47,3 @@ When you call for aid from the Astral Sea, roll+CHA.
  WIN: Your call is answered by a powerful ally or force - choose one: a celestial being appears to fight by your side; a surge of astral energy empowers you and your allies; a portal opens allowing escape or reinforcements.
  HIT: Help arrives but with a cost or complication - choose one outcome above plus either the aid demands something in return, or it attracts unwanted attention from other cosmic entities.
  MISS: Your call echoes into emptiness, and the silence that follows is worse than any answer - take Harm 1 as despair washes over you, and your allies see their hope dim.
-

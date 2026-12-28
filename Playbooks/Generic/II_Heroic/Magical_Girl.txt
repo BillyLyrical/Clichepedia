@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Improvi
 A magical girl who channels raw electrical energy through her emotions and bonds with friends. She transforms in a dazzling display of sparkles and lightning, wielding zap powers that grow stronger when she draws on the support of those around her. Her greatest strength lies not in solitary power but in connection - yet this dependence also makes her vulnerable when isolated or doubted.
 
 Cantrips:
-- Summon a small bolt of static electricity to shock or startle
-- Create a brief flash of light to blind momentarily
-- Generate enough charge to power a dead battery or device
-- Make your hair stand on end with static, creating an intimidating appearance
-- Produce a crackling sound like distant thunder
-- Leave behind a faint ozone smell that marks your passage
+- Summon a small bolt of static electricity to shock or startle.
+- Create a brief flash of light to blind momentarily.
+- Generate enough charge to power a dead battery or device.
+- Make your hair stand on end with static, creating an intimidating appearance.
+- Produce a crackling sound like distant thunder.
+- Leave behind a faint ozone smell that marks your passage.
 
 1) Sparkling Transformation Sequence (PERFORMANCE +CHA)
 When you activate your magical transformation to unleash your full power, roll+CHA.
@@ -41,4 +41,3 @@ When you tap into the raw emotional core of your powers in a moment of crisis, r
  WIN: You unleash a burst of pure electrifying energy that turns the tide - deal Harm 4 to all nearby enemies or resolve the immediate crisis entirely.
  HIT: Your emotional surge works but leaves you vulnerable - turn back the immediate threat, but you are emotionally drained and must confront your feelings afterward.
  MISS: Your emotions overwhelm you; your powers short-circuit, leaving you helpless for a moment as everyone sees your inner turmoil.
-

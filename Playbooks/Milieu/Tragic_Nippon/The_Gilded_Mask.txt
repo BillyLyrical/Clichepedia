@@ -4,7 +4,13 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Survival) Weapon(Improvised)
 
 Neither human nor yokai, you walk the razor's edge between worlds. Your blood remembers ancient forests and moonlit shrines, but your heart beats with mortal passions. They call you trickster, lover, and demon - all masks you wear too well. One day, the foxfire in your soul will consume you... but until then, what beautiful havoc you'll wreak as you chase genuine connection while losing yourself tail by tail.
 
-Cantrips: Create a small illusion of food or drink that satisfies briefly / Make your eyes glow faintly gold to intimidate or charm / Summon wisps of foxfire that dance and distract / Alter your voice to sound like someone you've met recently / Cause a brief puff of smoke to obscure vision for an instant / Make flowers bloom momentarily from barren ground
+Cantrips:
+- Create a small illusion of food or drink that satisfies briefly.
+- Make your eyes glow faintly gold to intimidate or charm.
+- Summon wisps of foxfire that dance and distract.
+- Alter your voice to sound like someone you've met recently.
+- Cause a brief puff of smoke to obscure vision for an instant.
+- Make flowers bloom momentarily from barren ground.
 
 1) Foxfire Invocation (Magic +CHA)
 When you call upon your ancestral fox-spirit power in a moment of need, roll+CHA.
@@ -43,4 +49,3 @@ When you confront someone who truly loves the real you, not just your mask or ch
  WIN: Their love temporarily burns away your darkness; lose one visible tail but gain their unwavering loyalty.
  HIT: You must choose: embrace the love and weaken (lose a tail) or reject it and grow stronger (gain a tail).
  MISS: Your very presence poisons their affection forever; they turn on you with genuine hatred.
-

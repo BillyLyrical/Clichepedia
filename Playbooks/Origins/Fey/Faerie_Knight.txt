@@ -38,4 +38,3 @@ When you consult your knowledge of faerie customs, inhabitants, or places, roll+
  WIN: You learn something useful and relevant; the GM gives you a Clue about what to expect or how to navigate the situation.
  HIT: You learn it but also reveal something dangerous - choose: expose yourself to a hidden threat, attract unwanted attention from a faerie creature, or uncover a wondrous truth that complicates your plans.
  MISS: Your knowledge is wrong, outdated, or deliberately misled; the GM tells you what reality actually is and how it differs.
-

@@ -4,12 +4,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Heavy) Armo
 The Redcap is not merely a monster but a hunger given flesh - the shadow that lurks in every creature's desire to inflict pain and watch it squirm. Small, hunched, and clad in rags stained crimson with the blood of its victims, this fiend from the Anglo-Scottish borderlands proves that malice need not be large to be absolute. Its cap must remain red or it withers; its iron-shod boots clank with the rhythm of inevitable doom. Yet for all its sadistic grandeur, the Redcap is petty and desperate, forever chasing the next victim to sustain its waning vitality - a cosmic predator reduced to scavenging in ruins and shadows, cackling at its own mortality even as it feeds on others' terror.
 
 Cantrips:
-- Bloodletting Pinch: Draw a bead of blood from any living creature within reach.
-- Cap of Shadows: Your cap briefly becomes invisible, hiding your face in darkness.
-- Iron Taste: Make anything touched taste of rust and old blood for an hour.
-- Whispering Cackle: Send a faint laugh echoing from anywhere nearby.
-- Grey Touch: Age and wither a small plant or piece of wood instantly.
-- Blood Trail Sense: Follow the scent of fresh blood for up to an hour.
+- Draw a bead of blood from any living creature within reach.
+- Your cap briefly becomes invisible, hiding your face in darkness.
+- Make anything touched taste of rust and old blood for an hour.
+- Send a faint laugh echoing from anywhere nearby.
+- Age and wither a small plant or piece of wood instantly.
+- Follow the scent of fresh blood for up to an hour.
 
 1) Bloodsoaked Cap (Recovery +CON)
 When you dip your cap in the blood of a fallen foe, roll+CON.
@@ -46,4 +46,3 @@ When you defile a weapon, tool, or object with your touch, roll+INT.
  WIN: It corrodes instantly into useless scrap. If someone was holding it, they drop it in disgust or pain.
  HIT: It weakens but remains functional for now - the next time it's used under stress, it breaks as the GM decides when.
  MISS: The corruption spreads to something you value instead. Choose an item on your person that rusts and fails.
-

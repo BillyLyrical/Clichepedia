@@ -44,4 +44,3 @@ When you assert your authority as a wizard through presence and institutional we
  WIN: Everyone recognizes your authority and defers to your wisdom, even if you have none.
  HIT: They recognize your authority but demand proof; perform a minor magical feat or produce official documentation.
  MISS: They laugh at you; your authority is undermined and you must retreat with dignity intact or face Harm 1 from humiliation.
-

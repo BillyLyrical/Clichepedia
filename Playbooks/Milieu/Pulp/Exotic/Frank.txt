@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 You are a brilliant, eccentric scientist whose workshop smells of ozone and formaldehyde. You see the world as raw material waiting to be improved, stitched together, or animated with your own hands. Your creations amaze and terrify in equal measure - you cannot help yourself, for curiosity burns hotter than caution ever could. People either adore your vision or flee from your workbench; there is no middle ground.
 
 Cantrips:
-- Spark a small electrical arc to light or distract
-- Temporarily animate a dead object for one task
-- Heal a minor wound with salve and sutures
-- Create a brief fog of chemical smoke
-- Make an object appear heavier or lighter
-- Induce a momentary fit of coughing in anyone nearby
+- Spark a small electrical arc to light or distract.
+- Temporarily animate a dead object for one task.
+- Heal a minor wound with salve and sutures.
+- Create a brief fog of chemical smoke.
+- Make an object appear heavier or lighter.
+- Induce a momentary fit of coughing in anyone nearby.
 
 1) Eureka! (CRAFTING +INT)
 When you make a breakthrough in your experiments or inventions, roll+INT.
@@ -46,4 +46,3 @@ When you push yourself past exhaustion in pursuit of your work, choose one:
 - Work through the night for a Clue, but become sluggish tomorrow.
 - Ignore injuries to recover Harm 2 now; they reopen later today.
 - Finish your task early, but everyone nearby grows cold toward you.
-

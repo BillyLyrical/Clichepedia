@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Rural) Drive(Ambition) Weapon(Improvised) Ar
 The Drune is a dark druid who twists nature's energies toward decay and death, drawing power from the sourlands they create. Where other druids nurture growth, the Drune accelerates the world's slow rot, commanding blighted creatures and undead servants while their own body gradually succumbs to the corruption they wield. Each act of power expands the sourlands, making them both architect and victim of an ever-spreading wasteland where only death endures.
 
 Cantrips:
-- Wither a plant or small creature instantly
-- Cause wounds to fester and bleed black ichor
-- Summon a brief cloud of foul-smelling spores
-- Make bones rattle and shift in the earth
-- Create a patch of quick, soft mud that slows movement
-- Speak briefly with a corpse's last thoughts
+- Wither a plant or small creature instantly.
+- Cause wounds to fester and bleed black ichor.
+- Summon a brief cloud of foul-smelling spores.
+- Make bones rattle and shift in the earth.
+- Create a patch of quick, soft mud that slows movement.
+- Speak briefly with a corpse's last thoughts.
 
 1) Blightcaller's Touch (Magic +WIS)
 When you channel corrupting energy to wither a living thing or spread decay, roll+WIS.
@@ -44,4 +44,3 @@ When you peer into the spiritual decay binding a person, creature, or place, rol
  WIN: You see the threads of corruption clearly - ask the GM two questions about their weaknesses, hidden sins, or what sustains them.
  HIT: You perceive the rot but it taints your mind; take Harm 1 and become obsessed with one detail you witnessed.
  MISS: The corruption sees back; a vision of your own eventual decay overwhelms you, leaving you stunned and taking Harm 2.
-

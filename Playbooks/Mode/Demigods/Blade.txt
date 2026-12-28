@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Exotic) A
 You wield a weapon that outlived its god, now drinking through your hands. The Thirsting Blade is legacy, curse, and companion rolled into one edge of longing. You seek foes worthy enough to sate it, yet fear the day it turns on you. Every kill feeds its memory; every wound whispers history. Will you master the hunger, or become merely another meal in its endless appetite?
 
 Cantrips:
-Dripblood Whisper - Lick the Blade to hear the last words of its last victim.
-Scabbard's Respite - The Blade sleeps, and so do you; no food or breath needed, but you dream of hunger.
-Ghost Parry - The Blade moves on its own to deflect an attack, but hungers for a counterstroke.
-Red Mirror - Blood smeared on the steel shows what the Blade desires most nearby.
-Sheath of Shadows - The Blade vanishes until you spill your own blood (take Harm 1).
-Edge of the Lost - On a killing blow, ask the slain one question; they answer truthfully then fade.
+- Lick the Blade to hear the last words of its last victim.
+- The Blade sleeps, and so do you; no food or breath needed, but you dream of hunger.
+- The Blade moves on its own to deflect an attack, but hungers for a counterstroke.
+- Blood smeared on the steel shows what the Blade desires most nearby.
+- The Blade vanishes until you spill your own blood (take Harm 1).
+- On a killing blow, ask the slain one question; they answer truthfully then fade.
 
 1) Edge of Longing (Combat +CHA)
 When you press the Blade's hunger upon a worthy foe in combat, roll+CHA.
@@ -41,4 +41,3 @@ When you call upon the dead god's lingering power through the Blade, roll+WIS.
 
 6) Sheathbound Soul (Recovery)
 When you would take terrible harm in battle, let the Blade swallow part of your soul instead; negate the harm but vanish into its steel for a moment, reappearing elsewhere nearby or losing a memory to it. Choose which cost you bear as the steel closes over you.
-

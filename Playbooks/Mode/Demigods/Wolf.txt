@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Rural) Drive(Protection) Weapon(Improvised
 The Wolfman Sovereign begins as a cursed thing - half-man, half-beast, despised and feared - but discovers the curse is an inheritance: a sacred bond with the wild that grows stronger each full moon. They howl not from madness but authority, claiming territory by right of blood spilled for it. Their tragedy lies in sovereignty's price: every act of power erodes their humanity while deepening connection to something older and hungrier. They protect ecosystems with feral devotion yet cannot help devouring what they save; command packs of wolves while losing their place among humans. The comedy emerges from grand ecological ambitions colliding with petty realities - a forest sovereign who trips over roots, negotiates with squirrels for information, whose majestic howls attract every stray dog in the county.
 
 Cantrips:
-- Wolf-Tongue: Speak with canines, but they answer only in metaphors about hunger and pack.
-- Bramble-Step: Thorns part for you while tearing at those who follow close behind.
-- Moon's Bargain: Trade a cherished memory for one night of enhanced senses and speed.
-- Hollow Howl: Your voice carries unnaturally far, but all predators within earshot listen.
-- Blood-Dappled Sight: See the life-force of creatures as glowing auras that fade with injury.
-- Gift of the Predator: Lick a wound to seal it, but the healed flesh grows coarse fur permanently.
+- Speak with canines, but they answer only in metaphors about hunger and pack.
+- Thorns part for you while tearing at those who follow close behind.
+- Trade a cherished memory for one night of enhanced senses and speed.
+- Your voice carries unnaturally far, but all predators within earshot listen.
+- See the life-force of creatures as glowing auras that fade with injury.
+- Lick a wound to seal it, but the healed flesh grows coarse fur permanently.
 
 1) Call the Wild (SOCIAL +CHA)
 When you howl to summon creatures of the forest or command the land itself, roll+CHA.
@@ -41,4 +41,3 @@ When you declare yourself the rightful ruler of a territory by standing at its h
  WIN: The land acknowledges you - animals bow, plants grow where you walk, and all within the border feel your authority as naturally as gravity; deal Harm 2 to any who openly defy you.
  HIT: Something challenges your claim immediately - a rival spirit, cursed hunter, or the territory itself rebels by turning its creatures against you; you rule, but at constant cost.
  MISS: Your declaration summons not acknowledgment but judgment; an ancient presence evaluates your worthiness and finds you lacking, imposing a curse that grows worse each full moon.
-

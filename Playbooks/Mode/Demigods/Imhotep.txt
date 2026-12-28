@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Ambition) Weapon(Improvise
 The Imhotep godling walks the line between architect and demigod, shaping the world with sacred geometry and whispered wisdom. You build not merely walls but legacies - structures meant to outlast time itself. But the desert never forgets what you bury, and every edifice demands a price that arrives when least expected. Your hands carry the dust of eternity; your ink writes truths that bleed beyond their borders.
 
 Cantrips:
-- Silent Sand: A handful of dust muffles all sound in a small area for a breath.
-- False Foundation: Tap a wall; it feels solid but will collapse under the right pressure.
-- Scribe's Echo: Words you write repeat themselves when read aloud.
-- Ever-Burning Lamp: A small flame that needs no fuel, but dims in the presence of lies.
-- Map of the Unseen: A scroll that updates with invisible paths or hidden doors nearby.
-- Stone's Whisper: Press your ear to rock; it murmurs fragments of what it has witnessed.
+- A handful of dust muffles all sound in a small area for a breath.
+- Tap a wall; it feels solid but will collapse under the right pressure.
+- Words you write repeat themselves when read aloud.
+- A small flame that needs no fuel, but dims in the presence of lies.
+- A scroll that updates with invisible paths or hidden doors nearby.
+- Press your ear to rock; it murmurs fragments of what it has witnessed.
 
 1) Architect's Foresight (Exploration +INT)
 When you study a structure, ruin, or battlefield to understand its design or weaknesses, roll+INT.
@@ -44,4 +44,3 @@ When you write a command or story in sand and declare it should become true, rol
 
 6) Builder's Immunity (Thematic)
 When you stand within a structure you designed or built yourself and face danger, you may reroll one failed Defy Danger roll made while inside your own creation. However, the walls bear the cost instead of you - describe how the structure cracks, collapses partially, or groans in protest as it absorbs what would have struck you.
-

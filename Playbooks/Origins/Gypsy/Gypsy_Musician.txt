@@ -4,7 +4,13 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Ambition) Weapon(Improvised)
 
 A ragged virtuoso whose music bends fate, charms devils, and wakes the dead. His fiddle plays on stolen time, and every note carries a price. He trades in secrets with carrion birds, steals emotions from listeners, and challenges Death itself to duels of strings - always paying more than he receives, always playing on.
 
-Cantrips: Tune a string to hum with warning; play a note that makes locks click open; whistle a tune that calms beasts; pluck a chord that reveals one hidden object nearby; sing a phrase that mends a minor tear in cloth or skin; strum an arpeggio that makes candles flare bright.
+Cantrips:
+- Tune a string to hum with warning.
+- Play a note that makes locks click open.
+- Whistle a tune that calms beasts.
+- Pluck a chord that reveals one hidden object nearby.
+- Sing a phrase that mends a minor tear in cloth or skin.
+- Strum an arpeggio that makes candles flare bright.
 
 1) The Devil's Waltz (Performance +CHA)
 When you play a tune that makes the dead dance or compels the living, roll+CHA.
@@ -38,4 +44,3 @@ When you challenge Death to a duel of strings to spare a soul, roll+DEX.
  WIN: Death sits, listens, and spares one soul for now.
  HIT: Death takes someone - maybe not who you intended.
  MISS: Death smiles and claims you must play at His wedding someday; He now knows your name and will remember it.
-

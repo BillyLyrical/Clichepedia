@@ -2,7 +2,7 @@
 
 A grimoire of transactional magic where every effect demands payment and every power carries a clause. Practitioners strike bargains with spirits, seal oaths in blood, and enforce contracts through supernatural compulsion. The magic operates on the principle that nothing is free - collateral must be pledged, tithes collected, and defaults punished. Patrons range from minor room-spirits to ancient extra-planar lords who interpret terms with malicious precision. The atmosphere is one of binding consequence: words become law, promises become chains, and broken faith invites retribution beyond mortal comprehension.
 
-Cantrips
+Cantrips:
 - Seal a document with wax that cannot be broken without notice.
 - Make a coin appear in your palm for an urgent payment.
 - Bind a loose tongue to speak only truth for a moment.
@@ -83,4 +83,3 @@ When you establish a universal law of balance across your domain - where all pow
  WIN: You eliminate unearned tyranny and chaos within your borders; every transaction becomes just, every debt honoured.
  HIT: Reality is bound by the bargain, but choose 1: mortal free will is severely constrained by cosmic contracts, your soul becomes the immortal arbiter bound to enforce the terms forever, or a dark cosmic entity claims the unpaid debts of history.
  MISS: The accord collapses, nullifying all existing bargains, oaths, and laws within your domain, plunging it into absolute lawless chaos. Mark XP.
-

@@ -5,12 +5,12 @@ Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armou
 An ancient being who treats existence as a perpetual performance of refinement. You carry yourself with measured grace, speak in tones that suggest centuries of cultivation, and view mortals as amusing but transient creatures. Your magic is not studied art but inherited reflex - you wield glamour the way others breathe. Yet beneath the aristocratic veneer lies something childlike: genuine wonder at the world, a petulant sensitivity to slights, and a secret longing for connection that your posturing constantly thwarts. You create complications by turning simple matters into elaborate social dramas, and your pride often prevents practical solutions. When all pretense fails, you can become terrifyingly direct - the fairy-tale terror beneath the elegance finally revealed.
 
 Cantrips:
-- Create a perfect cup of tea from nothing
-- Make flowers bloom instantly in any vase
-- Speak any language fluently for one conversation
-- Light or extinguish any flame at will
-- Appear taller, younger, or more distinguished momentarily
-- Cause minor objects to float gracefully through the air
+- Create a perfect cup of tea from nothing.
+- Make flowers bloom instantly in any vase.
+- Speak any language fluently for one conversation.
+- Light or extinguish any flame at will.
+- Appear taller, younger, or more distinguished momentarily.
+- Cause minor objects to float gracefully through the air.
 
 1) Courtly Performance (Social +CHA)
 When you put on airs to impress, intimidate, or manipulate a room full of people, roll+CHA.
@@ -41,4 +41,3 @@ When physical danger threatens your composure - an attack, fall, or sudden viole
 
 6) The Child Within (Conditional)
 When all pretense has failed and you are truly alone or defeated, drop your aristocratic mask entirely. Speak with childlike wonder and directness to whatever faces you - a monster, ancient spirit, or even yourself. It must respond honestly rather than through its own performance; it reveals one true thing about itself or the situation that no magic or social skill could have uncovered. Until you rest, any insult directed at you strikes deeper (Harm 1 becomes Harm 2).
-

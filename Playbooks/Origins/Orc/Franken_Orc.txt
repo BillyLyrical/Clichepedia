@@ -3,7 +3,7 @@ Signature: Looks(Eccentric, Exotic) Background(Outsider) Drive(Survival) Weapon(
 
 A Frankenstein abomination of an orc, you've had your body rebuilt from the spare parts of fallen enemies, beasts, and worse. Each graft makes you stronger but also more alien - a twitching, leaking patchwork that fights with limbs not quite yours and sees through eyes that weep constantly. You endure the pain because it's the only way to survive in this world, even if it means becoming something your former comrades would spit on. Your body is a monument to orcish ingenuity and desperation stitched together with sinew thread and hope.
 
-Cantrips (graft abilities):
+Cantrips:
 - Stitch a wound shut with sinew thread to recover Harm 1.
 - Make one grafted eye glow red to signal allies across distance.
 - Cause a limb to twitch and spasm, distracting an enemy for a moment.
@@ -46,4 +46,3 @@ When you consume raw flesh to keep your modifications alive, roll+CON.
  WIN: Your grafts settle; choose one to function perfectly until next fed.
  HIT: The grafts are satisfied but demand more soon; they'll fail within 24 hours without feeding.
  MISS: The hunger spreads; take Harm 1 and must feed again within an hour or your body begins consuming itself.
-

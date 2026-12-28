@@ -3,13 +3,13 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvise
 
 A horde of goblins acting as a single character, surviving through numbers, cunning, and relentless opportunism. Individually fragile and crude, together they form a clever, chaotic force that overwhelms foes with swarming attacks, outsmarts them with traps and tricks, and scavenges value from anything discarded. They move as one mind but think in petty, immediate desires - loot, safety, mischief - creating trouble wherever they gather while maintaining fierce loyalty to the pack.
 
-Cantrips (learn one per level):
-- Spark a small fire with flint and scrap metal
-- Make an object briefly glow or shimmer to distract
-- Cause a sudden loud bang from a hollow container
-- Make your voice echo as if many are speaking
-- Temporarily make something taste foul or bitter
-- Create a brief puff of smoke or dust
+Cantrips:
+- Spark a small fire with flint and scrap metal.
+- Make an object briefly glow or shimmer to distract.
+- Cause a sudden loud bang from a hollow container.
+- Make your voice echo as if many are speaking.
+- Temporarily make something taste foul or bitter.
+- Create a brief puff of smoke or dust.
 
 1) Swarm Attack (COMBAT +STR)
 When your mob swarms a larger or stronger foe, roll+STR.
@@ -40,4 +40,3 @@ When your mob tries to move unseen past someone watching for you, roll+DEX.
 
 6) Trouble Magnet (THEMATIC)
 When danger or conflict arises simply because your mob is present, you may call on this move once per scene. Choose one: use the commotion to slip away unnoticed, turn the threat's attention onto someone else nearby, or rally your mob into a frenzy that deals Harm 1 to all enemies in range.
-

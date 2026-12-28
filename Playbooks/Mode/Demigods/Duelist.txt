@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Elite) Drive(Ambition) Weapon(Martial) Arm
 The Greatest Duelist Ever is a demigod whose legend grows with every victory - and every defeat they refuse to acknowledge. They fight not merely to win but to perform, turning each clash into spectacle that feeds their myth. Their arrogance invites challenges from across the world, yet reality itself seems determined to preserve their unbeaten record. But even gods must eventually face Death in single combat.
 
 Cantrips:
-Blade Hum - Your weapon sings when drawn, distracting weak-willed opponents.
-Impeccable Cufflinks - Always pristine even mid-battle; your appearance never suffers.
-Duelist's Glare - A single look makes lesser opponents flinch on their first strike.
-Signature Pose - If you strike a pose after winning, onlookers remember it forever.
-Falling Petals - Cherry blossoms or rose petals drift around you dramatically during fights.
-Scarless Victory - Your wounds heal without scars; your vanity is preserved.
+- Your weapon sings when drawn, distracting weak-willed opponents.
+- Always pristine even mid-battle; your appearance never suffers.
+- A single look makes lesser opponents flinch on their first strike.
+- If you strike a pose after winning, onlookers remember it forever.
+- Cherry blossoms or rose petals drift around you dramatically during fights.
+- Your wounds heal without scars; your vanity is preserved.
 
 1) The Perfect Stance (RISK +WIS)
 When you study an opponent before engaging them in single combat, roll+WIS.
@@ -44,4 +44,3 @@ When you reveal a hidden layer of skill that transcends mortal technique, roll+C
  WIN: You unleash a legendary strike that ends the fight; your opponent takes Harm 4 and is left broken in body or spirit.
  HIT: The technique works but exhausts you completely; your opponent takes Harm 3 but you collapse afterward, vulnerable to any remaining threats.
  MISS: Your body cannot sustain the power; you take Harm 3 from internal strain and the technique fails spectacularly before witnesses.
-

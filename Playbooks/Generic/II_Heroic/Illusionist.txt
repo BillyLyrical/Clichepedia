@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Underworld) Drive(Ambition) Weapon(Improv
 You traffic in fictions made flesh, bending perception until the line between real and staged dissolves. Your art is not mere trickery but a philosophy: if enough people believe it, does it matter? You maintain elaborate deceptions while secretly fearing exposure, knowing that every glamour you weave could unravel at any moment. Your greatest creation may yet be yourself.
 
 Cantrips:
-- Flicker of false light to obscure your face for an instant
-- Make a coin vanish and reappear in someone's palm
-- Create the sound of footsteps from another direction
-- Project a whisper into one person's ear only
-- Make an object seem heavier or lighter than it is
-- Leave behind a phantom scent: smoke, flowers, ozone
+- Flicker of false light to obscure your face for an instant.
+- Make a coin vanish and reappear in someone's palm.
+- Create the sound of footsteps from another direction.
+- Project a whisper into one person's ear only.
+- Make an object seem heavier or lighter than it is.
+- Smoke, flowers, ozone.
 
 1) Cast a Glamour (MAGIC +INT)
 When you create an illusion affecting sight, sound, or touch for others to perceive, roll+INT.
@@ -41,4 +41,3 @@ When you set in motion an elaborate deception involving multiple parties working
  WIN: Every element falls into place; your mark walks precisely where you intended.
  HIT: The scheme succeeds but one ally is compromised or one detail will matter adversely later.
  MISS: The scheme collapses publicly, exposing not merely your plan but something personal about you.
-

@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Outsider) Drive(Ambition) Weapon(Improvi
 A trickster godling who stole immortality by snatching the heart of a dying star and slipping unseen into the realm of the gods, now flickering through destiny as a shadowy demigod of luck and cunning. They weave through fate's tapestry unseen, favouring those who dare the impossible while owing debts to cosmic forces they barely understand. Every heist is holy work; every theft is theology - but their grand divine ambitions constantly collide with petty reality: their reflection steals back from them, doors forget they exist, and the wind owes them in stolen breaths. They fear not mortal pursuers but the Loom of Fate itself, which remembers every thread they have snipped and every debt unpaid.
 
 Cantrips:
-- Vanishing Coin: Flip it to disappear for a breath; it always lands back in your palm.
-- Lock's Whisper: Any mechanism tells you its secrets if you listen long enough.
-- Thief of Names: Learn a target's true name by stealing something they love.
-- Footfall Echo: Your steps make no sound, but others hear their own footsteps twice.
-- Moonlit Ledger: You always know who owes whom in a room and how to exploit it.
-- Knife of Maybe: A blade that never existed until you stab with it; then it fades again.
+- Flip it to disappear for a breath; it always lands back in your palm.
+- Any mechanism tells you its secrets if you listen long enough.
+- Learn a target's true name by stealing something they love.
+- Your steps make no sound, but others hear their own footsteps twice.
+- You always know who owes whom in a room and how to exploit it.
+- A blade that never existed until you stab with it; then it fades again.
 
 1) Fingers of the Eclipse (Stealth +DEX)
 When you steal something that cannot be stolen, roll+DEX.
@@ -43,4 +43,3 @@ When you cheat death at the last moment, roll+CON.
  WIN: You slip free - this time. Death is satisfied... for now.
  HIT: You survive, but Death leaves a mark: your shadow is gone, or your voice echoes unnaturally, or you age visibly by one year.
  MISS: You did not cheat it. You postponed it. Death will return within the hour, and next time there is no escape.
-

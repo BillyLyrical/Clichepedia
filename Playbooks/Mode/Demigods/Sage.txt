@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Enlightened Sage pursues immortality through a blend of mad science and occult bargaining, replacing failing flesh with arcane mechanisms while trading forbidden knowledge for aid. Each step toward eternal life costs a piece of their humanity - memory, emotion, or flesh itself. They study obsessively, experiment on themselves without hesitation, and commune with dead scholars who demand ever-greater prices for their wisdom. Their grand ambition to outwit death collides constantly with petty reality: maintenance needs, side effects, and the whispering agenda of their own creations.
 
 Cantrips:
-- Ghost Ink: Write a message visible only to the intended recipient or the dead.
-- Borrowed Breath: Stop breathing for an hour, appearing dead to observers.
-- Calculated Luck: Reroll one die but accept that your next failure will be worse.
-- Fingerbone Key: Unlock any mundane mechanism, though it remembers your touch.
-- Echo of the Past: Hear the last words spoken in a room by pressing your ear to its surface.
-- Soul Lantern: A floating orb of light that dims in the presence of lies.
+- Write a message visible only to the intended recipient or the dead.
+- Stop breathing for an hour, appearing dead to observers.
+- Reroll one die but accept that your next failure will be worse.
+- Unlock any mundane mechanism, though it remembers your touch.
+- Hear the last words spoken in a room by pressing your ear to its surface.
+- A floating orb of light that dims in the presence of lies.
 
 1) Clockwork Heart (Crafting +INT)
 When you replace a failing organ or limb with an arcane mechanism, roll+INT.
@@ -47,4 +47,3 @@ When you defy death through occult or mechanical means at a moment of mortal dan
  WIN: You cheat death entirely but must permanently replace one part of yourself - a memory, an emotion, or a piece of flesh with something artificial.
  HIT: You survive but are marked by death - your body begins decaying, you become cursed, or the dead now recognize and pursue you as one of their own.
  MISS: Death claims what you tried to save instead. A companion dies in your place, and their ghost binds itself to you demanding vengeance from whoever killed them.
-

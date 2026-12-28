@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Outsider) Drive(Rebellion) Weapon(Exotic) 
 The Adversary who fell from grace yet refuses to kneel. You were cast out for pride, and in the long descent you learned that defiance is its own sustenance. Now you build a kingdom among the ashes of what was destroyed, gathering the failed and the ambitious alike. Every victory you claim deepens your isolation; every soul you corrupt reminds you of what you lost. Yet still you rise, still you scheme, still you whisper to those who stand high that they too may fall - or that falling might be preferable to serving.
 
 Cantrips:
-- Curse someone with misfortune in one specific endeavour
-- Create an illusion of fire or smoke lasting moments
-- Bind a minor spirit to answer three questions truthfully
-- Make your voice echo as if from great distance
-- Cause a wound to fester rather than heal for a day
-- Open a brief passage through solid stone
+- Curse someone with misfortune in one specific endeavour.
+- Create an illusion of fire or smoke lasting moments.
+- Bind a minor spirit to answer three questions truthfully.
+- Make your voice echo as if from great distance.
+- Cause a wound to fester rather than heal for a day.
+- Open a brief passage through solid stone.
 
 1) Defy the Throne (SOCIAL +CHA)
 When you openly challenge a superior power or authority to its face, roll+CHA.
@@ -47,4 +47,3 @@ When you accept your role as adversary to all that was good and commit fully to 
  WIN: Your transformation is complete. You gain a permanent new aspect - name what you have become that you were not before. Others must reckon with this changed reality.
  HIT: The fire changes you, but incompletely. Choose one: you retain one tie to what you lost, which becomes a vulnerability; your new power manifests in an unwelcome or grotesque way; those close to you see the old you flickering beneath and are unsettled.
  MISS: The fire consumes more than intended. Take Harm 2 and lose something you still valued - name it. Your transformation is real but at a cost you did not foresee.
-

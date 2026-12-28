@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Ambition) Weapon(Heavy) Ar
 Blood of Jupiter, shadow of Pluto - caught between mortal frailty and godly might. Every victory proves your worth but stretches your humanity thinner. Will you ascend to Olympus or be crushed by the weight of your own legacy? The Fates themselves hold their breath as you walk this narrow path between worlds.
 
 Cantrips:
-- Laurel Crown: Withers when you speak falsehoods
-- Augur's Sight: Read entrails with disturbing accuracy
-- Vestal's Flame: Your torch cannot be extinguished by mortal means
-- Mercury's Step: Walk on water or air for seven steps
-- Bacchanal's Gift: Turn water into wine (or blood)
-- Pluto's Whispers: Hear the dead when holding a coin over their eyes
+- Withers when you speak falsehoods.
+- Read entrails with disturbing accuracy.
+- Your torch cannot be extinguished by mortal means.
+- Walk on water or air for seven steps.
+- Or blood.
+- Hear the dead when holding a coin over their eyes.
 
 1) By Jupiter's Will (Social +CHA)
 When you invoke your divine lineage to command or inspire mortals, roll+CHA.
@@ -47,4 +47,3 @@ When you call upon divine transportation to reach distant places swiftly, roll+D
  WIN: You arrive in glorious style at your destination ahead of all pursuers and threats.
  HIT: You arrive but cause unintended consequences - choose one: start a panic among locals; break something sacred on arrival; arrive at the wrong moment for your plans.
  MISS: The chariot malfunctions divinely. You crash-land somewhere dangerous, taking Harm 2 and attracting unwanted attention from local powers.
-

@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Martial) 
 Born of god and mortal, you carry the weight of Olympus in your veins. Your deeds echo beyond mortal comprehension, drawing the gaze of immortals who are as fickle as they are powerful. You seek kleos - glory that will outlast stone itself - but every triumph invites Nemesis. The gods watch, judge, and occasionally intervene; whether to aid or ruin you depends on their mood, not your merit.
 
 Cantrips:
-- Golden Fleece Glimmer: Your skin shimmers with divine resilience, shrugging off one blow as if it were nothing.
-- Siren's Echo: Your voice carries unnatural clarity across great distances or through thick walls.
-- Hephaestus' Spark: Your touch mends a broken weapon or ignites a flame that burns without fuel.
-- Nectar's Kiss: Spit wine into a wound to staunch bleeding or pour a drink that invigorates for one task.
-- Satyr's Leap: You defy gravity for a heartbeat, bounding up cliffs or across chasms with goat-footed grace.
-- Gorgon's Glare: Lock eyes with a foe; they hesitate as if stone grips their limbs for an instant.
+- Your skin shimmers with divine resilience, shrugging off one blow as if it were nothing.
+- Your voice carries unnatural clarity across great distances or through thick walls.
+- Your touch mends a broken weapon or ignites a flame that burns without fuel.
+- Spit wine into a wound to staunch bleeding or pour a drink that invigorates for one task.
+- You defy gravity for a heartbeat, bounding up cliffs or across chasms with goat-footed grace.
+- Lock eyes with a foe; they hesitate as if stone grips their limbs for an instant.
 
 1) Blood of Olympus (Risk +CHA)
 When you shed your divine blood in sacrifice to the gods, roll+CHA.
@@ -47,4 +47,3 @@ When you unleash your monstrous lineage in battle, roll+CON.
  WIN: You terrify and overwhelm your foes; deal Harm 3 to one target or force all within sight to flee.
  HIT: Choose one: you lose yourself - attack indiscriminately next turn; the transformation leaves you vulnerable after (take Harm 1); a mortal witnesses your true nature and flees in terror.
  MISS: The beast does not return to its cage; take Harm 2 and describe how it alters your form permanently.
-

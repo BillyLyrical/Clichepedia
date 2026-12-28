@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Impro
 The Fagin is a low-level supervillain mastermind who operates through others - specifically, desperate children he recruits as pickpockets, informants, and distractions. Charismatic and cunning, he presents himself as a kindly father figure while systematically exploiting his "family" for profit. He never gets his hands dirty; instead, he manipulates from behind the scenes, calling in favours, fencing stolen goods through corrupt shopkeepers, and always keeping an escape route planned. His operation is squalid and small-time, yet he dreams of respectability and grander schemes - a tragicomic figure whose elaborate machinations are constantly threatened by the very children he manipulates developing consciences or getting caught.
 
 Cantrips:
-- Pocket Lint Bomb: A smokescreen grenade disguised as a harmless wad of trash.
-- Beggar's Whispers: A network of homeless informants who trade secrets for coin.
-- Lockpick Cane: A walking stick with hidden tools inside.
-- Decoy Wallet: Filled with counterfeit bills and a hidden razor blade.
-- The 'Innocent' Urchin: A kid who accidentally bumps into a mark, lifting their keys.
-- False Friend: A forged letter or fake ally that leads enemies into a trap.
+- A smokescreen grenade disguised as a harmless wad of trash.
+- A network of homeless informants who trade secrets for coin.
+- A walking stick with hidden tools inside.
+- Filled with counterfeit bills and a hidden razor blade.
+- A kid who accidentally bumps into a mark, lifting their keys.
+- A forged letter or fake ally that leads enemies into a trap.
 
 1) My Lovely Little Shadows (Social +CHA)
 When you send your gang of street urchins to case a location or cause a distraction, roll+CHA.
@@ -43,4 +43,3 @@ When you manipulate someone into doing your dirty work by exploiting their fears
 
 6) The Rat's Escape (Thematic)
 When cornered with no good options, you can betray an ally or pawn to save yourself. You slip away unscathed immediately. That person now actively resents you and will work against your interests whenever possible - tell the GM who it is so they know what trouble this creates later.
-

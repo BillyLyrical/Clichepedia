@@ -4,7 +4,13 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Survival) Weapon(Improvised)
 
 A snakeman is an ancient lineage pressed into the shape of a mortal life, enduring prejudice while wielding forbidden lore and venom. They slither through society's edges, invoking elder powers that notice back - granting boons that cost sanity, escape that leaves traces, and deceptions that bind them to obligations they cannot honour. Their tragedy is cosmic indifference; their comedy is trying to blend in at tea parties with scales showing.
 
-Cantrips: Summon a finger-sized serpent to carry messages or pick small locks. Create the illusion of snake-like features on yourself or another for one minute. Produce a faint, hypnotic hiss that calms or unsettles nearby creatures. Bend light around you briefly so you appear as a shimmering heat-haze. Sense the presence of other snakemen or elder god influence within sight. Cause a small object to writhe and slither as if alive for a moment.
+Cantrips:
+- Summon a finger-sized serpent to carry messages or pick small locks.
+- Create the illusion of snake-like features on yourself or another for one minute.
+- Produce a faint, hypnotic hiss that calms or unsettles nearby creatures.
+- Bend light around you briefly so you appear as a shimmering heat-haze.
+- Sense the presence of other snakemen or elder god influence within sight.
+- Cause a small object to writhe and slither as if alive for a moment.
 
 1) Ancient Secrets (Magic +INT)
 When you use forbidden lore or eldritch magic, roll+INT.
@@ -41,4 +47,3 @@ When you endure the hardships of being a snakeman - prejudice, eldritch horrors,
  WIN: You stand firm and act normally despite everything.
  HIT: You endure but choose one: take Harm 1 from the strain, lose something precious to you, make an enemy who resents your resilience.
  MISS: The weight breaks through; you must flee, hide, or give in to despair for a moment.
-

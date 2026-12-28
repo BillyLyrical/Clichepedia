@@ -4,7 +4,13 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Protection) Weapon(Improvise
 
 A tiny glowing faerie that flits between the cracks of the world, too small to notice but too clever to ignore. You wield pixie dust, make binding bargains, and inspire wonder in those foolish enough to look down. Your power lies in being overlooked - you slip where giants cannot reach, deal with creatures they dismiss, and create fleeting magic that proves your worth despite your size. But every bargain has a string, every light reveals something, and every creation fades.
 
-Cantrips: Flicker briefly invisible; brighten or dim your glow at will; burst distracting sparkles; hum to calm small creatures; leave glowing dust trail; float objects no larger than an apple.
+Cantrips:
+- Flicker briefly invisible.
+- Brighten or dim your glow at will.
+- Burst distracting sparkles.
+- Hum to calm small creatures.
+- Leave glowing dust trail.
+- Float objects no larger than an apple.
 
 1) Pixie Dust Flight (MAGIC +DEX)
 When you sprinkle pixie dust to grant flight to someone or something, roll+DEX.
@@ -38,4 +44,3 @@ When you weave faerie magic to create or mend something small, roll+INT.
  WIN: Your creation functions perfectly - a useful trinket, mended object, or momentary magical effect that delights and distracts.
  HIT: It works but is flawed or temporary; it breaks at a critical moment or lasts only briefly.
  MISS: Your magic goes awry, creating something chaotic or dangerous that must be dealt with immediately.
-

@@ -46,4 +46,3 @@ When you call upon the power of the sea for aid, roll+WIS.
  WIN: The ocean responds favourably with exactly what you need - calm waves, a guiding current, purified water, or a helpful sea creature.
  HIT: The ocean helps, but in its own way - describe how the aid arrives and what small price it extracts (a trinket lost, a memory faded, a debt incurred).
  MISS: The deep answers with cold indifference - your plea goes unheard and something nearby stirs awake (Harm 1 to you or an ally as it notices).
-

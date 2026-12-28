@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(None) Arm
 Their songs halt wars and make angels weep. The Bard of Eternity walks the stage between mortal and muse, performing ballads that shape history itself before the gods' own court. But immortality weighs heavy on mortal art - each triumph makes their inspired creations less themselves, each song risks becoming prisoner to its own legend. They pursue transcendence through performance while slowly losing touch with what made the music real in the first place.
 
 Cantrips:
-- Unbroken String: Your instrument mends itself by dawn
-- Siren's Whisper: Your hum carries further than shouting through any barrier
-- Dancer's Gift: Your footprints glow faintly, forming musical notation
-- Chorus of Echoes: When you sing alone, faint harmonies join from nowhere
-- Frozen Cadence: You can pause mid-word, remaining statue-still for hours
-- Liar's Lyre: Any falsehood you sing sounds irresistibly true to believers
+- Your instrument mends itself by dawn.
+- Your hum carries further than shouting through any barrier.
+- Your footprints glow faintly, forming musical notation.
+- When you sing alone, faint harmonies join from nowhere.
+- You can pause mid-word, remaining statue-still for hours.
+- Any falsehood you sing sounds irresistibly true to believers.
 
 1) The Song That Never Ends (Performance +CHA)
 When you begin an epic ballad before a gathered crowd or in a moment of crisis, roll+CHA.
@@ -47,4 +47,3 @@ When you declare a performance your magnum opus, reality holds its breath. At an
  WIN: Every note played manifests simultaneously - a cataclysmic or transcendent moment that reshapes the situation entirely in your favour.
  HIT: The finale arrives but at a cost; something precious is consumed or destroyed as fuel for the moment's glory.
  MISS: You trigger the climax too soon or too late; the performance collapses into silence and all who heard it forget what you sang, including you.
-

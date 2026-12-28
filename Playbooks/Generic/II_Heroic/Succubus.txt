@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Curiosity) Weapon(None) Ar
 You are not a demon of lust but a scholar of desire. Every sigh is data, every confession a spell, every broken heart a rune in your grimoire. You feed on longing - joy, grief, passion - and in return you offer what mortals crave most: to be truly seen. But the deeper the bond you forge, the more you risk losing yourself in their hunger or theirs in yours. Your magic lives in the space between wanting and having, where all true transformation occurs.
 
 Cantrips:
-- Whisper a suggestion that lingers like perfume
-- Make your eyes briefly glow with stolen starlight
-- Leave behind a scent of roses and regret
-- Bend candlelight to flatter any face
-- Slip through closed doors as if they were curtains
-- Turn tears into tiny, perfect pearls
+- Whisper a suggestion that lingers like perfume.
+- Make your eyes briefly glow with stolen starlight.
+- Leave behind a scent of roses and regret.
+- Bend candlelight to flatter any face.
+- Slip through closed doors as if they were curtains.
+- Turn tears into tiny, perfect pearls.
 
 1) Taste A Secret (Social +CHA)
 When you coax a confession, dream, or hidden longing from someone through charm, silence, or shared wine, roll+CHA.
@@ -47,4 +47,3 @@ When you reflect back to someone not what they want but who they truly are, roll
  WIN: They see themselves whole - flaws, glory, and all - and may be healed, broken, or reborn.
  HIT: The truth is too much; they either worship you, flee forever, or try to destroy you to silence the mirror.
  MISS: You become trapped in their reflection, forced to live out their unexamined life while your body stands empty.
-

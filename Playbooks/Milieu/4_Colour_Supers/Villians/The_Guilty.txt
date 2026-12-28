@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Impro
 The Guilty is not a mastermind but an anxious schemer consumed by the fear of discovery. They commit crimes and then spend their lives constructing elaborate deceptions to hide them, driven less by malice than by a neurotic need to be absolutely certain no one knows. Their paranoia makes them brilliant at covering tracks but also reckless - they take bigger risks in hiding smaller sins, and their guilt often betrays them through overreaction or self-sabotage. They want to be caught even as they desperately avoid it.
 
 Cantrips:
-- Leave latex fingerprints molded from an innocent person at any scene
-- Play a pre-recorded alibi call through a burner phone at the perfect moment
-- Make a document dissolve after being read, leaving no proof of its contents
-- Loop old security footage to erase your presence from recent recordings
-- Administer a cocktail that makes someone believe they committed an act they didn't
-- Create a digital trail of fake transactions leading to a dead hacker's identity
+- Leave latex fingerprints molded from an innocent person at any scene.
+- Play a pre-recorded alibi call through a burner phone at the perfect moment.
+- Make a document dissolve after being read, leaving no proof of its contents.
+- Loop old security footage to erase your presence from recent recordings.
+- Administer a cocktail that makes someone believe they committed an act they didn't.
+- Create a digital trail of fake transactions leading to a dead hacker's identity.
 
 1) The Perfect Alibi (Social +CHA)
 When you fabricate an airtight alibi for your whereabouts, roll+CHA.
@@ -46,4 +46,3 @@ When you turn suspicion back on your accuser, roll+CHA.
  WIN: The room shifts against them; they're the one being questioned now.
  HIT: They're rattled and momentarily distracted - but their eyes tell you they still know.
  MISS: Your deflection is so transparent it reveals your own guilt to everyone in the room.
-

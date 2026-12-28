@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Improvi
 Disneyland Fairies are radiant beings of pure enchantment, their delicate forms adorned in shimmering art deco-inspired gowns that glimmer like starlight. With wings of gossamer and eyes sparkling with mischief, they embody wonder and joy, flitting through the air on trails of pixie dust. Guardians of dreams and imagination, they use magic to inspire, heal, and bring light to darkness. Though playful and kind, they carry whimsical mischief, often granting wishes with a twist or leading mortals on delightful yet confusing adventures. To encounter one is to step into a world where every moment promises wonder - but rarely delivers exactly what was expected.
 
 Cantrips:
-- Flicker briefly invisible among bright lights or reflections
-- Make a small object float gently upward on invisible threads
-- Cause flowers to bloom instantly from bare soil or seed
-- Whisper a message only one chosen person can hear
-- Turn tears into tiny pearls that clatter like coins
-- Summon a momentary breeze carrying away smoke or scent
+- Flicker briefly invisible among bright lights or reflections.
+- Make a small object float gently upward on invisible threads.
+- Cause flowers to bloom instantly from bare soil or seed.
+- Whisper a message only one chosen person can hear.
+- Turn tears into tiny pearls that clatter like coins.
+- Summon a momentary breeze carrying away smoke or scent.
 
 1) Spark of Inspiration (Social +CHA)
 When you use your magic to inspire creativity or hope in someone, roll+CHA.
@@ -44,4 +44,3 @@ When you summon a burst of light to banish darkness or fear, roll+CHA.
  WIN: The light drives back shadows completely; allies gain courage and a Clue about the source of the darkness.
  HIT: The light shines brightly but draws attention from dark creatures lurking nearby who now know your position.
  MISS: The beacon flickers weakly, revealing you as vulnerable while failing to dispel the darkness - Harm 1 from exposure or fear.
-

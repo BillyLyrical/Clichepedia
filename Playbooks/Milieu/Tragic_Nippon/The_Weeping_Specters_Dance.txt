@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Devotion) Weapon(Improvise
 Your body is a brushstroke across the air, painting spells in the wake of your flowing sleeves. The stage is your shrine, the audience your congregation, but every step is a prayer and every twirl a curse. You dance with ghosts who crave one last performance, channeling tragic heroes whose stories live on through your limbs. Beware: when the music stops, the masks never come off.
 
 Cantrips:
-- Flicker a candle into blue flame with a snap of fingers
-- Make a coin vanish and reappear in an open palm
-- Whisper so only one person hears across a crowded room
-- Cause a single tear to fall on command, hot or cold
-- Bend light slightly so you appear half a step away from your true position
-- Hum a tone that makes glassware tremble
+- Flicker a candle into blue flame with a snap of fingers.
+- Make a coin vanish and reappear in an open palm.
+- Whisper so only one person hears across a crowded room.
+- Cause a single tear to fall on command, hot or cold.
+- Bend light slightly so you appear half a step away from your true position.
+- Hum a tone that makes glassware tremble.
 
 1) Spellbound Performance (Magic +CHA)
 When you cast a spell through intricate dance, roll+CHA.
@@ -44,4 +44,3 @@ When you use dance to reveal hidden truths or break illusions, roll+WIS.
 
 6) Final Bow (Thematic)
 When you accept a doomed fate to perfect your performance, declare it and the next spell or strike you make this scene is legendary: automatically succeed on its roll with maximum effect. Afterward choose one consequence that takes hold immediately: fade into obscurity as everyone forgets your name, become a ghostly performer bound to repeat your last dance eternally at dusk, or carry the weight of every tragic hero you've channeled as permanent Harm 1 each session until you find redemption.
-

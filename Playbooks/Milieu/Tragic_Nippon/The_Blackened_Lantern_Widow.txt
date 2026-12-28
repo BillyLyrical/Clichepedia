@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Outsider) Drive(Curiosity) Weapon(Improv
 They call you the woman who outlives husbands, wars, even ghosts. Your mourning robes hide deeper stains than tears. When others see tragedy, you see loose threads... and you pull. The truth never sets anyone free, but it does make the suffering elegant. One day, even your grief will become evidence.
 
 Cantrips:
-- Summon a wisp of cold light from your sleeve to illuminate dark places
-- Make tea leaves form shapes that predict minor future events
-- Cause a single black thread to appear on any cloth you touch
-- Speak in the voice of someone recently deceased for one sentence
-- Chill a room by recalling a specific death, making everyone shiver
-- Bind a small object with mourning ribbon so it cannot be moved
+- Summon a wisp of cold light from your sleeve to illuminate dark places.
+- Make tea leaves form shapes that predict minor future events.
+- Cause a single black thread to appear on any cloth you touch.
+- Speak in the voice of someone recently deceased for one sentence.
+- Chill a room by recalling a specific death, making everyone shiver.
+- Bind a small object with mourning ribbon so it cannot be moved.
 
 1) Tea Leaves and Bloodstains (Exploration +WIS)
 When you study a scene of misfortune over tea, roll+WIS.
@@ -49,4 +49,3 @@ When you conduct rites for the improperly buried, roll+INT.
  WIN: They depart peacefully, leaving you a tangible truth from their life as thanks.
  HIT: They linger just long enough to settle one score; you choose which grievance they address.
  MISS: They mistake you for whoever wronged them and turn their attention your way.
-

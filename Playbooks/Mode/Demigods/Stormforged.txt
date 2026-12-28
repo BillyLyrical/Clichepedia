@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Justice) Weapon(Heavy) Arm
 A mortal struck by divine lightning, now a living conduit for the sky's fury. You carry tempest in your veins and judgment on your tongue, but the storm that empowers you also hungers to consume what remains of your humanity. Each bolt you call down brings you closer to becoming something older than flesh - and further from peace.
 
 Cantrips:
-- Sparktongue: Your whispers carry static that shocks listeners' ears.
-- Fulminant Sigil: Trace a glowing rune in air; it lingers briefly before vanishing with a snap.
-- Storm's Echo: Your footsteps leave faint thunder, masking your true position.
-- Sky-Scent: You smell approaching storms, divine presence, and hidden electricity.
-- Static Cling: Small metal objects stick to your skin until you shrug them off.
-- Ozone Veil: Mist wraps around you, charged with faint sparks, obscuring your features.
+- Your whispers carry static that shocks listeners' ears.
+- Trace a glowing rune in air; it lingers briefly before vanishing with a snap.
+- Your footsteps leave faint thunder, masking your true position.
+- You smell approaching storms, divine presence, and hidden electricity.
+- Small metal objects stick to your skin until you shrug them off.
+- Mist wraps around you, charged with faint sparks, obscuring your features.
 
 1) Thunderbrand (Combat +CHA)
 When you sear a sigil onto a foe's flesh or gear, roll+CHA.
@@ -44,4 +44,3 @@ When you publicly defy a tyrant, oathbreaker, or false authority and declare the
 
 6) The Tempest Remembers (Exploration)
 When you stand where great storms have raged and ask what fury was unleashed here, the storm answers through scent of ozone, phantom strikes, or taste of iron on your tongue. You learn one truth about the place's violent history - who called lightning down, what wrath remains unfinished, or what still crackles with ancient anger. But the storm also shows you a vision of your own future tempest, and you must endure its weight.
-

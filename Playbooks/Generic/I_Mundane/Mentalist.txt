@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Academic) Drive(Curiosity) Weapon(Improv
 The Milieu Mentalist trades in thoughts as currency, buying secrets and selling illusions while paying for control with their own mental stability. They claim mastery over minds yet remain vulnerable to psychic backlash, reading surface thoughts but never the future. Their grandiose ambition to know all collides with the petty reality of being overwhelmed by someone's trivial worries or trivial desires.
 
 Cantrips:
-- Mind Spark: Flash of psychic light to distract or illuminate briefly
-- Telepathic Whisper: Send a brief mental message to one nearby person
-- Minor Levitation: Float a small object a few inches off the ground
-- Mental Block: Shut out distracting thoughts or noise for a moment
-- Empathic Pulse: Sense the dominant emotion in the immediate room
-- Psychic Nudge: Slightly push or pull someone's arm with your mind
+- Flash of psychic light to distract or illuminate briefly.
+- Send a brief mental message to one nearby person.
+- Float a small object a few inches off the ground.
+- Shut out distracting thoughts or noise for a moment.
+- Sense the dominant emotion in the immediate room.
+- Slightly push or pull someone's arm with your mind.
 
 1) Read Their Surface Thoughts (Social +INT)
 When you probe someone's mind for their current thoughts or feelings, roll+INT.
@@ -44,4 +44,3 @@ When you touch an object or person to sense its history through psychometric res
  WIN: Ask three questions from this list: What is its origin? Purpose? Weakness? History? Potential?
  HIT: Ask one question from the list above.
  MISS: You glimpse something disturbing from the past that haunts you momentarily, leaving you shaken and distracted.
-

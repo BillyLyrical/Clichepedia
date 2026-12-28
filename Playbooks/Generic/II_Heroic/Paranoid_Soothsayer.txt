@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Underworld) Drive(Curiosity) Weapon(Impro
 The Paranoid Soothsayer sees the world as a web of hidden agendas, future threats, and concealed truths. Street-wise and precognitive, they read people with unsettling accuracy, prepare for dangers others cannot imagine, and deliver prophetic warnings that blur the line between insight and madness. Their paranoia is not delusion - it is survival honed by glimpses of what lies ahead. They move through districts and settlements exposing plots, intimidating foes with underworld knowledge, and pulling off unlikely feats when visions demand action.
 
 Cantrips:
-- Flicker a warning sign into existence for three seconds
-- Make your voice echo as if from far away
-- Cause a coin to land on its edge briefly
-- Create the illusion of an extra shadow behind you
-- Make written text appear to shift and rearrange
-- Produce a brief chill that makes nearby people shiver
+- Flicker a warning sign into existence for three seconds.
+- Make your voice echo as if from far away.
+- Cause a coin to land on its edge briefly.
+- Create the illusion of an extra shadow behind you.
+- Make written text appear to shift and rearrange.
+- Produce a brief chill that makes nearby people shiver.
 
 1) Read the Hidden Agenda (Social +INT)
 When you study someone closely to uncover what they are really after, roll+INT.
@@ -47,4 +47,3 @@ When you expose a shocking truth or hidden agenda to those around you, roll+CHA.
  WIN: Your revelation lands with devastating impact. One person present must immediately react - flee, confess, attack, or yield.
  HIT: They believe your exposure but one of them turns their suspicion toward you as well.
  MISS: Your timing is wrong; the truth emerges when it helps your enemies more than it hurts them.
-

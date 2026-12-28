@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Light) A
 A holy figure who claims divine authority while wrestling with the gap between grand spiritual ambition and petty earthly reality. They heal wounds, hear confessions, banish spirits, and sacrifice themselves for their flock - yet every miracle risks something worse, every prayer may be answered ironically, and their sacred posturing often collapses into embarrassing failure witnessed by all.
 
 Cantrips:
-- Bless an object with holy water
-- produce healing salve from prayer
-- make your voice carry with unnatural resonance
-- create a brief flash of light as if from heaven
-- sense unholy presence nearby
-- calm frightened creatures with a gesture
+- Bless an object with holy water.
+- Produce healing salve from prayer.
+- Make your voice carry with unnatural resonance.
+- Create a brief flash of light as if from heaven.
+- Sense unholy presence nearby.
+- Calm frightened creatures with a gesture.
 
 1) Lay Hands (Recovery +WIS)
 When you tend to someone's wounds or illness with prayer and herbs, roll+WIS.
@@ -47,4 +47,3 @@ When you call upon your deity for power beyond mortal ken - to multiply food, ra
  WIN: The miracle manifests in full glory; all who witness it are left speechless with awe.
  HIT: You achieve your aim, but choose one: you draw unwanted attention from powerful forces, you exhaust yourself completely (Harm 2), or the miracle carries an ironic twist that troubles you deeply.
  MISS: Your prayer is answered, but not as you hoped - something dark and terrible emerges in place of the blessing you sought.
-

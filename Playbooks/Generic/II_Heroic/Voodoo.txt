@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Outsider) Drive(Devotion) Weapon(Improvi
 You walk between the world of the living and the land of the dead, bargaining with spirits who hunger for attention, offerings, and souls. Your power comes not from within yourself but from the loa you summon, possess, and trade with - entities as capricious as they are potent. Every charm you weave, every curse you cast, carries a price that eventually comes due. You understand that death is not an ending but a crossroads where deals are struck, and you have learned to navigate those negotiations. The spirits remember everything you owe them.
 
 Cantrips:
-- Light a candle that burns without consuming wax or oil
-- Make a copper coin appear in your open palm
-- Cause an iron lock to stick fast or click open at will
-- Whisper words so only one chosen person can hear them
-- Make any food or drink taste of ash, rum, or blood
-- Draw all eyes away from yourself for a single moment
+- Light a candle that burns without consuming wax or oil.
+- Make a copper coin appear in your open palm.
+- Cause an iron lock to stick fast or click open at will.
+- Whisper words so only one chosen person can hear them.
+- Make any food or drink taste of ash, rum, or blood.
+- Draw all eyes away from yourself for a single moment.
 
 1) Read the Signs (Exploration +WIS)
 When you cast bones, read candle wax, or interpret dreams for omens, roll+WIS.
@@ -47,4 +47,3 @@ When you perform a ritual at a true crossroads to trade one concrete thing for a
  WIN: The exchange completes; you give up what you offered and receive what you desired. Both parties are bound by the transaction.
  HIT: The deal is struck but the price includes something hidden - a condition that will trigger later, or an obligation to the crossroads itself that you must fulfil eventually.
  MISS: The crossroads accepts your offering but withholds what you sought; instead, it gives you a choice between two worse outcomes, both binding once chosen.
-

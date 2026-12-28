@@ -2,7 +2,7 @@
 
 This grimoire contains the liturgical magics of the Roman Catholic Church as practised by inquisitors, exorcists, and holy warriors engaged in the perpetual war against demonic incursion, witchcraft, and heresy. Its spells are not cast through arcane formulae but enacted through sacred ritual - the sprinkling of blessed water, the tracing of signs, the recitation of litanies, the application of consecrated oils and chrism. Each rite demands faith as its fuel; when belief falters, the magic fails or rebounds with bitter consequence. The Church's authority flows from heaven itself, channeled through relics of martyrs, papal decrees sealed in wax, and the accumulated prayers of saints. Those who wield these rites serve not their own power but the divine order, standing between Christendom and the pit. The cost is always paid - in physical strain, spiritual exhaustion, or material sacrifice - for holy magic exacts its price even from the faithful.
 
-## Cantrips
+Cantrips:
 - Bless a cup of water so it tastes faintly of wine.
 - Make a candle flame burn steady against wind.
 - Cause iron keys to jingle when danger approaches.
@@ -10,7 +10,7 @@ This grimoire contains the liturgical magics of the Roman Catholic Church as pra
 - Make stale bread taste fresh for one meal.
 - Silence a cough or sneeze with a whispered prayer.
 
-## Tier I Spells
+Tier I
 
 1) Asperges Me (I, Protection/Purification, WIS)
 When you sprinkle holy water and chant Psalms over a target or doorway in a room:
@@ -48,7 +48,7 @@ When you lay down blessed salt and iron filings across a threshold or boundary i
  HIT: The line holds, but choose 1: heavy physical force can break the salt line, the iron tarnishes instantly, or laying the line takes several exhausting minutes.
  MISS: A sudden draft scatters the salt line, leaving the breach wider than before. Mark XP.
 
-## Tier II Spells
+Tier II
 
 7) Inquisitorial Seal (II, Binding/Abjuration, INT)
 When you press a papal decree or consecrated wax seal upon multiple captives or a fortified position in a skirmish zone:
@@ -74,7 +74,7 @@ When you unveil a true martyr's relic on a battlefield or town square:
  HIT: The light shines forth, but choose 1: the relic requires a blood tithe to stay active, the blinding radiance dazzles your allies' sight, or dark forces are drawn across miles to destroy the relic.
  MISS: The relic turns cold and tarnished, its sacred virtue temporarily suppressed by local dark power. Mark XP.
 
-## Tier III Spells
+Tier III
 
 11) Sanctuary of the High Cathedral (III, Warding/Narrative, WIS)
 When you consecrate an entire fortress, village, or district as holy sanctuary under church law:
@@ -87,4 +87,3 @@ When you invoke the full spiritual authority of heaven to cleanse a city or doma
  WIN: Every witch-mark vanishes, demonic contracts burn to ash, hellish portals snap shut, and the land is restored to divine grace.
  HIT: The realm is cleansed, but choose 1: all non-sacred magic is permanently banished from the domain, your mortal vessel is consumed by divine fire to become a saintly statue, or celestial inquisitors descend to enforce absolute theological law.
  MISS: The divine trial backfires, triggering an apocalyptic holy crusade that burns both righteous and sinner alike across the region. Mark XP.
-

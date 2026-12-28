@@ -5,12 +5,12 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Ambition) Weapon(Improvised)
 You are a larger-than-life magical being bound by ancient rules and geases, yet overflowing with power, charisma, and dramatic flair. Like Maui or the Genie from Aladdin's lamp, you bring wonder, humour, and epic magic to every situation - but your gifts always come with a twist. You thrive on being needed, proving your worth through grand feats and clever bargains, even as your limitations chafe at you. Your presence turns ordinary moments into legendary stories, for better or worse.
 
 Cantrips:
-- Shape into any creature or object for a short time
-- Soar through the air on wings of your own making
-- Command one element: fire, water, air, or earth
-- Create vivid illusions that fool all five senses
-- Restore harm and clear conditions with a gentle touch
-- Move objects and creatures with a flick of your wrist
+- Shape into any creature or object for a short time.
+- Soar through the air on wings of your own making.
+- Fire, water, air, or earth.
+- Create vivid illusions that fool all five senses.
+- Restore harm and clear conditions with a gentle touch.
+- Move objects and creatures with a flick of your wrist.
 
 1) Bound by Rules (Risk +WIS)
 When you push your powers against their limitations or geases, roll+WIS.
@@ -37,4 +37,3 @@ When you offer wisdom or advice to an ally facing a difficult choice, they may t
 
 6) Reality Warp (Magic +INT)
 When you use your powers to alter the environment or reality itself, roll+INT. On a WIN, the change is flawless and permanent. On a HIT, the change is unstable, temporary, or comes with a cost the GM names. On a MISS, the change occurs but in a way that worsens the situation; take Harm 1 from the backlash.
-

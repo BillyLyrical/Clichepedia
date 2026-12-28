@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Exotic) A
 The Fallen Elf is a creature of shadow and sorrow, a pale raven-haired being suffused with death's essence. Terrible and beautiful in equal measure, they cavort in moonlight driven by resentment for their cursed existence. Dark kings and queens in empty courts, they command through presence rather than words, yet fear the humble touch of cold iron which strips them bare. To encounter a Fallen Elf is to face gothic horror itself - tragic, malevolent, and utterly unforgettable.
 
 Cantrips:
-- Flicker into shadow for a moment of concealment
-- Make your eyes glow faintly to unsettle or signal
-- Cause a small object to rust or decay slightly
-- Whisper words that echo unnaturally in silence
-- Create a brief chill that makes skin crawl
-- Leave behind a single black feather where you stand
+- Flicker into shadow for a moment of concealment.
+- Make your eyes glow faintly to unsettle or signal.
+- Cause a small object to rust or decay slightly.
+- Whisper words that echo unnaturally in silence.
+- Create a brief chill that makes skin crawl.
+- Leave behind a single black feather where you stand.
 
 1) Touch of the Void (Magic +WIS)
 When you channel shadow to harm or hinder an enemy, roll+WIS.
@@ -44,4 +44,3 @@ When you assert your authority as dark sovereign over those who recognize your l
  WIN: They kneel and grant you what you demand.
  HIT: They comply but mark you for betrayal; one among them will strike when your back is turned.
  MISS: Their defiance is justified - you have overreached and must surrender an item of personal value or reveal a secret shame to restore order.
-

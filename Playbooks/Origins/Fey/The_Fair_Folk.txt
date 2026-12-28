@@ -4,7 +4,13 @@ Signature: Looks(Exotic) Background(Outsider) Drive(Curiosity) Weapon(Exotic) Ar
 
 Ancient and capricious beings from the liminal spaces between worlds, the Fair Folk view mortals as fascinating playthings in their endless games. They weave illusions, strike binding bargains, and shape-shift at will, always playing long con games that span centuries. Their power is immense but never free - every enchantment carries a price, every victory seeds future complications. They are simultaneously benevolent tricksters and dangerous predators, drawn to mortal affairs by insatiable curiosity yet bound by rules older than time itself.
 
-Cantrips: Make a flower bloom or wither instantly; cause a brief flicker of light or shadow; make an object seem heavier or lighter for a moment; create a sudden pleasant scent that calms or unsettles; make your voice echo as if from far away; cause small objects to float briefly in the air.
+Cantrips:
+- Make a flower bloom or wither instantly.
+- Cause a brief flicker of light or shadow.
+- Make an object seem heavier or lighter for a moment.
+- Create a sudden pleasant scent that calms or unsettles.
+- Make your voice echo as if from far away.
+- Cause small objects to float briefly in the air.
 
 1) Weave Glamour (Social +CHA)
 When you create an illusion or enchantment to deceive, captivate, or disguise reality for someone, roll+CHA.
@@ -41,4 +47,3 @@ When you move through liminal spaces, thresholds, or between realms, roll+DEX.
  WIN: You pass effortlessly to your intended destination, arriving exactly where and when you need to be. You may also bring one willing companion with you.
  HIT: You arrive but choose one: you are slightly off from your intended location; something from the space between followed you through; or time has passed differently for you than those you left behind.
  MISS: The transition goes wrong - you emerge in an unfamiliar place, at a different time, or partially stuck between worlds where nothing solid exists.
-

@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Outsider) Drive(Ambition) Weapon(Exotic) A
 Skeletor is not a cartoon villain but a genuine cosmic usurper whose ambition borders on the sacred. His evil is purposeful, his schemes elaborate and sincere; he does not monologue for effect but because he genuinely believes in the righteousness of his conquest. The tragedy lies in his repeated failure despite possessing the power to succeed - his theatrical ego consistently undermines his strategic brilliance. He commands through fear rather than loyalty, inspires terror rather than love, and views every living thing as either a tool or an obstacle. His skeletal form is not death but something worse: life continued beyond its natural end, driven by will alone.
 
 Cantrips:
-- Summon a minor shadow creature to scout or distract for one minute
-- Create a brief illusion of yourself elsewhere in the room
-- Temporarily animate scattered bones into a simple construct
-- Cast a veil of darkness over your face and upper body
-- Send a telepathic whisper across short distance
-- Cause nearby objects to tremble and rattle ominously
+- Summon a minor shadow creature to scout or distract for one minute.
+- Create a brief illusion of yourself elsewhere in the room.
+- Temporarily animate scattered bones into a simple construct.
+- Cast a veil of darkness over your face and upper body.
+- Send a telepathic whisper across short distance.
+- Cause nearby objects to tremble and rattle ominously.
 
 1) The Havoc Staff's Wrath (Magic +INT)
 When you channel chaotic energy through your Havoc Staff to unleash devastating magic, roll+INT.
@@ -41,4 +41,3 @@ When you assert dominance over a minion or reluctant ally through fear and grand
  WIN: They obey without question, fight with renewed ferocity, reveal hidden knowledge they possessed, swear public loyalty before witnesses, or abandon their own agenda entirely for yours.
  HIT: Choose two effects above, but resentment simmers beneath the surface; they may betray you at a critical moment later.
  MISS: They rebel openly or flee your control entirely; you lose their services for this scene and they become hostile toward you.
-

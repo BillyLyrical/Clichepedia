@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Exotic) A
 You were struck by divine lightning and lived - changed forever, your body now a conduit for the gods' fury. Wherever you stand under open sky, storms gather at your command. But the power flows through you as much as from you; every bolt you call risks finding its mark on you instead. You are both master and servant of forces that could consume you whole.
 
 Cantrips:
-- Spark a small flame with static electricity
-- Create a brief gust to extinguish candles or stir papers
-- Make the air feel cold or warm in a small area
-- Cause a few drops of rain to fall from clear sky
-- Produce a crackling sound like distant thunder
-- Generate faint fog obscuring vision for a moment
+- Spark a small flame with static electricity.
+- Create a brief gust to extinguish candles or stir papers.
+- Make the air feel cold or warm in a small area.
+- Cause a few drops of rain to fall from clear sky.
+- Produce a crackling sound like distant thunder.
+- Generate faint fog obscuring vision for a moment.
 
 1) Call the Thunder (COMBAT +WIS)
 When you summon a bolt of divine lightning to strike your enemy, roll+WIS.
@@ -46,4 +46,3 @@ When you call upon the storm for a boon, roll+CHA.
  HIT: Choose one boon but it comes with a cost (GM describes).
  MISS: The boon becomes a curse - Harm 2 to recipient and you're marked by divine displeasure.
 Boons: temporary supernatural ability; protection or healing (reduce Harm by 2); inspire awe or fear in witnesses; gain insight into storm's nature or origin.
-

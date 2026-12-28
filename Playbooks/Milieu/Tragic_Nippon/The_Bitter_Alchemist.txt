@@ -48,4 +48,3 @@ When you face death and choose to compose a final poem with dignity, roll+WIS.
  HIT: Your words are beautiful but the world is cruel. Your death is not yet assured, but something precious is lost forever.
  MISS: The gods laugh at your verse. Your ending is petty, grotesque, or forgotten by all who witnessed it.
  Options: A comrade finds strength to go on and ignores their next wound this scene; an enemy falters, moved by your fate, and hesitates or yields; your name is remembered and you gain a lasting reputation others will know of.
-

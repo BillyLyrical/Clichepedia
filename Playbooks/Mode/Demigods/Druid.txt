@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Rural) Drive(Devotion) Weapon(Improvised)
 The Druid's Rebirth is a merging of soul and soil where the boundary between self and world dissolves. You are becoming the Green Lord, a force of balance between civilisation and the wild, but each step toward apotheosis risks losing what made you human. Seasons shift at your breath, storms obey your voice, and beasts revere you - yet the land itself grows possessive, demanding ever more of your attention, your form, your very name. You guide the wild, or it consumes you; there is no middle path left.
 
 Cantrips:
-- Rootwalk - Step into one tree and out of another if they remember you
-- Thorn-Tongue - Your words snag in flesh of those who ignore wild's wisdom
-- Moon's Milk - Touch coaxes sap, honey, or venom from any living thing
-- Fallow Sigh - Exhale to make patch of earth fertile or barren at whim
-- Pelt of Shapeshifter - Shadow flickers with antlers, wings, or scales
-- Dew of Memory - Drink morning dew and taste dreams of the land
+- Step into one tree and out of another if they remember you.
+- Your words snag in flesh of those who ignore wild's wisdom.
+- Touch coaxes sap, honey, or venom from any living thing.
+- Exhale to make patch of earth fertile or barren at whim.
+- Shadow flickers with antlers, wings, or scales.
+- Drink morning dew and taste dreams of the land.
 
 1) Breath of Seasons (Magic +WIS)
 When you exhale to turn the world's seasons, roll+WIS.
@@ -44,4 +44,3 @@ When you call upon the land's dying breath, roll+CHA.
  WIN: Earth gives true miracle - food from barren soil, water from stone, or healing for all present.
  HIT: Land withers afterward in a specific way GM describes; bounty is real but temporary and costly to the earth.
  MISS: It will never grow again where you stood; permanent Harm 2 to that land's fertility.
-

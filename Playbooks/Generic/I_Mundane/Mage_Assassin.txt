@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Exoti
 A pragmatic arcane operative who treats magic like a blade - sharp, controlled, and deadly when necessary. Every spell has a purpose, every problem has a solution: efficient, economical, and if required, fatal. They move through the world solving problems for those who can pay, leaving behind only clean results and the occasional trace of ambition.
 
 Cantrips:
-- A whisper that reaches one ear alone in a crowded room
-- a lock that opens at your touch with cold iron
-- a shadow that moves independently for three seconds
-- a drop of water that tastes like poison but is harmless
-- a thread of light that leads exactly where you point it
-- a silence that swallows one sound completely
+- A whisper that reaches one ear alone in a crowded room.
+- A lock that opens at your touch with cold iron.
+- A shadow that moves independently for three seconds.
+- A drop of water that tastes like poison but is harmless.
+- A thread of light that leads exactly where you point it.
+- A silence that swallows one sound completely.
 
 1) Surgical Spellcraft (Stealth +INT)
 When you use magic to replicate an assassin's technique - silent movement, poison, or disguise - roll+INT.
@@ -45,4 +45,3 @@ When you use magic without sound or gesture, roll+CHA.
 
 6) Problem-Solver's Fee (Social)
 When a client hires you for a problem that does not require killing, you may solve it with one spell and walk away satisfied. The client is pleased but word of your involvement spreads to people who will remember your name and skills for future opportunities or threats.
-

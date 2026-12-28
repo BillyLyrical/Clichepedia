@@ -4,12 +4,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Improvised)
 You are not quite human anymore - or perhaps you never were. Civilization's rules feel like a tight collar around your neck; you long for open spaces where instinct matters more than etiquette. You move through the world with an animal's awareness of scent and sound, tracking by smell what others miss with their eyes. Your emotions are too large for polite conversation, so sometimes you howl instead. People either fear you or want to understand you; few can do both.
 
 Cantrips:
-- Growl low enough to rattle bones in a quiet room
-- Smell fear on any creature within arm's reach
-- Move silently across dry leaves and twigs at night
-- Heal a minor wound by licking it clean with your tongue
-- See in near-darkness as if it were moonlit
-- Urge an animal to approach you or retreat from danger
+- Growl low enough to rattle bones in a quiet room.
+- Smell fear on any creature within arm's reach.
+- Move silently across dry leaves and twigs at night.
+- Heal a minor wound by licking it clean with your tongue.
+- See in near-darkness as if it were moonlit.
+- Urge an animal to approach you or retreat from danger.
 
 1) Beast Within (Risk +STR)
 When you let your animal instincts override your human caution in a moment of danger or passion, roll+STR.
@@ -43,4 +43,3 @@ When you share a raw, wordless moment of connection with another creature - huma
  WIN: You form an immediate, deep bond; they trust your instincts and will follow your lead in this situation without question.
  HIT: They connect with you but also see something unsettling about you; they're loyal now but wary of what you might become when things go wrong.
  MISS: Your intensity frightens them; they withdraw or try to put distance between you both physically and emotionally, perhaps never again approaching you willingly.
-

@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Exotic) 
 
 You walk the razor's path between exorcist and possessed. The demons you bind whisper through your prayer beads, their truths curling like smoke from butter lamps. The monasteries call you heretic yet beg for your skills when the night grows teeth. One day the rituals will fail, and you wonder: will you destroy the demon or become its perfect vessel?
 
-Cantrips: Light a fuelless butter lamp; make prayer beads rattle to warn of spirits; cause a drop of blood to appear on any surface; whisper a message only the dead hear; make your shadow move independently for an instant; taste fear on someone's breath.
+Cantrips:
+- Light a fuelless butter lamp.
+- Make prayer beads rattle to warn of spirits.
+- Cause a drop of blood to appear on any surface.
+- Whisper a message only the dead hear.
+- Make your shadow move independently for an instant.
+- Taste fear on someone's breath.
 
 1) Blood Mandala Binding (Magic +WIS)
 When you draw a containment circle in your own blood to trap a demon, roll+WIS.
@@ -41,4 +47,3 @@ When you deliberately fracture your soul to face what cannot be overcome alone, 
  WIN: Split into two beings. One keeps your virtues, one your sins. Both act independently but share your goal.
  HIT: The division is imperfect. Both versions hate what they see and must cooperate reluctantly, arguing constantly.
  MISS: Something else wears your skin now. You are displaced by an entity that looks like you and knows everything you know.
-

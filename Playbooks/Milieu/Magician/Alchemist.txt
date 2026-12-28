@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The OG Alchemist is a brilliant, eccentric creator who blends science and magic to brew potions, craft explosives, and concoct transformative elixirs. Constantly experimenting with volatile substances and forbidden knowledge, they pursue perfect transformation while accepting that their work will always produce something unexpected - either brilliant or disastrous. Their lab coat smells of sulfur and ambition; their pockets rattle with vials of possibility.
 
 Cantrips:
-- Splash Harm 1 acid from your flask onto a target
-- Produce a cloud of choking smoke to obscure vision
-- Make a surface slick with oil or sticky with resin
-- Cause a liquid to rapidly boil or freeze solid
-- Ignite a small, persistent flame that resists wind
-- Create a brief flash of light and loud bang
+- Splash Harm 1 acid from your flask onto a target.
+- Produce a cloud of choking smoke to obscure vision.
+- Make a surface slick with oil or sticky with resin.
+- Cause a liquid to rapidly boil or freeze solid.
+- Ignite a small, persistent flame that resists wind.
+- Create a brief flash of light and loud bang.
 
 1) Brew Potion (Crafting +INT)
 When you spend time crafting a potion in your lab or workshop, roll+INT.
@@ -43,4 +43,3 @@ When you push beyond safe alchemical practice to create something extraordinary 
  WIN: You achieve your ambitious goal with reliable results that impress everyone present.
  HIT: It works but is flawed or dangerous; choose one: requires constant maintenance, has a limited lifespan, or will eventually attract unwanted scholarly attention.
  MISS: Catastrophic failure; Harm 2 to you and the GM introduces a new complication related to your overreach that persists beyond this scene.
-

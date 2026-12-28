@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Elite) Drive(Ambition) Weapon(Light) Armou
 Once hunchbacked and mocked, now a sorceress of terrifying power who commands kings' attention. She trades in secrets and favours, casts magic that exacts real prices, and protects those she loves with ferocity that borders on madness. Her beauty is partly artifice; her composure masks volcanic passion. Every deal she makes binds someone - usually herself most of all.
 
 Cantrips:
-- Flicker a candle into flame or snuff it out
-- Make an object seem heavier or lighter to hold
-- Cause a brief, sharp pain in someone's head
-- Make your voice carry across great distance clearly
-- Create the illusion of a small animal or bird briefly
-- Temporarily make yourself appear older or younger
+- Flicker a candle into flame or snuff it out.
+- Make an object seem heavier or lighter to hold.
+- Cause a brief, sharp pain in someone's head.
+- Make your voice carry across great distance clearly.
+- Create the illusion of a small animal or bird briefly.
+- Temporarily make yourself appear older or younger.
 
 1) I'll Handle This (Social +CHA)
 When you step forward and take charge of a dangerous situation, roll+CHA.
@@ -44,4 +44,3 @@ When you unleash devastating chaos magic to end a conflict decisively, roll+CON.
  WIN: Everything opposing you is shattered; the situation ends on your terms.
  HIT: The conflict ends but the unleashed power escapes your control partially; choose: an ally takes Harm 2 from stray energy, the area is left scarred and dangerous, or something ancient and hungry notices what you've done.
  MISS: The chaos consumes you along with your enemies; you take Harm 3 and the magic warps reality around you in ways that will trouble you for a long time.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Improvise
 The OG DnD Druid is a guardian of the natural world who channels primal magic through shapeshifting, animal communion, and elemental fury. Their deep bond with nature grants them extraordinary power but at a cost - each use of wild magic erodes their humanity, leaving bestial traces that grow more pronounced over time. They balance life and death, creation and decay, embodying the cycle itself while struggling to remain recognisably human.
 
 Cantrips:
-- Entangle: Roots erupt from ground to restrain one target for a round
-- Barkskin: Your skin hardens like bark; reduce next Harm by 1
-- Speak with Animals: Communicate with any beast within earshot
-- Pass without Trace: Move through natural terrain leaving no tracks or scent
-- Plant Growth: Accelerate plant growth in an area for cover or difficult terrain
-- Moonbeam: Beam of pale light deals Harm 1 to undead and fey creatures
+- Roots erupt from ground to restrain one target for a round.
+- Your skin hardens like bark; reduce next Harm by 1.
+- Communicate with any beast within earshot.
+- Move through natural terrain leaving no tracks or scent.
+- Accelerate plant growth in an area for cover or difficult terrain.
+- Beam of pale light deals Harm 1 to undead and fey creatures.
 
 1) Wild Shape (Risk +CON)
 When you transform into an animal or primal creature, roll+CON.
@@ -47,4 +47,3 @@ When you perform a ritual to bless or protect a natural area, roll+WIS.
  WIN: The area is sanctified; corruption is repelled and natural forces within it grow stronger for the duration.
  HIT: The ritual works but requires a sacrifice - choose: you must give up something precious, the protection lasts only briefly, or it attracts the attention of local spirits who now expect payment.
  MISS: The ritual backfires, awakening something ancient and hungry beneath the land that was better left sleeping.
-

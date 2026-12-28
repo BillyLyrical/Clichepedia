@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Elite) Drive(Protection) Weapon(None) Armo
 A character who navigates the world through grace, trauma, and destiny - often underestimated but always pivotal. Her power lies not in force but in emotional truth, symbolic resonance, and the courage to rewrite her story. She masks pain with smiles, confides in animals, and turns tears into magic that reshapes kingdoms.
 
 Cantrips:
-- Hum a melody that steadies nerves or calms beasts nearby
-- Make flowers bloom briefly from barren soil
-- Summon small creatures to carry messages or scout ahead
-- Mend torn fabric or broken trinkets with focused attention
-- Create a moment of perfect silence in any room
-- Leave behind a trail of petals marking your path
+- Hum a melody that steadies nerves or calms beasts nearby.
+- Make flowers bloom briefly from barren soil.
+- Summon small creatures to carry messages or scout ahead.
+- Mend torn fabric or broken trinkets with focused attention.
+- Create a moment of perfect silence in any room.
+- Leave behind a trail of petals marking your path.
 
 1) Sing the World Awake (Performance +CHA)
 When you unleash your voice in song of pure truth to shatter a curse, heal the land, or awaken dormant magic, roll+CHA.
@@ -41,4 +41,3 @@ When you embrace your mythic role to alter fate itself, roll+INT. Choose one out
 
 6) Animals Know My Name (Exploration)
 When you confide in creatures no one else listens to - birds, mice, wolves, or insects - they understand your words and offer aid appropriate to their nature: a warning, shortcut, stolen trinket, or distraction. If you need more than simple help, the animals expect reciprocity: food, freedom for a captive companion, or permission to accompany you on part of your journey. Refuse their terms and they scatter, taking any advantage with them.
-

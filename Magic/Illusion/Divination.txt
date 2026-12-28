@@ -2,7 +2,7 @@
 
 A weathered volume bound in pale leather, its pages filled with cramped annotations on the art of foresight. The grimoire teaches that reality leaves traces - psychic echoes in stone, ripples in chance, threads of intent visible to those who know how to look. Its magic demands stillness and focus; the diviner must quiet their own mind to perceive what lies beyond the surface. Practitioners speak of a cost: every vision exacts a toll in vitality or sanity, and gazing too long into fate risks being seen by whatever watches from the other side. The book's marginalia warn against scrying during storms, when the veil between now and then grows thin and unstable.
 
-## Cantrips
+Cantrips:
 - Flicker a candle into brief blue flame to mark a moment of insight.
 - Cause a coin to land on its edge when weighing difficult options.
 - Make your eyes briefly glow silver when seeking hidden truth.
@@ -10,7 +10,7 @@ A weathered volume bound in pale leather, its pages filled with cramped annotati
 - Trace a sigil in the air that lingers as faint golden light.
 - Toss three pebbles to reveal a simple yes, no, or perhaps.
 
-## Spells
+Spells
 
 1) Glimpse Intent (I, Divination/Social, WIS)
 When you read the surface thoughts or underlying motives of a person in your immediate presence:
@@ -83,4 +83,3 @@ When you breach the ultimate barrier of knowledge to ask the universe a fundamen
  WIN: The GM answers any question truthfully and completely, granting you cosmic clarity and absolute understanding.
  HIT: Truth is revealed, but choose 1: the answer is so vast it shatters your mortal sanity, the knowledge alters your personality permanently, or revealing this truth unbalances the cosmic order.
  MISS: You gaze into the void beyond reality, and the void gazes back, consuming your mind and erasing your mortal memories. Mark XP.
-

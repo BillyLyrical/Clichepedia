@@ -44,4 +44,3 @@ When you touch a structure and hum the dirge mountains sing when shedding old bo
  WIN: It falls exactly as you intend in perfect righteous ruin.
  HIT: It collapses as planned but the song lingers in your bones; next time you use this move, take Harm 1 first.
  MISS: The earth sings it back to you; you take Harm 2 and the collapse affects something unintended nearby.
-

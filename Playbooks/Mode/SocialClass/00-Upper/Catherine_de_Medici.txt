@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Light) Armou
 The Serpent Queen weaves crowns and thrones with one hand while clutching a dagger in the other. You see the world as a chessboard of souls, each person a pawn to be placed, sacrificed, or promoted through your divine machinations. Your power lies not in arms but in the art of making others do what you will - through gifts that bind, marriages that reshape kingdoms, and feasts where alliances are forged and broken over wine and poisoned bread.
 
 Cantrips:
-- Bless a meal so it nourishes body and loyalty alike
-- Smell poison on any food or drink offered to you
-- Whisper a prayer that calms one agitated person nearby
-- Make your signet ring glow faintly with holy light
-- Sense when someone present is lying to you
-- Cause a single flower to bloom from barren soil
+- Bless a meal so it nourishes body and loyalty alike.
+- Smell poison on any food or drink offered to you.
+- Whisper a prayer that calms one agitated person nearby.
+- Make your signet ring glow faintly with holy light.
+- Sense when someone present is lying to you.
+- Cause a single flower to bloom from barren soil.
 
 1) The Poisoned Gift (Social +CHA)
 When you offer a lavish gift to bind, oblige, or destroy someone, roll+CHA.
@@ -47,4 +47,3 @@ When you seal a pact with blood, sacrament, or divine oath, roll+WIS.
  WIN: The covenant binds all parties absolutely; breaking it brings ruin upon the breaker.
  HIT: The covenant holds but demands an unexpected sacrifice from one party - possibly you.
  MISS: Blood is spilled but no binding forms; instead, a curse takes root that will fester.
-

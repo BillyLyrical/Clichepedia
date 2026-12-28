@@ -4,7 +4,13 @@ Signature: Looks(Ragged) Background(Military) Drive(Survival) Weapon(Light) Armo
 
 Ghosts whisper in their wake, memories etched into their skin like scars. They carry the weight of the fallen, and every step forward is a battle against the past, against themselves. Not for me, they think. For them. The dead walk beside them still, and the survivor will not stop until there are no more graves to dig or names to remember.
 
-Cantrips: Speak in the voice of someone dead for one sentence; Leave a trail of ash that only you can see; Heal a minor wound with a touch, leaving a scar instead; See the ghostly outline of what was recently destroyed; Make your shadow move independently for a moment; Bind a memory to an object so it cannot be forgotten.
+Cantrips:
+- Speak in the voice of someone dead for one sentence.
+- Leave a trail of ash that only you can see.
+- Heal a minor wound with a touch, leaving a scar instead.
+- See the ghostly outline of what was recently destroyed.
+- Make your shadow move independently for a moment.
+- Bind a memory to an object so it cannot be forgotten.
 
 1) Ghosts at My Back (MAGIC +WIS)
 When you call on the memories of those who died before you for strength in a crisis, roll+WIS.
@@ -41,4 +47,3 @@ When your survival is no longer in question and you find yourself truly safe for
 - Release one ghost: name someone dead and let them go; they cease haunting you but also cease helping you.
 - Add another weight: take on the memory of someone else's loss as your own; gain a Clue about their situation but carry it forever.
 - Become what you fought: embrace the burden fully; until danger returns, you cannot feel joy or comfort, only duty and vigilance.
-

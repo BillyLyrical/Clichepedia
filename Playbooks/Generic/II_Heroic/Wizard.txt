@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 You have mastered the workings of magic through years of study and practice. Your spellbook contains carefully prepared incantations across multiple domains, each one a tool for bending reality to your will. But power demands payment: every spell you cast risks drawing attention, causing side effects, or disturbing the fabric of existence itself. You carry a Bane - a personal limitation on all magic you work - that reminds you that even masters are bound by rules they cannot fully comprehend. Your ambition is matched only by your fragility; one wrong word in a chant and the backlash could be fatal.
 
 Cantrips:
-- Light: An item you touch glows with arcane light like a torch until dispelled or it leaves your presence.
-- Unseen Servant: You conjure an invisible construct that carries items you hand it; it has Load 3 and drops everything if damaged or leaving your presence.
-- Prestidigitation: You perform minor tricks: clean, soil, cool, warm, flavor, or change the color of a touched item, or create crude illusions no bigger than yourself.
-- Minor Telekinesis: You telekinetically lift or move an unattended object weighing no more than one pound that you can see.
-- Voice Projection: You throw your voice to sound as if coming from another nearby location of your choice.
-- Darkvision: You see clearly in darkness for as long as you concentrate, like a cat at night.
+- An item you touch glows with arcane light like a torch until dispelled or it leaves your presence.
+- You conjure an invisible construct that carries items you hand it; it has Load 3 and drops everything if damaged or leaving your presence.
+- You perform minor tricks: clean, soil, cool, warm, flavor, or change the color of a touched item, or create crude illusions no bigger than yourself.
+- You telekinetically lift or move an unattended object weighing no more than one pound that you can see.
+- You throw your voice to sound as if coming from another nearby location of your choice.
+- You see clearly in darkness for as long as you concentrate, like a cat at night.
 
 1) Weave a Spell (Magic +INT)
 When you cast a spell from one of your mastered domains, describe it and roll+INT. On a 10+, the spell works exactly as intended and you gain 2 Power to enhance its effects. On a 7-9, you gain 1 Power but choose one complication: an undesirable side effect occurs, you draw unwelcome attention or put yourself in danger, or the spell disturbs reality around you making further casting difficult until you rest. On a 6-, the spell fails and backfires; describe how it goes wrong and suffer Harm 1 plus whatever consequences the GM deems appropriate given your Bane.
@@ -46,4 +46,3 @@ When you cast a spell and choose to push it beyond its intended scope for greate
  WIN: Enhanced effect (maximized or doubled) plus one complication.
  HIT: Enhanced effect plus two complications from Weave a Spell list.
  MISS: Spell overloads; public embarrassment and take Harm 1.
-

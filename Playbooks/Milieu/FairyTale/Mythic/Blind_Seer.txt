@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Light) 
 You traded your eyes for the second sight, and now you see what others cannot - the threads of fate, echoes of the dead, futures unborn. Your blindness isolates you from the mundane world while binding you to forces beyond mortal comprehension. You are both guide and burden to those who seek your visions, for prophecy is never free and truth rarely arrives wrapped in comfort.
 
 Cantrips:
-- Trace sigils in dust that reveal hidden writing when viewed through smoke
-- Cause a coin to land on its edge, balancing between heads and tails
-- Make your voice echo as if spoken from far away or long ago
-- Turn water in a cup cloudy with shapes suggesting answers
-- Produce a single white feather that drifts toward what you seek
-- Speak backwards so only those who know can understand
+- Trace sigils in dust that reveal hidden writing when viewed through smoke.
+- Cause a coin to land on its edge, balancing between heads and tails.
+- Make your voice echo as if spoken from far away or long ago.
+- Turn water in a cup cloudy with shapes suggesting answers.
+- Produce a single white feather that drifts toward what you seek.
+- Speak backwards so only those who know can understand.
 
 1) Threads of Fate (Magic +WIS)
 When you peer into the threads of fate to foresee an event, roll+WIS.
@@ -42,4 +42,3 @@ When you slip into the unseen world to escape danger or reach hidden places, rol
  WIN: You vanish from sight and touch for up to one minute, moving through walls and past guards as a shadow between worlds.
  HIT: You become partially phased; choose whether you are visible but intangible, or tangible but flickering and hard to focus on.
  MISS: Something from the other side notices your intrusion and follows you back when you return, seeking entry into our world through you.
-

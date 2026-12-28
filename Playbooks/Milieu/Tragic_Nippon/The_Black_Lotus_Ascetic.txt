@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Clerical) Drive(Devotion) Weapon(Improvised)
 The temples cast you out, but the void whispered secrets they dared not hear. Your prayers are knives cutting through illusion, your mantras summon what should stay buried. Every sutra you chant stains your soul darker, yet still you walk the razor's edge between enlightenment and damnation. One day you will become either a Buddha... or the monster that destroys them all.
 
 Cantrips:
-- Trace protective sigils in ash that ward off minor spirits for an hour
-- Make prayer beads glow faintly, revealing hidden writing or symbols
-- Cause a single drop of blood to speak one word of truth aloud
-- Summon a brief chill that makes the guilty shiver and confess
-- Write characters on rice paper that float away like incense smoke
-- Make your shadow move independently for a few seconds
+- Trace protective sigils in ash that ward off minor spirits for an hour.
+- Make prayer beads glow faintly, revealing hidden writing or symbols.
+- Cause a single drop of blood to speak one word of truth aloud.
+- Summon a brief chill that makes the guilty shiver and confess.
+- Write characters on rice paper that float away like incense smoke.
+- Make your shadow move independently for a few seconds.
 
 1) Blood Ink Sutra (Magic +WIS)
 When you inscribe a sacred text in your own blood, roll+WIS.
@@ -47,4 +47,3 @@ When you prepare for voluntary sokushinbutsu, self-mummification, roll+WIS. This
  WIN: Begin your thousand-day transformation into a living Buddha. Your body hardens and your spirit ascends; you will endure beyond death itself.
  HIT: Your flesh petrifies unevenly. You exist between worlds - neither fully alive nor dead - able to pass through walls but unable to touch the living.
  MISS: The hunger never stops. Your body consumes itself from within, leaving only a hollow shell that still breathes and wanders.
-

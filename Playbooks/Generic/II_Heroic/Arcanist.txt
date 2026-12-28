@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Kit(Scholarly)
 You treat magic as a science to be dissected, not a mystery to be worshipped. Your grimoires are stained with ink and tea rings; your notes contain half-formed theories scribbled in the margins of everything you own. You believe every magical effect has an underlying formula waiting to be discovered through patient experimentation - even if your experiments occasionally explode, attract unwanted attention from things that dwell between worlds, or leave you temporarily turned inside out. Your intellectual arrogance is matched only by your social awkwardness; you would rather debate the ontological status of a summoned familiar than make small talk at dinner parties.
 
 Cantrips:
-- Light or extinguish any flame within sight
-- Make objects slightly warmer or cooler for one minute
-- Cause small items to float briefly off surfaces
-- Create illusory sounds like pages turning or quills scratching
-- Make your writing appear in different colours temporarily
-- Temporarily make smooth surfaces slippery or sticky
+- Light or extinguish any flame within sight.
+- Make objects slightly warmer or cooler for one minute.
+- Cause small items to float briefly off surfaces.
+- Create illusory sounds like pages turning or quills scratching.
+- Make your writing appear in different colours temporarily.
+- Temporarily make smooth surfaces slippery or sticky.
 
 1) Original Research (Magic +INT)
 When you attempt a magical effect not documented in any grimoire, roll+INT.
@@ -44,4 +44,3 @@ When you attempt to demonstrate a major arcane principle publicly, roll+WIS.
  WIN: Your theory is proven and you gain powerful new understanding plus Clues about related phenomena.
  HIT: Partially proven but with embarrassing side effects that undermine your authority.
  MISS: Disproven in front of witnesses, revealing your ignorance and costing you social standing or resources.
-

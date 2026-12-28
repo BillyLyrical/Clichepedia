@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Survival) Weapon(Exotic) 
 You sail a ship that should not exist, bound to a bargain whose terms keep changing. Your authority grows with each voyage, but so does the price - your body, memories, and crew pay the toll while you chart courses through waters where time runs backward and things older than stars wait in the deep. You are both master and servant of forces that hunger for what remains human about you.
 
 Cantrips:
-- Summon a cup of brine that never empties
-- Make your shadow move independently for a moment
-- Cause nearby water to freeze into jagged ice spikes
-- Whisper a message through the ship's timbers to any crewmate
-- Turn your eyes black and unblinking, unnerving onlookers
-- Bind a wound with seaweed that knits flesh together
+- Summon a cup of brine that never empties.
+- Make your shadow move independently for a moment.
+- Cause nearby water to freeze into jagged ice spikes.
+- Whisper a message through the ship's timbers to any crewmate.
+- Turn your eyes black and unblinking, unnerving onlookers.
+- Bind a wound with seaweed that knits flesh together.
 
 1) The Stars Are Right... (Magic +WIS)
 When you consult your eldritch knowledge of tides and constellations to find a path or truth, roll+WIS.
@@ -47,4 +47,3 @@ When your mere presence warps reality, roll+DEX to resist or lean into it for au
  WIN: Choose one: time skips ahead briefly, shadows detach and move independently, or whispers reveal a secret. Take 1 Clue if you chose whispers.
  HIT: The effect is localized but contagious; one nearby person begins experiencing it too.
  MISS: Reality warps around you uncontrollably; take Harm 2 as the world rejects your presence.
-

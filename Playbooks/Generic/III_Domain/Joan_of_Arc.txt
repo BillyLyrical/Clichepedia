@@ -4,7 +4,13 @@ Signature: Looks(Striking) Background(Rural) Drive(Devotion) Weapon(Martial) Arm
 
 A peasant girl who hears the voices of saints and leads armies to battle. Her faith is not abstract philosophy but a practical, sometimes petty, relationship with divine beings who give advice, demand sacrifices, and occasionally argue amongst themselves. She inspires absolute loyalty while remaining acutely aware of her own doubt.
 
-Cantrips: Light a candle without match; calm a frightened horse; make water taste like wine; reveal one hidden object nearby; mend a torn garment; cause a bell to ring once.
+Cantrips:
+- Light a candle without match.
+- Calm a frightened horse.
+- Make water taste like wine.
+- Reveal one hidden object nearby.
+- Mend a torn garment.
+- Cause a bell to ring once.
 
 1) Voice of the Saints (Thematic +WIS)
 When you pause to listen for guidance from your voices, roll+WIS.
@@ -32,4 +38,3 @@ When you throw yourself between danger and those you protect, roll+STR.
 
 6) Trial by Fire (Narrative, no roll)
 When publicly accused, judged, or put on trial by court, mob, or divine test, one accuser reveals their true motive or a hidden Clue about your innocence emerges from the proceedings. If already convicted and facing execution, force the judge or executioner to hesitate and state their doubt aloud before proceeding.
-

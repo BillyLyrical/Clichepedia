@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Improvise
 Morgana Le Fay commands the old magic that predates Camelot itself. She heals and destroys with equal grace, weaving glamour over reality while manipulating kings and knights through their petty desires. Her power is immense but never free - every enchantment demands payment, every transformation risks losing herself to something older and hungrier.
 
 Cantrips:
-- Light or snuff any flame at will
-- Make water taste like wine or vice versa
-- Cause a lock to stick or open smoothly
-- Make your voice echo or become a whisper
-- Turn a coin into a beetle and back again
-- Make flowers bloom or wilt instantly
+- Light or snuff any flame at will.
+- Make water taste like wine or vice versa.
+- Cause a lock to stick or open smoothly.
+- Make your voice echo or become a whisper.
+- Turn a coin into a beetle and back again.
+- Make flowers bloom or wilt instantly.
 
 1) Glamour of the Fae (Social +CHA)
 When you weave an illusion to deceive, charm, or disguise yourself or others, roll+CHA.
@@ -47,4 +47,3 @@ When you imbue an object with magic - weapon, talisman, potion, or ward - roll+I
  WIN: The object gains a powerful magical property of your choice that lasts until broken or destroyed.
  HIT: The enchantment works but is unstable; once per day it may activate at an inconvenient moment. Describe how.
  MISS: The magic takes on a life of its own; the object now has a small will and desire that conflicts with yours.
-

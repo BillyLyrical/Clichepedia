@@ -47,4 +47,3 @@ When you interpret current events as signs of the coming apocalypse, roll+WIS.
  WIN: Your interpretation is eerily accurate; you gain a Clue about what is truly happening and how to prepare or exploit it.
  HIT: Choose one - your vision is incomplete, missing a crucial detail that could trip you up; the knowledge fills you with dread, costing you Harm 1 as panic sets in; others dismiss your warnings as fanaticism, leaving you alone in your understanding.
  MISS: Your interpretation is wildly wrong; you and those who trusted you prepare for the wrong threat, wasting time and resources while real danger approaches.
-

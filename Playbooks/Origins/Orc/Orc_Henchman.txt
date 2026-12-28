@@ -4,12 +4,12 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Martial) 
 The Orc Henchman is not the hero of their own story; they are the shadow behind the throne, the claw that does what cannot be seen. They grovel and scheme in equal measure, loyal until loyalty becomes a noose. Every favor earned is a debt collected later; every betrayal is both crime and prayer for advancement. They dream of wearing their boss's helm while still polishing it with their own tongue. In this world, the henchman either climbs or is consumed - there is no middle path, only the next knife in the dark and the hope that it will be someone else's back receiving it.
 
 Cantrips:
-- Growl that makes small animals and children flee
-- Smell fear on any creature within arm's reach
-- Mend a torn cloak or broken strap with saliva and grit
-- See in near-darkness as if by moonlight
-- Make your voice carry across a battlefield like a horn
-- Taste poison in food or drink before swallowing
+- Growl that makes small animals and children flee.
+- Smell fear on any creature within arm's reach.
+- Mend a torn cloak or broken strap with saliva and grit.
+- See in near-darkness as if by moonlight.
+- Make your voice carry across a battlefield like a horn.
+- Taste poison in food or drink before swallowing.
 
 1) Bootlicker's Gambit (Social +CHA)
 When you grovel, flatter, or make yourself small to gain your boss's favor, roll+CHA. On a 10+, they reward you with something tangible they control - better gear, a promotion, or protection from one enemy. On a 7-9, they're pleased but suspicious; they test your loyalty with a dangerous task before granting anything. On a miss, they see through your performance and mark you as either a threat to be watched or a fool to be used.
@@ -28,4 +28,3 @@ When you scheme to climb the ranks or usurp your boss, state what you're willing
 
 6) Henchman's Loyalty (Thematic +CHA)
 When your boss is in genuine danger and you act to save them at personal risk, they owe you a favor that cannot be forgotten. State what you want when the moment comes - better gear, protection from one enemy, or information about their true plans. They must grant it unless doing so would cost them everything they've built.
-

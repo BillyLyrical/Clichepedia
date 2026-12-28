@@ -4,7 +4,13 @@ Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Light
 
 The Assassin of Gods walks a razor's edge between apotheosis and oblivion. Each deity slain grants a fragment of their domain but also their madness; each throne claimed draws the pantheon's gaze closer. You move unseen through halls of immortals, feared for your perfect strikes yet still mortal enough to be hunted down. Will you become death's new sovereign or merely another ghost in the graveyard of failed godlings? The stolen power whispers promises even as it erodes what remains of your humanity.
 
-Cantrips: Smoke of the Vanished (dissolve into mist briefly); Echo of the Knife (thrown weapon returns coated in frost or blood); Hunger of the Void (shadow consumes light, leaving unnatural darkness); Name Unspoken (those speaking your true name find tongues heavy and slow); Fate's Feather (single feather falls where death will soon visit); Dagger of Memory (wound lingers in target's dreams before appearing).
+Cantrips:
+- Dissolve into mist briefly.
+- Thrown weapon returns coated in frost or blood.
+- Shadow consumes light, leaving unnatural darkness.
+- Those speaking your true name find tongues heavy and slow.
+- Single feather falls where death will soon visit.
+- Dagger of Memory (wound lingers in target's dreams before appearing).
 
 1) The Blade That Dreams (Combat +DEX)
 When you strike a target unaware, roll+DEX.
@@ -35,4 +41,3 @@ When you mark a target for death, name when and where their end will come, roll+
  WIN: Fate bends to ensure your strike lands true at that appointed moment.
  HIT: The strike will land, but if you fail to kill them by then, take Harm 3 yourself as the debt falls due.
  MISS: Fate twists the thread; someone else near the target dies in their place and the target escapes with knowledge of your attempt.
-

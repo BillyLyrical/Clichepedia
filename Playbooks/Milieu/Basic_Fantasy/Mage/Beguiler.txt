@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Elite) Drive(Ambition) Weapon(Improvised
 The Beguiler weaves themselves into the fabric of others' lives through enchantment and artifice, infiltrating families, clans, and palaces not by force but by becoming indispensable. They exploit trust, twist perceptions, and manipulate emotions while remaining hidden in plain sight, craving genuine connection yet achieving only hollow dependency. Their power lies in insidious magic and psychological warfare - the slow unraveling of minds and the careful construction of webs from which no one escapes unnoticed.
 
 Cantrips:
-- A whisper that lingers in someone's ear, repeating your words when you are gone
-- Make a small object seem more valuable or desirable to one person
-- Cause a brief moment of forgetfulness in a single target
-- Create an illusion of a familiar face appearing briefly to comfort or alarm
-- Make your voice carry authority beyond its natural weight for a short time
-- Leave a subtle mark that only you can see, for tracking purposes
+- A whisper that lingers in someone's ear, repeating your words when you are gone.
+- Make a small object seem more valuable or desirable to one person.
+- Cause a brief moment of forgetfulness in a single target.
+- Create an illusion of a familiar face appearing briefly to comfort or alarm.
+- Make your voice carry authority beyond its natural weight for a short time.
+- Leave a subtle mark that only you can see, for tracking purposes.
 
 1) The Honeyed Tongue (Social +CHA)
 When you use charm or flattery to manipulate someone's decision, roll+CHA.
@@ -46,4 +46,3 @@ When you make someone reliant on your presence or approval, enduring their growi
  WIN: They become deeply attached; their actions are shaped by your influence and they protect you instinctively.
  HIT: They grow dependent but unstable - they become possessive of you or resent their reliance, creating tension.
  MISS: Their dependency twists into obsession; take Harm 1 as they become a danger to themselves and others around them.
-

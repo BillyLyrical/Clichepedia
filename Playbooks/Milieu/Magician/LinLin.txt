@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Clerical) Drive(Protection) Weapon(Martial
 A young Daoist priestess from San Francisco's Chinatown who sees the dead walking among the living. Her yin eyes reveal spirits to her constantly, a gift that is also a burden - she cannot look away from the supernatural even when she wishes to. She fights with martial precision infused by spiritual energy, performs rituals to maintain balance between worlds, and relies on her loyal spirit companion Mr. Yanqiu. The trouble is that spirits notice her watching them back, and every ritual draws attention from entities who prefer things left undisturbed.
 
 Cantrips:
-- Fold a paper crane that flies off to deliver a small message
-- Light a candle that burns cold, producing no heat or smoke
-- Speak in a voice that echoes as if from far away
-- Make an object briefly weightless for a moment
-- Cause a mirror to show a different room for an instant
-- Write characters on paper that glow faintly before fading
+- Fold a paper crane that flies off to deliver a small message.
+- Light a candle that burns cold, producing no heat or smoke.
+- Speak in a voice that echoes as if from far away.
+- Make an object briefly weightless for a moment.
+- Cause a mirror to show a different room for an instant.
+- Write characters on paper that glow faintly before fading.
 
 1) Yin Eyes (Exploration +WIS)
 When you open your yin eyes to perceive the spirit world, roll+WIS.
@@ -44,4 +44,3 @@ When you need wisdom beyond your own experience, choose one:
 - Ask the ancestors what to do next. They give clear, practical advice but demand you perform a specific small task for them later.
 - Ask the ancestors to intervene directly. They provide aid in the current situation but their involvement is noticeable and may offend local spirits or factions.
 - Ask the ancestors about someone's true nature. You learn one important truth about them, but that person feels your inquiry and becomes wary of you.
-

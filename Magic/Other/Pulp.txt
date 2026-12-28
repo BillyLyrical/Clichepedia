@@ -2,7 +2,7 @@
 
 The Grimoire of the Sunken Continents draws upon forgotten arts preserved by immortal queens and red-planet warlords. Its magic operates through ancient artifacts, alchemical draughts, and rituals that tap into the primal forces beneath the earth. Each working demands a price - blood sacrifice to ancestral spirits, rare catalysts for elixirs, or the caster's own vitality consumed by revolving flames. The traditions within speak of Stygian hypnotism, witch-doctor divination through bone-casting and dark water scrying, and the lotus sleep that claims unwary intruders in jungle ruins. Practitioners invoke the low-gravity savagery of Barsoomian fighters, drape themselves in primordial pelts to channel ape-god stealth, and speak in extinct tongues to command warbands of cultists. The grimoire's most potent workings summon mummy-lords from their sarcophagi, unleash radium-powered destruction through ancient Martian technology, and ultimately call forth the cataclysmic doom that swallowed Lemuria itself - a power reserved for those who dare reshape entire domains.
 
-Cantrips
+Cantrips:
 - Produce a pinch of black lotus resin from seemingly empty air.
 - Cast animal bones that always land showing the same favourable omen.
 - Make your voice echo as if spoken by many throats at once.
@@ -81,4 +81,3 @@ When you strike an ancient obsidian monolith to unleash the sunken continent's d
  WIN: Tremors, volcanic eruptions, and massive tidal waves swallow the entire mountain stronghold or coastal city, reshaping the campaign map forever and ending all resistance within its borders.
  HIT: The cataclysm strikes, but choose 1: the seismic shockwaves collapse the caverns beneath your own party, ancient eldritch horrors are freed from the earth, or the land becomes an uninhabitable wasteland.
  MISS: The earth splits directly beneath your feet, dragging you and your immediate surroundings into the burning abyss. Mark XP.
-

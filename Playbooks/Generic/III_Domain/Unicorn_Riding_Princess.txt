@@ -44,4 +44,3 @@ When you use a magical mirror to reveal someone's darkest secrets, roll+INT.
 
 6) Eternal Reign (Narrative +CHA)
 When someone challenges your authority over your realm or subjects, you may command the enchanted forest to strike them with Harm 2. They must obey or face this consequence. However, each time you use this power, one of your subjects gains a Clue about your true nature and weakness.
-

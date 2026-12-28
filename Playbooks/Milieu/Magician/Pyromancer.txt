@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Ambition) Weapon(Improvis
 A Pyromancer channels the raw power of Aqshy, the Wind of Fire, drawing upon elemental spirits and ancestral flames to wield destruction and revelation. Their magic is passionate and volatile - each spell risks losing control to the flames themselves. Over time, prolonged communion with fire transforms them physically: their hair may catch flame, their eyes smolder like embers, their skin cracks and chars. They seek mastery over an inherently chaotic force, growing more powerful while becoming less human. The tragedy is clear - every surge of power brings them closer to burning out entirely or being consumed by what they command.
 
 Cantrips:
-- Ignite a small flame with a snap of your fingers
-- Warm cold hands or objects instantly
-- Light candles, lamps, or campfires without matches
-- Create a brief flash of light to dazzle onlookers
-- Make dying embers glow bright for warmth and cheer
-- Extinguish a small flame by blowing on it
+- Ignite a small flame with a snap of your fingers.
+- Warm cold hands or objects instantly.
+- Light candles, lamps, or campfires without matches.
+- Create a brief flash of light to dazzle onlookers.
+- Make dying embers glow bright for warmth and cheer.
+- Extinguish a small flame by blowing on it.
 
 1) The Flames' Whisper (Magic +WIS)
 When you commune with the elemental spirits of fire to learn a secret or truth, roll+WIS.
@@ -47,4 +47,3 @@ When you summon a small fire elemental to serve you, roll+INT.
  WIN: The elemental appears and performs the task or attacks as commanded for this scene.
  HIT: It serves but is mischievous - it causes an accidental fire or minor destruction while working.
  MISS: The elemental arrives but has its own agenda; it may help, hinder, or simply watch with amusement.
-

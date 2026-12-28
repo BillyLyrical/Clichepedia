@@ -10,8 +10,6 @@ Cantrips:
 - Touch torn cloth and the fibers knit themselves together.
 - Rub your palms and warmth spreads through your cold hands.
 
-Spells:
-
 1) Salt and Bread of the Domovoy (I, Blessing/Social, WIS)
 When you leave fresh rye bread and a pinch of salt behind the stove to honour the house-spirit:
  WIN: The Domovoy grants its protection to the dwelling. Choose one: allies resting inside clear 1 extra harm, hidden traps or intruders in the house are immediately revealed, or subtle hearth-fires keep everyone warm against any cold.
@@ -83,4 +81,3 @@ When you utter the ancient magic words 'By the Pike's decree, according to my pl
  WIN: Reality itself bends to grant one massive physical transformation across your Domain - an entire fortress builds itself overnight, a barren valley becomes fertile farmland, or a great river changes course to protect your borders.
  HIT: The wish comes true, but choose 1: the Pike demands a major quest fulfilled in return, the magic manifests in a chaotic, absurdly literal fashion, or the effect fades permanently at the next full moon.
  MISS: The magic pike snaps its jaws shut on your hand, consuming your magic and leaving your Domain cursed with catastrophic luck for the season. Mark XP.
-

@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Light) Armour
 The gods chose you without asking. You are a saint whether you wanted it or not - an unwilling vessel for miracles that arrive unbidden, heal and harm in equal measure, and draw the attention of mortals who expect salvation from someone who merely wishes to be left alone. Your power grows with each act, but so does the divine expectation pressing down on your mortal shoulders.
 
 Cantrips:
-- A candle lights itself when you enter darkness
-- wounds near you close slightly faster
-- your voice occasionally echoes as if from everywhere at once
-- small coins appear in your pockets unbidden
-- water you drink tastes faintly of wine
-- the air warms noticeably around you when angry.
+- A candle lights itself when you enter darkness.
+- Wounds near you close slightly faster.
+- Your voice occasionally echoes as if from everywhere at once.
+- Small coins appear in your pockets unbidden.
+- Water you drink tastes faintly of wine.
+- The air warms noticeably around you when angry.
 
 1) Speak Truth in Place of Lies (Social +WIS)
 When you declare what is true in a place built on deception, roll+WIS.
@@ -47,4 +47,3 @@ When you openly defy a ruling or command issued by a god, roll+CON.
  WIN: The god relents or is overruled by higher powers. The decree is undone and you are marked as a divine rebel - gods now watch you with interest rather than contempt.
  HIT: The decree stands but you gain an exception for yourself alone. The god watches closely, waiting for you to slip up again.
  MISS: Divine fury strikes. You are struck down (Harm 3) but your defiance echoes in mortal hearts - gain a Clue about where faith is strongest against the gods.
-

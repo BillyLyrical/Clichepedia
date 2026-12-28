@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Rural) Drive(Duty) Weapon(Improvised) Arm
 The OG Old School Celtic Druid is a keeper of ancient, grim secrets who draws power from blood sacrifice, animal spirits, and the primal forces of nature. These eerie figures perform rituals within stone circles, animate wicker constructs to do their bidding, and harvest enemy heads to create undead aides. They brew potions from herbs and bones, read omens in the stars and entrails, and command wolves, ravens, bears, and boars as allies. Their magic is terrifying and effective but demands constant payment - memories, years of life, or something more precious still. The spirits they commune with are hungry and patient, always waiting for their due.
 
 Cantrips:
-- Locate nearby herbs hidden in the undergrowth
-- Read the night sky to foresee a coming death
-- Ask a raven for the nearest bloody battlefield
-- Keep a sacrifice still for the knife
-- Make a harvested enemy head briefly open its eyes
-- Cause fallen foes' bones to briefly rattle
+- Locate nearby herbs hidden in the undergrowth.
+- Read the night sky to foresee a coming death.
+- Ask a raven for the nearest bloody battlefield.
+- Keep a sacrifice still for the knife.
+- Make a harvested enemy head briefly open its eyes.
+- Cause fallen foes' bones to briefly rattle.
 
 1) Ritual of the Wicker Man (Magic +WIS)
 When you perform a ritual sacrifice within a stone circle, roll+WIS.
@@ -47,4 +47,3 @@ When you decapitate an enemy and prepare their head for ritual use, roll+STR.
  WIN: The head becomes a loyal undead aide that retains its former knowledge and abilities. It can speak, spy, or fight as you command.
  HIT: The head is mindless but obedient. It follows simple commands but cannot think independently or provide information it didn't already know.
  MISS: The head becomes hostile or reveals an embarrassing secret about itself before dying. Either way, your ritual fails and the enemy's allies notice what you've done.
-

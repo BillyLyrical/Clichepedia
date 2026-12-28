@@ -2,7 +2,7 @@
 
 A grimoire of blunt force and roaring flame, compiled from battlefield notes by evokers who favoured decisive destruction over subtlety. Its pages detail the channeling of raw arcane energy into missiles, beams, and explosions - magic meant to shatter fortifications, melt armour, and reduce enemies to ash. The spells within demand precision under pressure; misjudged timing or unstable focus can turn the caster's own power against them. Practitioners of this tradition are known for their willingness to trade collateral damage for overwhelming results.
 
-Cantrips
+Cantrips:
 - Spark a flame into existence with a snap of your fingers.
 - Create a brief flash of light to blind or signal allies.
 - Generate a small burst of heat to warm hands or scorch paper.
@@ -84,4 +84,3 @@ When you channel raw unmaking energy against an enemy's greatest stronghold or s
  WIN: Matter and energy lose cohesion at your command - the target structure unravels into cosmic dust, its defenders and resources reduced to nothing in a single cataclysmic moment.
  HIT: Reality dissolves around the target, but choose 1: physical laws within the domain become permanently unstable, your own body begins to disintegrate into raw ambient power as you channel the effect, or a void opens at the site that continues to consume surrounding matter over time.
  MISS: The energy backlash unearths absolute entropy at your location, tearing apart your own position and erasing everything nearby into nothingness. Mark XP.
-

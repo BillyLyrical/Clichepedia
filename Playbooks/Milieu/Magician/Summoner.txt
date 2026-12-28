@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The OG Summoner commands beings greater than themselves through ritual, wit, and leverage. You crave the thrill of binding what cannot be owned, proving your authority over forces that answer to no one else. Your circles and pacts are works of art - precise, elegant, and perpetually on the verge of failure. You treat every summons as a negotiation with death itself, maintaining scholarly detachment while your hands tremble. Others see your summoned creatures; you see only the contract between them.
 
 Cantrips:
-- Call a wisp of light to illuminate briefly
-- Summon a puff of wind to snuff candles or stir papers
-- Bind a minor spirit to carry a whispered message nearby
-- Conjure an illusory sound - footsteps, voices, or clatter
-- Draw forth a trickle of water from empty air into a vessel
-- Command a small creature for moments of service
+- Call a wisp of light to illuminate briefly.
+- Summon a puff of wind to snuff candles or stir papers.
+- Bind a minor spirit to carry a whispered message nearby.
+- Footsteps, voices, or clatter.
+- Draw forth a trickle of water from empty air into a vessel.
+- Command a small creature for moments of service.
 
 1) Call Forth the Bound (Magic +INT)
 When you summon a creature to aid you in battle or task, roll+INT.
@@ -38,4 +38,3 @@ When a summoned creature turns against you or oversteps its bounds, roll+WIS to 
 
 6) The Echoing Pact (Narrative)
 When you have summoned a being before in this campaign and call upon it again, you may skip the initial summoning ritual entirely. However, each time you reuse an old pact, a piece of your essence remains with that entity - after three reuses of any single pact, that creature gains permanent knowledge of your location and weaknesses.
-

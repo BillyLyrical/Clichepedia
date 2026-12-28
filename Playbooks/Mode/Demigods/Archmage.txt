@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 You have glimpsed the Tenth Tier of magic and returned changed. Reality now bends to your will like wet clay, but each reshaping costs something - a memory, a moment of stability, or the attention of entities that prefer mortals remain small. You speak laws into being while forgetting your own name; you bargain with gods who view you as either a tool or a usurper. Your power grows precisely as your grip on ordinary life slips away.
 
 Cantrips:
-- Flicker of the Unreal: Snap fingers to alter one minor detail in surroundings
-- Sigil of Unbinding: Trace rune that unravels one magical effect or lock
-- Breath of the Void: Exhale antimagic; next spell cast near you fizzles
-- Eyes of the Omniscient: See through illusions, lies, and one layer beyond mundane
-- Weightless Command: Utter forgotten word; object or creature briefly defies gravity
-- Veil of the Archmage: Appear as mere scholar until revealing terrifying presence
+- Snap fingers to alter one minor detail in surroundings.
+- Trace rune that unravels one magical effect or lock.
+- Exhale antimagic; next spell cast near you fizzles.
+- See through illusions, lies, and one layer beyond mundane.
+- Utter forgotten word; object or creature briefly defies gravity.
+- Appear as mere scholar until revealing terrifying presence.
 
 1) Reality's Unwoven Threads (Magic +INT)
 When you reshape the fabric of existence to your will, roll+INT. On a 10+, choose three. On a 7-9, choose one. On a miss, reality lashes back - Harm 2 and an unintended consequence manifests immediately.
@@ -54,4 +54,3 @@ When you touch remnants of a forgotten apocalypse, roll+CON. On a hit, you glimp
  WIN: Replicate fragment with full control
  HIT: It whispers suggestions at bad times
  MISS: Harm 2; spell acts autonomously through you
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 You are a living chronicle, your skin inked with the overwritten histories of souls who came before. You preserve by erasing, remember by forgetting; every truth you write buries another beneath it. Your body is parchment and your blood is ink, and somewhere in the layers of you, previous owners still whisper. The question is not what you are but how many you are - and which version will survive when the final page turns.
 
 Cantrips:
-- Fingerbone Quill: Your nail elongates into a writing tool; what you scribe bleeds briefly.
-- Shed Page: Tear away a patch of skin - it becomes a map, letter, or wanted poster.
-- Inkveil: Your tattoos shift to mimic another's handwriting or seal.
-- Blot Out: With a touch, erase a single written word from existence.
-- Palimpsest's Glare: Your eyes flicker with text; those who meet them recall a forgotten memory.
-- Dog-Eared: Fold a part of your body to teleport to a place you have written about.
+- Your nail elongates into a writing tool; what you scribe bleeds briefly.
+- Tear away a patch of skin - it becomes a map, letter, or wanted poster.
+- Your tattoos shift to mimic another's handwriting or seal.
+- With a touch, erase a single written word from existence.
+- Your eyes flicker with text; those who meet them recall a forgotten memory.
+- Fold a part of your body to teleport to a place you have written about.
 
 1) Inkblood Revelation (Exploration +WIS)
 When you shed your own blood to reveal a forgotten truth, roll+WIS.
@@ -47,4 +47,3 @@ When you wish to escape a consequence by rewriting your past, choose one:
 - Erase the last hour; everyone forgets but you (lose 1 Clue you currently hold).
 - Rewrite yesterday's events; the world adjusts but something small is wrong (the GM chooses what).
 - Scrap your entire history; you become unknown to all (gain a new identity, lose all Bonds).
-

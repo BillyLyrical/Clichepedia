@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Improvis
 
 The Great Beast 666 channels occult power through transgression, scandal, and ecstatic ritual. Brilliant yet self-sabotaging, this mystic blends sacred knowledge with profane methods - drugs, sex magick, poetry, and provocative declarations - to impose their True Will on reality. Every success carries the seed of exposure, obsession, or cosmic backlash; every failure becomes initiation into deeper mystery.
 
-Cantrips: Trace a protective sigil in chalk. Light incense that masks scents. Whisper a name that startles listeners. Fold paper into a flying message. Brew tea that induces vivid dreams. Write a curse on parchment that crumbles to ash.
+Cantrips:
+- Trace a protective sigil in chalk.
+- Light incense that masks scents.
+- Whisper a name that startles listeners.
+- Fold paper into a flying message.
+- Brew tea that induces vivid dreams.
+- Write a curse on parchment that crumbles to ash.
 
 1) Declare Your True Will (Social +CHA)
 When you declare what must happen in the face of doubt or opposition, roll+CHA.
@@ -38,4 +44,3 @@ When you utter a sacred name or mantra in a moment of tension, choose one:
 - One target must obey a simple command ("Stop," "Kneel," "Speak") but learns your true name.
 - The environment reacts dramatically (light dims, shadows twist) revealing a hidden path or threat.
 - You learn the target's secret desire, but they become obsessed with you and will pursue you relentlessly.
-

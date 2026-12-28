@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Protection) Weapon(Improvise
 They spit when you pass, yet whisper your name when the fever comes. Your hands mend flesh but carry death's touch - each act of healing defiles you further in the eyes of society. You walk the line between sinner and saint, your compassion a crime against the social order. The gods grant you power not despite your outcast status, but because of it; the more you are shunned, the greater your gift becomes.
 
 Cantrips:
-Mend a minor wound with a touch (Harm 1).
-Ease pain for one hour.
-Purify water or food from contamination.
-Sense disease within arm's reach.
-Bind a bleeding wound to stop flow.
-Calm fever for half an hour.
+- Mend a minor wound with a touch (Harm 1).
+- Ease pain for one hour.
+- Purify water or food from contamination.
+- Sense disease within arm's reach.
+- Bind a bleeding wound to stop flow.
+- Calm fever for half an hour.
 
 1) Defiled Hands (Recovery +WIS)
 When you heal someone of higher social standing than yourself, roll+WIS.
@@ -47,4 +47,3 @@ When you help someone die with dignity, describe what comfort you provide. Then:
 - Their spirit becomes bound to aid you once in your hour of need.
 - You inherit one specific burden or unfinished task from them.
 - One person present must reveal a truth they've been hiding about the dying.
-

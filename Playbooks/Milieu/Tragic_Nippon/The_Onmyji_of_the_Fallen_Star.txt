@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 You once sought the secrets of heaven and hell, but the abyss gazed back. Now the whispers of tengu and oni coil around your soul like smoke from a dying flame. Your scrolls are written in blood, your prayers are bargains with things that mock the gods. The path of the mystic is a razor's edge - one misstep, and you will drown in the very power you sought to command.
 
 Cantrips:
-Light a candle with a snap of your fingers.
-Make a coin vanish into thin air.
-Cause a lock to click open without a key.
-Whisper a message that only one person hears.
-Make a small object float for a moment.
-Create the illusion of a distant bell tolling.
+- Light a candle with a snap of your fingers.
+- Make a coin vanish into thin air.
+- Cause a lock to click open without a key.
+- Whisper a message that only one person hears.
+- Make a small object float for a moment.
+- Create the illusion of a distant bell tolling.
 
 1) Blood Pact of the Ninefold Hells (Magic +INT)
 When you invoke a true name to summon or bind a yōkai or demon, roll+INT.
@@ -38,4 +38,3 @@ When you are at the brink of death, a yōkai or lost god may offer you salvation
 
 6) Seal of the Thousand Eyes (Magic)
 You may ward a place or person against evil spirits by drawing seals and burning incense. The protection holds until the next lunar eclipse, but the act leaves a visible mark of corruption on you - black veins, a whispering shadow, or faint smell of burning flesh. Anyone who sees it knows what you've done.
-

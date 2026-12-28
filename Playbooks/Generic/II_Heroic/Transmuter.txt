@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 A Transmuter sees all matter as clay waiting to be reshaped. Through study, catalysts, and force of will, they bend substance itself - turning lead into gold, flesh into scale, water into flame. Their magic is not borrowed from spirits or gods but drawn from the fundamental processes of change that underlie reality. Every transformation carries risk: matter resists being remade, and the transmuter's own body may be next to shift. They pursue perfect change through imperfect means, forever experimenting at the edge of catastrophe.
 
 Cantrips:
-- Turn water into wine or back again
-- Make a small object heavier or lighter
-- Change the colour of any surface
-- Create a puff of smoke or spark
-- Mend a broken item temporarily
-- Alter the taste of food or drink
+- Turn water into wine or back again.
+- Make a small object heavier or lighter.
+- Change the colour of any surface.
+- Create a puff of smoke or spark.
+- Mend a broken item temporarily.
+- Alter the taste of food or drink.
 
 1) Polymorph Self (Magic +INT)
 When you use your magic to transform yourself into another creature form you have studied, roll+INT.
@@ -47,4 +47,3 @@ When you use your magic to analyze and identify a substance, material, or object
  WIN: Ask the GM three questions from this list: What is its composition or structure? Its function or purpose? Its origin or history? Its weakness or flaw? Its potential or opportunity?
  HIT: Ask one question only. The answer comes but with an odd detail that troubles you - a hint of something deeper or wrong.
  MISS: You ask one question but the analysis reveals something unexpected about yourself instead, and the GM asks you a question in return.
-

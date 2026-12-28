@@ -44,4 +44,3 @@ When you commit an act of brutal violence to prove a point, roll+STR.
  WIN: Choose two: a witness voids their bowels or flees screaming; your allies gain terrified respect and follow your lead without question; you find something useful on the corpse - key, map etched in skin, or sealed letter.
  HIT: The act stains you; gain Blood Madness (-1 to all social rolls) until you meditate alone for a full day.
  MISS: The killing awakens an old enemy's attention; they will come for you within three days with superior numbers.
-

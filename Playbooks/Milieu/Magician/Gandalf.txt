@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Protection) Weapon(Martia
 The old grey wizard who appears at the critical moment, pipe in hand and staff planted firm. You speak in riddles that annoy but guide, wield power beyond your frail appearance, and stand between the world and darkness with nothing but wisdom and will. Your interventions draw attention from greater powers, and your cryptic nature frustrates those you help - but without you, they would be lost.
 
 Cantrips:
-- Light a fire with a snap of your fingers
-- Create a burst of dazzling light to blind or signal
-- Make your staff glow with inner radiance
-- Summon a gentle breeze or gust of wind
-- Cause a door or passage to seal shut magically
-- Produce a small, warm flame that never goes out
+- Light a fire with a snap of your fingers.
+- Create a burst of dazzling light to blind or signal.
+- Make your staff glow with inner radiance.
+- Summon a gentle breeze or gust of wind.
+- Cause a door or passage to seal shut magically.
+- Produce a small, warm flame that never goes out.
 
 1) Pipe-Wise Counsel (Social +WIS)
 When you puff your pipe, stroke your beard, and offer cryptic guidance that sounds like a riddle, roll+WIS.
@@ -41,4 +41,3 @@ When you lead others through dangerous lands, speaking words that steady their n
  WIN: They reach safety without incident, bolstered by your presence and wisdom.
  HIT: You guide them safely but face a minor threat or complication yourself - something notices you watching over them.
  MISS: Your guidance falters; they stumble into greater danger than before, and blame falls on you for leading them astray.
-

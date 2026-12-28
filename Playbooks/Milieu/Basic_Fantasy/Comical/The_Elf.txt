@@ -5,12 +5,12 @@ Signature: Looks(Polished, Striking) Background(Elite, Outsider) Drive(Ambition,
 A smug, preening disgraced noble who lightens up considerably when drunk, navigating the mortal world with contemptuous grace, fragile dignity, and innate magic.
 
 Cantrips:
-- Glamourweave: Clean and press your clothes with a haughty flick and a judgmental sigh.
-- Leafstep: Step silently over twigs, leaves, or wet stones without breaking stride.
-- Moonveil: Make a blade or ornament glow faintly with cold silver light.
-- Winewhisper: Sense the nearest bottle of fine drink fit for aristocratic palates.
-- Frostbreath: Chill a cup of wine or fog a glass with an effortless exhale.
-- Lintflick: Brush dust, soot, or mud from a sleeve without looking down.
+- Clean and press your clothes with a haughty flick and a judgmental sigh.
+- Step silently over twigs, leaves, or wet stones without breaking stride.
+- Make a blade or ornament glow faintly with cold silver light.
+- Sense the nearest bottle of fine drink fit for aristocratic palates.
+- Chill a cup of wine or fog a glass with an effortless exhale.
+- Brush dust, soot, or mud from a sleeve without looking down.
 
 1) Condescending Authority (Social +INT)
 When you lecture others on their bungling with aristocratic certainty, roll+INT.
@@ -44,4 +44,3 @@ When you pull rank and breeding to order a subordinate or crowd about, roll+CHA.
  WIN: They obey right away and clear your path.
  HIT: They obey grudgingly, but choose 1: botch the job, nurse a grudge, or demand a heavy price.
  MISS: They defy you openly in front of witnesses, wrecking your standing and costing you Harm 1.
-

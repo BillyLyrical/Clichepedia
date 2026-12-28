@@ -2,7 +2,7 @@
 
 The Art of Folding deals not in elements or spirits, but in the empty spaces between things. Practitioners learn to pinch, stretch, and tear the fabric of proximity itself, turning distance into a negotiable commodity rather than a fixed law. This grimoire collects techniques for slipping through walls, stashing treasures in nowhere, and collapsing miles into single steps. The magic is clean and silent when it works, but space resists being bent; mishaps often involve sudden drops, misplaced limbs, or the arrival of things that prefer to stay folded away.
 
-Cantrips
+Cantrips:
 - Flicker an object out of sight for a heartbeat.
 - Step through thin air to dodge a clumsy blow.
 - Slip a small item into the space between stones.
@@ -84,4 +84,3 @@ When you fold the tapestry of space to merge two distant locations within your d
  WIN: Geography is permanently rewritten as the two places collide and unite into one continuous terrain.
  HIT: The locations merge, but choose 1: severe seismic shockwaves devastate both regions during the merge, the altered gravity creates permanent floating islands and dead zones, or your physical existence dissolves into the spatial seam.
  MISS: The cosmic fold snaps like an overstretched band, shattering space across the domain and drifting reality into isolated, floating shards. Mark XP.
-

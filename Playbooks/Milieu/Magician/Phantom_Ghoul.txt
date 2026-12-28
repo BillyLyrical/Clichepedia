@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Ambition) Weapon(Improvise
 The OG Phantom Ghoul is a tragic artist who made a pact with death itself. Once a brilliant composer and performer, he now feeds on corpses while creating haunting art from decay. His lair beneath the city is a macabre theater where the dead whisper and shadows dance. He craves admiration for his art but inspires only terror; he seeks beauty in a body that rots away with each feast.
 
 Cantrips:
-- Whisper to the bones of the dead, hearing fragments of their final thoughts
-- Cause organic matter to decay rapidly, crumbling wood or flesh
-- Step into shadows and emerge elsewhere within sight
-- Play a haunting melody that induces fear or sleep in listeners
-- Summon shards of bone as temporary weapons or barriers
-- Create an illusion of your former unblemished appearance
+- Whisper to the bones of the dead, hearing fragments of their final thoughts.
+- Cause organic matter to decay rapidly, crumbling wood or flesh.
+- Step into shadows and emerge elsewhere within sight.
+- Play a haunting melody that induces fear or sleep in listeners.
+- Summon shards of bone as temporary weapons or barriers.
+- Create an illusion of your former unblemished appearance.
 
 1) The Opera of Death (Performance +CHA)
 When you perform dark artistry to inspire fear or awe, roll+CHA.
@@ -47,4 +47,3 @@ When you use your tragic story to gain sympathy or manipulate others, roll+WIS.
  WIN: They are moved to help or forgive you; gain their temporary loyalty or assistance.
  HIT: They are swayed but see through your manipulation and demand a price for their aid.
  MISS: Your lament echoes back as mockery; they expose your true nature to those around them.
-

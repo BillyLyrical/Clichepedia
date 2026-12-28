@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvise
 A cynical, chain-smoking occult detective who solves supernatural mysteries through cunning, bluffs, and desperate deals rather than raw power. He has seen too much, betrayed too many, and knows that every solution carries its own price - usually paid by someone he once called a friend. His reputation as a Hellblazer opens doors in the underworld of spirits and demons, but it also marks him for their attention when things go wrong.
 
 Cantrips:
-- Produce a small flame or puff of smoke at will
-- Make an object briefly appear tarnished or aged
-- Cause a faint whisper to echo from nowhere
-- Make lights flicker or dim momentarily
-- Create the smell of ozone, sulphur, or old paper
-- Make a surface feel unnaturally cold or warm
+- Produce a small flame or puff of smoke at will.
+- Make an object briefly appear tarnished or aged.
+- Cause a faint whisper to echo from nowhere.
+- Make lights flicker or dim momentarily.
+- Create the smell of ozone, sulphur, or old paper.
+- Make a surface feel unnaturally cold or warm.
 
 1) Chain Smoker (PERFORMANCE +CON)
 When you light up a cigarette in a tense or awkward supernatural situation, roll+CON. The smoke clears your mind and steadies your nerves against things that should not exist.
@@ -47,4 +47,3 @@ When you face the consequences of your actions or decisions that have hurt or be
  WIN: You cope with your guilt and remorse, gaining some insight or redemption - take 1 Clue about how to make amends or move forward.
  HIT: You cope with your guilt but it also haunts you or torments you in ways that affect your current situation; the memory lingers like smoke in your lungs.
  MISS: Your guilt overwhelms you; you freeze, confess unnecessarily, or act recklessly to escape the feeling - making everything worse for everyone involved.
-

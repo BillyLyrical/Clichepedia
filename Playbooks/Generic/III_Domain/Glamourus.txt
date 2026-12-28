@@ -5,11 +5,11 @@ Signature: Looks(Striking) Background(Elite) Drive(Ambition) Weapon(Improvised) 
 The Glamourus is a silver-tongued weaver of dreams and deceptions who dances on the edge of truth, where every compliment hides a hook and every lullaby carries a command. They do not merely entertain; they reshape desire itself, bending perception and will through art so potent it blurs the line between enchantment and reality. Their greatest triumphs come at terrible cost - each myth woven risks consuming its teller, each illusion cast threatens to trap the caster within their own creation. The Glamourus pursues immortality not through stone or steel but through stories that outlive empires, knowing full well that the fairest lie is the one the listener wants to believe... until it doesn't.
 
 Cantrips:
-- Shift your appearance slightly (clothes, hair colour)
-- Make a dull room seem grand for a moment
-- Charm a small animal or child temporarily
-- Create a brief distracting flash of light or sound
-- Soften someone's memory of a minor embarrassment
+- Clothes, hair colour.
+- Make a dull room seem grand for a moment.
+- Charm a small animal or child temporarily.
+- Create a brief distracting flash of light or sound.
+- Soften someone's memory of a minor embarrassment.
 - Mask an unpleasant scent or taste.
 
 1) Enchanting Performance (Social +CHA)
@@ -47,4 +47,3 @@ When you push your art to reshape the world itself - turning night to day, war i
  WIN: Reality bends to your verse; the change is permanent and complete.
  HIT: The world changes but the song consumes something precious from you - your voice forever, or your shadow belongs now to another realm.
  MISS: Your creation turns on you; the old world fights back through nightmares that stalk you until you undo what you made.
-

@@ -5,12 +5,12 @@ Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armou
 A silk tongue hiding venom, a smile sharper than any blade. You were cast out from the celestial bureaucracy for crimes even the gods found too subtle. Now you whisper in the ears of lords, turning their virtues into nooses. They call you sensei while reaching for their swords. The only thing more dangerous than your lies? The truths they conceal.
 
 Cantrips:
-- Whisper through silk screens to anyone within earshot
-- Make your tea cup refill itself with lukewarm water
-- Cause a single hair on your head to turn white or black at will
-- Make your shadow briefly move independently of you
-- Produce a convincing but empty scroll bearing any seal
-- Make your voice echo as if from far away
+- Whisper through silk screens to anyone within earshot.
+- Make your tea cup refill itself with lukewarm water.
+- Cause a single hair on your head to turn white or black at will.
+- Make your shadow briefly move independently of you.
+- Produce a convincing but empty scroll bearing any seal.
+- Make your voice echo as if from far away.
 
 1) Serpent's Counsel (Social +INT)
 When you advise a superior on a course of action that will harm them or their interests, roll+INT.
@@ -47,4 +47,3 @@ When you reveal a genuine, unvarnished truth about yourself or your intentions, 
  WIN: Your honesty disarms everyone present; for a moment they see past all pretense and grant you what you ask.
  HIT: The truth comes out as a cutting joke or riddle - some understand and are moved, others feel mocked and insulted.
  MISS: You reveal more than intended, exposing your deepest fear or desire to those least able to keep it secret.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Soothsayer speaks truth in riddles, prophecy in performance. They read signs in entrails and stars alike, then dress their revelations as grand speeches that command attention even when they confuse everyone present. Their words carry weight - sometimes more than intended. They guide, warn, manipulate, and curse through the dramatic arts, forever caught between seeing fate clearly and being able to articulate it usefully.
 
 Cantrips:
-- Brew a minor potion; describe ingredients, GM decides its effect
-- Gaze into a mirror shard to ask one cryptic question about the future
-- Rename an object or person to subtly alter its nature
-- Speak any language, living or dead, and mimic voices perfectly
-- Feign madness so no one takes your words seriously unless you wish it
-- Create a brief illusion of yourself that moves and speaks but cannot touch
+- Brew a minor potion; describe ingredients, GM decides its effect.
+- Gaze into a mirror shard to ask one cryptic question about the future.
+- Rename an object or person to subtly alter its nature.
+- Speak any language, living or dead, and mimic voices perfectly.
+- Feign madness so no one takes your words seriously unless you wish it.
+- Create a brief illusion of yourself that moves and speaks but cannot touch.
 
 1) Beware the Ides of March (RISK +WIS)
 When you read the signs and deliver a prophecy about what is to come, roll+WIS.
@@ -47,4 +47,3 @@ When you invoke a curse to sow discord among your enemies, roll+CHA.
  WIN: Choose two: they turn on each other, they hesitate in fear, they become vulnerable to attack.
  HIT: Choose one; the curse takes hold but draws unwanted attention from nearby observers.
  MISS: The curse rebounds or misfires; it affects an ally or neutral party instead, and your enemies notice.
-

@@ -3,7 +3,13 @@ Signature: Looks(Imposing) Background(Trade) Drive(Duty) Weapon(Improvised) Armo
 
 The Firefighter charges into burning buildings while their own life smolders at home. Professional heroism masks personal chaos - they can save a dozen strangers from collapsing beams but forget to call their mother back. Covered in soot and exhaustion, they find themselves most honest when someone reaches out to touch their face after the job is done.
 
-Cantrips: Kindle (light any flame without matches), Smoke Screen (brief cloud of non-toxic smoke), Heat Sense (feel temperature changes within 10 feet), Ash to Dust (reduce small objects to ash), Warmth (generate gentle heat in your hands), Clear Air (briefly clear smoke from a small area)
+Cantrips:
+- Light any flame without matches.
+- Brief cloud of non-toxic smoke.
+- Feel temperature changes within 10 feet.
+- Reduce small objects to ash.
+- Generate gentle heat in your hands.
+- Briefly clear smoke from a small area.
 
 1) Into the Fire (Risk +CON)
 When you enter a burning building or hazardous area, roll+CON.
@@ -37,4 +43,3 @@ When you use equipment and tactics to control a fire or hazard, roll+INT.
 
 6) Soot in the Veins (Thematic)
 When someone important to you sees you covered in soot from a hard job, describe their reaction honestly. If they reach out to touch your face or hands, mark that as a Clue about their true feelings toward you. If they offer something clean (handkerchief, water, towel), note what it reveals about how they see you - as someone to be protected, cleaned up, or distanced from.
-

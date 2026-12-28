@@ -47,4 +47,3 @@ When you curse someone who wronged you or someone you care about, roll+CON.
  WIN: You inflict a powerful and lasting curse on them that will plague their days.
  HIT: You inflict a moderate and temporary curse - annoying but not fateful.
  MISS: The curse is weak and harmless, or it backfires on you - take Harm 1 as the magic rebounds.
-

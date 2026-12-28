@@ -4,7 +4,13 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Devotion) Weapon(Improvised)
 
 He walks the muddy roads with bare feet, whispering to foxes and bandits alike. The warlords call him a fool, the monks call him enlightened, and the outcasts call him brother. His prayers move mountains, yet he cannot save himself from the suffering of this world. A living koan wrapped in rags, he proves that holiness lives not in power but in the willingness to be emptied completely.
 
-Cantrips: Make water taste sweet or bitter; cause a small flame without fuel; speak briefly in an animal's voice; stop bleeding with a touch; make seeds sprout into weak shoots; become invisible to one person for a moment.
+Cantrips:
+- Make water taste sweet or bitter.
+- Cause a small flame without fuel.
+- Speak briefly in an animal's voice.
+- Stop bleeding with a touch.
+- Make seeds sprout into weak shoots.
+- Become invisible to one person for a moment.
 
 1) Sermon of the Lowly Places (Social +WIS)
 When you speak truth to someone more powerful from a position of humility or poverty, roll+WIS.
@@ -38,4 +44,3 @@ When death or exile claims you and all hope seems lost, you may vanish into lege
 - Your body dissolves into cherry blossoms, leaving only a single sandal behind as proof.
 - You walk into the wilderness, followed only by the damned you refused to abandon.
 - A single disciple takes up your begging bowl, and the cycle begins anew through them.
-

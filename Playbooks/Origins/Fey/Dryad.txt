@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Rural) Drive(Protection) Weapon(Improvised
 A dryad is bound to her grove, her life intertwined with a single ancient tree. She moves through the forest as if it were an extension of herself, listening to its whispers and answering its calls. Mortals find her beauty enchanting but unsettling - she is too still, too patient, too aware of things that should not be known. Her powers grow from the wood around her, but each use draws her further from humanity and closer to something older, stranger, and less forgiving.
 
 Cantrips:
-- Cause a seed to sprout into a vine in seconds
-- Make a leaf rustle as if whispering secrets
-- Turn your skin bark-like for brief protection
-- Emit a faint bioluminescent glow like fireflies
-- Smell like rain on fresh soil at will
-- Bind two small objects with creeping moss
+- Cause a seed to sprout into a vine in seconds.
+- Make a leaf rustle as if whispering secrets.
+- Turn your skin bark-like for brief protection.
+- Emit a faint bioluminescent glow like fireflies.
+- Smell like rain on fresh soil at will.
+- Bind two small objects with creeping moss.
 
 1) Bound to the Grove (PERMISSION)
 You are bound to your tree. Within one mile of it, you may call upon its strength: once per scene, when you would roll a stat for a nature-related action, add +1 to that roll. Beyond one mile, you feel weakened and take -1 ongoing until you return. If your tree is harmed or felled, you take Harm 3 immediately.
@@ -44,4 +44,3 @@ When you sing or hum to influence emotions or creatures within earshot, roll+CHA
  WIN: Your melody weaves its magic perfectly, calming, inspiring, or ensnaring as you choose.
  HIT: The melody works, but choose one: the effect is unpredictable and exaggerated; it attracts unwanted attention from something in the deep woods; you must continue singing to maintain it.
  MISS: Your song summons something that was not there before - a creature, a memory, or a madness that takes Harm 1 psychic damage to resist.
-

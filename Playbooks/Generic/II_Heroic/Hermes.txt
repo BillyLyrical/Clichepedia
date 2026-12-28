@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Trade) Drive(Curiosity) Weapon(Light) Arm
 The messenger who cannot be trusted. Hermes moves between worlds, deals with entities at crossroads, and steals secrets from the dead. Every advantage he grants carries a hidden price; every boundary he crosses invites something back. He is indispensable and treacherous in equal measure, weaving verbal snares that bind even gods while leaving his own obligations conveniently ambiguous.
 
 Cantrips:
-- Trickster's Veil: Briefly become invisible or take another's appearance for an instant.
-- Thief's Luck: Gain uncanny ease at stealing, dodging, or escaping once per day.
-- Messenger's Charm: Enchant an object to carry a short message to its intended recipient.
-- Tongue of Babel: Speak and understand any language fluently during one conversation.
-- Hermes' Curse: Inflict minor bad luck - dropped items, missed steps, confused thoughts.
-- Path of Shadows: Step into shadows and emerge nearby elsewhere; short unpredictable jump.
+- Briefly become invisible or take another's appearance for an instant.
+- Gain uncanny ease at stealing, dodging, or escaping once per day.
+- Enchant an object to carry a short message to its intended recipient.
+- Speak and understand any language fluently during one conversation.
+- Inflict minor bad luck - dropped items, missed steps, confused thoughts.
+- Step into shadows and emerge nearby elsewhere; short unpredictable jump.
 
 1) Crossroads Bargain (Social +CHA)
 When you strike a deal at a crossroads with a spirit or entity, roll+CHA.
@@ -47,4 +47,3 @@ When you cross a supernatural boundary or threshold, roll+CON.
  WIN: You cross safely and gain insight into the nature of the boundary itself.
  HIT: You cross, but the boundary exacts a toll or leaves its mark on you permanently.
  MISS: You become trapped between worlds and something from the other side follows you back.
-

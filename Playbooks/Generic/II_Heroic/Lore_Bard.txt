@@ -47,4 +47,3 @@ Apply your vast, eclectic knowledge to a situation outside your speciality, roll
  WIN: You find an effective solution or gain valuable insight that advances the party's position.
  HIT: Choose one: you solve it but cut corners that will cause trouble later, or you succeed but exhaust yourself (take Harm 1).
  MISS: Your attempt reveals how much you don't know; you make the situation worse and lose face with your companions.
-

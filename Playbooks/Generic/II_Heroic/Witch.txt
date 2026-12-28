@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 The Witch draws power from the old ways - brewing in her cauldron, cursing her enemies, scrying into futures yet unwritten. Her magic comes at a price; every spell carries irony, every potion its side effect. She works best with familiars and covens, drawing strength from the bond between three witches chanting together under moonlight. Fair is foul and foul is fair - her power shapes reality but never without cost or consequence.
 
 Cantrips:
-- Make a candle flame burn blue for an hour
-- Cause someone's hair to turn white overnight (reversible)
-- Make your voice echo as if from far away
-- Turn water into wine for one drink only
-- Make a small object float three feet off the ground
-- Cause someone to sneeze uncontrollably for a minute
+- Make a candle flame burn blue for an hour.
+- Reversible.
+- Make your voice echo as if from far away.
+- Turn water into wine for one drink only.
+- Make a small object float three feet off the ground.
+- Cause someone to sneeze uncontrollably for a minute.
 
 1) Double, Double Toil and Trouble (Magic +INT)
 When you brew a potion or concoction in your cauldron, roll+INT.
@@ -44,4 +44,3 @@ When three witches join in ritual working, the third's power amplifies all of yo
 - Your magic cannot be dispelled by mundane means.
 - You may cast any spell without components or incantation.
 - Harm dealt to one witch is shared equally among all three.
-

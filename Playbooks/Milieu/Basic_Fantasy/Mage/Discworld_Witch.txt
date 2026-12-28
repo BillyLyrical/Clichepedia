@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Improvise
 A witch who understands that magic is less about grand incantations and more about knowing what to say, when to say it, and which animal to borrow. She deals in practical sorcery with ironic costs, connected to a network of other witches who share sight and power across the land. Her strength lies not in force but in perception - seeing people as they truly are and nudging them toward their own better (or worse) decisions through careful words and well-timed spells that always carry a price.
 
 Cantrips:
-- Make a small object float briefly
-- cause a candle flame to turn blue
-- make your voice echo as if from far away
-- turn water into weak tea or vice versa
-- make a door lock or unlock itself
-- cause someone's hair to stand on end momentarily
+- Make a small object float briefly.
+- Cause a candle flame to turn blue.
+- Make your voice echo as if from far away.
+- Turn water into weak tea or vice versa.
+- Make a door lock or unlock itself.
+- Cause someone's hair to stand on end momentarily.
 
 1) Headology (Social +WIS)
 When you use your knowledge of human nature to manipulate someone through words, wits, or carefully chosen silence, roll+WIS.
@@ -47,4 +47,3 @@ When you try to see the true nature of something - its essence, purpose, or hidd
  WIN: You perceive it clearly and can act on this knowledge immediately.
  HIT: You see the truth, but choose one: it is more than you wanted to know, seeing it draws attention from whatever it is, or the vision leaves you shaken (you take Harm 1).
  MISS: You see something false or distorted; for a time you are deceived about its true nature and act accordingly.
-

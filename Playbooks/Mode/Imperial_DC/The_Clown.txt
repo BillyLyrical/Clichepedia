@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Elite) Drive(Ambition) Weapon(Improvised)
 You bluster, bumble, and leave chaos in your wake - yet somehow emerge smelling of roses. While serious men plot careful schemes, you crash through the china shop of state on a drunken chariot ride. They call you a clown right up until you are crowned. Your deliberate dishevelment is a weapon; your gaffes are calculated. You promise the impossible with absolute conviction and rebrand every disaster as martyrdom. The mask of the fool conceals the most dangerous calculator in Washington.
 
 Cantrips:
-- Appear momentarily dishevelled or refreshed at will
-- Make your voice carry across a crowded room without shouting
-- Cause one document to appear slightly more important than it is
-- Make one person forget what they were about to say
-- Create a brief, awkward silence that makes others uncomfortable
-- Make your handwriting look like someone else's for one signature
+- Appear momentarily dishevelled or refreshed at will.
+- Make your voice carry across a crowded room without shouting.
+- Cause one document to appear slightly more important than it is.
+- Make one person forget what they were about to say.
+- Create a brief, awkward silence that makes others uncomfortable.
+- Make your handwriting look like someone else's for one signature.
 
 1) The Cheeky Shrug (Social +CHA)
 When you commit a career-ending gaffe and play it off as charm, roll+CHA.
@@ -43,4 +43,3 @@ When your career should finally be over, roll+CON.
  WIN: You rebrand the disaster as martyrdom and return stronger; one faction that opposed you now fears you and offers a concession.
  HIT: You survive but become a puppet for darker forces; pick one: accept funding from an unknown source OR let a backroom dealmaker choose your next appointment.
  MISS: Even your loyalists finally abandon ship. One trusted advisor defects to your enemies, taking secrets with them.
-

@@ -6,7 +6,7 @@ Magic here operates through intention shaped by ritual action: sacred circles ca
 
 Covens operate as sworn communities bound by shared purpose, though solitary practitioners tend their own ritual gardens. The grimoire references familiars serving as spirit companions, Fae courts and their treacherous hospitality, spirits bound in jars, and ancestors who linger at crossroads awaiting remembrance. Throughout runs an earthy reverence mixed with practical cunning: magic as craft requiring patience, knowledge of natural correspondences, and respect for forces greater than oneself.
 
-Cantrips
+Cantrips:
 - Light a candle without match or flint by focused will alone.
 - Find a lost object by following its faint herbal scent trail.
 - Calm a frightened animal with a whispered word, gentle hand gesture.
@@ -87,4 +87,3 @@ When you invoke the supreme Wiccan law to punish a tyrant or reward a righteous 
  WIN: Whatever harm or good the target has inflicted upon others returns upon them threefold, causing instant catastrophic downfall or complete miraculous redemption.
  HIT: The law returns, but choose 1: the cosmic recoil strikes your own aura leaving you permanently weakened, an innocent collateral target is caught in the karmic shift, or the return comes gradually over months rather than instantly.
  MISS: The cosmic law finds unbalance in your own intent, directing the threefold backlash onto your own head. Mark XP.
-

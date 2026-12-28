@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Rural) Drive(Protection) Weapon(Improvise
 The OG New Orleans Root Doctor is a practitioner of folk magic, deeply connected to the spiritual and natural world. They use herbs, roots, charms, and rituals to heal, protect, and empower those around them while confronting supernatural threats. Wise but pragmatic, they serve as a bridge between the physical and spiritual realms - though the spirits they bargain with have agendas of their own, and even the most carefully prepared remedy can surprise its maker.
 
 Cantrips:
-- Create poultice that heals 1 harm and clears condition
-- Brew remedy granting short-term immunity to poison or disease
-- Craft charm granting +1 ongoing to specific type of roll
-- See and communicate with spirits for brief period
-- Calm or control restless spirit temporarily
-- Bind target briefly using living roots
+- Create poultice that heals 1 harm and clears condition.
+- Brew remedy granting short-term immunity to poison or disease.
+- Craft charm granting +1 ongoing to specific type of roll.
+- See and communicate with spirits for brief period.
+- Calm or control restless spirit temporarily.
+- Bind target briefly using living roots.
 
 1) Brew Concoction (Crafting +WIS)
 When you spend time crafting a potion, poultice, or charm from roots and herbs, roll+WIS.
@@ -44,4 +44,3 @@ When you use roots and herbs to restrain or bind a target in combat, roll+DEX.
  WIN: Target bound securely - cannot move or act freely.
  HIT: Bound but can struggle free with effort; they may break free next turn.
  MISS: Roots lash out unpredictably - Harm 1 to yourself or nearby ally instead of binding target.
-

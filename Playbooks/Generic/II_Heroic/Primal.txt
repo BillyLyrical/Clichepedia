@@ -4,7 +4,13 @@ Signature: Looks(Striking) Background(Rural) Drive(Protection) Weapon(Improvised
 
 You are the old blood returning to a world that forgot it. Part human, part something older and hungrier, you channel the spirits of beasts into your flesh when reason fails. You crave the approval of civilised folk while despising their walls and rules; you want to protect the wild yet keep wrecking it with your own unchecked power. Your packmates trust you because you bleed for them, but they flinch when the animal takes over - especially when you forget which side you are on.
 
-Cantrips: Grow thorns across your skin for a moment's protection; call small creatures to scout or carry messages; make plants surge into being as cover or snare; sense the nearest source of clean water; knit minor wounds with poultices of crushed herbs; summon a brief gust of wind or spark of flame.
+Cantrips:
+- Grow thorns across your skin for a moment's protection.
+- Call small creatures to scout or carry messages.
+- Make plants surge into being as cover or snare.
+- Sense the nearest source of clean water.
+- Knit minor wounds with poultices of crushed herbs.
+- Summon a brief gust of wind or spark of flame.
 
 1) Beast Within (MAGIC +WIS)
 When you channel an animal spirit into your body, roll+WIS.
@@ -40,4 +46,3 @@ When you use your voice, presence, or animal form to rally allies or unnerve foe
 When you stand at a crossroads between protecting nature's balance and unleashing its destructive power, make a choice:
 - Embrace Balance: Heal or restore something damaged nearby - a wound, broken object, or blighted land. The GM gives you a Clue about what the natural world needs.
 - Unleash Chaos: Accelerate decay or growth in something nearby. It becomes more alive or more dead - your choice. Gain an advantage against one foe or obstacle, but mark that the wild has grown hungrier here.
-

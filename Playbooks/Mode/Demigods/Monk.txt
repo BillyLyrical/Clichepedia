@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(Improvi
 The Monk's Enlightenment walks the razor's edge between mortal and myth. Through decades of meditation they have shed their earthly form, ascending to become a demigod of discipline whose fists shatter mountains and whose wisdom guides seekers of truth. But enlightenment is not a destination - it is an unraveling. Each step toward perfection costs a fragment of humanity: memories fade, the body phases, time bends. Will they become a guiding light for all who wander, or vanish into the cosmos entirely, leaving only legends behind?
 
 Cantrips:
-1) Falling Petal - Descend any height without harm, landing light as a feather.
-2) Still Water - Your presence calms all violence in a small radius for a moment.
-3) Ghost Cup - Pour liquid from an empty vessel; it tastes of nothing but quenches thirst.
-4) Mountain's Patience - Stand unmoving for days, untouched by thirst or fatigue.
-5) Echo of the Bell - Your voice carries impossible distances when speaking in proverbs.
-6) Dewdrop Blade - A single drop of water becomes sharp enough to cut stone when wielded.
+- Descend any height without harm, landing light as a feather.
+- Your presence calms all violence in a small radius for a moment.
+- Pour liquid from an empty vessel; it tastes of nothing but quenches thirst.
+- Stand unmoving for days, untouched by thirst or fatigue.
+- Your voice carries impossible distances when speaking in proverbs.
+- A single drop of water becomes sharp enough to cut stone when wielded.
 
 1) Fist of the Unseen Master (COMBAT +WIS)
 When you strike with divine intent, roll+WIS.
@@ -41,4 +41,3 @@ When you sit in perfect stillness for an extended period, roll+INT.
 
 6) Enlightenment's Price (NARRATIVE)
 When you offer wisdom to a seeker, they gain concrete advantage in pursuing your guidance - the GM grants them a Clue or fictional opening. However, each time they use it, you lose a fragment of mortal connection: a memory, an emotion, or a physical sensation. You choose which when they first receive your wisdom. When all three are gone, you phase out of existence entirely, leaving only legends behind - but the seeker remembers everything you forgot.
-

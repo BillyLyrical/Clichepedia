@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Light) Ar
 A herald of the gods walking among mortals, bearing divine authority in fragile flesh. You demand miracles and endure suffering as proof of faith, preaching truth to crowds and casting out unholy things. Your power comes not from yourself but from capricious deities who may answer, ignore, or punish your pleas - yet you press on, certain that sacrifice will eventually compel their attention.
 
 Cantrips:
-- Light a candle that never burns out
-- Make water taste like wine or blood
-- Cause a wound to close with golden thread
-- Speak in tongues for one sentence
-- Make your voice echo as if from great distance
-- Turn dust into ash or ash into dust
+- Light a candle that never burns out.
+- Make water taste like wine or blood.
+- Cause a wound to close with golden thread.
+- Speak in tongues for one sentence.
+- Make your voice echo as if from great distance.
+- Turn dust into ash or ash into dust.
 
 1) Demand Divine Aid (Magic +WIS)
 When you make sacrifice and pray for your deity's intervention, roll+WIS.
@@ -44,4 +44,3 @@ When you perform exorcism on possessed person or unholy place, roll+WIS.
 
 6) Bear God's Mark (Thematic)
 When you have endured significant trials in service to your deity, you may declare yourself transformed. Choose one mutation with its penalty: wings (vulnerable to fire); razor halo (cannot remove, draws constant attention); sanctified flesh (immune to disease but burns in sunlight); golden eyes (see spirits but cannot sleep). This transformation is permanent and visible to all.
-

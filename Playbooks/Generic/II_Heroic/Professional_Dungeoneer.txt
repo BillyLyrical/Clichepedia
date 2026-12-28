@@ -3,13 +3,13 @@ Signature: Looks(Polished) Background(Trade) Drive(Duty) Weapon(Martial) Armour(
 
 You treat dungeon delving as a trade, not an adventure. While amateurs romanticise the ancient evil and forgotten glory below, you see plumbing problems, structural hazards, and billing opportunities. Your contracts are ironclad, your equipment is top-grade, and your reputation precedes you through every guild hall and tavern in the realm. But dungeons do not respect invoices or professional courtesy - they are chaotic, ancient places where time bends and logic fails. Still, you show up on time, file your reports, and collect your pay. Because someone has to do this work properly.
 
-Cantrips (learn 1 per level):
-- Light any torch or lamp instantly
-- Sharpen a blade or tool temporarily
-- Create a small noise to distract or signal
-- Temporarily mend minor damage to gear
-- Sense nearby magic within ten feet
-- Make yourself briefly harder to notice
+Cantrips:
+- Light any torch or lamp instantly.
+- Sharpen a blade or tool temporarily.
+- Create a small noise to distract or signal.
+- Temporarily mend minor damage to gear.
+- Sense nearby magic within ten feet.
+- Make yourself briefly harder to notice.
 
 1) Professional Equipment (CRAFTING +INT)
 When you deploy your professional gear to handle a dungeon problem - picking locks, disarming traps, scanning for magic, or any technical task - roll+INT.
@@ -46,4 +46,3 @@ When you search for loot, supplies, or useful items in the dungeon, roll+DEX.
  WIN: You find something valuable and gain insight into the dungeon's nature (worth 1d10 x 10 gold coins or a useful item).
  HIT: You find something but it comes with a drawback (choose one: cursed, heavy/bulky, fragile, or attracts attention).
  MISS: Your searching triggers something - a trap, guardian creature, or structural collapse. Take Harm 1 and deal with the consequence.
-

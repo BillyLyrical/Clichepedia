@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Military) Drive(Protection) Weapon(Martial) 
 A former slave and soldier who carries the weight of everyone around him, literally and figuratively. Bound by solemn oaths to protect those who cannot protect themselves, he wields wind powers earned through suffering and sacrifice while battling a darkness that threatens to consume him entirely. His leadership comes not from commands but from standing where others fear to stand.
 
 Cantrips:
-- Stir a breeze to cool yourself or nearby allies
-- Make a small object float briefly in the air
-- Create a gust strong enough to knock over candles or papers
-- Whisper through the wind to someone within earshot
-- Harden your skin momentarily like wind-toughened leather
-- Sense approaching weather changes minutes before they arrive
+- Stir a breeze to cool yourself or nearby allies.
+- Make a small object float briefly in the air.
+- Create a gust strong enough to knock over candles or papers.
+- Whisper through the wind to someone within earshot.
+- Harden your skin momentarily like wind-toughened leather.
+- Sense approaching weather changes minutes before they arrive.
 
 1) Take Their Burden (Risk +CON)
 When you physically or emotionally take on someone else's pain, injury, or worry...
@@ -50,4 +50,3 @@ When you have gathered storm energy through hardship or oath-keeping and push pa
  WIN: You surge with radiant power; deal Harm 3 to one target or restore an ally from any amount of Harm.
  HIT: The power flows but exhausts you; achieve the effect but suffer Harm 2 as your body strains.
  MISS: Your body cannot channel it; the stormlight burns you for Harm 3 and dissipates uselessly.
-

@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Elite) Drive(Ambition) Weapon(Light) Armou
 The Art Nouveau Elf is a shimmering decadent aristocrat from an era teetering on the edge of collapse, their beauty sharp and angular like ornate metallic filigree. Masters of artifice, they live as perpetual performances of excess and elegance within towering spires of glass and steel where the lines between art and obsession blur. Every gesture is a calculated act of seduction or domination, yet beneath their gilded surfaces lurks a labyrinth of repressed desires and fractured psyches. Their presence intoxicates all who encounter them, but their touch leaves a stain - a reminder that beauty exacts its price in decay, and that the most exquisite creations are often monuments to what has been lost.
 
 Cantrips:
-- Glamour of Gilded Veil: Make yourself appear more striking or imposing for a moment.
-- Whisper of Desire: Stir a fleeting longing in someone's heart.
-- Shard of Decay: Cause a small object to rust, crack, or wither instantly.
-- Mirror's Truth: Force someone to see themselves as others truly do.
-- Chain of Silk: Bind something lightly with threads that seem decorative but hold firm.
-- Waltz Step: Move with unnatural grace across difficult terrain for an instant.
+- Make yourself appear more striking or imposing for a moment.
+- Stir a fleeting longing in someone's heart.
+- Cause a small object to rust, crack, or wither instantly.
+- Force someone to see themselves as others truly do.
+- Bind something lightly with threads that seem decorative but hold firm.
+- Move with unnatural grace across difficult terrain for an instant.
 
 1) Gilded Masquerade (Social +CHA)
 When you don a mask or adopt a persona to deceive, seduce, or command attention, roll+CHA.
@@ -43,4 +43,3 @@ When you transform pain or suffering into something beautiful and powerful, roll
 
 6) The Last Waltz (Performance)
 When you dance, perform, or move with calculated grace in a dangerous situation, you may choose to captivate all present, creating an opening for what comes next - but the moment passes quickly and cannot be repeated in the same scene.
-

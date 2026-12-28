@@ -4,12 +4,12 @@ Signature: Looks(Striking) Background(Elite) Drive(Ambition) Weapon(None) Armour
 You were born to rule in an age that pretends birthright means nothing. The old bulls sneer at your charm, your vices, your untested ambition - until you outmanoeuvre them without breaking sweat. History isn't written by winners; it's written by the most photogenic. Your power lies not in substance but in the art of appearing inevitable.
 
 Cantrips:
-- A perfectly timed smile that disarms tension in any room
-- Recall any famous quote or historical anecdote instantly
-- Make your voice carry authority without raising volume
-- Appear effortlessly well-dressed regardless of circumstances
-- Remember every name and face you've ever encountered
-- Project confidence even when completely uncertain
+- A perfectly timed smile that disarms tension in any room.
+- Recall any famous quote or historical anecdote instantly.
+- Make your voice carry authority without raising volume.
+- Appear effortlessly well-dressed regardless of circumstances.
+- Remember every name and face you've ever encountered.
+- Project confidence even when completely uncertain.
 
 1) The Chariot Race Primary (Social +CHA)
 Leverage family name, looks, and mythos to bypass normal politics. roll+CHA.
@@ -46,4 +46,3 @@ Elevate a rival to 'honoured opponent' status to neuter them. roll+CHA.
  WIN: They're flattered into loyalty or trapped by their own applause. Gain a Clue about what they truly want that you can exploit later.
  HIT: They take the bait but keep one hand on their dagger. They play along while planning something else.
  MISS: The rival sees through it and exposes your manipulative nature publicly. Take Harm 1; they become more dangerous.
-

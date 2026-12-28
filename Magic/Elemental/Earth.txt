@@ -2,7 +2,7 @@
 
 This spellbook is bound in cured hide and filled with pages of pressed clay tablets, each inscribed with sigils that hum when the wind blows through them. Its magic draws on the slow, patient intelligence buried beneath all living things - the stone remembers what flesh forgets. Casters who study it learn to speak to the ground itself, to ask it for shelter or strike, and in return they must offer their own weight, their own stillness. The tradition holds that earth magic is not cast but bargained: you do not command the rock, you persuade it to move as one would coax a sleeping giant from its slumber. Those who wield these spells are often found near quarries, mountain passes, or ancient ruins where the old stone still dreams.
 
-## Cantrips
+Cantrips:
 - Shape a pebble into a smooth, perfect sphere in your palm.
 - Cause a crack in the floor to widen just enough to drop a coin through.
 - Make dust settle instantly across an open book or map.
@@ -10,7 +10,7 @@ This spellbook is bound in cured hide and filled with pages of pressed clay tabl
 - Leave a faint footprint in dry earth that points the way you walked.
 - Tap a wall and hear, for one moment, the heartbeat of the building.
 
-## Spells
+Spells
 
 1) Stone Shaping (I, Primal/Elemental [Earth], WIS)
 When you place your hands upon a mass of unworked stone or clay within arm's reach and will it to change form:
@@ -83,4 +83,3 @@ When you draw a circle in the dust, place a precious stone at its center, and ca
  WIN: A Greater Earth Elemental rises from the ground - a towering, sentient being of rock and fury. It obeys your commands for the scene, fights with 4 Harm attacks, can reshape terrain at will, and is immune to physical damage from non-magical weapons. It remains until dismissed or banished, serving as an unshakeable bulwark for your stronghold.
  HIT: The elemental appears, but choose 1: it is bound to a specific task and will not deviate, it is smaller (Lesser Elemental, 3 Harm), or it resents your summons and will twist your orders to cause unintended harm.
  MISS: The elemental erupts, but it is free-willed and hostile. It attacks the nearest creature (possibly you) with relentless fury. You must Defy Danger to survive, or it will turn your domain into a battlefield of its own making. Mark XP.
-

@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Clerical) Drive(Devotion) Weapon(Light) Ar
 The OG Luminancer channels the Wind of Hysh, drawing pure radiant energy into the world. Over time their proximity to this light warps them - eyes glow, halos form, whispers of luminous spirits haunt their thoughts. They seek to illuminate truth and banish corruption, yet the more they channel Hysh, the stranger and less human they become. Their magic brings clarity but also blinding glare; protection that flickers at critical moments; purification that attracts new dangers from beyond.
 
 Cantrips:
-- Radiant Beam: Fire a beam of pure light dealing Harm 2 to one target, revealing any illusions within range.
-- Blinding Flash: Unleash a burst that stuns all nearby enemies for a moment as they shield their eyes.
-- Lightwall: Create a wall of light blocking movement and dealing Harm 1 to anyone passing through.
-- Illuminated Path: Create a path of guiding light through darkness or difficult terrain lasting until dawn.
-- Purifying Light: Banish minor corruption or disease, restoring one ally from Harm 1.
-- Luminous Chains: Bind a foe with chains of pure light that restrain them unless they break free with effort.
+- Fire a beam of pure light dealing Harm 2 to one target, revealing any illusions within range.
+- Unleash a burst that stuns all nearby enemies for a moment as they shield their eyes.
+- Create a wall of light blocking movement and dealing Harm 1 to anyone passing through.
+- Create a path of guiding light through darkness or difficult terrain lasting until dawn.
+- Banish minor corruption or disease, restoring one ally from Harm 1.
+- Bind a foe with chains of pure light that restrain them unless they break free with effort.
 
 1) Radiant Insight (Magic +WIS)
 When you meditate on the purity of Light to seek guidance or reveal hidden truth, roll+WIS.
@@ -47,4 +47,3 @@ When you step through beams of light to traverse great distances or reach an oth
  WIN: You arrive exactly where you intended, unharmed and composed.
  HIT: You arrive, but the journey leaves a mark - choose one: your skin glows faintly for hours, your hair turns white at the tips, or you hear whispers of light spirits that will not stop.
  MISS: The light carries you somewhere else entirely; describe where you end up and take Harm 1 from the disorientation.
-

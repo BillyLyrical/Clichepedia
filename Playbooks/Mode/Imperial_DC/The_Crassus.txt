@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Improvised) 
 You are a grotesque monument to wealth and power, a living relic of Rome's worst excesses draped in a bespoke suit. The modern world baffles you, but money and malice translate in any era. You don't play the game - you own the board, even if you're not entirely sure how it works anymore.
 
 Cantrips:
-- Summon a cup of tea that never goes cold
-- Your voice carries to the back of any room
-- Produce a convincing-looking official document
-- Make one light switch flicker ominously
-- A pigeon appears when you whistle for messages
-- Your pen writes in permanent, unerasable ink
+- Summon a cup of tea that never goes cold.
+- Your voice carries to the back of any room.
+- Produce a convincing-looking official document.
+- Make one light switch flicker ominously.
+- A pigeon appears when you whistle for messages.
+- Your pen writes in permanent, unerasable ink.
 
 1) Release the Lictors (Social +CHA)
 When you send your lawyers, fixers, or consultants to intimidate someone, roll+CHA.
@@ -40,4 +40,3 @@ When caught blatantly breaking rules - bribery, insider trading, electoral fraud
  WIN: Your lawyers and PR team spin it as unfortunate misunderstanding; you emerge stronger.
  HIT: You escape punishment but must sacrifice a pawn or asset to do so.
  MISS: The exposure is total; pick one consequence the GM imposes that reshapes your position in the city.
-

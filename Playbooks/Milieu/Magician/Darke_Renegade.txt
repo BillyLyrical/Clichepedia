@@ -44,4 +44,3 @@ When you let your full intensity show to unnerve or intimidate others, roll+CHA.
  WIN: They falter - an enemy hesitates, an ally becomes cautious but respectful, a witness is shaken into silence.
  HIT: They're unnerved but also suspicious; they back off while watching you more closely for signs of instability.
  MISS: Your intensity reads as madness; someone nearby panics or calls for help, drawing unwanted attention to your group.
-

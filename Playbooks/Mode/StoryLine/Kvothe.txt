@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Academic, Outsider) Drive(Ambition, Curios
 A brilliant but restless performer and student who binds the world through true names and sympathy magic. Kvothe craves recognition while manipulating those around him with wit, music, and carefully constructed illusions. His genius borders on arrogance; his poverty fuels his ambition. He tells stories that blur the line between memory and invention, seeking to be remembered even as he deceives himself about what is real.
 
 Cantrips:
-- Light or snuff a candle with a gesture
-- Make a small object warm or cold to touch
-- Create a faint sound like a whisper or footstep
-- Bind two small items together temporarily
-- Produce a brief flash of light or darkness
-- Make your voice carry farther or seem closer
+- Light or snuff a candle with a gesture.
+- Make a small object warm or cold to touch.
+- Create a faint sound like a whisper or footstep.
+- Bind two small items together temporarily.
+- Produce a brief flash of light or darkness.
+- Make your voice carry farther or seem closer.
 
 1) The Name of the Wind (Magic +INT)
 When you speak a true name to command an element or force, roll+INT.
@@ -41,4 +41,3 @@ When you commit to learning something forbidden from a dangerous source, roll+WI
 
 6) Tell Your Story (Narrative)
 When recounting events to others, you may establish one factual detail about what transpired that all listeners accept as true. It must fit with what they already know or have witnessed. If anyone present knows better, they may object and roll+INT; on 10+ your version is exposed as embellishment and you lose credibility with the group.
-

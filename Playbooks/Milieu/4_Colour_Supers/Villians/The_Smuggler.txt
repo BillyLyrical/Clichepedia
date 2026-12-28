@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Underworld) Drive(Survival) Weapon(Impro
 A shadowy figure who moves anything - drugs, weapons, people - across borders, always staying one step ahead of the law. The Smuggler thrives in the spaces between jurisdictions, finding cracks in every system. Their power comes from knowing what moves where, who to pay off, and most importantly: what not to know. They deal in plausible deniability and hidden compartments, building empires on paper trails that lead nowhere. But one wrong bribe, one leak, one compromised exit - and the whole carefully constructed fiction collapses into ruin.
 
 Cantrips:
-- Quick-change vehicle plates for any make or model
-- Burner phone that self-destructs after a single call
-- Decoy documents authentic at a glance but worthless on inspection
-- Small hidden compartment concealed in any ordinary surface
-- Rapid disguise kit transforming appearance in minutes
-- Emergency exit route mapped for any building you enter
+- Quick-change vehicle plates for any make or model.
+- Burner phone that self-destructs after a single call.
+- Decoy documents authentic at a glance but worthless on inspection.
+- Small hidden compartment concealed in any ordinary surface.
+- Rapid disguise kit transforming appearance in minutes.
+- Emergency exit route mapped for any building you enter.
 
 1) Ghost In The System (Exploration +INT)
 When you exploit bureaucratic loopholes to move contraband past inspection, roll+INT.
@@ -46,4 +46,3 @@ When you negotiate with dangerous clients or cartels, roll+CHA.
  WIN: You get favourable terms and they're satisfied with the arrangement.
  HIT: You compromise on something important; they feel slighted but accept it.
  MISS: They feel cheated and want payback; trouble follows you long after the deal.
-

@@ -2,7 +2,7 @@
 
 This grimoire collects the incantations, foci-work, and thaumaturgic arts practised by the Chicago wardsmen of the Order of Saint George. Magic here is not whispered abstractions but shouted commands backed by silver rings, blasting rods, and chalk circles. Spells demand a price - feedback burns, focus rings shatter, and the Nevernever always watches for an opening to slip through. The book covers evocation of fire and kinetic force, divination through candles and compasses, glamour veils against human eyes, alchemical potions brewed from emotion and liquor, and the dangerous art of summoning from beyond the grave. It warns of the Fifth Law, the hunger of the Sidhe, and the weight of soulfire that can burn away both enemy and caster alike.
 
-Cantrips
+Cantrips:
 - Light a match that burns cold and blue without smoke.
 - Make a coin spin endlessly on the edge of a table.
 - Cause a door to stick shut for just a moment.
@@ -81,4 +81,3 @@ When you sacrifice a powerful mortal or supernatural target on an ancient altar 
  WIN: A searing wave of dark death magic travels down the victim's bloodline, instantly slaying or destroying every relative and offspring tied to that faction.
  HIT: The bloodline curse strikes, but choose 1: the feedback tears open a dimensional rift, your own soul is permanently stained by dark magic (violating the First Law), or a powerful survivor of the bloodline escapes with burning vengeance.
  MISS: The curse turns backward along the sympathetic link, killing the caster and striking down your own allies instead. Mark XP.
-

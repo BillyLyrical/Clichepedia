@@ -4,12 +4,12 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvise
 Small, green, and perpetually underestimated, the goblin ninja turns ridicule into a weapon. They sneak through shadows and sewers alike, giggling maniacally while coating their blades in filth that disgusts as much as it cuts. Their grand ambition to be feared collides with reality: squeaky boots, toenail shurikens, and snack-stealing habits make them seem like a pet or joke until the moment they strike. That gap between lethal intent and clownish execution is their greatest asset - nobody takes the thing that looks like it belongs in a trash heap seriously enough to watch for its knife.
 
 Cantrips:
-- Squeak: Make your boots squeak loudly to distract or signal allies.
-- Toe-Nail Toss: Flick a sharpened toenail at an eye from short range.
-- Swamp Smell: Release a puff of foul gas that makes nearby creatures sneeze.
-- Goggle-Gaze: Your eyes bulge huge and green, startling small animals and children.
-- Sticky Step: Make your feet temporarily adhesive to cling to surfaces briefly.
-- Giggle-Echo: Project your laughter from another direction to confuse pursuers.
+- Make your boots squeak loudly to distract or signal allies.
+- Flick a sharpened toenail at an eye from short range.
+- Release a puff of foul gas that makes nearby creatures sneeze.
+- Your eyes bulge huge and green, startling small animals and children.
+- Make your feet temporarily adhesive to cling to surfaces briefly.
+- Project your laughter from another direction to confuse pursuers.
 
 1) Shadow-Scurry (Stealth +DEX)
 When you move through shadows or hide in a filthy environment like a trash heap, sewer, or mud pit, roll+DEX.
@@ -40,4 +40,3 @@ When you attack from surprise, you may coat your weapon in something disgusting 
 
 6) Goblin's Gambit (Social)
 When you pretend to be weaker or dumber than you are, your enemies underestimate you and give you an opening to act. However, if they discover the truth - through a Clue, observation, or your own slip-up - they focus all their attention on crushing you immediately, and any advantage you had vanishes in their sudden fury.
-

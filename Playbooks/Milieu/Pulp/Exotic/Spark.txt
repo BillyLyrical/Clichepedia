@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 A Spark is a compulsive inventor whose creative drive borders on madness. When they get "sparky," ethics and safety fade as obsession with their current project takes over completely. They experiment without permission, treat people as test subjects, and build mechanical constructs called clanks to do their bidding. Their genius is real but inseparable from their megalomania - they genuinely believe they are changing the world for the better while everyone around them watches in horror at what they have done.
 
 Cantrips:
-- Jump-start any mechanical device with a touch of spark energy
-- Cause wires to briefly glow and emit warning sparks
-- Make a small metal object temporarily magnetic
-- Create a brief static discharge that stuns insects or small creatures
-- Warm your hands or a cup with focused spark heat
-- Cause a clock or timer to run fast or slow for a moment
+- Jump-start any mechanical device with a touch of spark energy.
+- Cause wires to briefly glow and emit warning sparks.
+- Make a small metal object temporarily magnetic.
+- Create a brief static discharge that stuns insects or small creatures.
+- Warm your hands or a cup with focused spark heat.
+- Cause a clock or timer to run fast or slow for a moment.
 
 1) Eureka Moment (Crafting +INT)
 When you invent or modify a device using spark technology, roll+INT.
@@ -44,4 +44,3 @@ When you follow or oppose the legacy of a famous spark from history, roll+WIS.
  WIN: You honour or defy their legacy brilliantly, gaining a concrete advantage in your current work from their blessing or curse.
  HIT: You emulate or challenge them adequately but gain their attention - they or their followers now take notice of you.
  MISS: You tarnish their legacy and earn their scorn - a rival faction or enemy spark now targets you specifically.
-

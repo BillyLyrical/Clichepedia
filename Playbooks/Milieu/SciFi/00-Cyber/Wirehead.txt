@@ -3,7 +3,13 @@ Signature: Looks(Eccentric) Background(Underworld) Drive(Rebellion) Weapon(Impro
 
 A degenerate techno-libertarian who lives in the digital gutter, posting contrarian takes and exploiting system flaws with equal enthusiasm. They believe they're free while enslaved to their own addiction, claiming intellectual superiority through deliberately stupid performances. Their grand ideology collapses into petty online behaviour, yet somehow this creates real power - and real disaster.
 
-Cantrips: Burner ID (fake identity for an hour). Meme Burst (flash provocative image on nearby screens). Signal Scramble (disrupt comms within arm's reach). Data Sniff (detect nearby encrypted transmissions). Stim Shot (inject stimulants to override fatigue or injury). Echo Post (voice echoes from multiple speakers at once).
+Cantrips:
+- Burner ID (fake identity for an hour).
+- Meme Burst (flash provocative image on nearby screens).
+- Signal Scramble (disrupt comms within arm's reach).
+- Data Sniff (detect nearby encrypted transmissions).
+- Stim Shot (inject stimulants to override fatigue or injury).
+- Echo Post (voice echoes from multiple speakers at once).
 
 1) Troll the Deep Code (Thematic +INT)
 When you post deliberately confusing takes into a hostile network or at a suspicious NPC's comms, roll+INT.
@@ -40,4 +46,3 @@ When you declare a bold contrarian position to stir up supporters, roll+CHA.
  WIN: You gain temporary followers who'll do one reckless thing for you before dispersing into squabbling.
  HIT: They're useful but embarrassing - the GM picks a stupid agenda they loudly push alongside yours.
  MISS: You summon the wrong crowd - accelerationist zealots or your worst enemies show up instead.
-

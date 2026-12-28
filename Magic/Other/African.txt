@@ -2,7 +2,7 @@
 
 This grimoire gathers the old ways passed down through bloodlines and burial mounds. It teaches divination by sacred bones cast upon cloth, the preparation of healing washes from boiled roots and leaves, and the summoning of ancestral presence through carved horns. Its pages contain recipes for protective charms sewn with graveyard dust, methods for scrying into sanctified water, and rituals for directing spiritual force through iron nails hammered into consecrated wooden figures. The book details trials by bitter herbal draughts, concealment through ochre clay, possession rites led by drum cycles, and the breaking of generational curses through night-long ceremonies. Its final teachings concern the invocation of predatory beast spirits and the awakening of earth guardians across sacred burial grounds to defend an entire territory.
 
-Cantrips
+Cantrips:
 - Light a sacred fire that burns steady in wind and rain alike.
 - Taste any water and know at once if it is poisoned or stale.
 - Speak with small animals and learn what they have seen today.
@@ -81,4 +81,3 @@ When you conduct a monumental ritual across sacred burial mounds to rouse the an
  WIN: The earth spirits answer, purging regional blights, driving away invading armies with supernatural storms, and restoring fertility to the land.
  HIT: The land responds to your call, but choose 1: the awakening causes massive seismic shifts across the territory that damage buildings and roads, you are bound to remain at the shrine as its immortal guardian leaving your mortal life behind, or the earth spirits demand regular tribute of blood and grain henceforth.
  MISS: The ancient guardians deem your people unworthy, turning their wrath against your civilization in the form of drought, pestilence, and collapsing farmland. Mark XP.
-

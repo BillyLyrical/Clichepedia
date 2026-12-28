@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Improvis
 
 A showman, con artist, folk healer, and demon-buster rolled into one. This wizard operates from village markets to haunted bridges, wielding peachwood swords, spirit-summoning bells, exploding talismans, and elixirs of questionable origin. Their magic is loud, flashy, and occasionally smells like fermented tofu—but it gets the job done through sheer confidence and theatricality. They never work alone; a cheeky spirit familiar (monkey, fox, or sassy ghost) accompanies them always, offering sarcastic counsel for the price of snacks or gossip.
 
-Cantrips: Summon a puff of coloured smoke; make objects briefly float; produce a burst of firecracker noise; cause hair to grow rapidly then fall out; create an illusionary duplicate that lasts one scene; brew a cup of tea that reveals truths in its leaves.
+Cantrips:
+- Summon a puff of coloured smoke.
+- Make objects briefly float.
+- Produce a burst of firecracker noise.
+- Cause hair to grow rapidly then fall out.
+- Create an illusionary duplicate that lasts one scene.
+- Brew a cup of tea that reveals truths in its leaves.
 
 1) Cast With Maximum Theatricality (PERFORMANCE +CHA)
 When you cast a spell with dramatic gestures, loud incantations, and plenty of props, roll+CHA.
@@ -38,4 +44,3 @@ When you bluff your way into a situation by pretending to be a more powerful wiz
 
 6) Consult Your Familiar (PERMISSION)
 Your spirit familiar—a cheeky monkey, cunning fox, or sassy ghost—accompanies you always. When you need advice on spirits, magic, or local trouble, ask them directly. They provide useful if sarcastic counsel and can answer one question truthfully about the supernatural world around you. Payment required: snacks, gossip about mutual acquaintances, or a promise to help haunt someone they dislike.
-

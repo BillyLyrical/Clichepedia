@@ -5,12 +5,12 @@ Signature: Looks(Polished, Striking) Background(Outsider) Drive(Ambition) Weapon
 The Great Beast 666 strides forth in velvet and sigils, declaring a new aeon with every ritual. You blend Theosophy, sex magick, and boundless self-glorification to bend reality itself - or at least convince everyone watching that you have. Your presence warps the natural order; objects malfunction, people grow impulsive, and the abyss stirs. Every triumph risks exposure as fraud, yet every setback fuels your conviction of divine destiny.
 
 Cantrips:
-- Sigil of Warding: A drawn sigil repels one hostile entity briefly.
-- Thelemic Charm: Your words momentarily sway one listener's opinion.
-- Absinthe Vision: Drink to glimpse a single future possibility.
-- Elixir of Vigour: A draught grants temporary physical stamina.
-- Star Ruby Flash: Blinding light from your wand distracts foes.
-- Moonchild Whisper: A faint voice speaks one truth or warning.
+- A drawn sigil repels one hostile entity briefly.
+- Your words momentarily sway one listener's opinion.
+- Drink to glimpse a single future possibility.
+- A draught grants temporary physical stamina.
+- Blinding light from your wand distracts foes.
+- A faint voice speaks one truth or warning.
 
 1) Do What Thou Wilt (Magic +CHA)
 When you declare your True Will to bend reality to your desires, roll+CHA.
@@ -47,4 +47,3 @@ When you confront the void or abyss to gain forbidden knowledge, roll+WIS.
  WIN: You emerge with profound insight; gain two Clues about any subject you choose.
  HIT: You gain one Clue, but it comes with madness or corruption - your perception warps slightly, and you must now act on an impulse that seems divinely ordained but may be self-destructive.
  MISS: The abyss gazes back; you are marked by what you saw (Harm 1), and from now on you hear whispers from the void that only you can perceive, growing louder over time.
-

@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Devotion) Weapon(None) A
 The Messiah walks among mortals claiming divine origin, gathering followers through preaching and miracle while enduring mockery, betrayal, and ultimately death. Their power grows not from force but from sacrifice, forgiveness, and the stubborn refusal to abandon their calling even when it costs them everything. Each act of compassion risks humiliation; each revelation of glory risks terrorising those meant to be saved.
 
 Cantrips:
-- Mending: Repair a small broken object with a touch.
-- Light: Create a steady glow from your hand or an object.
-- Purify Food and Drink: Make spoiled provisions safe to consume.
-- Guidance: Whisper advice that proves unexpectedly wise.
-- Sacred Flame: Flicker of holy fire that singes but does not burn.
-- Blessing: Speak words that calm fear in those who hear them.
+- Repair a small broken object with a touch.
+- Create a steady glow from your hand or an object.
+- Make spoiled provisions safe to consume.
+- Whisper advice that proves unexpectedly wise.
+- Flicker of holy fire that singes but does not burn.
+- Speak words that calm fear in those who hear them.
 
 1) Preach Your Gospel (Social +CHA)
 When you preach to a crowd or perform a public deed meant to inspire faith, roll+CHA.
@@ -47,4 +47,3 @@ When you choose to reveal your true divine nature to someone who has witnessed b
  WIN: They are awed by your glory; they follow your lead without question and become your most devoted champion.
  HIT: They are shocked and frightened by your power; they obey but keep their distance from you.
  MISS: They are horrified by what they see as blasphemy; they oppose your will and warn others against you.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(None) A
 The OG Sorcerer channels raw, innate magical power that flows through them like a restless current. Unlike wizards who study and prepare, sorcerers improvise their magic on the fly, drawing from an internal wellspring of arcane energy that is as unpredictable as it is potent. Their spells often carry wild, chaotic elements - surging beyond intention or backfiring in creative ways. The more they push their power, the less stable it becomes, but at its peak a sorcerer can reshape reality itself through sheer force of will and magical talent.
 
 Cantrips:
-- Arcane Bolt: Fire a bolt of magical energy at a target, dealing Harm 1.
-- Mage Hand: Manipulate objects at a distance with invisible telekinetic force.
-- Light: Create a steady glow from your fingertip or an object you touch.
-- Minor Illusion: Create a fleeting sensory trick lasting only seconds.
-- Prestidigitation: Perform small magical tricks like cleaning, warming, or flavouring.
-- Shield Ward: Instantly conjure a brief protective barrier that absorbs one hit of Harm 1.
+- Fire a bolt of magical energy at a target, dealing Harm 1.
+- Manipulate objects at a distance with invisible telekinetic force.
+- Create a steady glow from your fingertip or an object you touch.
+- Create a fleeting sensory trick lasting only seconds.
+- Perform small magical tricks like cleaning, warming, or flavouring.
+- Instantly conjure a brief protective barrier that absorbs one hit of Harm 1.
 
 1) Arcane Surge (COMBAT +INT)
 When you unleash a burst of raw magical energy at a target or area, roll+INT.
@@ -44,4 +44,3 @@ When you unleash multiple spells at once in a chaotic burst of combined magic, r
  WIN: The spells fire off powerfully and under your control; describe the impressive combined magical effect on your surroundings.
  HIT: The spells go off but wildly; pick one: they affect friend and foe alike, you lose control of one target, or the magic leaves you drained with Harm 1.
  MISS: The spellstorm collapses inward - you take Harm 2 and describe how the magical backlash disrupts your immediate surroundings in a damaging way.
-

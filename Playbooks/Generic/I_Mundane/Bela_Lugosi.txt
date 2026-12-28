@@ -3,7 +3,13 @@ Signature: Looks(Exotic) Background(Underworld) Drive(Ambition) Weapon(Improvise
 
 You are not the star; you are the monster in the rubber suit with the tragic backstory filmed on a budget. Your name is misspelled in the credits, your scream loops from a stock sound effect, and you get electrocuted in Act III every time. But when the camera rolls, you are legend - a fading artist clinging to relevance through dramatic flair, exotic mystique, and the desperate conviction that this performance will finally be remembered.
 
-Cantrips: Flicker like faulty lightbulb for momentary invisibility; make voice echo as if from far away; cause nearby objects to rattle ominously; briefly appear distorted or monstrous; make shadows move independently; produce sound of distant screaming.
+Cantrips:
+- Flicker like faulty lightbulb for momentary invisibility.
+- Make voice echo as if from far away.
+- Cause nearby objects to rattle ominously.
+- Briefly appear distorted or monstrous.
+- Make shadows move independently.
+- Produce sound of distant screaming.
 
 1) The Scene-Stealing Monologue (Social +CHA)
 When you deliver an over-the-top monologue to distract or manipulate an audience, roll+CHA.
@@ -40,4 +46,3 @@ When you indulge in vices to numb pain or gain an edge, roll+STR.
  WIN: You drown your sorrows and gain a fleeting but real advantage against your current problem.
  HIT: The relief is temporary - choose one: you black out at the worst time; someone exploits your weakness; you owe a very shady favour.
  MISS: You wake up somewhere horrifying with company that does not want to be found.
-

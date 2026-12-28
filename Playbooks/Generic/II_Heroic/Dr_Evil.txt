@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Elite) Drive(Ambition) Weapon(Improvised)
 A mastermind villain whose grand schemes are perpetually undermined by his own theatricality and the petty mockery of those around him. He demands to be taken seriously as a world-conqueror while building death traps so elaborate they become jokes. His genuine competence is wrapped in ridiculous presentation, and every bold gesture risks becoming an occasion for laughter rather than fear.
 
 Cantrips:
-- Flicker a laser pointer to distract or signal allies
-- Activate hidden speakers to play dramatic music at will
-- Trigger a smoke pellet for instant cover
-- Make any phone call appear as if from anywhere in the world
-- Cause a light bulb to burst dramatically overhead
-- Release a small burst of cold air, your signature chill
+- Flicker a laser pointer to distract or signal allies.
+- Activate hidden speakers to play dramatic music at will.
+- Trigger a smoke pellet for instant cover.
+- Make any phone call appear as if from anywhere in the world.
+- Cause a light bulb to burst dramatically overhead.
+- Release a small burst of cold air, your signature chill.
 
 1) One Million Dollars (Social +CHA)
 When you demand a ransom from world leaders or major authorities, roll+CHA.
@@ -46,4 +46,3 @@ When you laugh maniacally at a dramatic moment, roll+CHA. On a 10+, choose 2. On
  - Someone who hears your laugh becomes intimidated and hesitates
  - Your minions feel inspired and act more boldly for the rest of the scene
  - The moment becomes memorable; people will talk about this later
-

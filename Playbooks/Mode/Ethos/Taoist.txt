@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Duty) Weapon(Improvised)
 The Taoist walks the path of harmony between opposing forces. Trained in martial arts and spiritual discipline, they channel inner energy (Qi) to move with fluid grace in combat while maintaining calm awareness of the world around them. They seek balance not through force but through understanding the natural flow of things - when to strike, when to yield, when to accept what cannot be changed. Their power grows from stillness and acceptance rather than ambition or rage.
 
 Cantrips:
-- Calm a frightened animal or child with a gesture
-- Sense the direction of water sources within sight
-- Make a small plant grow briefly for medicinal use
-- Still your breathing to appear dead for moments
-- Feel vibrations through solid ground beneath you
-- Purify a cup of tainted water by holding it
+- Calm a frightened animal or child with a gesture.
+- Sense the direction of water sources within sight.
+- Make a small plant grow briefly for medicinal use.
+- Still your breathing to appear dead for moments.
+- Feel vibrations through solid ground beneath you.
+- Purify a cup of tainted water by holding it.
 
 1) Flow Like Water (COMBAT +DEX)
 When you dodge, weave, or reposition yourself in combat without forcing the movement, roll+DEX.
@@ -47,4 +47,3 @@ When you accept death, loss, or failure as part of the natural cycle rather than
  WIN: You find peace and gain a profound boon - a vision, spiritual ally's aid, or surge of Qi that heals Harm 2.
  HIT: You find peace but lose something important; choose to forget a memory, abandon a possession, or become detached from others.
  MISS: Your resistance to the cycle causes imbalance; take Harm 2 and create a new problem for yourself or allies.
-

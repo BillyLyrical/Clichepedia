@@ -4,7 +4,13 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Martial) Armo
 
 Anointed Knights carry sacred oil in iron flasks, consecrating weapons, armour, and people before battle. They stand firm against overwhelming odds, heal wounds with ritual touch, and lead by example rather than command. Their faith is not abstract - it is poured out in drops of oil that burn bright against the darkness, marking them as living instruments of a cause larger than themselves.
 
-Cantrips: Light a candle that never burns down; make water taste like wine or vice versa; cause a bell to ring once without being struck; warm cold hands with your breath; make a small object float briefly; speak in a voice that carries farther than normal.
+Cantrips:
+- Light a candle that never burns down.
+- Make water taste like wine or vice versa.
+- Cause a bell to ring once without being struck.
+- Warm cold hands with your breath.
+- Make a small object float briefly.
+- Speak in a voice that carries farther than normal.
 
 1) Anoint (Magic +WIS)
 When you consecrate a weapon, armour, or person with holy oil, roll+WIS.
@@ -42,4 +48,3 @@ When you invoke divine authority to rebuke an enemy or compel obedience, roll+WI
  WIN: They do as you command for the duration of this scene without question.
  HIT: They comply but with visible resentment; they will look for a way out as soon as your attention wanders elsewhere.
  MISS: Your authority is challenged openly; someone declares your words empty and others begin to doubt whether you truly carry any mandate at all.
-

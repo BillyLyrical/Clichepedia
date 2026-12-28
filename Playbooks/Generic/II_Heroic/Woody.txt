@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Rural) Drive(Rebellion) Weapon(Improvised) A
 Woodie is a wandering folk singer who carries the stories of ordinary people in his songs and his guitar case. He travels from town to town, singing about land and labour, comfort and rebellion. His music heals wounds and stirs revolutions; his guitar has broken bones as well as strings. Wherever he goes, workers hear their struggles reflected back at them - and bosses hear the warning.
 
 Cantrips:
-- Hum a melody that calms an angry animal or frightened child
-- Project your voice so all in the room hear you clearly
-- Create the illusion of backup singers joining your performance
-- Sing a note sharp enough to crack thin glass or ice
-- Whistle a tune that draws attention from blocks away
-- Play a chord that fills listeners with sudden nostalgia
+- Hum a melody that calms an angry animal or frightened child.
+- Project your voice so all in the room hear you clearly.
+- Create the illusion of backup singers joining your performance.
+- Sing a note sharp enough to crack thin glass or ice.
+- Whistle a tune that draws attention from blocks away.
+- Play a chord that fills listeners with sudden nostalgia.
 
 1) This Land Is Your Land (Social +CHA)
 When you sing a song about your land to people who know it, roll+CHA.
@@ -47,4 +47,3 @@ When you perform a heroic tale in public, roll+INT.
  WIN: Your audience is moved; gain a Clue about local power structures or earn lasting goodwill from influential listeners.
  HIT: They are impressed but someone powerful takes offense at your story's message.
  MISS: You stumble through the tale and lose their respect entirely - they walk out.
-

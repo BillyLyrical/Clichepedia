@@ -3,7 +3,13 @@ Signature: Looks(Eccentric) Background(Underworld) Drive(Curiosity) Weapon(Impro
 
 The Moondog lives five minutes ahead of everyone else, mainlining a torrent of feeds, broadcasts, and data streams to glimpse the shape of tomorrow. Officially disparaged by corporate media yet worshipped by the disenfranchised, they ramble prophecies that blur the line between genuine insight and conspiracy theory. Their predictions rally followers into action or panic, drawing the attention of powerful enemies who cannot abide being forecast. The Moondog is addicted to information overload, forever chasing the next signal in the static, knowing that silence means irrelevance - but also that being wrong publicly is a kind of death.
 
-Cantrips: Static Burst (create momentary electromagnetic interference); Echo (repeat someone's last words back with unsettling clarity); Signal Flare (make a brief attention-grabbing transmission); White Noise (fill a room with meaningless chatter for a moment); Dead Air (cause all electronics to briefly cease functioning); Feedback Loop (amplify a sound until it becomes painful).
+Cantrips:
+- Create momentary electromagnetic interference.
+- Repeat someone's last words back with unsettling clarity.
+- Make a brief attention-grabbing transmission.
+- Fill a room with meaningless chatter for a moment.
+- Cause all electronics to briefly cease functioning.
+- Feedback Loop (amplify a sound until it becomes painful).
 
 1) Mainline the Stream (Exploration +INT)
 When you jack into multiple feeds simultaneously to glimpse what's coming, roll+INT.
@@ -40,4 +46,3 @@ When you share a dire prophecy with those who must hear it, roll+WIS.
  WIN: Your warning is heeded; listeners are prepared for what comes and can act to mitigate it.
  HIT: They hear you but panic ensues - choose one: your followers become desperate and reckless in their preparations; your enemies use your prophecy against you strategically; or you are dismissed publicly as a fearmonger, losing standing.
  MISS: Your warning is ignored entirely. The consequences fall on you personally - take Harm 1 and accept responsibility for failing to make them understand.
-

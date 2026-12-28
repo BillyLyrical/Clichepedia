@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Rural) Drive(Devotion) Weapon(Martial) Arm
 A teenage peasant girl who hears the voices of saints and angels, clad in men's clothes and heavy armour, leading armies against impossible odds. You believe with absolute certainty that God has chosen you for a purpose greater than yourself - to save your people through faith, sword, and ultimately sacrifice. Your conviction terrifies kings and cardinals alike; they cannot understand how such a young girl commands such authority. They will try to break you, but you have already accepted death as the price of obedience to divine will.
 
 Cantrips:
-- Light a candle that never burns out
-- Make water taste like wine for one drinker
-- Cause a wound to stop bleeding instantly
-- Speak in a voice that carries across a battlefield
-- Make your banner glow faintly at night
-- Heal a minor cut or bruise on touch
+- Light a candle that never burns out.
+- Make water taste like wine for one drinker.
+- Cause a wound to stop bleeding instantly.
+- Speak in a voice that carries across a battlefield.
+- Make your banner glow faintly at night.
+- Heal a minor cut or bruise on touch.
 
 1) Voices of God (Thematic +WIS)
 When you kneel in prayer before a crucial decision, roll+WIS.
@@ -41,4 +41,3 @@ When you confront a king, cardinal, or other mighty authority in debate or judge
 
 6) Holy Presence (Thematic)
 When you stand before enemies in full armour and banner, declaring yourself God's instrument, all who see you must react. Choose one for the rest of the scene: allies near you may ignore Harm 1 when braving danger, or enemies must hesitate - they cannot attack you first without a warning shout everyone hears.
-

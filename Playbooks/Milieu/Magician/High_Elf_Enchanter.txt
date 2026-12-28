@@ -5,12 +5,12 @@ Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armou
 The OG High Elf Enchanter is a master of subtle magic who bends minds and objects alike to their will. Elegant and cunning, they prefer charm over force, weaving spells that make others see the world as they wish it to be. Their enchantments are artful deceptions - beautiful on the surface but calculated beneath. They believe themselves artists rather than manipulators, a distinction that grows thinner with each spell cast.
 
 Cantrips:
-- Charm Monster: Influence creatures beyond human understanding
-- Enchanted Blade: Temporarily empower a weapon with arcane energy
-- Invisibility: Phase briefly out of sight and sound
-- Hypnotic Gaze: Fixate a target's attention through eye contact
-- Mystic Lock: Create a magical seal only you can open
-- Illusory Double: Project a convincing decoy of yourself
+- Influence creatures beyond human understanding.
+- Temporarily empower a weapon with arcane energy.
+- Phase briefly out of sight and sound.
+- Fixate a target's attention through eye contact.
+- Create a magical seal only you can open.
+- Project a convincing decoy of yourself.
 
 1) Weave a Suggestion (Social +CHA)
 When you cast a spell to charm or influence someone's mind, roll+CHA.
@@ -44,4 +44,3 @@ When you counter or unravel another's magic, roll+CON.
 
 6) Push Beyond Limits (Magic)
 When you've already cast or used magic this scene and need to do something beyond your normal ability, you can push yourself. Describe what miraculous effect you achieve, but the GM will impose a cost - harm to you, a temporary penalty, or an unexpected consequence that complicates things.
-

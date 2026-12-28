@@ -4,13 +4,13 @@ Signature: Looks(Unassuming) Background(Underworld) Drive(Ambition) Weapon(Impro
 
 A godling of larceny who treats every theft as prayer. You steal not just objects but essence itself - memories, years of life, courage, luck - leaving hollow ache where substance once lived. Your pinkie fits any lock (but aches after); your shadow lifts small coins when stretched under moonlight. The debt accumulates: robbed vaults rebuild around your loot, ghosts remember what you took, and your own darkness develops tastes of its own. You are building toward the Final Heist - stealing something impossible like a god's true name - but each theft makes you less human and more like the empty space you leave behind.
 
-Cantrips
-- Skeleton Key: Your pinkie finger fits any lock, though it aches afterward.
-- Pocket of Holding: Your coat conceals one extra item impossibly well.
-- Moth's Touch: Silks and papers do not rustle when you handle them.
-- Coin's Misdirection: A flipped gold piece briefly transfixes onlookers.
-- Rat's Pact: Rodents bring you shiny trinkets, often cursed.
-- Moonlight Noose: Your shadow can lift small objects when stretched just right.
+Cantrips:
+- Your pinkie finger fits any lock, though it aches afterward.
+- Your coat conceals one extra item impossibly well.
+- Silks and papers do not rustle when you handle them.
+- A flipped gold piece briefly transfixes onlookers.
+- Rodents bring you shiny trinkets, often cursed.
+- Your shadow can lift small objects when stretched just right.
 
 1) Divine Pickpocket (Stealth +DEX)
 When you lift something unnoticed from someone's person or immediate grasp, roll+DEX.
@@ -45,4 +45,3 @@ When you cheat luck itself to reverse a roll you just witnessed, roll+CON while 
 
 6) The Perfect Mark (Social +INT)
 When you have studied a target long enough to know what they value most, you may approach them carrying that thing or its promise. They must acknowledge your gift before you can make your ask. If they do, they owe you one favour of modest scope. If they refuse the gift outright, they reveal their true weakness in their irritation.
-

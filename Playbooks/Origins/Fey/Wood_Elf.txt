@@ -5,12 +5,12 @@ Signature: Looks(Exotic) Background(Rural) Drive(Curiosity) Weapon(Light) Armour
 A Wood Elf is an ancient being who takes themselves enormously seriously, judging all of creation by woodland standards of propriety and natural order. They speak in riddles, move with deliberate grace, and assess everyone's worth by their posture and bearing. Their wisdom is genuine but often applied to trivial matters - they can tell you a squirrel's mating habits but may misread an orc warband's plans entirely. They are patient beyond human comprehension, which means they delay action for "proper" timing that never arrives. Their magic is subtle and real, but small-scale: healing wounds by borrowing from the green, speaking to plants who only understand hunger and fear. The tragedy of a Wood Elf is that their ancient perspective makes them seem wise when often they are simply out of touch; the comedy is that they never realise this.
 
 Cantrips:
-- Cause a seed to sprout into a small vine in seconds
-- Make a leaf rustle audibly at will
-- Sense the direction of flowing water nearby
-- Briefly illuminate your path with faint green light
-- Calm a frightened animal for a moment
-- Know whether food is fresh or spoiled by smell
+- Cause a seed to sprout into a small vine in seconds.
+- Make a leaf rustle audibly at will.
+- Sense the direction of flowing water nearby.
+- Briefly illuminate your path with faint green light.
+- Calm a frightened animal for a moment.
+- Know whether food is fresh or spoiled by smell.
 
 1) Consult the Elders (Exploration +INT)
 When you seek guidance from ancient trees, stones, or natural formations about a course of action...
@@ -43,4 +43,3 @@ When you assess someone's worth by their posture, gait, or how they carry themse
 6) The Long View (Thematic)
 When you have spent at least a full day immersed in woodland without interruption...
 You may declare that time has passed differently for you than for others. To you, hours feel like years; you gain perspective as if viewed from centuries away. This grants you one Clue about the deeper pattern at work - but when you return to normal time, everyone else notices they have aged slightly more than you have.
-

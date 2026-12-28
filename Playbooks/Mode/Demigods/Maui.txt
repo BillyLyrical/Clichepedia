@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Improvis
 The Māui godling walks the line between hero and troublemaker, shaping the world with cunning and daring. Every exploit leaves a mark - on the world and on you. You fish up islands, snare the sun, steal fire from gods, and cheat death itself, but each triumph creates new debts, enemies, and transformations. The cosmos remembers your meddling, and eventually it will trick you back.
 
 Cantrips:
-- Knot of Holding: Tie a knot only the worthy can undo
-- Wave's Whisper: Hear secrets in a conch shell
-- Bird's Feather: Fall slowly as if carried by wind
-- Hook's Echo: Your fishhook hums near hidden things
-- Fire in Palm: Cup flame without burning
-- Voice of Wind: Throw your voice on the breeze
+- Tie a knot only the worthy can undo.
+- Hear secrets in a conch shell.
+- Fall slowly as if carried by wind.
+- Your fishhook hums near hidden things.
+- Cup flame without burning.
+- Throw your voice on the breeze.
 
 1) Fishhook of Creation (Magic +WIS)
 When you cast your hook into the unknown to pull up something impossible - land, fire, a buried secret - roll+WIS.
@@ -44,4 +44,3 @@ When death comes for you or someone you love and you refuse to accept it, roll+W
  WIN: Death laughs, turns away, and this time you live. The mark of mortality passes over without touching you.
  HIT: You escape, but Death leaves a permanent mark. Choose one: your shadow fades; your heartbeat skips once each day; birds flee your approach; you dream of drowning every night.
  MISS: Death accepts your trick as fair play and takes something else instead. Choose someone or something precious to lose permanently.
-

@@ -44,4 +44,3 @@ When you craft a mask from wood, bone, leaf, or clay and wear it, choose one:
 - You move as if unseen; creatures that do not know your true name pass by without noticing you.
 - You feel the pain of others as your own; you may absorb Harm 1 meant for another, but you cannot tell them what you have done.
 When you remove the mask, it cracks or crumbles - it is used up. If you wear a mask too long (more than one scene), when you finally remove it you find your own face has begun to forget its shape; describe how.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 A master of true-name magic who understands that every word spoken has weight and consequence. Ged walks the thin line between power and balance, knowing that to name a thing is to hold it in your hands - but also to invite its shadow back at you. His magic is precise, ancient, and always carries a price.
 
 Cantrips:
-- Shape water briefly into waves, walls, or living forms
-- Summon pale light from the Far Shore to reveal hidden truths
-- Cloak yourself in shadow for a moment of concealment
-- Command earth to rise and grip an enemy's feet
-- Speak with the voice of the sea to calm nearby waters
-- Open a small doorway between two close places
+- Shape water briefly into waves, walls, or living forms.
+- Summon pale light from the Far Shore to reveal hidden truths.
+- Cloak yourself in shadow for a moment of concealment.
+- Command earth to rise and grip an enemy's feet.
+- Speak with the voice of the sea to calm nearby waters.
+- Open a small doorway between two close places.
 
 1) Speak The True Name (Magic +INT)
 When you learn or speak the true name of a person, creature, or object, roll+INT.
@@ -47,4 +47,3 @@ When you call upon the Equilibrium to right a wrong or restore natural order, ro
  WIN: Harmony is restored; gain one Clue about what truly caused the imbalance and how to prevent recurrence.
  HIT: Balance returns but at a cost - someone present must sacrifice something they value or lose an advantage.
  MISS: The balance is disrupted further; chaos increases in the area and everyone suffers Harm 1 from the strain.
-

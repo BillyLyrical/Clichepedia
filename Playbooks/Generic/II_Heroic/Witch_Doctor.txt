@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Rural) Drive(Ambition) Weapon(Improvised)
 The Witch Doctor wears many masks - healer and poisoner, priest and politician, believer and cynic. He shakes his rattle of grandmothers' bones and chants over sacred herbs, commanding the tribe's faith while privately wondering if any of it is real. His power grows from their belief, yet he fears what lurks beyond the veil he pretends to control. Every ritual risks drawing attention from entities that cannot be dismissed with clever words or staged omens.
 
 Cantrips:
-- Summon a puff of sacred smoke that obscures vision briefly
-- Make bones rattle and click in eerie patterns without touching them
-- Cause a small wound to bleed or stop bleeding at will
-- Produce the sound of distant drums from an empty space
-- Make herbs taste bitter or sweet as you choose
-- Create the illusion of a flickering candle flame
+- Summon a puff of sacred smoke that obscures vision briefly.
+- Make bones rattle and click in eerie patterns without touching them.
+- Cause a small wound to bleed or stop bleeding at will.
+- Produce the sound of distant drums from an empty space.
+- Make herbs taste bitter or sweet as you choose.
+- Create the illusion of a flickering candle flame.
 
 1) Ritual of Healing (Recovery +WIS)
 When you perform a healing ritual with herbs, chants, or sacred objects on an injured person, roll+WIS.
@@ -47,4 +47,3 @@ When you exploit others' superstitions through staged omens, fake prophecies, or
  WIN: They believe completely - achieve your desired outcome and they act on their own initiative to support it without further prompting from you.
  HIT: The manipulation works but requires ongoing maintenance - achieve your goal for now, but you must perform another ritual or sign within a week or the illusion collapses and they realise what you did.
  MISS: Someone sees through the trickery - not only does your scheme fail, but word spreads that the Witch Doctor's powers are questionable; lose face with any tribe or group who values spiritual authority.
-

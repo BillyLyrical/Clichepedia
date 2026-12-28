@@ -4,7 +4,13 @@ Signature: Looks(Imposing) Background(Military) Drive(Duty) Weapon(Heavy) Armour
 
 A noble warrior whose draconic bloodline fuels sacred oaths sworn to protect the innocent. Their fire breath and divine smites make them a frontline champion, yet their grandiose vows often outpace their mortal endurance, leaving allies singed and enemies amused by the gap between proclamation and performance.
 
-Cantrips: Ignite a flame that burns without fuel; speak in an echoing voice from afar; close minor wounds with warmth; make eyes glow like embers briefly; produce an unsettling low rumble; bless a weapon to shine faintly for one hour.
+Cantrips:
+- Ignite a flame that burns without fuel.
+- Speak in an echoing voice from afar.
+- Close minor wounds with warmth.
+- Make eyes glow like embers briefly.
+- Produce an unsettling low rumble.
+- Bless a weapon to shine faintly for one hour.
 
 1) Draconic Breath (Combat +STR)
 When you unleash your breath weapon in combat, roll+STR.
@@ -41,4 +47,3 @@ When you invoke your sacred oath to inspire allies or intimidate foes, roll+CHA.
  WIN: Your words strike like a hammer; allies gain courage to act boldly and enemies hesitate, giving you the advantage.
  HIT: Choose one: your oath inspires but offends someone important present; your words rally allies temporarily before fading; your proclamation draws unwanted attention from powerful observers.
  MISS: Your oath falls flat - an ally doubts your commitment or a foe laughs at your vows, and you feel the weight of that doubt as Harm 1 to your pride.
-

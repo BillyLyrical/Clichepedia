@@ -4,12 +4,12 @@ Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Improvised) 
 The Corporate Manager navigates power dynamics with a Harvard MBA and Dilbert-esque cluelessness. They lead through meetings, jargon, and reorganisations rather than technical skill, constantly balancing grand vision against petty reality. Their greatest weapon is perception management; their greatest fear is being exposed as incompetent. They create bureaucracy to feel in control while desperately trying to appear decisive.
 
 Cantrips:
-- Stamp of Approval: Your signature makes any document official instantly
-- Time-Out: Pause any discussion or meeting for five minutes
-- Carbon Copy: Produce perfect duplicates of any paper record
-- Priority Mail: A message reaches its destination immediately
-- Filing System: Locate any document in any archive within the hour
-- Meeting Adjourned: End any gathering at will, regardless of consent
+- Your signature makes any document official instantly.
+- Pause any discussion or meeting for five minutes.
+- Produce perfect duplicates of any paper record.
+- A message reaches its destination immediately.
+- Locate any document in any archive within the hour.
+- End any gathering at will, regardless of consent.
 
 1) Synergy Overload (Social +CHA)
 When you call a meeting to align the team on deliverables and leverage synergies, roll+CHA.
@@ -43,4 +43,3 @@ When you initiate a reorganisation to streamline operations or consolidate power
 
 6) Blame Deflection (Thematic)
 When you need to avoid accountability for a failure, name what you sacrifice: your reputation with one person, a piece of information you hold, or Harm 1 from stress. You successfully shift responsibility onto someone else - a subordinate, rival department, or external factor. The blame sticks and your position is preserved, but the sacrifice is real and permanent.
-

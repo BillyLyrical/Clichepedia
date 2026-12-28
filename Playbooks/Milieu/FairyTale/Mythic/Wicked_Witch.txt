@@ -44,4 +44,3 @@ When you exploit a known weakness or secret against an enemy in confrontation, r
  WIN: They crumble under the pressure of your knowledge; choose - they flee, confess something damaging, or suffer Harm 2 as their composure shatters.
  HIT: You wound them with your revelation, but they learn something about you in return - state what secret they now hold over you.
  MISS: Your attempt to exploit their weakness exposes your own vulnerability instead; describe how the situation turns against you.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Improvis
 The bone-keeper tends the hearth where ancestors sleep in their jars and skulls. You consult severed heads for advice on love and war, kindle flames that ward against ill spirits while exposing your lies to judgement at dawn, and channel the voices of long-dead warriors through your own throat. The dead are not servants but elders - wise, jealous, protective, demanding constant tribute in blood, secrets, and vows kept. Every consultation costs something; every blessing carries obligation. You live between two worlds owing debts to both, trailing ghosts that remember your name, your promises, and your failures with equal clarity.
 
 Cantrips:
-- Preserve a small token against decay for one day
-- Make a candle flame burn blue and cold
-- Speak briefly in an old relative's voice
-- Cause bones to rattle as if someone approaches
-- Make food taste of ash or honey at will
-- Write a message visible only when held to fire
+- Preserve a small token against decay for one day.
+- Make a candle flame burn blue and cold.
+- Speak briefly in an old relative's voice.
+- Cause bones to rattle as if someone approaches.
+- Make food taste of ash or honey at will.
+- Write a message visible only when held to fire.
 
 1) Ask the Skull (Thematic +WIS)
 When you consult a preserved ancestor's head or relic for advice on love, danger, or duty, roll+WIS.
@@ -45,4 +45,3 @@ When you journey into the realm of honored dead, roll+CON.
  WIN: You find the ancestor you seek and return with their wisdom or blessing intact.
  HIT: You reach them but the road changes you - old scar, archaic mannerism, or forgotten name on your lips returns with you.
  MISS: An ancestor mistakes you for a long-lost relative and claims you as kin; you must live up to their expectations or be cast out into the forgetting.
-

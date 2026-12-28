@@ -2,7 +2,7 @@
 
 The Chrome Codex records the fusion of ancient spellcraft and modern circuitry, a tradition born in the back-alley workshops where magicians first learned to channel mana through copper wire and silicon chips. Its practitioners - called cybermancers or riggers depending on who you ask - weave spell-code into their implants, bind elemental spirits into deck hardware, and project their consciousness through the wireless grid itself. The magic demands a price: every incantation draws power from bio-batteries and neural processors, and failed workings risk frying both flesh and machine alike. Corporate factions guard their own grimoires jealously, while street-level practitioners trade spell-sequences like contraband data-packs. To read the Chrome Codex is to understand that the boundary between soul and software has long since dissolved - what remains is simply current flowing through whatever vessel happens to be available.
 
-## Cantrips
+Cantrips:
 - Snap your fingers and a nearby light flickers on or off at will.
 - Make an unlocked electronic door click open as if by an invisible hand.
 - Project your voice so it plays from every speaker in the building simultaneously.
@@ -10,7 +10,7 @@ The Chrome Codex records the fusion of ancient spellcraft and modern circuitry, 
 - Briefly phase a small object through another solid object like a ghost.
 - Flicker into view on any security camera feed within line of sight momentarily.
 
-## Spells
+Spells
 
 1) Digital Glitch (I, Cyber-Magick/Combat, DEX)
 When you cast a localized EMP-bind onto a target's cyberware or smart-weapon:
@@ -83,4 +83,3 @@ When you force astral spirits back into deceased subjects' bodies while hooking 
  WIN: The subjects return to life as cybernetic revenants, possessing superhuman strength, digital immunity, and absolute obedience to your will.
  HIT: The subjects awaken as functional revenants, but choose 1: their humanity is completely lost (leaving them unfeeling machine-monsters), the ritual requires a constant sacrifice of fresh battery power and blood to maintain them, or they retain fragmented memories that occasionally surface as erratic behaviour.
  MISS: The corpses reanimate as insane, uncontrollable cyber-ghouls that immediately try to slaughter everyone in the laboratory. Mark XP.
-

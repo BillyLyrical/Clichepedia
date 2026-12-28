@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Light) A
 
 Wisdom flows through you like mountain streams through brittle bamboo - you channel truths too heavy for mortal minds to bear. Each sutra you chant etches itself upon your soul; every divine whisper leaves you less human. Your body has become parchment-thin from years of asceticism, and when the gods finally claim their due, you wonder if your knowledge will die with you or if you will become what you have spent a lifetime worshipping.
 
-Cantrips: Light a candle with your breath; make water taste like tea; cause a bell to ring without being struck; write words in the air that fade after reading; make a single flower bloom out of season; silence all sound within arm's reach for a moment.
+Cantrips:
+- Light a candle with your breath.
+- Make water taste like tea.
+- Cause a bell to ring without being struck.
+- Write words in the air that fade after reading.
+- Make a single flower bloom out of season.
+- Silence all sound within arm's reach for a moment.
 
 1) Ink-Black Revelation (Magic +WIS)
 When you meditate upon a sacred text until your eyes bleed, seeking truth beyond mortal understanding, roll+WIS.
@@ -38,4 +44,3 @@ When you attempt to contain a fragment of godhood within yourself, drawing divin
 
 6) Final Enlightenment (Narrative +all stats)
 When you choose to transcend mortal form and pass beyond the cycle of birth and death, roll all your stats at once. For each 6+, choose one: a disciple inherits your teaching; your body becomes a sacred relic; the land becomes hallowed ground. For each 3-, choose one: your knowledge twists in transmission; your soul is trapped between worlds; your apotheosis creates new hunger.
-

@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Duty) Weapon(Improvised) 
 
 You fold borrowed life from paper, each crease a debt to spirits who remember. Your creations stir with stolen breath - cranes that fly, masks that speak, swarms that cut like storm-blades. But paper burns, and what you make may turn on you or cling to faces of the dead. You are exiled by your own art: forever making companions you cannot keep, wearing skins that fuse, paying in blood for permanence. The kami whisper through your fingers, but they laugh at your fragility.
 
-Cantrips: Fold a paper crane to carry a whispered message; crease a sheet into a lockpick or blade; make snowflakes that obscure sight briefly; fold a boat that floats tiny objects across water; create a talisman warding minor spirits for an hour; fold a lantern giving dim light without flame.
+Cantrips:
+- Fold a paper crane to carry a whispered message.
+- Crease a sheet into a lockpick or blade.
+- Make snowflakes that obscure sight briefly.
+- Fold a boat that floats tiny objects across water.
+- Create a talisman warding minor spirits for an hour.
+- Fold a lantern giving dim light without flame.
 
 1) Breath Into Paper (Magic +WIS)
 When you fold an origami creature into being, roll+WIS.
@@ -41,4 +47,3 @@ When you ritually burn one of your creations, roll+CHA.
  WIN: Its spirit departs in peace, granting you a boon: a prophecy, temporary blessing, or the loyalty of another kami.
  HIT: It leaves, but not quietly - the act draws spectral attention, or its final words haunt you until you fulfil them.
  MISS: The fire rebels; the ashes rise as a vengeful gaki that deals Harm 2 and follows you to your next resting place.
-

@@ -2,7 +2,7 @@
 
 A grimoire of tectonic sorcery and spectral economy, compiled from field notes taken along active fault zones where the earth's crust thins and spirits seep through. Its pages detail transactional magic: inhaling deceased ghosts through glass tubes to harvest their memories and skills, binding wandering phantoms in plaster busts for later interrogation or consumption. Probability is treated as a manipulatable current read through shuffled playing cards, where the Suicide King heralds catastrophe. Seismic wine alchemy appears throughout - vintages grown over fault lines reveal subterranean secrets when sipped, while consecrated blood-wine invokes Dionysian frenzy in combat. The Fisher King archetype recurs as both wound and renewal: a crippled sovereign whose blood can heal or shatter the land itself. Every ritual here is an exchange; you trade possessions, sanity, or vital essence for power, and the restless plates serve as both conduit and witness.
 
-Cantrips
+Cantrips:
 - Flick a playing card so it cuts the air like a razor blade.
 - Make a plaster figurine twitch and nod as if listening.
 - Cause a wine glass to fill itself with dark mineral-rich liquid.
@@ -83,4 +83,3 @@ When you shed your blood into the primary fault line of a region to heal or rese
  WIN: The land reawakens; droughts end, earthquakes settle into harmony, and the spiritual health of the entire realm is restored.
  HIT: The land is renewed, but choose 1: you are permanently bound to the soil as its crippled Fisher King, unable to ever leave, a catastrophic earthquake strikes elsewhere to balance the scales, or your bloodline carries the wound forward - every child born to you will be born with one eye closed forever.
  MISS: The land rejects your blood sacrifice, triggering a mega-quake that shatters the realm into ruin. Mark XP.
-

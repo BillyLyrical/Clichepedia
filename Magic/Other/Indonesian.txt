@@ -2,13 +2,13 @@
 
 The Ajian tradition draws power from ancient Javanese mantras, binding spirits to iron blades and calling upon the Hyang who slumber beneath volcanic soil. Practitioners trade in blood, jasmine oil, and gold - every invocation demands payment, whether a splash of vitality for healing or a handsome noble as tribute to Ratu Kidul herself. The magic is intimate and dangerous: brass needles driven into candle flames curse enemies by their birth-day, while lines of lime and turmeric powder keep Pocong ghosts at bay. Those who wield these arts walk between the world of men and the realm of spirits, invoking ancestral tigers like Prabu Siliwangi's Macan Putih or opening stone doors to pocket-realms where time moves differently.
 
-Cantrips
- Kindle a candle flame without match or flint.
- Make stagnant water taste sweet and drinkable.
- Cause an iron door latch to stick fast shut.
- Summon a brief puff of cooling evening wind.
- Make your voice carry clearly across a crowded market.
- Cause a small stone to float briefly above your palm.
+Cantrips:
+- Kindle a candle flame without match or flint.
+- Make stagnant water taste sweet and drinkable.
+- Cause an iron door latch to stick fast shut.
+- Summon a brief puff of cooling evening wind.
+- Make your voice carry clearly across a crowded market.
+- Cause a small stone to float briefly above your palm.
 
 Spells
 
@@ -83,4 +83,3 @@ When you recite the forbidden stone inscriptions of the ancient Medang Kingdom d
  WIN: You open a permanent portal through ancient stone ruins, allowing your faction to move troops and supplies between strongholds instantly or establish trade routes through hidden pocket-realms.
  HIT: The stone portal opens, but choose 1: ancient guardian statues awaken to test your worth in combat first, the portal closes quickly (stranding anyone left behind), or time moves differently on the other side.
  MISS: The ancient stone mechanism snaps shut violently, severing the portal link and burying the entrance under tons of collapsed stone. Mark XP.
-

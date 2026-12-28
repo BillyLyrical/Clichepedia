@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Dark Mage trades in forbidden knowledge and unstable power. Where other mages coax magic from the world's natural currents, you tear it free by force - a brutal, efficient art that warps everything it touches, including yourself. Your spells are devastating but unreliable; your body bears the accumulated scars of every incantation. You pursue mastery over life and death itself, yet accelerate your own decay with each casting. Grand ambitions, petty flesh.
 
 Cantrips:
-- Black Fire: Conjure a flame that burns without light or heat, only consuming.
-- Withering Touch: Cause flesh to age and decay with a gesture.
-- Shadow Bolt: Hurl darkness that leaves its target vulnerable to further magic.
-- Dark Veil: Shroud yourself in impenetrable shadow for a moment.
-- Bone Shard: Summon a razor fragment of bone to throw or wield briefly.
-- Plague Whisper: Spread disease through words spoken close to the ear.
+- Conjure a flame that burns without light or heat, only consuming.
+- Cause flesh to age and decay with a gesture.
+- Hurl darkness that leaves its target vulnerable to further magic.
+- Shroud yourself in impenetrable shadow for a moment.
+- Summon a razor fragment of bone to throw or wield briefly.
+- Spread disease through words spoken close to the ear.
 
 1) Channel Dhar (Magic +INT) [once per scene]
 When you cast a spell using dark magic, roll+INT.
@@ -47,4 +47,3 @@ When you bargain with a dark entity for power, roll+INT.
  WIN: You gain what you bargained for and the price is manageable - pay it when convenient.
  HIT: The boon is granted but the price is steep - choose one: it costs you a memory of someone you love, requires a sacrifice of someone nearby, or binds you to complete the entity's task before acting freely again.
  MISS: The entity takes more than agreed; it claims something precious from you and leaves you weakened (take Harm 1), smiling as it departs.
-

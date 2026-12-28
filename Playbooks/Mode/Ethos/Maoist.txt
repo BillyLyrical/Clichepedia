@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Rural) Drive(Rebellion) Weapon(Improvise
 The Revolutionary believes history is made by ordinary people rising up against their oppressors. You organise, agitate, and inspire - turning discontent into action and scattered grievances into unified purpose. Where others see hopeless circumstances, you see the seeds of uprising waiting to be nurtured. Your weapon is not a sword but an idea: that those at the bottom can overthrow those above through collective will and relentless pressure.
 
 Cantrips:
-- Stir unease in authority figures' hearts
-- Make a crowd seem larger and more imposing
-- Create momentary distraction through shouted slogans
-- Inspire one person to speak their truth aloud
-- Cause enemy soldiers to hesitate before killing
-- Make your voice carry farther than it should
+- Stir unease in authority figures' hearts.
+- Make a crowd seem larger and more imposing.
+- Create momentary distraction through shouted slogans.
+- Inspire one person to speak their truth aloud.
+- Cause enemy soldiers to hesitate before killing.
+- Make your voice carry farther than it should.
 
 1) Rally the Masses (Social +CHA)
 When you address a crowd or group of ordinary people to inspire them toward your cause, roll+CHA.
@@ -43,4 +43,3 @@ When you lead people through extended hardship - starvation, cold, pursuit, exha
  WIN: Your example sustains everyone. No one breaks; morale remains high and the group emerges stronger in spirit if not body.
  HIT: Some falter but keep going. One person must be carried or supported by others, slowing the group's progress.
  MISS: The hardship breaks someone permanently - they die of exhaustion, desert, or turn on the group in despair. Harm 2 to all who continue.
-

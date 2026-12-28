@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvise
 You speak with the tongues of dead shamans and trickster foxes. Your prayers sound like blasphemies, your miracles reek of hell-smoke. The spirits answer not because they respect you but because they enjoy the chaos you bring. Every exorcism leaves you emptier; every victory costs a friend's blood. But when the lanterns gutter out in the dark hours, they still come crawling to your door.
 
 Cantrips:
-- Summon a wisp of hell-smoke to obscure vision or signal allies
-- Speak briefly in the voice of a dead person you have encountered
-- Cause a small wound to bleed again when touched by your finger
-- Make your shadow move independently for a few moments
-- Taste the immediate future on your tongue as bitter ash or sweet wine
-- Bind a minor spirit to an object with a drop of your blood
+- Summon a wisp of hell-smoke to obscure vision or signal allies.
+- Speak briefly in the voice of a dead person you have encountered.
+- Cause a small wound to bleed again when touched by your finger.
+- Make your shadow move independently for a few moments.
+- Taste the immediate future on your tongue as bitter ash or sweet wine.
+- Bind a minor spirit to an object with a drop of your blood.
 
 1) Bargain With The Hungry Dead (Social +CHA)
 When you offer a spirit something it desires in exchange for aid or information, roll+CHA.
@@ -47,4 +47,3 @@ When you die, or trade your soul for one final con, your demise becomes a master
 - You drag your enemy into hell with you, but the door stays open behind you.
 - Your death becomes a legend others can invoke for power at terrible cost.
 - You wake alive in someone else's body, with no idea whose it is or why.
-

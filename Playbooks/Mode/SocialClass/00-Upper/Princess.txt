@@ -3,7 +3,7 @@ Signature: Looks(Polished) Background(Elite) Drive(Ambition) Weapon(Light) Armou
 
 The Princess moves through the world expecting to be recognised - and usually is. She carries herself with practised grace, knows someone in every court and tavern from here to the capital, and believes genuinely that dreams matter more than duty. But fairy tales omit the costs: every favour owed, every enemy made by charm, every dream achieved at a price she did not foresee. She sings when words fail, talks to animals when people disappoint her, and kisses cursed strangers in hopes of breaking their enchantments - sometimes succeeding, sometimes joining them under the spell. Her happily ever after is always one choice away, and also always slipping through her fingers.
 
-Cantrips (learn 1 per level):
+Cantrips:
 - Your gown shifts colour and style to suit any occasion or need.
 - You produce a small gift from nowhere: ribbon, flower, trinket, note.
 - Animals within sight pause to regard you with curiosity or affection.
@@ -43,4 +43,3 @@ When you kiss someone under a curse or enchantment, expressing genuine love for 
  WIN: The curse or spell is broken; they are free and grateful to you.
  HIT: The curse or spell is broken but choose 1: it takes considerable time; it requires great effort from both of you; it takes a toll on your own body (Harm 2).
  MISS: You fail to break the curse; instead, you become affected by it as well and must now share their fate.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Improvi
 The OG Ascended Mage reshapes reality through sheer will and belief, bending the fabric of existence to match their vision. They wield Spheres of influence over forces, matter, mind, time, and more, but each act of magic risks Paradox - the universe's immune response to unauthorized alterations. As they ascend in power, mages grow increasingly strange and alien, their grand visions making them less human and more like manifestations of pure will. They must navigate the suspicion of the mundane world, the hostility of the Technocracy, and the creeping madness that comes from glimpsing truths beyond mortal comprehension.
 
 Cantrips:
-- Ignite flame without fuel
-- Make objects float or fall unnaturally
-- Create momentary illusions of light or sound
-- Heal minor wounds instantly
-- Bend small metal objects with your mind
-- Sense nearby spirits
+- Ignite flame without fuel.
+- Make objects float or fall unnaturally.
+- Create momentary illusions of light or sound.
+- Heal minor wounds instantly.
+- Bend small metal objects with your mind.
+- Sense nearby spirits.
 
 1) Reality Hack (Magic +INT)
 When you use your Spheres to alter reality in a dramatic way, roll+INT.
@@ -47,4 +47,3 @@ When you pursue a moment of enlightenment or transcendence, pushing beyond morta
  WIN: You gain profound insight or power that permanently elevates your capabilities.
  HIT: You gain insight but it comes with a cost - your body or mind begins to change in strange ways.
  MISS: The truth overwhelms you; you take Harm 2 and experience Ascended Madness for a time.
-

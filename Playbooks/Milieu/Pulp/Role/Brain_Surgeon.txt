@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Brain Surgeon operates at the boundary between medicine and monstrosity, wielding scalpels and probes to dissect not just flesh but thought itself. Where others see patients, you see specimens; where they fear the unknown workings of the mind, you reach in with your tools and make it known - often to everyone's detriment. Your operating theatre is a place of terrible revelations, where memories are excised like tumours and new faculties grafted onto willing or unwilling hosts. You pursue knowledge that warps both subject and surgeon alike, driven by an insatiable curiosity about what lies beneath the skull. The line between healing and maiming has long since blurred for you; all that matters is the experiment, the result, the next cut.
 
 Cantrips:
-- Numb a wound or dull pain temporarily
-- Cause flesh to knit together slightly faster
-- Make your hands steady for delicate work
-- Detect residual brain activity in dead tissue
-- Induce brief, shallow sleep in one creature
-- Create a faint, unsettling smell of ozone and copper
+- Numb a wound or dull pain temporarily.
+- Cause flesh to knit together slightly faster.
+- Make your hands steady for delicate work.
+- Detect residual brain activity in dead tissue.
+- Induce brief, shallow sleep in one creature.
+- Create a faint, unsettling smell of ozone and copper.
 
 1) Mind Probe (Social +INT)
 When you use your surgical tools to probe someone's mind, roll+INT.
@@ -47,4 +47,3 @@ When you deliberately expose yourself to the horrors of the mind to gain power, 
  WIN: You gain a powerful insight or ability that persists for this scene. However, you must adopt a new eccentricity or flaw that others can observe and exploit.
  HIT: You gain power but choose one: you must make an impulsive decision; something ancient takes notice of you; or the power strains your body (take Harm 1).
  MISS: The madness consumes you. You lose control entirely, acting on a delusion that puts you at severe disadvantage until someone intervenes or the scene ends.
-

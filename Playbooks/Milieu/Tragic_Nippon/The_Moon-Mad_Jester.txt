@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Elite) Drive(Rebellion) Weapon(Improvised
 Your laughter cuts deeper than any sword, your tears water the gardens of the damned. The lords call you fool, the peasants name you prophet, and the spirits whisper that you dance on the edge of the world. But when the mask comes off, who weeps beneath? A man? A ghost? Or just the echo of a joke no one remembers?
 
 Cantrips:
-- Make an object appear to float or dance in the air
-- Produce a burst of laughter from empty space
-- Create a momentary illusion of yourself elsewhere in the room
-- Make your voice echo as if spoken by many throats
-- Cause small objects (coins, petals) to multiply briefly
-- Briefly make someone forget what they were about to say
+- Make an object appear to float or dance in the air.
+- Produce a burst of laughter from empty space.
+- Create a momentary illusion of yourself elsewhere in the room.
+- Make your voice echo as if spoken by many throats.
+- Cause small objects (coins, petals) to multiply briefly.
+- Briefly make someone forget what they were about to say.
 
 1) The Fool's Truth (Social +CHA)
 When you mock or reveal a hidden truth through performance, roll+CHA.
@@ -46,4 +46,3 @@ When you remove your persona in a vulnerable moment before another person, roll+
  WIN: Choose one - an ally sees your true face and gains a Clue about your deepest secret; an enemy drops their weapon or turns away recognising your humanity.
  HIT: The mask slips, but choose one - you cannot put it back on the same way; someone uses this moment against you later.
  MISS: There is nothing under the mask. You take Harm 1 and feel hollow for a day, unable to perform even basic social roles.
-

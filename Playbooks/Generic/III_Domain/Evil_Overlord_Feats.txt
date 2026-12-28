@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Elite) Drive(Ambition) Weapon(Heavy) Armou
 The Evil Overlord does not merely rule; they embody dominion itself. Their presence warps the air into something heavier, colder - a weight that settles on the shoulders of all who stand near. They build fortresses not for protection but as monuments to their will, and even in death their subjects remain bound to serve. Yet this power isolates them utterly: their own dread strikes allies as readily as foes, their paranoia turns every gesture into potential betrayal, and when they finally fall, the world itself seems to shudder with their rage.
 
 Cantrips:
-- Flicker a moment of dread that makes one person hesitate
-- Summon a skeletal hand to fetch small objects within reach
-- Darken a room with unnatural, clinging shadow
-- Cause an open wound to fester and bleed more freely
-- Whisper through the wind to speak across a short distance
-- Make nearby bones rattle in warning or mockery
+- Flicker a moment of dread that makes one person hesitate.
+- Summon a skeletal hand to fetch small objects within reach.
+- Darken a room with unnatural, clinging shadow.
+- Cause an open wound to fester and bleed more freely.
+- Whisper through the wind to speak across a short distance.
+- Make nearby bones rattle in warning or mockery.
 
 1) Tyrant's Gaze (Social +CHA)
 When you fix your gaze on someone to dominate or terrify them, roll+CHA.
@@ -41,4 +41,3 @@ When you are brought to the brink of death, roll+STR.
  WIN: You erupt in a final burst that deals Harm 3 to all enemies nearby and leaves you standing at Heart 1.
  HIT: Your wrath strikes true against one enemy for Harm 4, but you collapse afterward, reduced to Heart 0 until someone revives you.
  MISS: The effort shatters something within you; you take Harm 2 and are left unable to act for the rest of this scene as your body gives out entirely.
-

@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The necromancer treats death not as an end but as a material to be worked, shaped, and commanded. Through ritual and study they animate corpses into servants, draw knowledge from the departed, and steal vitality from the living to sustain themselves. Their power grows with each soul harvested and each grave desecrated, yet their creations remain stubbornly half-alive - loyal but unstable, obedient but hungry. The necromancer walks perpetually between life and death, feared by both for what they have learned and what they intend to become.
 
 Cantrips:
-- Summon a wisp of cold mist that obscures vision briefly
-- Cause a small wound to close or reopen at will
-- Make bones rattle and clatter as if alive
-- Chill an object until it becomes brittle enough to break
-- Speak momentarily in the voice of someone recently deceased
-- Create a brief, flickering candle flame from nothing
+- Summon a wisp of cold mist that obscures vision briefly.
+- Cause a small wound to close or reopen at will.
+- Make bones rattle and clatter as if alive.
+- Chill an object until it becomes brittle enough to break.
+- Speak momentarily in the voice of someone recently deceased.
+- Create a brief, flickering candle flame from nothing.
 
 1) Arise! (Magic +INT)
 When you perform a ritual to animate a corpse or assemble body parts into an undead minion, roll+INT.
@@ -44,4 +44,3 @@ When you use necromantic art to fake your own death or cheat the grave, roll+INT
  WIN: You fool everyone, including death itself. You may return to life at any moment you choose, and no one suspects the truth.
  HIT: Most are fooled, but one person knows or strongly suspects. They will watch for signs of your return and may act on their suspicion.
  MISS: Your ruse fails spectacularly. Someone discovers you're alive immediately, and word spreads quickly - your cover is blown to anyone who cares to know.
-

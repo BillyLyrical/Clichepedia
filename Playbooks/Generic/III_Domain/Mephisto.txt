@@ -4,7 +4,13 @@ Signature: Looks(Polished) Background(Outsider) Drive(Ambition) Weapon(Improvise
 
 The archetypal tempter who deals in souls and contracts. Mephisto appears as a charming, well-dressed gentleman offering exactly what mortals crave - knowledge, power, love, revenge - always at a price they cannot foresee. His gifts are genuine but his terms contain teeth that bite back eventually, even for him. He is bound by the logic of deals: he must offer real value to collect real souls, and every contract he signs binds himself as much as his prey. Patient beyond mortal comprehension, he waits centuries for the perfect moment when a clever human will finally sign away their eternity in exchange for something trivial.
 
-Cantrips: Summon quill and parchment for contracts; make your voice echo with unnatural authority; briefly show someone their own reflection aged or decayed; produce the smell of burning paper or brimstone; cause ink to appear on any surface as if written by hand; turn a candle flame blue and cold.
+Cantrips:
+- Summon quill and parchment for contracts.
+- Make your voice echo with unnatural authority.
+- Briefly show someone their own reflection aged or decayed.
+- Produce the smell of burning paper or brimstone.
+- Cause ink to appear on any surface as if written by hand.
+- Turn a candle flame blue and cold.
 
 1) Pact of Eternal Damnation (Thematic +CHA)
 When you offer a mortal a deal in exchange for their soul, roll+CHA.
@@ -41,4 +47,3 @@ When you step through the shadows to appear elsewhere, roll+DEX.
  WIN: You vanish and reappear exactly where you intend, leaving no trace of your passage.
  HIT: You arrive at your destination, but the journey leaves you weakened or disoriented - take Harm 1.
  MISS: You become lost in the void between places; emerge somewhere unexpected and vulnerable to attack.
-

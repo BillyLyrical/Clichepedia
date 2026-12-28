@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The mage pursues mastery over arcane forces through relentless experimentation and grand ambition, yet their powerful spellcraft is perpetually undermined by petty failures - falling during rituals, backfiring cantrips, and humiliating defeats in magical duels. They habitually impose magic on mundane situations, create artifacts with unintended properties, and depend on an unreliable familiar for errands. Their dangerous reputation terrifies ordinary folk while inviting rivalry from other mages who seek to prove superiority through combat or social manoeuvring within magical society.
 
 Cantrips:
-- Telekinetically flick a switch or open a door
-- Conjure a small temporary object (coin, key, candle)
-- Create a brief flash of light or puff of smoke
-- Make an object slightly warmer or cooler
-- Produce a short burst of sound or noise
-- Cause minor static electricity to spark
+- Telekinetically flick a switch or open a door.
+- Coin, key, candle.
+- Create a brief flash of light or puff of smoke.
+- Make an object slightly warmer or cooler.
+- Produce a short burst of sound or noise.
+- Cause minor static electricity to spark.
 
 1) Weird Little Cantrips (Magic +INT)
 When you use gratuitous magic to accomplish a mundane task, roll+INT.
@@ -47,4 +47,3 @@ When you awaken to your true potential as a mage, roll+WIS.
  WIN: You gain access to new and powerful spells; choose one: heal Harm 1 to yourself or an ally, remove a debility affecting you, or gain insight that grants 2 Clues about your current situation.
  HIT: You gain access to new and powerful spells but choose one: you take Harm 1 from the strain, you attract unwanted attention from powerful magical entities, or you lose something valuable to you.
  MISS: You awaken to something terrible; a harmful magical force manifests around you dealing Harm 2 to everyone nearby including yourself.
-

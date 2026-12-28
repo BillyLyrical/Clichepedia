@@ -4,7 +4,13 @@ Signature: Looks(Unassuming) Background(Rural) Drive(Protection) Weapon(Light) A
 
 The future rests in small, uncertain hands. They never asked to be chosen, yet the world bends around them - a tapestry of prophecy and free will where their innocent conviction can reshape fate itself. Will they rise as legend or break beneath its weight? Their power lies not in experience but in purity of purpose; their tragedy is that destiny chose someone too young to understand what it means.
 
-Cantrips: Make a toy float briefly, cause flowers to bloom from barren ground, see faint outlines of nearby magical objects, appear slightly younger or older, create a moment of perfect silence, find your way back to where you started.
+Cantrips:
+- Make a toy float briefly.
+- Cause flowers to bloom from barren ground.
+- See faint outlines of nearby magical objects.
+- Appear slightly younger or older.
+- Create a moment of perfect silence.
+- Find your way back to where you started.
 
 1) The Weight of Prophecy (Narrative +CHA)
 When you confront a moment foretold in legend or prophecy, roll+CHA.
@@ -38,4 +44,3 @@ When you defy destiny itself at the story's climax, roll+WIS.
  WIN: You shatter the prophecy's chains - the future is truly unwritten and your party chooses its own path.
  HIT: You change fate but at terrible personal cost - lose a treasured possession, relationship, or aspect of yourself; describe what.
  MISS: The weight breaks you - you fulfil the prophecy exactly as foretold, not as anyone hoped; take Harm 2.
-

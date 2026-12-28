@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Military) Drive(Ambition) Weapon(Heavy) Ar
 A mortal who has opened themselves to the power of a Chaos god and survived - barely. They channel divine fury through ritual bloodletting, summon lesser daemons, and trade their own flesh for momentary glory. Each act of power costs them something: control, sanity, or life itself. Their patron watches, amused by their struggle.
 
 Cantrips:
-- Bloodletting: Cut your palm to spurt blood at a target within arm's reach (Harm 1).
-- Daemon's Whimper: Summon a wail that makes all nearby hesitate for one moment.
-- Warp Spark: Flicker chaotic energy to ignite flammables or blind momentarily.
-- Flesh Mend: Accelerate healing to close minor wounds over an hour.
-- Omen Read: Glimpse possible futures, gaining one Clue about what approaches.
-- Blood Sigil: Draw a temporary ward in blood against one specific threat for a scene.
+- Cut your palm to spurt blood at a target within arm's reach (Harm 1).
+- Summon a wail that makes all nearby hesitate for one moment.
+- Flicker chaotic energy to ignite flammables or blind momentarily.
+- Accelerate healing to close minor wounds over an hour.
+- Glimpse possible futures, gaining one Clue about what approaches.
+- Draw a temporary ward in blood against one specific threat for a scene.
 
 1) Blood for the Blood God (Risk +CON)
 When you cut yourself open to pour your lifeblood into a strike against an enemy, roll+CON.
@@ -47,4 +47,3 @@ When you abandon training to fight with raw, primal force, roll+STR.
  WIN: For this scene, attacks deal Harm 3 and you're immune to being knocked down; nothing stops your advance.
  HIT: Attacks deal Harm 2 and you can't be knocked down, but enemies get a free attack when ending their turn adjacent to you.
  MISS: Locked in blind rage; attack nearest creature each turn until something kills you or you kill everything within reach.
-

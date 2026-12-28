@@ -4,7 +4,13 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Duty) Weapon(Heavy) Armour
 
 A paladin is a warrior bound by oath to a deity or cause, wielding faith as both shield and sword. Their rigid moral code grants power beyond mortal capacity but demands constant vigilance - every broken tenet weakens them, every act of righteousness strengthens their bond with the divine. They stand between the innocent and the darkness, inspiring allies and terrifying foes alike through unwavering conviction made manifest in steel and prayer.
 
-Cantrips: Produce a small light from your holy symbol; bless food or water to sustain one person for a day; purify a small area from filth or mild corruption; cause a ringing tone that startles nearby creatures; mend minor tears in cloth or leather; speak briefly in a language you do not know.
+Cantrips:
+- Produce a small light from your holy symbol.
+- Bless food or water to sustain one person for a day.
+- Purify a small area from filth or mild corruption.
+- Cause a ringing tone that startles nearby creatures.
+- Mend minor tears in cloth or leather.
+- Speak briefly in a language you do not know.
 
 1) Pray For Guidance (Thematic +WIS)
 When you pray to your deity or ask "what here is evil?" roll+WIS.
@@ -38,4 +44,3 @@ When you interpose yourself between an attack and someone else, roll+CON.
 
 6) Beacon Of Hope (Narrative)
 When you make a heroic stand at the front against overwhelming darkness, everyone fighting alongside you gains courage: they cannot miss their next roll. But all eyes turn to you - enemies prioritise attacking you and your position becomes exposed to danger.
-

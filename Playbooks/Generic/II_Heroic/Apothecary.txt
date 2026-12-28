@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Trade) Drive(Ambition) Weapon(Improvised)
 The apothecary walks between life and death with a mortar and pestle in one hand and a ledger of debts in the other. Every remedy is also a poison; every healing creates an obligation that can be collected later. You deal in humours, herbs, and hidden truths - diagnosing not just ailments but ambitions, prescribing not just cures but consequences. Nobles seek your poisons as eagerly as your antidotes, and you oblige with equal professionalism. Your shop is a parlour of secrets where the sick come to be saved or destroyed, depending on who pays and what they've promised.
 
 Cantrips:
-- Brew a cup of tea that calms or invigorates the drinker
-- Identify any herb, plant, or fungus by sight and smell alone
-- Cause a small wound to close with poultice and whispered words
-- Make a bitter draught taste pleasant enough to swallow willingly
-- Preserve fresh herbs so they never wilt or lose potency
-- Detect poison in food, drink, or salve within arm's reach
+- Brew a cup of tea that calms or invigorates the drinker.
+- Identify any herb, plant, or fungus by sight and smell alone.
+- Cause a small wound to close with poultice and whispered words.
+- Make a bitter draught taste pleasant enough to swallow willingly.
+- Preserve fresh herbs so they never wilt or lose potency.
+- Detect poison in food, drink, or salve within arm's reach.
 
 1) Brew of Life and Death (CRAFTING +INT)
 When you craft a potion, poultice, or remedy for a specific purpose, roll+INT.
@@ -44,4 +44,3 @@ When you leverage your knowledge of rare herbs, poisons, or alchemical secrets t
  WIN: You uncover a powerful substance or formula that can change the course of events. Gain Clue about its source and proper use.
  HIT: Choose 1: Find something useful but it requires dangerous action to obtain; attract attention of rivals who now know what you seek; discover formula but it has hidden cost.
  MISS: Your search leads into trouble - authorities or something worse takes notice, and you must flee or face them immediately.
-

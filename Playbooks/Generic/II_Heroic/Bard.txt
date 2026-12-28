@@ -4,13 +4,13 @@ Signature: Looks(Polished) Background(Trade) Drive(Ambition) Weapon(Improvised) 
 
 The Bard shapes reality through art, weaving song, story, and jest into tools of power. They crave attention and mattering, believing their performances can move hearts and change outcomes. Yet they must constantly risk being ignored or mocked, their grand artistic vision colliding with petty audience reactions. Their talent lies in reading rooms, manipulating emotions, and turning entertainment into leverage - but when the music stops, what remains?
 
-Cantrips (learn one per level):
-- Soothing Hymn: An ally recovers from Harm 1.
-- Anthem of Courage: Clear fear or enchantment from one creature.
-- Countersong: Drown out a sound-based magical effect.
-- Battle Ballad: An ally's next attack deals +1 Harm.
-- Frightening Dirge: A creature feels sudden, sharp fear.
-- Discordant Blast: Stun and deafen an enemy briefly.
+Cantrips:
+- An ally recovers from Harm 1.
+- Clear fear or enchantment from one creature.
+- Drown out a sound-based magical effect.
+- An ally's next attack deals +1 Harm.
+- A creature feels sudden, sharp fear.
+- Stun and deafen an enemy briefly.
 
 1) Song of Courage (Performance +CHA)
 When you sing or play to inspire your allies before or during a challenge, roll+CHA.
@@ -47,4 +47,3 @@ When you weave magic into your performance, choosing one of your known songs, ro
  WIN: You achieve the song's magical effect as described.
  HIT: The effect occurs but with a complication - it affects unintended targets, intoxicates you like wine, or draws unwanted attention. Pick one.
  MISS: Your magical performance fails; the magic recoils and you take Harm 1.
-

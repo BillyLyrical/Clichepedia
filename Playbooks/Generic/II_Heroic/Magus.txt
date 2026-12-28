@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Magus channels power older than civilisation itself - the raw forces of Dreamtime, the archetypes that shape all myth and dream. You do not study spells from books; you invoke the Hero, the Trickster, the Crone, and let them act through your body and voice. Your magic is unstable because it comes from sources with their own agendas, older and stranger than human concerns. Every rite risks drawing attention from things that slumber beneath the world, and every bargain with chthonic spirits costs something real.
 
 Cantrips:
-- Kindle a flame that cannot be extinguished by wind or rain
-- Speak in a voice that echoes as if from great distance
-- Cause small stones to float and hover before you
-- Make your shadow move independently for brief moments
-- Produce the sound of ancient drums from empty air
-- Write symbols in dust that glow faintly then fade
+- Kindle a flame that cannot be extinguished by wind or rain.
+- Speak in a voice that echoes as if from great distance.
+- Cause small stones to float and hover before you.
+- Make your shadow move independently for brief moments.
+- Produce the sound of ancient drums from empty air.
+- Write symbols in dust that glow faintly then fade.
 
 1) Echoes of the Dreamtime (Exploration +WIS)
 When you meditate at a place of ancient power or sacred site, roll+WIS.
@@ -42,4 +42,3 @@ When you draw on the shared dreams of humanity to inspire your allies or manifes
 When you call upon underworld or deep earth spirits for aid, choose one:
 - They help now but claim a debt. Later, they will demand a task from you that may conflict with your goals.
 - You offer a specific sacrifice of value to you personally. The spirits help without claiming future debt, but the sacrifice must be meaningful and immediate.
-

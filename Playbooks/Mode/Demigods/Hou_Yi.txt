@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Protection) Weapon(Exotic)
 The Hou Yi godling walks between heaven and earth, their arrows carving stories into the sky. Once a celestial archer who shot down nine of ten suns, they now choose mortality over divine ease - yet every shot still carries mythic weight. Where does the archer end and the legend begin? Their bowstring hums with ancient power, and even failed shots curve back through time to matter. They stand with mortals against gods, spirits, and fate itself, marked by choices that leave visible scars on body and world alike.
 
 Cantrips:
-- Phoenix-Fletched: An arrow ignites mid-flight, harmless but dazzling.
-- Sky's Rebuke: Whistle to summon a gust that snuffs torches or diverts arrows.
-- Jade-Eyed: Your pupils gleam when spotting lies or hidden things.
-- Ghost String: Pluck your bowstring to produce a sound only spirits hear.
-- Dew-Step: Walk on morning mist as if solid for a few breaths.
-- Nine Sun Memory: Your shadow sometimes has nine flickering heads.
+- An arrow ignites mid-flight, harmless but dazzling.
+- Whistle to summon a gust that snuffs torches or diverts arrows.
+- Your pupils gleam when spotting lies or hidden things.
+- Pluck your bowstring to produce a sound only spirits hear.
+- Walk on morning mist as if solid for a few breaths.
+- Your shadow sometimes has nine flickering heads.
 
 1) Sunpiercer's Mark (COMBAT +WIS)
 When you draw your bow against the impossible, roll+WIS.
@@ -47,4 +47,3 @@ When you call out a foe for single combat before witnesses, roll+CHA.
  WIN: The world holds its breath - no one may interfere until the duel ends. Honour is at stake and all eyes are on you both.
  HIT: The challenge binds you both - if either flees, the earth hinders them. But your opponent gains a moment to prepare or rally support.
  MISS: Your challenge is accepted but on terms favouring your foe. They choose ground, weapon, or time - and intend to use it.
-

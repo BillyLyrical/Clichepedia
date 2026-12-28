@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 The Dimensionalist perceives reality as layered fabric, stitched together by seams that can be unpicked. Where others see solid walls and fixed distances, they glimpse doorways waiting to be opened. Their magic bends space itself - folding corridors into shortcuts, warping rooms into labyrinths, tearing rifts that spill forth things from elsewhere. Yet for all their power over dimensions, they remain oddly grounded in petty concerns: the wrong portal destination, an unwanted visitor crawling through a hastily sealed gap, the embarrassment of arriving at an important meeting via a route that leaves them covered in alien dust.
 
 Cantrips:
-- Make an object briefly weightless
-- Create a small pocket space for storage
-- Bend light around yourself momentarily
-- Teleport a coin or trinket to your hand
-- Produce an echo from another dimension
-- Make a door appear locked when it is not
+- Make an object briefly weightless.
+- Create a small pocket space for storage.
+- Bend light around yourself momentarily.
+- Teleport a coin or trinket to your hand.
+- Produce an echo from another dimension.
+- Make a door appear locked when it is not.
 
 1) Open a Door Where None Exists (Magic +INT)
 When you create a portal to another location, roll+INT.
@@ -45,4 +45,3 @@ When you use spatial manipulation to impress, intimidate, or manipulate others, 
  - Create a dazzling display of floating fragments; they are awed but suspicious
  - Make yourself appear in multiple places at once; they are confused but impressed
  - Shrink or enlarge objects around them; they feel small but grateful
-

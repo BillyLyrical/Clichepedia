@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Improvis
 You have touched the secret heart of the universe and found it weeping. The sutras speak of enlightenment, but you have seen the teeth behind the smiling Buddha. Your rituals can bend reality, yet each miracle stains your karma blacker. They call your path heretical - but when the hungry ghosts come calling, even emperors beg for your cursed blessings.
 
 Cantrips:
-- Trace a protective sigil in ash that repels minor spirits for one hour
-- Whisper a mantra that calms an agitated animal or frightened child
-- Burn incense to reveal footprints or recent passage invisible to others
-- Tie a red thread that binds two objects together spiritually for a day
-- Chant a verse that makes a single candle burn with cold, blue light
-- Sprinkle salt to mark a boundary that small creatures hesitate to cross
+- Trace a protective sigil in ash that repels minor spirits for one hour.
+- Whisper a mantra that calms an agitated animal or frightened child.
+- Burn incense to reveal footprints or recent passage invisible to others.
+- Tie a red thread that binds two objects together spiritually for a day.
+- Chant a verse that makes a single candle burn with cold, blue light.
+- Sprinkle salt to mark a boundary that small creatures hesitate to cross.
 
 1) Blood Ink Sutra (Magic +WIS)
 When you write a sacred text in forbidden materials - blood, ashes, or poison - roll+WIS.
@@ -41,4 +41,3 @@ When you consume a ritual substance to transcend mortal limits, choose one: Ghos
 
 6) Nioh's Whisper (Narrative)
 When you stand at death's door, the wrathful deities offer you three bargains: return to life with a mission from the hells; die but curse your killer with seven generations of misfortune; become a hungry ghost bound to your unfinished business. If you refuse all three, roll+WIS. On 10+ you transcend mortality entirely. On a miss, something worse than death claims you - and it remembers your name.
-

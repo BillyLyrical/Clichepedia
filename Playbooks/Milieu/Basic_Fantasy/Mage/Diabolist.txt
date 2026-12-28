@@ -5,12 +5,12 @@ Signature: Looks(Polished) Background(Academic) Drive(Ambition) Weapon(Improvise
 A scholar of hell who trades in souls and contracts. The Diabolist believes every problem can be solved with the right deal, the right price, and the right moment to sign. They carry the weight of obligations owed to beings older than the world, yet maintain an air of effortless control. Their ambition is boundless; their patience for mortal limitations is not.
 
 Cantrips:
-- Produce a small flame that does not burn or consume fuel
-- Make objects smell faintly of sulphur and old parchment
-- Cause shadows to move independently for a brief moment
-- Speak in a voice that echoes as if from far away
-- Make coins or trinkets briefly glow red-hot without melting
-- Create the sound of distant chains rattling
+- Produce a small flame that does not burn or consume fuel.
+- Make objects smell faintly of sulphur and old parchment.
+- Cause shadows to move independently for a brief moment.
+- Speak in a voice that echoes as if from far away.
+- Make coins or trinkets briefly glow red-hot without melting.
+- Create the sound of distant chains rattling.
 
 1) Dark Pact (Social +CHA)
 When you make a deal with a devil or demon, roll+CHA.
@@ -47,4 +47,3 @@ When you die with a soul promised to hell, roll+CON.
  WIN: Infernal power restores you; you return to life with your soul intact and gain an infernal boon - choose one: resist fire, see in darkness, or speak any language.
  HIT: You are restored but tainted - your soul is now partially bound to the underworld; mark a lasting physical change and owe another debt.
  MISS: Death claims you; your soul is dragged to hell as promised.
-

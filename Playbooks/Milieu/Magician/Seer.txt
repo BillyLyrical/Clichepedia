@@ -44,4 +44,3 @@ When you confront your reflection in fate's tapestry, roll+INT.
  WIN: You gain insight into your own destiny and how to shape it going forward.
  HIT: The reflection is distorted; choose one: you see only a fragment of truth, or doubt fills you about your path.
  MISS: The reflection consumes you momentarily; you lose yourself and take Harm 1 as reality snaps back.
-

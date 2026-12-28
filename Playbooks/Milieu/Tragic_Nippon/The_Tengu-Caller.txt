@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Ambition) Weapon(Light) A
 
 You walk the razor wind between worlds, where crows whisper secrets of the dead and mountain spirits howl your true name. Once you sought enlightenment; now you bargain with capricious yokai, trading fragments of your humanity for their power. The storms obey you, but command costs sanity, and one day the winds will claim you forever.
 
-Cantrips: Summon a crow to perch on your shoulder. Make leaves rustle as if someone approaches. Cool the air around you in summer heat. Send a whisper carried on wind to nearby ears. Cause a sudden gust to scatter papers or dust. Make your voice echo as if from far away.
+Cantrips:
+- Summon a crow to perch on your shoulder.
+- Make leaves rustle as if someone approaches.
+- Cool the air around you in summer heat.
+- Send a whisper carried on wind to nearby ears.
+- Cause a sudden gust to scatter papers or dust.
+- Make your voice echo as if from far away.
 
 1) Voice of the Black-Winged Ones (Social +WIS)
 When you converse with crow spirits or the dead, roll+WIS.
@@ -35,4 +41,3 @@ When you listen to whispers where death lingers, choose one: learn its last trag
 
 6) The Price of the Sky's Favor (Thematic)
 At each session start, the GM tells you what the wind stole from you and what the crows demand before dawn. If you obey, slip further from humanity by losing one human trait permanently. If you refuse, your powers wane until next session; you cannot use Moves 2 or 3.
-

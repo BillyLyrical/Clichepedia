@@ -2,7 +2,7 @@
 
 This grimoire collects the rites and invocations of the Divine Blessing tradition, a path of magic that draws upon radiant grace to shield, inspire, and sustain those who walk in peril. Its workings are not mere tricks but solemn transactions with higher powers; each blessing demands faith, focus, or sacrifice, whether it be the caster's own stamina, the life force of attending priests, or strict adherence to divine taboos. The spells herein protect small parties from ambush, turn the tide of skirmishes through miraculous luck, and fortify entire domains against siege and despair. Yet the balance is fragile: a misfired prayer can shatter morale, corrupt supplies, or invite the attention of dark forces hungry for equilibrium. Those who wield this magic serve as beacons of hope to armies and civilians alike, but they must tread carefully, for cosmic grace exacts its price when faith wavers or ambition overreaches.
 
-Cantrips
+Cantrips:
 - Light a candle that never burns out or goes extinguished by wind.
 - Purify a cup of water, making it fresh and drinkable instantly.
 - Warm your hands or those nearby with a gentle divine radiance.
@@ -84,4 +84,3 @@ When you reach into the cosmic order to bestow a permanent blessing upon your do
  WIN: Harm, famine, and tragedy are structurally minimised throughout the region, establishing a golden age of peace and abundance.
  HIT: The domain is blessed, but choose 1: without hardship, mortal growth and ambition stagnate completely, a dark cosmic entity awakens to restore balance, or your individual consciousness is absorbed into the universal aura.
  MISS: The cosmic scales tip out of balance for the region, plunging it into an age of unmitigated calamity and suffering. Mark XP.
-

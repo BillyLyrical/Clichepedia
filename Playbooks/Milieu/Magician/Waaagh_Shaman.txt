@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Rural) Drive(Ambition) Weapon(Heavy) Armou
 The OG Waaagh Shaman channels the collective psychic energy of all Orc-kind into raw, chaotic power. They claim divine visions from Gork and Mork while actually tapping into something older and less comprehensible - the Waaagh! itself. Their magic is spectacular but unstable; every surge risks spiraling into explosions, mutations, or worse. They lead by inspiring frenzy in their boyz, even as they struggle to control the very energy they unleash.
 
 Cantrips:
-- Waaagh Spark: Flicker of green energy that startles or briefly illuminates
-- Squig Call: Attract a single squig to scurry nearby and sniff about
-- Gork's Grumble: Low rumble from your chest that unsettles listeners
-- Mushroom Pop: Small mushroom sprouts and bursts, releasing irritating spores
-- Green Glow: Your eyes or weapon glow faintly green for a moment
-- Waaagh Echo: Repeat someone's last words back in a distorted, echoing voice
+- Flicker of green energy that startles or briefly illuminates.
+- Attract a single squig to scurry nearby and sniff about.
+- Low rumble from your chest that unsettles listeners.
+- Small mushroom sprouts and bursts, releasing irritating spores.
+- Your eyes or weapon glow faintly green for a moment.
+- Repeat someone's last words back in a distorted, echoing voice.
 
 1) Channel the Waaagh! (Magic +WIS)
 When you draw on the collective psychic energy of all Orc-kind to empower yourself or your boyz, roll+WIS.
@@ -44,4 +44,3 @@ When you create a protective field of Waaagh! energy around yourself and nearby 
  WIN: A stable green field forms that absorbs incoming attacks; enemies within range feel intimidated and must act cautiously.
  HIT: The field is unstable; choose 1: it flickers out at an inconvenient moment, it causes itching and distraction to those inside, or it lasts only briefly before collapsing.
  MISS: The field collapses violently; everyone inside takes Harm 2 from the backlash of chaotic energy.
-

@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Martial) Ar
 You have walked every road and slain every beast that could be found. Now the spirits of the wild claim you as their sovereign, an unseen guardian for all who journey beyond the horizon. Your humanity slips like sand through clenched fists; each victory over the world binds you deeper to it until you can no longer tell where you end and the wilderness begins. You are both its master and its last prey.
 
 Cantrips:
-- Footfall of the Ghost Stag: your steps leave no trace, not even in snow or mud.
-- Carrion's Kiss: rot or renew a handful of organic matter with a touch.
-- Hound's Bargain: a local beast brings you a small gift in exchange for a favour owed.
-- Veil of Mists: a thin fog obscures you when you stand still.
-- Thorn-Tongue: your words prickle and sting, leaving splinters in the mouths of liars.
-- Blood Compass: a drop of your blood always points toward the greatest danger nearby.
+- Your steps leave no trace, not even in snow or mud.
+- Rot or renew a handful of organic matter with a touch.
+- A local beast brings you a small gift in exchange for a favour owed.
+- A thin fog obscures you when you stand still.
+- Your words prickle and sting, leaving splinters in the mouths of liars.
+- A drop of your blood always points toward the greatest danger nearby.
 
 1) Paths Unwalked (Exploration +WIS)
 When you step beyond the known world into uncharted territory, roll+WIS. On a 10+, choose 3; on a 7-9, choose 2:
@@ -44,4 +44,3 @@ When you consume the heart of a worthy kill, roll+CON to absorb its essence.
  WIN: Gain a fleeting aspect of its nature such as speed or glare until dawn; your humanity remains intact.
  HIT: You gain the aspect but become less human; describe one animal trait you now possess permanently for the scene.
  MISS: The essence overwhelms you; take Harm 2 and you must hunt again before resting or lose your own heart to the wilds.
-

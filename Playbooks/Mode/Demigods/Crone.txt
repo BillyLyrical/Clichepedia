@@ -5,12 +5,12 @@ Signature: Looks(Eccentric, Ragged) Background(Rural, Outsider) Drive(Protection
 The Crone is wise woman and witch, midwife to life and death alike. She knows the price of every blessing and the truth behind every bargain. Her hands bring forth children and cut threads of fate; her knowledge comes through blood, pain, and the willingness to see what others bury. She nurtures with one hand and curses with the other, understanding that both are necessary.
 
 Cantrips:
-1) Knot of Binding - A simple knot holds a promise; break it and the oath-breaker suffers misfortune.
-2) Crow's Counsel - A nearby bird caws at the right moment, offering a clue or warning.
-3) Hearth's Whisper - Fire murmurs fragments of distant conversations to you.
-4) Moon's Balm - Your touch soothes menstrual cramps or the pains of age for an hour.
-5) Shadow's Lullaby - Humming a tune makes a child (or childlike creature) sleep instantly.
-6) Salt and Spit Ward - A quick gesture turns thresholds briefly unwelcoming to evil.
+- A simple knot holds a promise; break it and the oath-breaker suffers misfortune.
+- A nearby bird caws at the right moment, offering a clue or warning.
+- Fire murmurs fragments of distant conversations to you.
+- Your touch soothes menstrual cramps or the pains of age for an hour.
+- Humming a tune makes a child (or childlike creature) sleep instantly.
+- A quick gesture turns thresholds briefly unwelcoming to evil.
 
 1) Blood and Moon Wisdom (Magic +CON)
 When you shed your own blood in ritual or childbirth, roll+CON.
@@ -41,4 +41,3 @@ When you stare into a person's eyes and speak their fate aloud, roll+WIS.
 
 6) The Bitter Brew (Crafting)
 When you concoct a potion from memory and whatever ingredients are at hand, choose one: it works exactly as intended but tastes of regret to the drinker; it works with an unintended side effect that benefits someone else present; or it fails entirely but reveals a hidden truth about whoever drinks it.
-

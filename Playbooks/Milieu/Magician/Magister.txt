@@ -49,4 +49,3 @@ When you engage in magical combat with a rival wizard, roll+CHA.
  WIN: You gain the upper hand and force your opponent to yield or flee.
  HIT: You win but choose one: the duel draws unwanted attention; backlash causes physical strain (-1 ongoing until rest); unpredictable effects cause collateral damage.
  MISS: Your rival gains advantage and the duel escalates beyond either of your control, threatening bystanders.
-

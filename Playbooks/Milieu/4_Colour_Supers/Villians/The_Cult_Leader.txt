@@ -47,4 +47,3 @@ When you lead your cult in an esoteric ritual, roll+INT.
  WIN: The ritual achieves one eerie effect: a target suffers waking nightmares; a location becomes blessed or cursed by your presence; you summon a minor obedient entity such as a whispering shadow.
  HIT: It works but leaves a physical mark - a stain, symbol, or extra participant no one remembers inviting to the ceremony.
  MISS: The ritual summons something unwanted that mocks you before departing. Your followers witness this humiliation and their faith wavers visibly.
-

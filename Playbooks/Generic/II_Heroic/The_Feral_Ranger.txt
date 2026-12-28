@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Survival) Weapon(Light) Armo
 A feral, semi-druidic guide who prefers animals to people. You track what others cannot see and move through the world like a rumour. Your animal familiar tolerates your company - it watches, scouts, and occasionally helps when it feels like it. You read signs of spirits lingering in places, find paths where none seem to exist, and understand that nature's indifference is both protection and threat. Civilisation views you with suspicion; you view it as temporary shelter before returning to the wild.
 
 Cantrips:
-- Grow a thorned vine to snare or trip (Flora)
-- Call birds to scatter attention or carry small items (Fauna)
-- Summon a brief fog bank for concealment (Weather)
-- Kindle a flame without tinder or spark (Elemental)
-- Heal a minor wound on yourself or an animal (Restoration)
-- Sense the direction of flowing water within half a mile (Flora)
+- Flora.
+- Call birds to scatter attention or carry small items (Fauna).
+- Weather.
+- Elemental.
+- Restoration.
+- Sense the direction of flowing water within half a mile (Flora).
 
 1) The Arrow Finds Its Mark (COMBAT +DEX)
 When you take a shot at range through wilderness terrain or in poor visibility, roll+DEX.
@@ -44,4 +44,3 @@ When you sink into the memory of a place to learn what happened here after first
  WIN: You see the full truth - past events, hidden passages, buried secrets. Ask three questions and receive clear answers. The place reveals a useful relic nearby or grants safe passage.
  HIT: You see fragments, but the vision costs you. Choose one: take Harm 1 from the strain, reveal your location to something ancient watching, or lose something personal to the memory.
  MISS: The land shows you what it wants you to see and binds you to serve it - perhaps tending a grove, protecting an animal, or never leaving this region again.
-

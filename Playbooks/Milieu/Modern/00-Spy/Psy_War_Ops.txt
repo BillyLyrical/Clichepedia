@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Military) Drive(Ambition) Weapon(Improvi
 The Psy War Op wages war not with bullets or blades but with ideas, fears, and perceptions. They slip into the minds of others like smoke through cracks, planting suggestions that bloom into "original" thoughts, reading secrets before they're even fully formed, and projecting terror so potent it unravels entire organisations from within. But every mind they enter leaves a residue on them - fragments of alien hopes and despairs that accumulate until they can barely distinguish their own psyche from the chorus of others. They are architects of reality for everyone around them while increasingly losing grip on what is real for themselves.
 
 Cantrips:
-- Whisper in the ear: Project a thought directly into someone's mind as if it were their own
-- Mental fog: Make someone forget a minor detail or recent event
-- Empathic pulse: Sense the dominant emotion in a room without knowing specifics
-- Psychic static: Create momentary confusion, making people mishear or misunderstand
-- Memory highlight: Make a specific memory more vivid and accessible to someone
-- Thought shield: Briefly make your mind unreadable for a few seconds
+- Project a thought directly into someone's mind as if it were their own.
+- Make someone forget a minor detail or recent event.
+- Sense the dominant emotion in a room without knowing specifics.
+- Create momentary confusion, making people mishear or misunderstand.
+- Make a specific memory more vivid and accessible to someone.
+- Briefly make your mind unreadable for a few seconds.
 
 1) Read Their Mind (Social +INT)
 When you probe someone's thoughts to learn a secret or intention, roll+INT.
@@ -43,4 +43,3 @@ When you alter someone's perception of reality through psychic means, roll+INT.
 
 6) The Weight of Minds (Thematic)
 When you have used your psychic abilities on three or more people in the same scene, you may choose to absorb their mental strain into yourself instead of letting it affect them. You take Harm 1 but they are unaffected by your manipulations' side effects. If you do this while already carrying psychic weight from a previous use, take Harm 2 instead and describe what fragments of their minds cling to you.
-

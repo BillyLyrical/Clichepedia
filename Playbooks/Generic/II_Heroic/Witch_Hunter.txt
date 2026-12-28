@@ -5,12 +5,12 @@ Signature: Looks(Imposing) Background(Clerical) Drive(Devotion) Weapon(Martial) 
 A fanatical pursuivant of witchcraft and heresy, armed with bogus proofs and genuine conviction. You smell the Devil's work in every mole, birthmark, and unexplained misfortune. Your zeal is infectious, your methods questionable, and your faith absolute - until something real answers back.
 
 Cantrips:
-- Trace salt line that burns those who cross it
-- Make iron filings reveal hidden enchantments
-- Speak in a voice that compels brief silence
-- Produce a convincing holy relic from thin air
-- Smell witchcraft within ten feet (once per day)
-- Bind wrists with spectral rope for one minute
+- Trace salt line that burns those who cross it.
+- Make iron filings reveal hidden enchantments.
+- Speak in a voice that compels brief silence.
+- Produce a convincing holy relic from thin air.
+- Once per day.
+- Bind wrists with spectral rope for one minute.
 
 1) By the Signs I Shall Know Thee (Social +CHA)
 When you accuse someone of witchcraft before witnesses, roll+CHA.
@@ -47,4 +47,3 @@ When you perform a ritual to protect yourself from witchcraft, roll+WIS.
  WIN: You are shielded from supernatural harm for the rest of the scene; any curses or hexes targeting you fail automatically.
  HIT: Protection works but is unstable; maintain it by speaking prayers aloud at all times, or it drops when you are distracted or wounded.
  MISS: Your ritual backfires, attracting the attention of something truly malevolent that now knows your location and your fear.
-

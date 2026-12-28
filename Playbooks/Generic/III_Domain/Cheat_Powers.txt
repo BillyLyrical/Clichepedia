@@ -3,7 +3,13 @@ Signature: Looks(Unassuming) Background(Outsider) Drive(Survival) Weapon(Improvi
 
 You were plucked from your ordinary life and dropped into a world of swords, sorcery, and systemic absurdity. Armed with cheat abilities that warp reality itself, you navigate this new existence while grappling with the growing cost of every miracle you perform. The natives treat you as special - sometimes deservedly, often not - but each use of your power leaves scars on the world and on yourself. You are both saviour and calamity, a god in training who still remembers what it felt like to be human.
 
-Cantrips: Summon a familiar device from your old world for one use; freeze time around you for three heartbeats; heal Harm 1 by burning away a cherished memory; open a pocket dimension to store items temporarily; read the hidden stats of any creature or object; undo your last action as if it never happened.
+Cantrips:
+- Summon a familiar device from your old world for one use.
+- Freeze time around you for three heartbeats.
+- Heal Harm 1 by burning away a cherished memory.
+- Open a pocket dimension to store items temporarily.
+- Read the hidden stats of any creature or object.
+- Undo your last action as if it never happened.
 
 1) Wait, That's Not How Physics Works Here (Exploration +INT)
 When you apply old-world logic to solve a problem in this world, roll+INT.
@@ -40,4 +46,3 @@ When you alter a fundamental rule of reality, roll+INT.
  WIN: It's done - describe the new law. But sacrifice something to anchor it: a memory, a loved one, or your connection to your home world.
  HIT: It works but reality resists - a Paradox Entity hunts you, or your change begins unraveling everything else.
  MISS: You become the anomaly - the world starts deleting you. You have 3 sessions to fix it or fade from existence (take Harm 4).
-

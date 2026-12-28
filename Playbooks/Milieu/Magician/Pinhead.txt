@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Duty) Weapon(Exotic) Armou
 The Hell Priest arrives not with malice but with an invitation. You are the emissary of Leviathan, offering mortals what they truly crave: experience beyond their fragile comprehension. Pain and pleasure are the same coin; you merely turn it over to show them both sides. Your hooked chains bind not just flesh but fate itself, drawing souls into the labyrinth where suffering becomes sacrament.
 
 Cantrips:
-- A hook extends from your skin to snag a distant object
-- Your voice echoes as if from another room or dimension
-- Pain becomes pleasure for one creature for a moment
-- You leave behind the smell of ozone and old blood
-- Chains clank in an empty corridor, unseen by anyone
-- Someone's wound briefly reopens, then seals shut
+- A hook extends from your skin to snag a distant object.
+- Your voice echoes as if from another room or dimension.
+- Pain becomes pleasure for one creature for a moment.
+- You leave behind the smell of ozone and old blood.
+- Chains clank in an empty corridor, unseen by anyone.
+- Someone's wound briefly reopens, then seals shut.
 
 1) The Lament Configuration (Magic +INT)
 When you open or manipulate the puzzle box to summon, bind, or reshape reality: roll+INT.
@@ -44,4 +44,3 @@ When you command your legion to act - not through a roll but by choosing what pr
 - They do exactly as ordered, but you must reveal a personal secret to the table about your own suffering in Hell.
 - They interpret your wishes creatively, acting on their own twisted understanding; describe how they misunderstand you.
 - They obey fully and eagerly, but one of them marks someone present for future attention - name who and why.
-

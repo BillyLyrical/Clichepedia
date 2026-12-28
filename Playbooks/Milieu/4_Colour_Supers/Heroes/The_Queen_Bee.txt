@@ -4,12 +4,12 @@ Signature: Looks(Polished, Striking) Background(Elite, Underworld) Drive(Ambitio
 A razor-sharp social manipulator ruling through influence rather than force. She commands rooms with a glance, trades in secrets and obligations, and never lifts a finger when someone else can do the work. Her empire is built on perception, gossip, and the careful cultivation of debt - one scandal away from collapse at any moment.
 
 Cantrips:
-- The Freeze-Out: A cold stare that silences and excludes instantly.
-- Poisoned Compliment: Sweet words that linger like a knife twist.
-- The Entourage: Loyal followers who amplify your presence and will.
-- The Paparazzi Whisper: Leak just enough to shape the narrative.
-- The False Ally: Pretend to help while setting them up for a fall.
-- The Wardrobe Malfunction: Strategic distraction to steal focus.
+- A cold stare that silences and excludes instantly.
+- Sweet words that linger like a knife twist.
+- Loyal followers who amplify your presence and will.
+- Leak just enough to shape the narrative.
+- Pretend to help while setting them up for a fall.
+- Strategic distraction to steal focus.
 
 1) Darling, You Wouldn't Dare (Social +CHA)
 When you freeze someone with sheer social dominance, roll+CHA.
@@ -46,4 +46,3 @@ When you publicly fail or lose face, roll+CON.
  WIN: You lash out viciously, inflicting Harm 1 on the source of your humiliation.
  HIT: You retreat to rebuild your image but take -1 forward until reasserting dominance.
  MISS: The failure defines you; everyone remembers this moment forever.
-

@@ -4,7 +4,13 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 
 The wizard pursues power through knowledge and covenant with forces beyond mortal ken. Every spell is a trade, every insight a debt incurred. They grow not by collecting spells but by deepening their relationship with the unseen architecture of reality - gaining mastery while losing pieces of themselves: memories, senses, days of life. Their ambition is cosmic; their costs are intimate and petty.
 
-Cantrips: Light or snuff a candle. Chill a drink or warm cold hands. Mend a small tear in cloth or paper. Make an object briefly weightless. Cause a faint eerie sound from nowhere. Write a message only one person can read.
+Cantrips:
+- Light or snuff a candle.
+- Chill a drink or warm cold hands.
+- Mend a small tear in cloth or paper.
+- Make an object briefly weightless.
+- Cause a faint eerie sound from nowhere.
+- Write a message only one person can read.
 
 1) Read the Weave (Magic +WIS)
 When you study a magical phenomenon, object, or location for at least a minute, roll+WIS.
@@ -40,4 +46,3 @@ When you create a new form of magic never seen before, roll+INT.
  WIN: It works. You define its effect and cost. Magic has a new colour in the world.
  HIT: It works but choose one: it only works for you, it demands a terrible cost each use, or it spreads uncontrollably to others.
  MISS: The magic is real but was never yours to give. Something else now knows it exists and will come claiming it.
-

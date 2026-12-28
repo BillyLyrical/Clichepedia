@@ -5,12 +5,12 @@ Signature: Looks(Imposing, Striking) Background(Outsider, Elite) Drive(Ambition,
 The White Witch rules through cold authority and ancient enchantments. She commands fear as readily as winter itself, turning rivals to stone and binding dark powers in pacts sealed with ice. Her magic preserves but isolates; her kingdom endures in eternal frost while she yearns for recognition that never comes. Beautiful, cruel, and lonely, she mistakes stasis for perfection and control for love.
 
 Cantrips:
-- Create a patch of slick ice to make footing treacherous
-- Chill any drink or food instantly with a touch
-- Form a brief shield of frost that deflects one blow
-- Make your breath visible as dramatic cold mist at will
-- Freeze a lock shut solid with a moment's concentration
-- Summon a flurry of snowflakes to obscure vision momentarily
+- Create a patch of slick ice to make footing treacherous.
+- Chill any drink or food instantly with a touch.
+- Form a brief shield of frost that deflects one blow.
+- Make your breath visible as dramatic cold mist at will.
+- Freeze a lock shut solid with a moment's concentration.
+- Summon a flurry of snowflakes to obscure vision momentarily.
 
 1) Queen's Decree (Social +CHA)
 When you command subjects or rivals with the weight of your crown, roll+CHA.
@@ -41,4 +41,3 @@ You can freeze any single person's courage with your presence and voice. When yo
 
 6) Mirror of Ice (Exploration)
 When you consult your enchanted mirror for truth, it reveals either an enemy's next move or which ally conceals their intentions - your choice. But the cold seeps into you; take Harm 1 as the frost claims a piece of your warmth in exchange for knowledge.
-

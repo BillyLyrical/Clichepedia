@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Clerical) Drive(Duty) Weapon(Improvised)
 A sage who has glimpsed truth and now walks among mortals, seeking to share what they have learned. They meditate, advise, manipulate reality through will alone, and accept the karmic consequences of every deed. Their presence makes people examine their lives - for better or worse. They pursue detachment while remaining hopelessly involved in worldly affairs, offering wisdom that often confuses as much as it clarifies.
 
 Cantrips:
-- Calm a frightened animal or child instantly
-- Make a small object float briefly
-- Sense the emotional state of anyone nearby
-- Heal a minor wound with touch and concentration
-- Create an illusion of silence in a noisy place
-- Foresee one immediate danger within the next hour
+- Calm a frightened animal or child instantly.
+- Make a small object float briefly.
+- Sense the emotional state of anyone nearby.
+- Heal a minor wound with touch and concentration.
+- Create an illusion of silence in a noisy place.
+- Foresee one immediate danger within the next hour.
 
 1) Inner Peace (Recovery +WIS)
 When you meditate or focus on your breathing to heal, roll+WIS.
@@ -46,4 +46,3 @@ When you attempt to share your enlightenment with someone willing to learn, roll
  WIN: You teach them something profound that changes their perspective permanently. They become your devoted disciple.
  HIT: You enlighten them but also challenge or offend them deeply. They respect the truth but resent how it was delivered.
  MISS: Your teaching fails entirely. They misunderstand you completely or turn against you, spreading a distorted version of your wisdom to others.
-

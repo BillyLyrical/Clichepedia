@@ -4,12 +4,12 @@ Signature: Looks(Imposing) Background(Rural) Drive(Survival) Weapon(Improvised) 
 The Orc Butcher-Surgeon treats death as raw material to be worked into survival. Where others see corpses, they see resources: bones for tools, organs for rituals, meat for the pot, knowledge in the wounds. Their healing is crude stitching done with wire and sinew; their craft leaves scars on everyone involved, themselves included. They are not saviors but pragmatists who understand that every cut has a purpose and a price. In their world, the happy ending is simply surviving long enough to make use of what remains.
 
 Cantrips:
-- Sharpen any blade with a drop of blood for one use
-- Bind a minor wound with spider-silk thread from your kit
-- Preserve meat or organs against rot for one day
-- Read the cause of death from wounds on a fresh corpse
-- Make tools hum low to steady your hands while working
-- Call small scavengers (rats, crows) to gather around a body
+- Sharpen any blade with a drop of blood for one use.
+- Bind a minor wound with spider-silk thread from your kit.
+- Preserve meat or organs against rot for one day.
+- Read the cause of death from wounds on a fresh corpse.
+- Make tools hum low to steady your hands while working.
+- Call small scavengers (rats, crows) to gather around a body.
 
 1) Bonecarver's Craft (Crafting +WIS)
 When you harvest bones or organs from a fallen foe, roll+WIS.
@@ -43,4 +43,3 @@ When you study a corpse to learn its weaknesses, roll+CHA.
  WIN: You gain valuable knowledge about the creature's anatomy and vulnerabilities that will help against others of its kind.
  HIT: You learn something useful but the process leaves you haunted by the corpse's final moments; share this vision with one ally or keep it secret and bear it alone.
  MISS: The corpse's spirit rises briefly to attack you, dealing Harm 1 before fading back into the rotting flesh.
-

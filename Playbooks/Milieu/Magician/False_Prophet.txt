@@ -5,12 +5,12 @@ Signature: Looks(Polished) Background(Clerical) Drive(Ambition) Weapon(Improvise
 The OG False Prophet is a charismatic fraud who builds power through manufactured miracles and carefully staged revelations. They perform divine authority with theatrical conviction, knowing full well the mechanisms behind each wonder - hidden salves, concealed flames, rehearsed prophecies that conveniently come to pass. Their greatest talent is not deception itself but making others want to be deceived; they offer salvation wrapped in spectacle, faith packaged as entertainment. The tragedy of their position is simple: every successful miracle makes them more convincing and therefore more vulnerable when eventually exposed. They must perpetually escalate their performances while maintaining the fragile fiction that they channel genuine power rather than merely imitate it.
 
 Cantrips:
-- Produce a convincing flame or light from hidden sources
-- Make water appear in an empty vessel through concealed means
-- Speak with unnatural authority and resonance for brief moments
-- Create the illusion of sacred symbols appearing on surfaces
-- Heal minor wounds with salves, bandages, and showmanship
-- Make objects seem blessed or cursed through careful handling
+- Produce a convincing flame or light from hidden sources.
+- Make water appear in an empty vessel through concealed means.
+- Speak with unnatural authority and resonance for brief moments.
+- Create the illusion of sacred symbols appearing on surfaces.
+- Heal minor wounds with salves, bandages, and showmanship.
+- Make objects seem blessed or cursed through careful handling.
 
 1) False Revelation (Social +CHA)
 When you claim to receive a divine vision or message to sway others in a critical moment, roll+CHA.
@@ -44,4 +44,3 @@ When you are challenged on your authority, faith, or right to lead by followers,
  WIN: Choose two: they yield completely; their challenge becomes proof of your power in the eyes of observers; you learn a secret about them that could be used later (gain 1 Clue); one among them joins your flock out of conviction.
  HIT: They accept your authority for now but remain hostile and will seek another opportunity to undermine you, or they expose some minor truth about you - a past lie or contradiction - that others present now know.
  MISS: They expose something significant about you - evidence of fraud, a major contradiction in your teachings, or proof you lack genuine power - and those present turn against you or begin openly questioning your leadership.
-

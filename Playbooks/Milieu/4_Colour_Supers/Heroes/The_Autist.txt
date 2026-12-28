@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Academic) Drive(Curiosity) Weapon(Improvi
 A brilliant but socially awkward detective who perceives the world as patterns, codes, and systems to be decoded. Where others see people, The Autist sees predictable behaviours; where others see chaos, they see hidden order waiting to be cracked. Their obsessive attention to detail reveals truths no one else notices, but their literal mind and sensory sensitivities create complications that even their genius cannot always overcome. They fight crime not with fists or gadgets alone, but by reading the code of human nature itself.
 
 Cantrips:
-- Fidget spinner that doubles as a lockpick tool
-- Noise-cancelling earplugs tuned to specific frequencies
-- Tactile stress ball containing hidden micro-camera
-- Scripted conversation cards for social situations
-- Weighted lapel pin that aids balance and focus
-- Pattern-recognition glasses highlighting anomalies
+- Fidget spinner that doubles as a lockpick tool.
+- Noise-cancelling earplugs tuned to specific frequencies.
+- Tactile stress ball containing hidden micro-camera.
+- Scripted conversation cards for social situations.
+- Weighted lapel pin that aids balance and focus.
+- Pattern-recognition glasses highlighting anomalies.
 
 1) Read The Tell (Social +WIS)
 When you study a person's micro-expressions, posture, or speech patterns to discern their true state:
@@ -43,4 +43,3 @@ When the environment becomes chaotic with competing stimuli - noise, light, move
  WIN: You filter the chaos perfectly, identifying one crucial detail others miss entirely. Describe it to the GM.
  HIT: You find what you need but at a cost. Choose one: suffer Harm 1 from stress, become temporarily disoriented for the rest of the scene, or fixate on an irrelevant detail that distracts your allies.
  MISS: The stimuli overwhelm your processing capacity. You must withdraw to a quieter space or lose all ability to analyse until you do; if unable to withdraw, take Harm 2 and act on instinct rather than insight.
-

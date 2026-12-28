@@ -5,12 +5,12 @@ Signature: Looks(Striking) Background(Outsider) Drive(Devotion) Weapon(Improvise
 You are a shard of a fallen god, sharp-edged and brittle. Your body cracks with luminous fissures when you exert yourself, and each use of your divine remnant risks further breaking. You walk the knife's edge between ruin and rebirth - will you become a vessel for new divinity, or merely the last echo of something greater? Power comes through fracture; every triumph costs you a piece of what remains.
 
 Cantrips:
-- Glinting Step: Your footprints shimmer like crushed crystal briefly
-- Silvered Fracture: A crack in your skin glows when lies are spoken near you
-- Echoing Break: When you snap your fingers, the sound lingers seconds too long
-- Splinter-Tongue: Your voice sometimes comes from reflective surfaces nearby
-- Pale Mirror: Still water shows your reflection as you were before the breaking
-- Godsblood: Your wounds weep liquid starlight or molten gold
+- Your footprints shimmer like crushed crystal briefly.
+- A crack in your skin glows when lies are spoken near you.
+- When you snap your fingers, the sound lingers seconds too long.
+- Your voice sometimes comes from reflective surfaces nearby.
+- Still water shows your reflection as you were before the breaking.
+- Your wounds weep liquid starlight or molten gold.
 
 1) Godshatter Strike (Combat +STR)
 When you channel divine wrath through your fractured form in combat, roll+STR.
@@ -44,4 +44,3 @@ When you speak with the voice of your dead god to deliver a final truth or comma
 
 6) Kintsugi Soul (Thematic)
 When you embrace your fractures as strength and choose to resist death at a cost, trade a piece of your divinity to survive what would otherwise kill you. Describe the missing shard and how it is replaced - with gold, void, or something else entirely. This becomes both armour (resist Harm 1 from all sources) and wound (choose one permanent limitation: lose a sense, forget a name, or speak only in echoes).
-

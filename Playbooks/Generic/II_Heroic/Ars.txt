@@ -5,12 +5,12 @@ Signature: Looks(Eccentric) Background(Clerical) Drive(Devotion) Weapon(Improvis
 The Ars practitioner treats exorcism as high drama and demonology as a repertory theatre. They announce their presence with grand gestures, speak in declamatory verse when confronting evil, and insist that every ritual must be performed before an audience - even if that audience consists only of the afflicted and themselves. Their magic is genuine but inseparable from its staging; the spell exists within the performance, not apart from it. They carry holy water in ornate goblets, brandish silver crucifixes like sceptres, and will not begin an exorcism until they have arranged the room to their satisfaction.
 
 Cantrips:
-- Produce a puff of theatrical smoke that obscures vision for a moment
-- Make your voice boom like a stage barker across any room
-- Cause a small object to rattle and tremble as if possessed
-- Light or snuff out any flame with a snap of your fingers
-- Create the sound of applause, boos, or gasps from empty air
-- Make your shadow move independently for a brief instant
+- Produce a puff of theatrical smoke that obscures vision for a moment.
+- Make your voice boom like a stage barker across any room.
+- Cause a small object to rattle and tremble as if possessed.
+- Light or snuff out any flame with a snap of your fingers.
+- Create the sound of applause, boos, or gasps from empty air.
+- Make your shadow move independently for a brief instant.
 
 1) The Grand Entrance (PERFORMANCE +CHA)
 When you make a dramatic entrance upon a scene or declare yourself to foes and audience alike:
@@ -44,4 +44,3 @@ When you demand recognition, tribute, or a reaction from an audience mortal or s
  WIN: They give it freely and generously; you gain leverage over them in the immediate situation.
  HIT: They comply but attach conditions, strings, or expectations that will trouble you later.
  MISS: Silence falls, or worse - boos echo back at you. You suffer social Harm 1 from their contempt.
-

@@ -5,12 +5,12 @@ Signature: Looks(Unassuming) Background(Academic) Drive(Duty) Weapon(Light) Armo
 The Stoic cultivates an inner citadel of reason against the world's chaos. They endure pain without complaint, analyse situations with detached clarity, and project a calm that steadies others in crisis. Their discipline is both strength and cage - they master their emotions so thoroughly that sometimes they cannot tell which feelings are genuine and which have been suppressed into silence.
 
 Cantrips:
-- Still your breath until all nearby noise fades for a moment
-- Focus your gaze until one detail becomes overwhelmingly clear
-- Shut out pain by refusing to acknowledge it, even briefly
-- Stand perfectly balanced, unaffected by wind or tremor
-- Recall any text you have read with perfect fidelity
-- Speak once in a tone that demands immediate silence
+- Still your breath until all nearby noise fades for a moment.
+- Focus your gaze until one detail becomes overwhelmingly clear.
+- Shut out pain by refusing to acknowledge it, even briefly.
+- Stand perfectly balanced, unaffected by wind or tremor.
+- Recall any text you have read with perfect fidelity.
+- Speak once in a tone that demands immediate silence.
 
 1) Dichotomy of Control (Thematic +WIS)
 When overwhelmed by factors beyond your control, focus only on what you can influence. roll+WIS.
@@ -47,4 +47,3 @@ When retreating into your inner fortress of reason, building walls against exter
  WIN: You emerge renewed, having fortified your mind; all current stress clears and you feel absolute clarity.
  HIT: The citadel protects you but also isolates you; you are restored but distant from others for the rest of the scene.
  MISS: Something breaches the walls during your retreat - an intrusive thought or memory that causes Harm 1 of mental strain.
-

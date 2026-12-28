@@ -4,12 +4,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Ambition) Weapon(Light) Armo
 A small green mind fused to a large instinctive body, the Goblin Wolf Rider is never truly alone. The wolf is partner, mount, weapon and sometimes adversary in a symbiotic dance of teeth and cunning. They howl at the moon not for romance but because it makes them feel bigger than they are - and sometimes, under certain skies, it actually does.
 
 Cantrips:
-- Howl to wake any sleeping creature within earshot
-- Make your wolf's eyes glow faintly in darkness
-- Smell fear on one nearby creature per scene
-- Growl that sounds like something larger than you
-- Track fresh footprints for one minute of real time
-- Share a single thought with your wolf without speaking
+- Howl to wake any sleeping creature within earshot.
+- Make your wolf's eyes glow faintly in darkness.
+- Smell fear on one nearby creature per scene.
+- Growl that sounds like something larger than you.
+- Track fresh footprints for one minute of real time.
+- Share a single thought with your wolf without speaking.
 
 1) Wolfpack's Howl (Social +CHA)
 When you howl to rally allies or terrify foes, roll+CHA.
@@ -42,4 +42,3 @@ When you have a moment to plan with your wolf before an encounter, describe how 
 
 6) Moonlit Howl (Magic)
 When night falls and you howl at a full moon with your wolf, both of you are changed for the rest of the night. You gain heightened senses - see in darkness, hear whispers across fields - but also primal urges: hunger for raw meat, aversion to fire, and an irresistible need to run when you see open sky. The GM will remind you of these urges at key moments.
-

@@ -4,12 +4,12 @@ Signature: Looks(Ragged) Background(Underworld) Drive(Survival) Weapon(Improvise
 You know every alley, sewer grate, and abandoned building in the city because you have lived among them. You move through the urban underbelly like a ghost - unseen until it is too late for those who hunt you. The streets are your shelter, your arsenal, and your enemy; you survive by being invisible, adaptable, and always ready to vanish into the shadows that birthed you.
 
 Cantrips:
-- Sewer Ghost Maneuver: Pre-planned escape route through storm drains or abandoned tunnels.
-- Newspaper Armour: Layers of scavenged materials provide 1 Armour but look like rags.
-- Bottlecap Caltrops: Scatter modified caps and broken glass to slow pursuers.
-- Graffiti Code: Hidden markings only the streetwise understand for messages or warnings.
-- Flash-Bang Trash: Rigged canister of powdered chemicals for a quick, dirty distraction.
-- Rat Familiar: A trained city rat that fetches small items or scouts ahead unseen.
+- Pre-planned escape route through storm drains or abandoned tunnels.
+- Layers of scavenged materials provide 1 Armour but look like rags.
+- Scatter modified caps and broken glass to slow pursuers.
+- Hidden markings only the streetwise understand for messages or warnings.
+- Rigged canister of powdered chemicals for a quick, dirty distraction.
+- A trained city rat that fetches small items or scouts ahead unseen.
 
 1) Ghost in the Streets (Stealth +DEX)
 When you move unseen through the city's underbelly - alleys, rooftops, sewers, or abandoned buildings - roll+DEX.
@@ -43,4 +43,3 @@ When you endure hardship, deprivation, or torture - cold, hunger, beatings, or i
  WIN: You suffer no lasting effects and may turn the situation to your advantage.
  HIT: You hold out but choose one: take Harm 1 from exhaustion, leave a mark they will remember, or become indebted to someone dangerous.
  MISS: You break; they get what they want from you.
-

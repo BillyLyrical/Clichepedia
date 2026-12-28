@@ -4,12 +4,12 @@ Signature: Looks(Unassuming) Background(Outsider) Drive(Survival) Weapon(Improvi
 You wear the faces of the dead, but their ghosts whisper in your bones. Once human, now a vessel for forgotten sorrows, you survive by becoming others while slowly losing yourself. The world sees only the mask, never the fracture beneath. Each borrowed life draws you closer to someone else's fate until even you cannot tell where they end and you begin.
 
 Cantrips:
-- Shift your eyes to glow faintly in darkness
-- Make your voice echo as if from far away
-- Cause a brief chill that makes nearby people uneasy
-- Leave behind a scent of old paper or incense when moving quickly
-- Make your shadow detach and move independently for a moment
-- Cause small objects to tremble without touching them
+- Shift your eyes to glow faintly in darkness.
+- Make your voice echo as if from far away.
+- Cause a brief chill that makes nearby people uneasy.
+- Leave behind a scent of old paper or incense when moving quickly.
+- Make your shadow detach and move independently for a moment.
+- Cause small objects to tremble without touching them.
 
 1) Echo Of The Fallen (Magic +CHA)
 When you assume the form of a recently deceased person, roll+CHA.
@@ -46,4 +46,3 @@ When you willingly surrender your form to a vengeful spirit, erasing your name a
 - Become them entirely; the GM tells you their final wish and you gain their power until it is fulfilled.
 - Wear their face as armour; take Harm 2 but they cannot claim your soul - only your flesh.
 - Bargain with them first; ask one question about what they want before committing to any form of surrender.
-

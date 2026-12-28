@@ -2,7 +2,7 @@
 
 This grimoire records the relational magic of shamanism, where power flows not from mastery but from negotiation with spirits, ancestors, animals, and the land itself. The practitioner walks between the Three Worlds - Upper, Lower, and Middle - bearing a spiritual wound that is both vulnerability and source of strength. Every working carries a toll: vitality, sanity, memory, or lifespan given to heal, guide, and protect the community. The drum serves as horse to the spirit world; without it, no journey can be made. A shaman who uses this power for personal gain becomes a sorcerer, and that path leads to madness and ruin.
 
-## Cantrips
+Cantrips:
 - Toss sage onto coals and read the smoke's direction.
 - Whistle once on a bone flute to mark your presence.
 - Press bare feet to earth and feel the nearest water.
@@ -10,9 +10,9 @@ This grimoire records the relational magic of shamanism, where power flows not f
 - Trace a circle in dust to ward off small pests.
 - Sing softly to make a single raindrop fall upward.
 
-## Spells
+Spells
 
-### Tier I - Minor Magic (Anytime)
+Tier I - Minor Magic (Anytime)
 
 1) Read the Smoke (I, Divination/Exploration, WIS)
 When you toss sacred herbs onto a fire and read the rising smoke patterns for immediate guidance:
@@ -50,7 +50,7 @@ When you lay your hands on a wounded person, singing a healing song to draw on a
  HIT: The healing works, but choose 1: it takes a full hour of ritual time, the healing drains you (take 1 fatigue), or the healing is temporary - the wounds return if the target does not rest properly.
  MISS: The target's condition worsens; their fever spikes and their wounds weep. Mark XP.
 
-### Tier II - Standard Magic (Once per Scene OR Cost)
+Tier II - Standard Magic (Once per Scene OR Cost)
 
 7) Ask the Ancestors (II, Divination/Social, CHA)
 When you sit at a sacred fire and call upon your ancestors by name to ask for guidance on a difficult decision affecting your group:
@@ -76,7 +76,7 @@ When you invoke your power animal and allow its spirit to flow through you, temp
  HIT: The transformation works, but choose 1: it lasts only minutes, you cannot fully control the animal instincts and must act according to the animal's nature, or the transformation leaves you exhausted at -1 for the rest of the session.
  MISS: The animal spirit overwhelms you; you fully become the beast, losing your human mind and attacking friend and foe alike until subdued. Mark XP.
 
-### Tier III - High Magic (Once per Scene AND Cost)
+Tier III - High Magic (Once per Scene AND Cost)
 
 11) Weather-Singer (III, Weather/Magic, CHA)
 When you stand on a high place and sing to the wind, rain, and clouds to change the weather across your domain:
@@ -89,4 +89,3 @@ When you perform an all-night drumming and dancing ritual to call upon the entir
  WIN: The land or people are healed - drought ends, plague lifts, curse breaks, or community sickness cleanses. The spirits are grateful and your name will be sung in their songs for generations.
  HIT: The healing works, but choose 2: you age a decade, the spirits demand a permanent sacrifice such as losing a power animal connection, the healing takes a week of constant ritual, the healing is imperfect with some scars remaining, or the spirits are so pleased they decide to stay and become more present - which is not always a blessing.
  MISS: The healing fails catastrophically; the spirits are offended, the land grows sicker, and you are marked as a shaman who failed their people. Mark XP.
-

@@ -4,12 +4,12 @@ Signature: Looks(Eccentric) Background(Outsider) Drive(Curiosity) Weapon(Light) 
 You walk the boundary where feline paws become human hands. The nekomata bring you secrets from beyond the grave, their forked tails flickering with ghost-light. But every purr carries a price, every gift comes with claws. One day, you'll forget which side of the threshold you belong on... and the cats won't remind you.
 
 Cantrips:
-- Summon a stray cat to scout ahead unseen
-- Make your voice carry on the wind for one sentence
-- See animal tracks that lead nowhere and back again
-- Cause a single hair to fall from any creature nearby
-- Hear the thoughts of cats within earshot as simple urges
-- Make your shadow move independently for three heartbeats
+- Summon a stray cat to scout ahead unseen.
+- Make your voice carry on the wind for one sentence.
+- See animal tracks that lead nowhere and back again.
+- Cause a single hair to fall from any creature nearby.
+- Hear the thoughts of cats within earshot as simple urges.
+- Make your shadow move independently for three heartbeats.
 
 1) Spirit-Sake Revelations (Social +CHA)
 When you share sake with a spirit-cat at dusk or dawn, roll+CHA.
@@ -37,4 +37,3 @@ When you play ken with ghost-cats at midnight, wager something of value and roll
 
 6) Nekomata's Final Offer (Thematic +CHA)
 When facing certain death, the nekomata offer escape. Choose one: become one of them but forget your human heart; die and live nine times as their familiar in the spirit world; or refuse and face oblivion with dignity. There are no kind endings for those who traffic with the in-between - only different kinds of loss.
-

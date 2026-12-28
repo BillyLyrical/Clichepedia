@@ -5,12 +5,12 @@ Signature: Looks(Ragged) Background(Outsider) Drive(Devotion) Weapon(Improvised)
 They walk the twilight road between court and gutter, their songs stitching together the frayed edges of history and memory. The shogun's halls echo with their satires, the battlefield dead sigh at their laments, and the foxes mimic their love songs. But every tale they tell wears them thinner, until one day they may vanish - just another verse in someone else's ballad.
 
 Cantrips:
-- Hum a tune that makes one person momentarily forget your face
-- Snap your fingers to produce the sound of distant rain or wind
-- Whisper a word that echoes as if spoken by many voices
-- Pluck an invisible string to create a brief, haunting melody
-- Sing a note that causes candles to flicker and shadows to dance
-- Murmur a phrase that makes one small object seem older than it is
+- Hum a tune that makes one person momentarily forget your face.
+- Snap your fingers to produce the sound of distant rain or wind.
+- Whisper a word that echoes as if spoken by many voices.
+- Pluck an invisible string to create a brief, haunting melody.
+- Sing a note that causes candles to flicker and shadows to dance.
+- Murmur a phrase that makes one small object seem older than it is.
 
 1) Blade Hidden in Verse (Social +CHA)
 When you mock or praise a powerful figure before an audience, roll+CHA.
@@ -47,4 +47,3 @@ When you feel death approaching and compose your final ballad, roll+DEX.
  WIN: Your song becomes a living thing - bird, wind, or curse that carries your voice beyond death.
  HIT: The song works but consumes your body; you survive as only the melody, trapped in it forever.
  MISS: Death arrives before the last note; your story ends here unless someone else sings it on.
-

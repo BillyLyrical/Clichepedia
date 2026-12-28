@@ -2,7 +2,7 @@
 
 A grimoire steeped in the folk magic of the Eastern courts, where paper talismans ward off restless spirits, salt circles bind minor yōkai, and folded cranes carry whispered messages across ruined woodlands. Its pages record transactions with the unseen world - offerings of rice to forest birds for omens, shiny trinkets traded for secrets, ceremonial sake poured to lull great monsters into stupor. The tradition demands constant vigilance; wards burn down quickly, disguises shatter at a touch, and fox-spirit curses can turn back on their caster. Yet when performed correctly - the sacred dance, the polished bronze mirror held aloft, the blade swung through gathering clouds - it channels divine radiance itself, purging blight from entire domains and restoring hope where darkness had settled.
 
-Cantrips
+Cantrips:
 - Flick your wrist to conjure a small paper crane that flutters away.
 - Whisper an old rhyme and a nearby bird chirps back once.
 - Scatter salt in a circle; minor spirits pause at its edge.
@@ -83,4 +83,3 @@ When you perform a sacred, ecstatic dance to summon the radiance of Amaterasu ba
  WIN: Absolute divine light floods the domain - all dark curses within its borders dissolve instantly, undead hosts turn to ash, blights clear from the land, and hope is restored across the stronghold.
  HIT: The sun returns, but choose 1: the blinding light permanently alters the landscape, the high gods demand an immediate grand shrine built in tribute, or the caster is left physically blind for three days.
  MISS: The celestial doors slam shut permanently. Deep darkness settles over the land, empowering hostile spirits across the realm. Mark XP.
-

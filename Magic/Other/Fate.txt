@@ -2,7 +2,7 @@
 
 This grimoire treats reality as an intricate tapestry woven from countless threads of probability, each strand representing a possible outcome waiting to be drawn taut or severed entirely. Its practitioners learn to read the subtle signs that foreshadow events and nudge outcomes through careful intervention in the fabric of chance. The magic operates on a principle of transactional balance - every thread pulled tightens another somewhere else, and fortune borrowed must eventually be repaid with interest. Notable among its users are the Oracle Guilds who maintain prophecy archives across major trade cities, and the enigmatic Threadwrights who operate in shadow to alter the fates of kings and merchants alike. The atmosphere surrounding this tradition is one of solemn inevitability mixed with quiet hope; practitioners understand that while they cannot create new threads, they can guide existing ones toward more favourable configurations, always mindful that the loom itself watches and remembers every alteration made.
 
-Cantrips
+Cantrips:
 - Flick a coin; it hovers briefly before landing, showing you luck's current tilt.
 - Sense which of two immediate paths carries slightly better fortune for today.
 - Cause a dropped item to land softly as if caught by an unseen hand.
@@ -81,4 +81,3 @@ When you perform an epic ritual during a siege or major set-piece to erase or re
  WIN: The regional timeline permanently shifts; the chosen historical event never occurred within this domain, reshaping local power structures and alliances to match the new reality.
  HIT: History rewrites itself locally, but choose 1: temporal paradoxes tear through the domain, spawning strange anomalies and creatures from other times, all memory of your original identity is erased from the region's populace, or the altered history creates new enemies where old ones once stood loyal.
  MISS: The threads of time collapse around you within the domain, trapping you in a timeless void while local reality shatters into fragmented possibilities. Mark XP.
-

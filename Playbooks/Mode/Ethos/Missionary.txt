@@ -45,4 +45,3 @@ When you take extreme measures to further your mission, roll+WIS.
 6) Humble Servant (Social)
 When you admit your mistakes plainly to those around you, stating what you got wrong and how you intend to make amends...
 You earn their respect and they tell you something true that you needed to hear. Anyone judging you harshly must reconsider their opinion openly.
-
