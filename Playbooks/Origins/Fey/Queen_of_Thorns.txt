@@ -1,0 +1,44 @@
+[III] Queen of Thorns | Heart: 3
+Caster: Level III: Primal (Flora), Eldritch (Curse), Illusion (Glamour)
+Signature: Looks(Striking) Background(Outsider) Drive(Revenge) Weapon(Exotic) Armour(None) Mobility(Foot) Kit(Esoteric)
+
+Sovereign of the bramble court, you reign where the thornwood closes over the paths and no mortal is welcome. Shut out of a christening, a feast, a kingdom's gratitude, you answered by growing hedges where halls once stood. Elven of bearing, ancient of root, you trade in gifts with hidden teeth, a slumber no ordinary kiss breaks, and green witchfire that remembers every debt. Your court has no walls, only hedges; your justice has no mercy, only timing.
+
+Cantrips:
+- Summon a single black thorn to pin or wound.
+- Wither or bloom wild roses at a touch.
+- Whisper a winter chill into any room you enter.
+- Let your shadow move independently for a moment.
+- Turn your tears into small, sharp stones.
+- Make a mirror show an ugly, aged reflection.
+
+1) I Was Not Invited (Social +CHA)
+When you appear at a feast, wedding, or christening from which you were barred, roll+CHA.
+ WIN: All present feel the chill of your presence; you speak one truth that someone there must acknowledge aloud.
+ HIT: They acknowledge it, then turn on one another in blame; choose who bears the shame.
+ MISS: Your entrance is mocked and forgotten; another steals the moment, and you gain a lasting grudge against them.
+
+2) Curse of Eternal Slumber (Narrative +INT)
+When you pronounce a curse upon a child or a new beginning, name a near-impossible breaking condition and roll+INT.
+ WIN: The curse binds exactly as spoken; the condition you named is the only door out.
+ HIT: The curse binds, but a rival nearby overhears one detail of its loophole and will use it.
+ MISS: Pride makes you declare the curse aloud; every guest learns its terms and one gains a Clue to breaking it.
+
+3) The Forest Remembers (Magic)
+When you stand on wild ground and command the thornwood, choose one:
+ - Raise walls of bramble no blade can cut for one hour.
+ - Open eyes in every leaf so nothing hidden escapes your sight.
+ - Send roots up to trip and bind all who oppose you within sight.
+The forest obeys your sorrow, not your whims; toward those you mark it keeps its own slow malice.
+
+4) Gift of Despair (Social +WIS)
+When you bestow a gift whose beauty conceals a curse, roll+WIS.
+ WIN: They accept it gratefully and owe you one service, to be called when you choose.
+ HIT: They see the trap and take it anyway; you may name one cost they will pay later.
+ MISS: Your malice shows; the gift turns grotesque in their hands and every onlooker sees your treachery.
+
+5) Shape of the Nightmare (Risk)
+When petty magic fails and you need true terror, become a colossus of woven thorn. Breathe green witchfire that deals Harm 3 to all in its path. After one scene you must rest or take Harm 1 from strain. Some stand and fight; most flee.
+
+6) Mistress of All Evil (Narrative)
+When you have publicly asserted your dominion through some grand act of malice, call once per session upon the smaller peoples of the thornwood. Choose one host - thorn imps, hollow shadows, or hedge-wights - and set them to one task this session: guard a place, harass enemies, or deliver a message. If they fail, your assertion was insufficient; make your next act louder.
