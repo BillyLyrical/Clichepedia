@@ -1,8 +1,8 @@
 #!/usr/bin/env perl
 #
-# build-site - turn the Clichepedia content tree into an HTML site.
+# make-html.pl - turn the Clichepedia content tree into an HTML site.
 #
-# USAGE: build-site [options]
+# USAGE: make-html.pl [options]
 #
 #   --out DIR       output directory (default: <repo>/_HTML)
 #   --only ROOT     build a single content root (Playbooks, Magic, ...)
@@ -12,7 +12,7 @@
 #   -h, --help
 #
 # Content roots: Playbooks Bestiary Magic SparkTables Adventures Lands Trappings Rules
-# Source root is the repo root (this script lives at <repo>/bin/build-site).
+# Source root is the repo root (this script lives at <repo>/bin/make-html.pl).
 
 use strict;
 use warnings;
@@ -62,7 +62,7 @@ $out = File::Spec->rel2abs($out);
 die "Source root '$src' does not look like the repo (no Playbooks/)\n"
     unless -d File::Spec->catdir($src, 'Playbooks');
 
-print "build-site: $src -> $out\n" unless $quiet;
+print "make-html.pl: $src -> $out\n" unless $quiet;
 
 my $res = Build::build(
     src    => $src,
