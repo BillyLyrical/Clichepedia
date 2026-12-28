@@ -1,5 +1,5 @@
 
-I have MANY playbooks unsorted in Playbooks/Incoming/
+I have MANY playbooks unsorted in Playbooks/Staging/
 they need to be sorted out and assigned to directories
 
 We prolly need many more Genre directories
