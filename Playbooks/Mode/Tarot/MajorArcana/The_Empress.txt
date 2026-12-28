@@ -1,0 +1,39 @@
+[I] Tarot / The Empress | Heart: 2
+Signature: Looks(Striking) Background(Rural) Drive(Protection) Weapon(Martial) Armour(Light) Mobility(Foot) Kit(Survival)
+
+The living womb of the world who brings forth life and abundance from barren ground. Your generosity is boundless, but what you create grows beyond your control - vines strangle as readily as they shelter, and those you nurture become dependent on your endless giving. You radiate raw creative force that inspires devotion and terror in equal measure, forever caught between the mother who protects and the garden that consumes all it touches.
+
+1) Comforting Touch (Recovery +WIS)
+When you tend someone wounded in body or spirit with steady hands and care, roll+WIS.
+ WIN: They mend deeply; the wound leaves no scar and they feel genuinely understood by you.
+ HIT: They steady up but stay strained; choose one - they grow dependent on your presence, the care stings or aches badly, or they can barely move for an hour.
+ MISS: The care goes wrong and uncovers a deeper rot; they take Harm 1 from the rough treatment and you spot something troubling about their state.
+
+2) Wild Growth (Exploration +WIS)
+When you shape the living terrain around you using natural growth, thickets, brush, or wildness in the scene, roll+WIS.
+WIN: The surrounding growth works for you; it provides shelter, concealment, or a clear way through just as you intended.
+HIT: The growth gets away from you; choose one - it spreads too far and traps someone inside, it draws hungry creatures in, or it gives way and fades within an hour.
+MISS: The wild turns vicious on everyone nearby; the tangle or thrash deals Harm 2 to whoever is closest before settling down.
+
+3) Satiate Hunger (Social +CHA)
+When you share food, drink, or real comfort you have put together yourself with someone in need, roll+CHA.
+ WIN: They are well fed and restored; choose two - they back you as an ally, they let slip a secret to you, or their hostility toward you eases.
+ HIT: They take it but stay wary; choose one - they suspect strings attached, what they take in shifts them subtly, or they talk up your generosity and draw eyes.
+ MISS: They turn it down and it goes bad fast; they take Harm 1 from spoiled food or bad fare and hold a grudge against you.
+
+4) Radiance of Life (Exploration +DEX)
+When you push through harsh ground by leaning on your own stamina and grit, roll+DEX.
+ WIN: The ground opens up for you; choose two - you carve a clean route ahead, you pick up on what is growing or hiding close by, or you leave clear signposts to trace your way back.
+ HIT: You grind through but pay for it; choose one - the push drains you for Harm 1, the way closes up behind you and traps followers, or you draw something that preys on the weak or spent.
+ MISS: The terrain beats you back; you take Harm 2 and lose your bearings in unfamiliar ground.
+
+5) Nurturing Sanctuary (Permission)
+When you set up a safe camp or sheltered pocket for allies to rest and recover, it wards off minor pests or small threats and speeds natural recovery by half. Even so, it can draw bigger predators and will not hold up against a deliberate attack or fire.
+
+6) Mother's Wrath (Combat +CON)
+When you throw everything you have into defending what you have built or cared for, roll+CON.
+ WIN: You hit with overwhelming force; your foe is broken and your own drive rebounds, clearing 1 Harm.
+ HIT: The push lands hard but leaves marks; choose one - your swing or surge catches nearby allies for Harm 1, the ground around you gets chewed up and stripped bare, or you push past your limit and take Harm 2.
+ MISS: The backlash hits you full force; you take Harm 3 and what you were trying to protect takes heavy damage.
+ 
+ 

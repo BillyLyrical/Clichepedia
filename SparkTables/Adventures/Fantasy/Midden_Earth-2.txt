@@ -1,0 +1,339 @@
+===== Adventure 1 : The Delve =====
+
+### 1. Foundation
+
+1. [PATRON] hires [PARTY] to recover [THING] from a drowned arcade near [PLACE] - rising tidewater narrows the window before the lower levels flood completely.
+2. [ALLY] brings [PARTY] a water-stained chart of [PLACE] - the route bypasses a checkpoint held by [SIDE] but passes through a radiation pocket.
+3. [PARTY] finds [MARK] trapped in a half-submerged stairwell at [PLACE] - saving them means abandoning half the salvage gear before [EVENT] hits.
+4. [FOE] claims salvage rights over [PLACE] and blocks the entry shaft - [PARTY] must bribe, trick, or slip past before nightfall.
+5. [PARTY] uncovers [SECRET] in a ruined ledger at [PLACE] - a warlock-vicar has already sent agents to claim [THING] first.
+6. [EVENT] forces [PARTY] off their planned road toward [PLACE] - taking [RIDE] through marshy ruins costs extra time, coin, or strength.
+
+### 2. Obstacle
+
+1. Flooded concourse gates block access to [PLACE] - [PARTY] must rig a winch or pry rusted iron while stagnant water rises around their knees.
+2. A clanking old-world sentry patrols the hall guarding [THING] - moving quietly means staying out of sight and keeping static-noise down.
+3. [FOE] sets up an ambush at the collapsed breach into [PLACE] - [PARTY] has to fight or negotiate while footing is slick with oil and broken glass.
+4. [ALLY] refuses to cross a humming psychic-static threshold in [PLACE] - [PARTY] must soothe their dread or push forward short-handed.
+5. A collapsed ceiling seals the main tunnel out of [PLACE] - [PARTY] must find a narrow maintenance crawlway and pay the [PRICE] of leaving heavy loot behind.
+6. [SIDE] patrols the upper level above [PLACE] - [PARTY] must stay hidden overhead while a rival crew argues in the dark below.
+
+### 3. Complication
+
+1. [MARK] turns out to have a hidden pact tied to [THING] - keeping [MARK] alive puts [PARTY] in the crosshairs of [FOE].
+2. [PARTY] finds [THING] is a single rare bang-stick with only one cartridge left - every member of [PARTY] has a different idea of who should keep it.
+3. Rising water and [EVENT] cut off [PARTY]'s boat or [RIDE] outside [PLACE] - staying dry means striking a desperate bargain with a local ferryman or scavenger.
+4. [SECRET] inside a server-bunker log reveals [PATRON] sent [PARTY] into [PLACE] as expendable bait - [ALLY] urges turning the tables.
+5. A radiation pocket flares near [THING] - [PARTY] must decide whether to rush in for a short exposure or spend precious time finding a lead-lined detour.
+6. [SIDE] arrives at the surface entrance demanding a cut of whatever [PARTY] hauls out of [PLACE] - [PARTY] is trapped underground with dwindling air and light.
+
+### 4. Reversal
+
+1. A sudden surge of tidewater and [EVENT] floods the corridor behind [PARTY] - they must push deeper into unfamiliar ruins to reach a higher vent.
+2. [FOE] captures [ALLY] in the dark of [PLACE] - [PARTY] must trade [THING] or risk [ALLY] being dragged off as a thrall.
+3. [THING] malfunctions or proves heavier than expected - hauling it out of [PLACE] slows [PARTY] to a crawl while something wakes in the gloom.
+4. [MARK] panics in the psychic static and gives away [PARTY]'s hiding spot - [PARTY] must quiet [MARK] before [SIDE] closes the trap.
+5. A rival delver band breaches the upper shaft and drops rubble onto [RIDE] - [PARTY] loses their quick escape just as [PRICE] climbs higher.
+6. [SECRET] about the ruin's true purpose comes to light - [THING] is tied to a failing containment seal that threatens the whole district.
+
+### 5. Climax
+
+1. [PARTY] corners [FOE] inside the vault holding [THING] - fighting in tight quarters risks triggering an old-world hazard or losing [THING] to the deep water.
+2. [EVENT] strikes at the worst possible moment in [PLACE] - [PARTY] must haul [THING] and keep [ALLY] moving while the structure groans around them.
+3. [SIDE] corners [PARTY] at the exit shaft demanding [THING] and [PRICE] - [PARTY] can parley, bluff with a bang-stick, or fight through a narrow choke point.
+4. [MARK] tries to claim [THING] alone to pay off a devilish debt - [PARTY] must stop [MARK] before the bargain draws [FOE] straight to the surface.
+5. [PATRON]'s agents arrive at the ruin mouth to seize [THING] by force - [PARTY] must decide whether to hand it over, hide it in the muck, or break out.
+6. A rogue old-world war-machine blocks the final climb out of [PLACE] - [PARTY] must outwit its pattern or use salvage and terrain to slip past.
+
+### 6. Resolution
+
+1. [PARTY] hauls [THING] into the open air above [PLACE] - [PRICE] leaves the crew battered, sick, or heavily indebted for what they gained.
+2. [ALLY] survives the delve changed by what they saw or touched in [PLACE] - trust inside [PARTY] shifts under the weight of [SECRET].
+3. [PATRON] pays out or reneges once [THING] is in hand - [PARTY] must decide whether to collect quietly, cut ties, or settle scores.
+4. [EVENT] reshapes the flooded ruin around [PLACE] - the way back is lost or opened to new scavengers chasing rumours of [PARTY]'s haul.
+5. [MARK] slips away with part of [SECRET] or a scrap of salvage - a new threat or bargain takes root for the next stretch of the road.
+6. [SIDE] claims victory over the ruin while [PARTY] slips into the mud with what remains - survival feels less like triumph than another hard mile earned.
+
+===== Adventure 2 : The Marches =====
+
+### 1. Foundation
+
+1. [MARK], a minor border-lord or syndic, falls dead in the mud at [PLACE] - rival heirs and reiver scouts already eye the unguarded grain-store and charter-chest.
+2. [PATRON] hires [PARTY] to carry a contested land-charter out of [PLACE] - tainted reivers are pressing across the flooded march before dawn.
+3. [ALLY] warns [PARTY] that hungry, desperate reivers are raiding for winter mash and thralls near [PLACE] - a rival claimant has secretly invited them in.
+4. [PARTY] discovers [SECRET] hidden inside a parish or guild ledger at [PLACE] - proving a claimant's charter is forged could spark a local blood-feud.
+5. [EVENT] hits the river valley outside [PLACE] - [PARTY] must decide whether to reinforce the palisade with locals or rescue [MARK] trapped in an outlying croft.
+6. [FOE] sets a toll-line on the road to [PLACE] - reaching the keep on [RIDE] means paying [PRICE] in coin, grain, or sworn service to [SIDE].
+
+### 2. Obstacle
+
+1. Rotting timber ramparts and a choked moat leave [PLACE] vulnerable to a reiver rush - [PARTY] has scant hours and raw labour to shore up the line.
+2. A tainted Briton war-band blocks the flooded causeway into [PLACE] - [PARTY] must find a sunken ford, strike a hard bargain, or fight on slick ground.
+3. [MARK] refuses to surrender the seal-ring or grain-keys at [PLACE] - [PARTY] must win [MARK]'s trust or outmanoeuvre desperate kin crowding the hall.
+4. [SIDE] dispatches an armed envoy and a pale wight advisor to [PLACE] - [PARTY] must navigate competing claims without signing away the valley's future.
+5. Thralls taken in an earlier raid are held in a stockade near [PLACE] - freeing them risks alerting [FOE] before [PARTY] can slip away.
+6. [ALLY] clashes with a neighbour over old water-rights and a stolen pig outside [PLACE] - petty feuds threaten to fracture the defence just as horns blow.
+
+### 3. Complication
+
+1. [PARTY] learns [PATRON]'s claim to [PLACE] rests on a blood-pact with [SIDE] - backing [PATRON] binds the whole settlement to a terrible [PRICE].
+2. Starving reivers outside [PLACE] turn from proud raiders into desperate, reckless killers - feeding or parleying with them risks turning [ALLY] against [PARTY].
+3. [SECRET] surfaces that [MARK] is a bastard heir or pretender - [FOE] uses the scandal to rally confused levies and split [PARTY]'s support.
+4. A sudden [EVENT] swamps the low meadows around [PLACE] - [RIDE] and heavy gear bog down in the mire while reiver skiffs probe the high ground.
+5. A warlock-vicar backs one rival heir at [PLACE] with hell-tainted alchemy - [PARTY] must weigh using black powder or scrap relics against the cost of [PRICE].
+6. [SIDE] offers [PARTY] lands and amnesty to hand over [MARK] and [THING] - accepting betrays [ALLY] and leaves ordinary folk to bear the brunt.
+
+### 4. Reversal
+
+1. A rival claimant opens a postern gate at [PLACE] to [FOE]'s reivers - [PARTY] is caught inside a besieged hall where old loyalties snap in the mud.
+2. [ALLY] is captured during a night sortie or thrall-rescue near [PLACE] - [FOE] demands [THING] or [SECRET] before sunrise.
+3. Reiver hunger curdles into cruelty at [PLACE] - raiders burn the granary or take hostages, turning a border dispute into a grim fight for bare survival.
+4. [PATRON] strikes a side-deal with [SIDE] and abandons [PARTY] at [PLACE] - the promised reward vanishes just as [PRICE] comes due.
+5. [EVENT] shifts the river channel or collapses a bridge near [PLACE] - [PARTY]'s escape route on [RIDE] is cut off while [FOE] closes from both banks.
+6. The contested charter or seal [THING] is lost, stolen, or destroyed in the scramble at [PLACE] - [PARTY] must fight or bargain with nothing left on paper but steel and grit.
+
+### 5. Climax
+
+1. Reivers breach the outer palisade of [PLACE] as rival claimants bicker over the hall - [PARTY] must hold the breach, rally terrified levies, or cut a path out with [MARK].
+2. [PARTY] confronts [FOE] and the warlock-backed heir inside [PLACE] - stopping the ritual or pact requires paying a heavy [PRICE] or risking [SECRET].
+3. A thrall-uprising and counter-raid erupt around [PLACE] during [EVENT] - [PARTY] can turn [SIDE]'s greed and confusion into an opening to break the siege.
+4. [MARK] tries to cut a lone bargain with [SIDE] to keep title over [PLACE] - [PARTY] must decide whether to back [MARK]'s survival or protect the common folk.
+5. Cornered at the river crossing outside [PLACE] with [THING] and [ALLY] - [PARTY] must fight across mud and shallow water while [FOE] presses from behind.
+6. A desperate reiver chieftain challenges [PARTY] or [PATRON] before the starving host at [PLACE] - blood and stubborn pride leave no easy middle ground.
+
+### 6. Resolution
+
+1. [PLACE] stands scarred and half-ruined after the raid and feud - a new lord or council holds power, and [PARTY] carries the [PRICE] of what it took.
+2. [ALLY] and the surviving townsfolk face a lean winter in the mud - [PARTY] sees whether their choices bought real shelter or merely delayed the next raid.
+3. [SECRET] about the charter and [SIDE]'s meddling spreads across the marches - old alliances break and new grudges take root for future roads.
+4. Hungry reivers scatter into the bogs or regroup under a harsher warlock - [PARTY] knows the border peace is fragile and [FOE] is not done yet.
+5. [PATRON] rewards or repudiates [PARTY] after the dust settles at [PLACE] - [PARTY] must decide whether to stay tied to the valley's politics or move on.
+6. [EVENT] leaves the river valley changed and [MARK]'s line broken or crowned - [PARTY] rides out on [RIDE] with hard lessons, few illusions, and fresh trouble ahead.
+
+===== Adventure 3 : The Static =====
+
+### 1. Foundation
+
+1. A fouled well and a surge of dead-memory static strike [PLACE] - [PATRON] hires [PARTY] to find clean water and see what woke the valley's ghosts.
+2. [ALLY] brings word that townsfolk at [PLACE] are wasting with rad-sickness and waking nightmares - villagers blame [MARK] for hoarding clean seed and medicine.
+3. Phantom voices and old-war static bleed across the road to [PLACE] - [PARTY] must guide [MARK] through the warped valley while supplies rot.
+4. [PARTY] discovers [SECRET] in a ruined relay or springhouse near [PLACE] - the static surge is linked to what fouled the ground-water.
+5. [EVENT] hits [PLACE] as hungry neighbours gather at the gates - [PARTY] must decide whether to ration what they have or push into haunted ground for more.
+6. [FOE] locks down the sole clean spring near [PLACE] - reaching it on [RIDE] means facing armed guards or paying a steep [PRICE] to [SIDE].
+
+### 2. Obstacle
+
+1. Warped terrain and echoing battlefield memories disorient [PARTY] along the approach to [PLACE] - old paths shift and dead voices mimic [ALLY] or [MARK].
+2. An angry mob at [PLACE] prepares to lynch a scapegoat over the blight and fouled well - [PARTY] must calm the crowd, uncover the truth, or slip through the panic.
+3. [FOE] ambushes [PARTY] in a fog-choked hollow near [PLACE] - fighting in the static risks triggering painful waking nightmares in the ranks.
+4. [ALLY] begins losing grip on reality under the psychic bleed at [PLACE] - [PARTY] must anchor [ALLY] or leave a trusted hand behind.
+5. A collapsed trench or flooded culvert blocks access to the deep spring or unmutated seed-cache at [PLACE] - [PARTY] must pay the [PRICE] of time, health, or gear to force a way through.
+6. [SIDE] patrols the ridge above [PLACE], turning desperate hungry folk against outsiders - [PARTY] must bluff, barter, or move unseen in the static.
+
+### 3. Complication
+
+1. [MARK] has been hoarding clean water and unmutated seed in [PLACE] to buy influence with [SIDE] - exposing [MARK] could spark a riot or ruin [PATRON]'s plan.
+2. [PARTY] finds [THING] that can clear the static or purify the well, but using it demands a grim [PRICE] or awakens something in the valley.
+3. [SECRET] comes out about who or what triggered the surge at [PLACE] - [PATRON] knew the risk and sent [PARTY] in anyway.
+4. Hunger and rad-sickness turn old friends in [PLACE] against one another - [ALLY] urges a ruthless shortcut that clashes with [PARTY]'s conscience.
+5. A sudden [EVENT] intensifies the static bleed around [PLACE] - living memories and dead voices crowd out clear thought and draw [FOE] closer.
+6. [SIDE] offers [PARTY] food, medicine, and safe passage in exchange for [THING] or [SECRET] - taking the deal leaves [PLACE] to starve or choke on static.
+
+### 4. Reversal
+
+1. The fouled water spreads faster than expected across [PLACE] - [PARTY]'s return route is cut off while [FOE] closes in on the high ground.
+2. [ALLY] is seized by desperate scavengers or [SIDE]'s zealots at [PLACE] - [PARTY] must bargain with scarce food, medicine, or [THING] to get [ALLY] back.
+3. A waking nightmare or psychic surge breaks over [PARTY] inside [PLACE] - [MARK] bolts into the hazard or gives away [PARTY]'s position.
+4. [PATRON] falls ill or turns on [PARTY] at [PLACE] as panic over the famine peaks - [PARTY] loses backing right when the stakes bite hardest.
+5. [EVENT] ruins [RIDE] or blocks the mountain pass out of [PLACE] - [PARTY] is stranded among starving, static-haunted folk with dwindling options.
+6. The unmutated seed or clean source [THING] proves tainted or guarded by [FOE] - [PARTY] must find another way before winter or madness finishes the job.
+
+### 5. Climax
+
+1. [PARTY] confronts [FOE] at the source of the static and fouled spring near [PLACE] - stopping the bleed requires risking minds, bodies, or [THING].
+2. [EVENT] peaks inside [PLACE] as starving locals clash with [SIDE] - [PARTY] must protect [ALLY] and [MARK] while deciding who gets what little relief remains.
+3. [MARK] tries to use [THING] or [SECRET] for a selfish bargain with [FOE] - [PARTY] must stop [MARK] before the whole valley pays the [PRICE].
+4. [PARTY] reaches the heart of the psychic surge at [PLACE] - shutting it down means confronting [SECRET] and paying a personal or shared [PRICE].
+5. Cornered at the wellhead or granary of [PLACE] with [THING] in hand - [PARTY] must hold off [FOE] and desperate crowds long enough to secure the lifelines.
+6. [PATRON] demands [PARTY] hand over the cure or seed to [SIDE] instead of sharing it at [PLACE] - [PARTY] chooses between keeping faith with the hungry or surviving the fallout.
+
+### 6. Resolution
+
+1. Clean water or unmutated seed reaches [PLACE], though the static leaves scars - [PARTY] bears the physical or mental [PRICE] of the climb back out.
+2. [ALLY] carries lingering echoes of the valley's dead memories - trust inside [PARTY] shifts around what was seen and said in the static.
+3. [SECRET] of what caused the surge and blight spreads across the region - scapegoats fall, new grudges form, and [FOE] is far from finished.
+4. [PATRON] pays out in hard coin, rations, or bitter words at [PLACE] - [PARTY] sees whether the community mends or fractures under old debts.
+5. [EVENT] leaves the valley half-healed and wary of the sky and soil - [PARTY] moves on with [RIDE] and scarce supplies as another lean season looms.
+6. [SIDE] tightens its grip over the surviving springs or roads near [PLACE] - [PARTY] rides out knowing hunger and ghosts both travel far in Midden Earth.
+
+===== Adventure 4 : The Counsel =====
+
+### 1. Foundation
+
+1. A pale, bone-faced wight in Yankee coat-tails advises [PATRON] at [PLACE] - [PARTY] is hired to find an old grimoire fragment before rival factions tear the court apart.
+2. [ALLY] slips [PARTY] a charred folio scrap from [PLACE] - it hints at a true name or binding clause tied to the wight's smooth promises.
+3. [MARK], a frantic scholar or warlock, begs [PARTY] to recover ritual gear from [PLACE] - hunting old texts draws hungry eyes from things best left unnamed.
+4. [PARTY] uncovers [SECRET] in a damp archive at [PLACE] - the pale wight's "help" is quietly hollowing out [SIDE] from within.
+5. [EVENT] hits [PLACE] as factions bicker over the wight's advice - [PARTY] must decide whether to chase a grimoire lead or protect [MARK] from falling out of favour.
+6. [FOE] blocks the road or river-gate to [PLACE] - reaching the next text-fragment on [RIDE] means paying [PRICE] in coin, secrets, or blood to [SIDE].
+
+### 2. Obstacle
+
+1. A locked scriptorium or flooded cellar at [PLACE] holds [THING] - [PARTY] must crack old wards or mechanical bolts while ticking off the clock.
+2. The pale wight's smooth-tongued agents turn [SIDE] against [PARTY] at [PLACE] - [PARTY] must talk their way through or slip past without starting a war.
+3. [FOE] stalks [PARTY] through ruined streets or marsh-tracks near [PLACE] - speaking aloud or reading certain names too freely draws unwanted attention.
+4. [ALLY] grows obsessed with a grimoire scrap found at [PLACE] - [PARTY] must pull [ALLY] back from dangerous bargains or risk losing their judgment.
+5. A collapsed passage or guarded toll-bridge bars [PLACE] - [PARTY] must pay the [PRICE] of time, gear, or a hard compromise to reach [THING].
+6. Rival seekers from [SIDE] also hunt the true-name clue at [PLACE] - [PARTY] must bluff, trade leads, or outmanoeuvre them in the dark.
+
+### 3. Complication
+
+1. [MARK] turns out to have struck a secret deal with the pale wight at [PLACE] - keeping [MARK] close puts [PARTY] under [FOE]'s blade.
+2. [PARTY] finds [THING] is only half a true name or a flawed binding text - using it poorly could hand leverage to [FOE] instead of [PARTY].
+3. [SECRET] comes out that [PATRON] invited the pale wight's counsel to crush [SIDE] - [ALLY] questions whether [PATRON] is worth saving.
+4. A sudden [EVENT] fractures alliances inside [PLACE] - old friends turn on one another just as [PARTY] needs steady footing.
+5. Hunting the grimoire wakes something old and nameless near [PLACE] - [PARTY] must weigh pressing forward for [THING] against the [PRICE] of drawing its gaze.
+6. [SIDE] offers [PARTY] safe passage and silver to hand over the grimoire scrap - taking it lets the pale wight's rot spread unchecked across the region.
+
+### 4. Reversal
+
+1. The pale wight's scheme snaps shut at [PLACE] - trusted allies turn hostile and [PARTY] is cut off from [RIDE] and supplies.
+2. [ALLY] is seized by [FOE] or [SIDE] at [PLACE] - [PARTY] must trade [THING] or [SECRET] to keep [ALLY] from being broken or bargained away.
+3. A grimoire page or true-name clue backfires at [PLACE] - speaking or reading it twists [MARK]'s mind or alerts something far worse than [FOE].
+4. [PATRON] falls under the wight's spell or strikes a ruthless bargain at [PLACE] - [PARTY] loses backing right when the trap tightens.
+5. [EVENT] locks down the gates or floods the roads around [PLACE] - [PARTY] must fight or slip through a collapsing web of rival factions.
+6. The key grimoire or ritual gear [THING] is stolen or burned at [PLACE] - [PARTY] is left with fragments, half-truths, and enemies on every side.
+
+### 5. Climax
+
+1. [PARTY] confronts the pale wight and [FOE] in the council hall or ruin at [PLACE] - using [THING] or [SECRET] risks a heavy [PRICE] if the wording slips.
+2. [EVENT] erupts across [PLACE] as fractured factions clash in the streets - [PARTY] must protect [ALLY] and [MARK] while seizing the decisive moment.
+3. [MARK] tries to speak or barter the true name to settle a personal debt at [PLACE] - [PARTY] must stop [MARK] before the whole region pays the [PRICE].
+4. Cornered with [THING] at [PLACE] while [SIDE] and [FOE] close in - [PARTY] must bluff, strike, or hold a narrow ground until the ledger tips.
+5. [PATRON] demands [PARTY] hand over the true name or grimoire to bind [FOE] - [PARTY] chooses between serving [PATRON]'s ambition or breaking the cycle.
+6. Something vast and nameless answers the trail of the true name near [PLACE] - [PARTY] must seal, sever, or escape the summons before it consumes the hall.
+
+### 6. Resolution
+
+1. The pale wight's hold over [PLACE] is broken or delayed, though the region is scarred - [PARTY] carries the [PRICE] of what the hunt cost.
+2. [ALLY] survives changed by the grimoires and whispers at [PLACE] - trust inside [PARTY] shifts around [SECRET] and what was left unsaid.
+3. [SECRET] of the wight's counsel and [SIDE]'s complicity leaks out - old alliances stay cracked and new feuds brew for the next road.
+4. [PATRON] rewards [PARTY] coldly or casts them aside at [PLACE] - [PARTY] decides whether to linger in court politics or ride out free.
+5. [EVENT] leaves [PLACE] jittery and hollowed out beneath a damp sky - [PARTY] sets out on [RIDE] with hard-won scraps of lore and a wary eye.
+6. What was hunted in the grimoires leaves a lingering mark on [PARTY] or [THING] - the names spoken in the dark are not easily forgotten in Midden Earth.
+
+===== Adventure 5 : The Schism =====
+
+### 1. Foundation
+
+1. A new syncretic rite and saint-relic catch fire in [PLACE] - [PATRON] hires [PARTY] to guide refugees and a marked preacher across the drowned border before a blood-feud erupts.
+2. [ALLY] brings word that displaced families and freed thralls are stranded near [PLACE] - rival preachers and [SIDE] are turning desperate migrants into pawns.
+3. [MARK], a ragged heretic-prophet carrying [THING], begs [PARTY] for asylum on the road to [PLACE] - inquisitors and border-wardens are already on the trail.
+4. [PARTY] uncovers [SECRET] about the saint-relic [THING] in a wet parish or toll-house at [PLACE] - proving it forged or real will inflame the whole valley.
+5. [EVENT] strikes the drowned flats or mountain track near [PLACE] - [PARTY] must choose between keeping refugees moving with [RIDE] or sheltering a hunted heretic.
+6. [FOE] sets a ruthless toll-gate along the border crossing to [PLACE] - passing with refugees or [THING] demands a steep [PRICE] from [SIDE].
+
+### 2. Obstacle
+
+1. Mud-choked causeways and rising tidewaters block refugees outside [PLACE] - [PARTY] must find a dry route, build a crossing, or pay [PRICE] to local boatmen.
+2. Rival zealots and [SIDE]'s inquisitors clash in the streets of [PLACE] - [PARTY] must slip past or calm the riot without getting caught in the crossfire.
+3. [FOE] ambushes the refugee column on a narrow ridge near [PLACE] - [PARTY] must hold the line and keep [RIDE] and pack-animals from panicking.
+4. [ALLY] clashes with a rigid preacher or refugee elder over [THING] at [PLACE] - old grievances threaten to split the group before they reach sanctuary.
+5. A collapsed bridge or fortified checkpoint bars the pass into [PLACE] - [PARTY] must negotiate, bluff, or pay a hard [PRICE] in coin, supplies, or concessions.
+6. Desperate outcasts and hungry thralls press around [PARTY]'s camp near [PLACE] - [PARTY] must decide who gets rations, shelter, or a place in the line.
+
+### 3. Complication
+
+1. [MARK] turns out to have used refugee faith or [THING] to start the schism at [PLACE] - protecting [MARK] brings [FOE] down harder on everyone else.
+2. [PARTY] learns the relic [THING] is a fake or a tainted scrap - exposing the fraud could shatter fragile hope and spark a bloody riot in [PLACE].
+3. [SECRET] comes out that [PATRON] wants the refugees turned back or used as leverage with [SIDE] - [ALLY] urges breaking faith with [PATRON].
+4. Brutal weather and [EVENT] hit the march near [PLACE] - [PARTY] faces a stark choice between leaving stragglers behind or losing vital time and gear.
+5. Inquisitors offer [PARTY] pardon and coin to surrender [MARK] and [THING] at [PLACE] - taking it leaves the displaced to be broken by [SIDE].
+6. A local warlord or border-lord at [PLACE] demands a tax in able-bodied thralls or service for asylum - paying the [PRICE] betrays the very freedom the refugees sought.
+
+### 4. Reversal
+
+1. Border guards or [FOE] seal the crossing ahead of [PARTY] near [PLACE] - the refugee train is pinned down in bad weather with dwindling food.
+2. [ALLY] is captured by [SIDE] or zealots during a parley at [PLACE] - [PARTY] must trade [THING], [SECRET], or a hard compromise to get [ALLY] back.
+3. The schism boils over into open bloodshed in [PLACE] - what began as a tense standoff turns into a chaotic feud that traps [PARTY] and [MARK].
+4. [PATRON] cuts a deal with [SIDE] and abandons the refugees at [PLACE] - [PARTY] is left holding the moral weight and danger alone.
+5. [EVENT] floods the lowlands or snows in the pass around [PLACE] - [RIDE] fails or bogs down while [FOE] closes in on the stranded column.
+6. The relic or charter [THING] is stolen, broken, or seized by [FOE] at [PLACE] - [PARTY] must carry on with bruised faith and no easy bargaining chip.
+
+### 5. Climax
+
+1. [PARTY] confronts [FOE] and inquisitors at the border gate or shrine of [PLACE] - defending [MARK] and the refugees risks a heavy [PRICE] in blood and ruin.
+2. [EVENT] peaks as rival preachers' flocks and [SIDE] clash around [PLACE] - [PARTY] must keep [ALLY] and the displaced moving while choosing who to shield.
+3. [MARK] tries to martyr themselves or use [THING] to ignite the crowd at [PLACE] - [PARTY] must decide whether to back [MARK]'s defiance or keep a fragile peace.
+4. Cornered at the last crossing or sanctuary wall of [PLACE] with [THING] and [SECRET] - [PARTY] must bluff, fight, or bargain to force the gates open.
+5. [PATRON] demands [PARTY] hand over [MARK] or [SECRET] to secure sanctuary for the rest at [PLACE] - [PARTY] faces a bitter moral choice with no clean hands.
+6. Desperate refugees and [SIDE]'s soldiers collide at the threshold of [PLACE] - [PARTY] must hold a narrow choke point or broker a grim truce before the night ends.
+
+### 6. Resolution
+
+1. Survivors reach the border or sanctuary of [PLACE], though many bear scars - [PARTY] carries the [PRICE] of every choice made along the mud and mountain track.
+2. [ALLY] is changed by the schism and the long march from [PLACE] - trust inside [PARTY] shifts under the weight of [SECRET] and shared hardship.
+3. [SECRET] of the relic and [SIDE]'s hand in the feud spreads across the marches - old loyalties fray further and new grudges follow the road.
+4. Asylum comes with feudal strings or harsh new duties at [PLACE] - [PARTY] sees whether survival bought real safety or merely another yoke.
+5. [EVENT] leaves the borderlands altered and restless - [PARTY] rides out on [RIDE] with hard-won experience and fresh trouble ahead.
+6. The schism in [PLACE] settles into an uneasy truce or simmering blood-feud - [PARTY] moves on knowing faith and hunger both cut deep in Midden Earth.
+
+
+===== Adventure 6 : The Reckoning =====
+
+### 1. Foundation
+
+1. [PATRON] hires [PARTY] to run a cask of demon-tainted black powder and cartridges past a river toll at [PLACE] - the shipment props up a failing soul-lien owed to a pale collector.
+2. [ALLY] hands [PARTY] a water-stained ledger and manifest near [PLACE] - a baron or guild is behind on an infernal contract and using contraband powder to buy time.
+3. [MARK], a jittery alchemist or debtor at [PLACE], begs [PARTY] to recover a missing contract or sealed cartridge-case - holding onto it draws tax-collectors, rival brokers, and devilish eyes.
+4. [PARTY] uncovers [SECRET] in a damp wharf or toll-house at [PLACE] - the debt ledger is tied to a warlock's overdue pact that could wake a hellacopter.
+5. [EVENT] hits the river crossing or blockade line outside [PLACE] - [PARTY] must decide whether to push through with [RIDE] and volatile powder or help debtors slip into hiding.
+6. [FOE] sets a blockade and audit-post near [PLACE] - passing with [THING] or debtors demands a steep [PRICE] in coin, powder, or sworn service to [SIDE].
+
+### 2. Obstacle
+
+1. River-tolls and tax-collectors inspect every crate entering [PLACE] - [PARTY] must hide [THING] and falsify the ledger without sparking a search.
+2. [FOE] ambushes [PARTY] along a flooded towpath near [PLACE] - fighting in tight quarters risks shooting or dropping volatile black powder.
+3. [MARK] tries to slip away from [PLACE] with the contract or cartridge-case - [PARTY] must track [MARK] before rival brokers or collectors take them first.
+4. [ALLY] clashing with a greedy toll-master or debtor at [PLACE] threatens to blow [PARTY]'s cover - [PARTY] has to cool the row or take the blame.
+5. A pale collector's agent arrives at [PLACE] to audit the overdue soul-lien - [PARTY] must buy time, bargain, or vanish before flesh and spirit are called in.
+6. [SIDE] demands a cut of the contraband powder and ledger at [PLACE] in exchange for safe passage - paying the [PRICE] weakens [PARTY] and sharpens [FOE]'s teeth.
+
+### 3. Complication
+
+1. A screeching, flesh-and-iron hellacopter carcass descends over [PLACE] as a warlock's pact comes due - [PARTY] shifts from smuggling and audits to sheer survival and evacuation.
+2. [MARK] tries to dump the tainted powder and debt-ledger onto [SIDE] at [PLACE] to save their own skin - nobody wants to hold volatile cargo when a demon-haunted machine stalks overhead.
+3. [SECRET] comes out that [PATRON] signed the pact or hoarded the cartridges that drew the hellacopter toward [PLACE] - [ALLY] urges breaking ranks before everyone burns.
+4. [FOE] and rival brokers fight over the last sturdy cellar or powder-cache at [PLACE] - every spark or shot risks igniting the cargo or drawing the hellacopter down onto the street.
+5. [ALLY] is pinned down in a ruined tower or flooded alley at [PLACE] while the hellacopter circles above - saving [ALLY] demands paying a grim [PRICE] or abandoning [RIDE].
+6. [SIDE] offers [PARTY] safe passage out of [PLACE] in exchange for the debtor's contract and remaining cartridges - taking the deal leaves ordinary folk and fugitives to face the reckoning alone.
+
+### 4. Reversal
+
+1. The hellacopter's rotor-screech and ash trap [PARTY] inside [PLACE] - [PARTY] must find shelter, keep [MARK] from bolting, and decide what to do with [THING].
+2. [FOE] seizes the contract or powder-store at [PLACE] just as the hellacopter's shadow sweeps the square - [PARTY] has to strike, steal back, or bargain amid chaos.
+3. [ALLY] is taken by [FOE] or a pale collector's thralls during the panic at [PLACE] - [PARTY] must trade [THING], [SECRET], or a hard [PRICE] to get [ALLY] back.
+4. [PATRON] cuts a side-deal with [SIDE] at [PLACE] and leaves [PARTY] holding the overdue ledger - loyalties snap as the hellacopter circles back for another pass.
+5. [EVENT] ruins [RIDE] or blocks the main road out of [PLACE] - [PARTY] must push through mud, rubble, or gunfire while the pact-timer ticks down.
+6. A rival broker or desperate debtor sets a fire near the powder-stash at [PLACE] - [PARTY] must smother the threat or get clear before the whole block goes up.
+
+### 5. Climax
+
+1. [PARTY] confronts [FOE] and the pale collector at [PLACE] with the hellacopter thrumming overhead - breaking or negotiating the lien costs a heavy [PRICE] and leaves [THING] on a razor's edge.
+2. [EVENT] peaks as the hellacopter tears through [PLACE] - [PARTY] must guide [ALLY] and terrified locals toward cover while deciding what to do with the volatile powder.
+3. [MARK] tries to strike a last-ditch bargain with the collector or demon-machine at [PLACE] - [PARTY] must stop [MARK] before the whole district pays the [PRICE].
+4. Cornered at the gate or river-landing of [PLACE] with [THING] and [SECRET] - [PARTY] must bluff, fight, or use rare bang-sticks and grit to force a way out.
+5. [PATRON] demands [PARTY] hand over the contract or remaining powder to [SIDE] at [PLACE] - [PARTY] chooses between keeping faith with debtors or cutting their own escape.
+6. The warlock's pact reaches its tipping point at [PLACE] - [PARTY] must sever, pay, or survive the reckoning while [FOE] and [SIDE] scramble in the wreckage.
+
+### 6. Resolution
+
+1. The hellacopter is driven off, grounded, or left to hunt elsewhere across the marches - [PARTY] rides out on [RIDE] carrying the [PRICE] of powder, debt, and noise.
+2. [ALLY] survives changed by the audit, the powder, and the hellacopter's roar at [PLACE] - trust inside [PARTY] shifts around [SECRET] and what was left unsaid.
+3. [SECRET] of the soul-lien and [PATRON]'s pact spreads along the river-roads - old bargains fray and new collectors or brokers take notice.
+4. [PATRON] settles accounts or vanishes in the smoke of [PLACE] - [PARTY] sees whether survival left them coin, contraband, or another bitter debt.
+5. [EVENT] leaves [PLACE] scarred, smoky, and half-ruined - [PARTY] moves on with hard-won experience and fresh trouble waiting down the road.
+6. [SIDE] tightens its grip over the river tolls or surviving debtors near [PLACE] - [PARTY] knows volatile powder and infernal ledgers always come back to bite in Midden Earth.
+
+
+
