@@ -4,7 +4,7 @@
 
 # Clichepedia: A Specification & Manifesto
 
-*A living encyclopaedia of human imaginative conventions, compiled for the tabletop.*
+*An encyclopaedia of archetypes, useful for Roleplaying games*
 
 ## Premise
 
@@ -45,7 +45,7 @@ Most RPG supplements exhaust themselves on the same two hundred obvious archetyp
 Over-written, heavily opinionated RPG prose crowds out the table, forcing players and GMs to perform someone else's voice. Clichepedia treats each entry as a clean, dry, lightly seasoned chassis. Individual genres may carry distinct vocabulary or framing (clinical, baroque, deadpan, folkloric), but the underlying mechanical hooks stay sparse and un-prescriptive. The dryness is deliberate: it leaves room for real, emotional humans around the table to do the actual alchemy.
 
 
-## Classes
+## Playbooks
 
 **Clichepedia** is a multiclassing Powered by the Apocalypse (PbtA) roleplaying game that trades heavy, complex rulebooks for a vast multiplicity of modular classes.
 
@@ -60,7 +60,7 @@ Also found on [github](https://github.com/BillyLyrical/Clichepedia).
 
 ## Core System Features
 
-* **Engine:** Powered by the Apocalypse (PbtA) 2d6 dice mechanics.
+* **Playbooks:** Powered by the Apocalypse (PbtA) 2d6 dice mechanics.
 
 * **Cross-Genre Multiclassing:** Modules are designed to cross-pollinate across genres, power scales, and narrative domains without requiring bespoke conversion rules.
 
@@ -98,6 +98,18 @@ To make cross-genre characters easy to build, classes are broadly divided along 
 
 * **Major Milieus:** *Baroque Punk* (fantasy Renaissance Italy), *Fairy Tale*, *Basic Fantasy*, *High Fantasy*, *Grim Dark Metal Fantasy*, *Gritty Low Fantasy*, *Pulp*, *Action* (Hollywood action cinema), *Underground* (the 20th-century demi-monde), and *4-Colour Supers*.
 * **Major Modes:** *Alignment*, *Commedia*, *Ethos*, *Humors*, *Persona*, *StoryLine*, *Tarot*, *Vices*, *Virtues*, and *Zodiac*.
+
+## Why Clichepedia should work well with LLMs (and SillyTavern)
+
+Out of the box, an LLM left to run an RPG suffers from probability collapse. When you ask it to introduce a tavern keeper, generate a weather event, or invent a plot twist, it reaches straight for the highest-probability tokens in its training data. You get the same twenty tropes, the same "shiver down your spine", and the same safe, lukewarm story beats every single session.
+
+Feeding structured, d6-native Clichepedia chunks into a system prompt or SillyTavern World Info / Lorebook flips that dynamic:
+
+* External entropy breaks the groove. When a script or player rolls a d66 spark table or pulls a random weather/terrain result grounded in real-world data, the LLM is forced to justify an unexpected constraint rather than defaulting to its usual habits.
+
+* Playbooks act as behavioural guardrails. A 6-move class frame gives the LLM a compact, token-efficient state machine. Instead of vague vibes like "play a cynical detective", it gets six specific triggers and payoffs it can actually anchor scenes to.
+
+* Dryness saves context window. Your "dryness as generosity" rule accidentally doubles as good prompt engineering. Sparse, un-prescriptive mechanical hooks burn very few tokens and don't hijack the AI's voice or fight the character card's tone.
 
 ## Open Playtest & Collaboration
 
