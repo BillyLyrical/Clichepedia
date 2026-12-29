@@ -2,3 +2,4 @@
 *.cron-lock
 _HTML/
 __pycache__/
+_tmp/

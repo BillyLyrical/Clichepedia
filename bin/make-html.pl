@@ -13,6 +13,9 @@
 #
 # Content roots: Playbooks Bestiary Magic SparkTables Adventures Lands Trappings Rules
 # Source root is the repo root (this script lives at <repo>/bin/make-html.pl).
+#
+# A directory's INDEX.md is merged into that directory's index.html
+# (content above the Contents listing, or at an <INSERT INDEX HERE> marker).
 
 use strict;
 use warnings;

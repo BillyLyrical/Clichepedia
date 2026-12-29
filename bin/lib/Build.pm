@@ -83,6 +83,8 @@ sub build {
                     return unless -f $in_path;
                     return if $base =~ /^\./;
                     return if $SKIP_FILE{$base};
+                    # INDEX.md is merged into the dir index, not its own page
+                    return if $base eq 'INDEX.md';
 
                     my ($ext) = $base =~ /(\.[^.]+)$/;
                     $ext = lc($ext // '');
@@ -112,8 +114,26 @@ sub build {
         );
     }
 
-    # Root landing page: README.md as its own page, linked from a pure listing.
-    $pages += _write_root_index($src, $dest, \%dir_entries);
+    # Top-level .md at the repo root (e.g. README.md). INDEX.md is merged instead.
+    for my $in_path (sort glob(File::Spec->catfile($src, '*.md'))) {
+        my $base = basename($in_path);
+        next if $SKIP_FILE{$base} || $base eq 'INDEX.md';
+        my $out_rel = $base;
+        $out_rel =~ s/\.md$/.html/;
+        my $out_file = File::Spec->catfile($dest, $out_rel);
+        my $ok = eval {
+            _render_file($in_path, $base, $out_file, \%dir_entries);
+            1;
+        };
+        if (!$ok) {
+            warn "FAIL $base: $@";
+            next;
+        }
+        $pages++;
+    }
+
+    # Root landing page: INDEX.md merged with a pure listing.
+    _write_root_index($src, $dest, \%dir_entries);
 
     # Per-directory indexes (two-phase: all entries now known).
     for my $out_dir (sort keys %dir_entries) {
@@ -162,9 +182,11 @@ sub _render_file {
     my $parent = dirname($out_file);
     $dir_entries->{$parent} ||= [];
     my ($out_name) = (File::Spec->splitpath($out_file))[2];
+    # .md files are listed by filename (README.md); .txt by their page title
+    my $label = $ext eq '.md' ? basename($rel) : $title;
     push @{ $dir_entries->{$parent} }, {
         name  => $out_name,
-        label => $title,
+        label => $label,
         href  => $out_name,
         kind  => 'file',
     };
@@ -265,23 +287,11 @@ sub _write_root_index {
     $DEST = $dest;
     my $idx = File::Spec->catfile($dest, 'index.html');
 
-    # README.md becomes its own page, linked from the index
-    my $readme = File::Spec->catfile($src, 'README.md');
-    my $has_readme = 0;
-    if (-e $readme) {
-        _render_file($readme, 'README.md',
-            File::Spec->catfile($dest, 'README.html'), $dir_entries);
-        $has_readme = 1;
-    }
-
     my $body = '<h1>Clichepedia</h1>';
-    $body .= qq{\n<p class="intro"><a href="README.html">README</a></p>\n}
-        if $has_readme;
-    $body .= "\n<h2>Contents</h2>\n";
-    $body .= _entry_list($dir_entries->{$dest} || []);
+    $body .= _with_index_md($src, _listing_block($dir_entries->{$dest} || []));
 
     subsplat($idx, _wrap($idx, 'Clichepedia', $body));
-    return $has_readme ? 1 : 0;
+    return 1;
 }
 
 sub _write_dir_index {
@@ -292,23 +302,45 @@ sub _write_dir_index {
     my $title = basename($out_dir);
     my $body  = '<h1>' . escape_html($title) . '</h1>';
 
-    # README/ABOUT stay as their own pages; link them from the index
+    # README/ABOUT stay as their own pages, listed like any other file
     my $src_rel = File::Spec->abs2rel($out_dir, $dest);
     my $src_dir = ($src_rel eq '.' || $src_rel eq '') ? $src : File::Spec->catdir($src, split m{/}, $src_rel);
-    for my $name (qw(README.md ABOUT.md About.md)) {
-        my $p = File::Spec->catfile($src_dir, $name);
-        if (-e $p) {
-            (my $label = $name) =~ s/\.md$//;
-            $body .= qq{\n<p class="intro"><a href="$label.html">}
-                . escape_html($label) . qq{</a></p>\n};
-            last;
-        }
-    }
-
-    my $list = _entry_list($entries);
-    $body .= "\n<h2>Contents</h2>\n" . $list if $list ne '';
+    $body .= _with_index_md($src_dir, _listing_block($entries));
 
     subsplat($idx, _wrap($idx, $title, $body));
+}
+
+# Generated Contents listing: heading + entry list ('' if nothing to list).
+sub _listing_block {
+    my ($entries) = @_;
+    my $list = _entry_list($entries);
+    return '' if $list eq '';
+    return "\n<h2>Contents</h2>\n" . $list;
+}
+
+# Merge a directory's INDEX.md (if any) with the generated listing.
+# Marker form: <INSERT INDEX HERE> is replaced by the listing; otherwise
+# the listing is appended below the INDEX.md content.
+# A leading '# heading' in INDEX.md is dropped: the page h1 is the dir name.
+sub _with_index_md {
+    my ($src_dir, $listing) = @_;
+    my $p = File::Spec->catfile($src_dir, 'INDEX.md');
+    return $listing unless -e $p;
+
+    my $text = slurp($p);
+    $text =~ s/^#[^\n]*\n//;
+
+    # Split on the marker in the source: Markdown would escape the literal.
+    my $marker = '<INSERT INDEX HERE>';
+    if (index($text, $marker) >= 0) {
+        my ($pre, $post) = split /\Q$marker\E/, $text, 2;
+        my $html = "\n" . Markdown::to_html($pre);
+        $html .= $listing;
+        my $post_html = Markdown::to_html($post);
+        $html .= "\n" . $post_html if $post_html ne '';
+        return $html;
+    }
+    return "\n" . Markdown::to_html($text) . $listing;
 }
 
 sub _entry_list {
