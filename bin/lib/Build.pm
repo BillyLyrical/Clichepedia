@@ -140,9 +140,8 @@ sub build {
     _write_root_index($src, $dest, \%dir_entries);
 
     # Per-directory indexes (two-phase: all entries now known).
+    # Always render; subsplat skips the write when content is unchanged.
     for my $out_dir (sort keys %dir_entries) {
-        my $idx = File::Spec->catfile($out_dir, 'index.html');
-        next if -e $idx;
         _write_dir_index($src, $dest, $out_dir, $dir_entries{$out_dir});
     }
 
