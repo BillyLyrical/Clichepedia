@@ -6,7 +6,6 @@ use warnings;
 use File::Find;
 use File::Basename qw(basename dirname);
 use File::Path qw(make_path remove_tree);
-use File::Copy qw(copy);
 use File::Spec;
 use Util qw(slurp subsplat escape_html escape_attr title_from_filename);
 use Parse ();
@@ -145,8 +144,7 @@ sub build {
     # Shared stylesheet
     my $css_src = File::Spec->catfile(dirname(__FILE__), '..', 'templates', 'style.css');
     if (-e $css_src) {
-        copy($css_src, File::Spec->catfile($dest, 'style.css'))
-            or die "copy style.css: $!";
+        subsplat(File::Spec->catfile($dest, 'style.css'), slurp($css_src));
     }
 
     return {

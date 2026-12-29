@@ -30,6 +30,8 @@ sub subsplat {
     my ($file, $buf) = @_;
     my $dir = dirname($file);
     make_path($dir) unless -d $dir;
+    # Skip the write when content is unchanged so mtimes survive for rsync
+    return if -f $file && slurp($file) eq $buf;
     splat($file, $buf);
 }
 
