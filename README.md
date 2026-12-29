@@ -79,6 +79,19 @@ Also found on [github](https://github.com/BillyLyrical/Clichepedia).
 
 * **Signatures:** An abstract system of defining generic looks & loadouts that can easily be instantiated for a campaign.
 
+## Library Contents
+
+The source tree is divided into eight libraries of table-ready material:
+
+* **Playbooks**: six-move character classes, grouped by Milieu, Mode, and Origin.
+* **SparkTables**: d66 spark tables for themes, eras, and genres (fantasy, history, the 19th to 21st centuries, and more).
+* **Bestiary**: monsters alphabetised A-Z, plus a booster pack of extras.
+* **Magic**: classic RPG colleges, alongside a deep drawer of real-world and literary traditions (Celtic, Kabbalah, Thelema, Voodoo, and authors from Lovecraft to Alan Moore).
+* **Adventures**: short adventure seeds and hooks, also filed by era and genre.
+* **Lands**: terrain and setting tables for hexcrawls and place-based play.
+* **Trappings**: looks, loadouts, and gear for instantiating signatures.
+* **Rules**: core moves, GM rules, and the crowd mechanics.
+
 ## Milieu and Mode
 
 To make cross-genre characters easy to build, classes are broadly divided along two axes: **Milieu** (the physical setting and external genre) and **Mode** (the internal, emotional, or thematic lens).
