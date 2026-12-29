@@ -17,6 +17,8 @@ my @CONTENT_ROOTS = qw(
 );
 
 our $DEST;
+my $TEMPLATES;
+my $TEMPLATE_DIR;
 
 my @SKIP_DIRS = qw(.git _REF _HTML REF .mimocode docs node_modules);
 my %SKIP_FILE = map { $_ => 1 } qw(CONTRIBUTING.md LICENSE.md);
@@ -28,6 +30,9 @@ sub build {
     my $only   = $opt{only};
     my $clean  = $opt{clean};
     my $strict = $opt{strict} // 0;
+
+    $TEMPLATE_DIR = $opt{templates};
+    $TEMPLATES    = undef;
 
     Parse::reset_warnings();
     $DEST = $dest;
@@ -142,7 +147,7 @@ sub build {
     }
 
     # Shared stylesheet
-    my $css_src = File::Spec->catfile(dirname(__FILE__), '..', 'templates', 'style.css');
+    my $css_src = _template_file('style.css');
     if (-e $css_src) {
         subsplat(File::Spec->catfile($dest, 'style.css'), slurp($css_src));
     }
@@ -216,13 +221,24 @@ sub _register_dir {
 
 # ---------------------------------------------------------------- templates
 
-my $TEMPLATES;
+sub _default_template_dir {
+    return File::Spec->catdir(dirname(__FILE__), '..', 'templates');
+}
+
+# Personal template dir first, built-in defaults for anything missing.
+sub _template_file {
+    my ($name) = @_;
+    if (defined $TEMPLATE_DIR) {
+        my $p = File::Spec->catfile($TEMPLATE_DIR, $name);
+        return $p if -f $p;
+    }
+    return File::Spec->catfile(_default_template_dir(), $name);
+}
 
 sub _templates {
-    my $dir = File::Spec->catdir(dirname(__FILE__), '..', 'templates');
     return {
-        page  => slurp(File::Spec->catfile($dir, 'page.html')),
-        index => slurp(File::Spec->catfile($dir, 'index.html')),
+        page  => slurp(_template_file('page.html')),
+        index => slurp(_template_file('index.html')),
     };
 }
 
