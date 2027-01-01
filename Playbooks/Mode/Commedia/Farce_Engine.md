@@ -21,7 +21,7 @@ Every great farce rests upon the principle of colliding appetites: three separat
 
 1. The Quiet Payoff: Buying off a blackmailer, creditor, or scandal before a rival Master or magistrate finds out.
 2. The Rigged Match: Forcing an unwanted betrothal or treaty to wipe out a gambling debt or secure a fat dowry.
-3 The Secret Assignation: Sneaking a mistress, lover, or disreputable guest into the house under the nose of a spouse or peer.
+3. The Secret Assignation: Sneaking a mistress, lover, or disreputable guest into the house under the nose of a spouse or peer.
 4. The Cooked Ledger: Hiding embezzled funds, forged credentials, or missing state property before an official inspection.
 5. The Petty Vendetta: Publicly humiliating a rival Master through a rigged toast, stolen speech, or planted scandal.
 6. The Pompous Reception: Hosting a high-status guest or dignitary to secure a promotion, sinecure, or pardon.
