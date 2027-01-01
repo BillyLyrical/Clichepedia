@@ -1,6 +1,6 @@
 # Clichepedia
 
-*A living encyclopaedia of human imaginative conventions, compiled for the tabletop.*
+**An Encyclopaedia of Archetypes, useful for Roleplaying games**
 
 <INSERT INDEX HERE>
 

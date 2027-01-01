@@ -109,7 +109,7 @@ Feeding structured, d6-native Clichepedia chunks into a system prompt or SillyTa
 
 * Playbooks act as behavioural guardrails. A 6-move class frame gives the LLM a compact, token-efficient state machine. Instead of vague vibes like "play a cynical detective", it gets six specific triggers and payoffs it can actually anchor scenes to.
 
-* Dryness saves context window. Your "dryness as generosity" rule accidentally doubles as good prompt engineering. Sparse, un-prescriptive mechanical hooks burn very few tokens and don't hijack the AI's voice or fight the character card's tone.
+* Dryness saves context window. Sparse, un-prescriptive mechanical hooks burn very few tokens and don't hijack the AI's voice or fight the character card's tone.
 
 ## Open Playtest & Collaboration
 
